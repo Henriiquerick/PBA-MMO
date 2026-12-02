@@ -1,0 +1,1368 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://m7wldfr8fec3" path="res://scripts/room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bc5fsfn0d0w6w" path="res://assets/textures/interior/floor_tower.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bxebk7t8byk41" path="res://assets/textures/interior/wall_tower.png" id="3"]
+[ext_resource type="Script" uid="uid://bb4cnwqjekehv" path="res://scripts/prop.gd" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://dxd2mw0js4nud" path="res://assets/sprites/npc_worker.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://cviasmyenqxio" path="res://assets/sprites/npc_channeler.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://8vy80ugtrobf" path="res://assets/sprites/npc_woman.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://fjd1f2xk3goa" path="res://assets/sprites/npc_balding_man.png" id="9"]
+[ext_resource type="Script" uid="uid://ckrhq1a1lai1k" path="res://scripts/interiors/tower_ambience.gd" id="10"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="11"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="12"]
+
+[node name="PokemonTower1F" type="Node3D" unique_id=31618807]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 280, 0, 0)
+metadata/music = "music/lavender_town"
+metadata/env = "res://resources/look/tower_env.tres"
+metadata/sun_scale = 0.0
+
+[node name="Room" type="Node3D" parent="." unique_id=1081194268]
+script = ExtResource("1")
+size = Vector2(21.6, 18)
+floor_texture = ExtResource("2")
+floor_tint = Color(1, 0.96, 1.06, 1)
+wall_texture = ExtResource("3")
+exit_width = 2.7
+wainscot_height = 0.85
+wainscot_color = Color(0.78, 0.76, 0.7, 1)
+
+[node name="Props" type="Node3D" parent="." unique_id=543841038]
+
+[node name="Wall0a" type="Node3D" parent="Props" unique_id=972109770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8.1)
+script = ExtResource("4")
+size = Vector3(21.6, 2.9, 1.8)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand0a" type="Node3D" parent="Props" unique_id=1057097650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8.1)
+script = ExtResource("4")
+size = Vector3(21.64, 0.85, 1.84)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail0a" type="Node3D" parent="Props" unique_id=1774295989]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, -8.1)
+script = ExtResource("4")
+size = Vector3(21.66, 0.07, 1.86)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall1a" type="Node3D" parent="Props" unique_id=622478066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0, -6.75)
+script = ExtResource("4")
+size = Vector3(8.1, 2.9, 0.9)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand1a" type="Node3D" parent="Props" unique_id=1944278601]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0, -6.75)
+script = ExtResource("4")
+size = Vector3(8.14, 0.85, 0.94)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail1a" type="Node3D" parent="Props" unique_id=886659410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0.85, -6.75)
+script = ExtResource("4")
+size = Vector3(8.16, 0.07, 0.96)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall2a" type="Node3D" parent="Props" unique_id=1905261543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.3, 0, -6.75)
+script = ExtResource("4")
+size = Vector3(9, 2.9, 0.9)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand2a" type="Node3D" parent="Props" unique_id=1477887900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.3, 0, -6.75)
+script = ExtResource("4")
+size = Vector3(9.04, 0.85, 0.94)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail2a" type="Node3D" parent="Props" unique_id=248469214]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.3, 0.85, -6.75)
+script = ExtResource("4")
+size = Vector3(9.06, 0.07, 0.96)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall3a" type="Node3D" parent="Props" unique_id=2091533997]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, -5.85)
+script = ExtResource("4")
+size = Vector3(6.3, 2.9, 0.9)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand3a" type="Node3D" parent="Props" unique_id=1746335924]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, -5.85)
+script = ExtResource("4")
+size = Vector3(6.34, 0.85, 0.94)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail3a" type="Node3D" parent="Props" unique_id=617780180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0.85, -5.85)
+script = ExtResource("4")
+size = Vector3(6.36, 0.07, 0.96)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall4a" type="Node3D" parent="Props" unique_id=1249458548]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.2, 0, -5.85)
+script = ExtResource("4")
+size = Vector3(7.2, 2.9, 0.9)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand4a" type="Node3D" parent="Props" unique_id=1931422936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.2, 0, -5.85)
+script = ExtResource("4")
+size = Vector3(7.24, 0.85, 0.94)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail4a" type="Node3D" parent="Props" unique_id=149027272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.2, 0.85, -5.85)
+script = ExtResource("4")
+size = Vector3(7.26, 0.07, 0.96)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall5a" type="Node3D" parent="Props" unique_id=2005311352]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, -4.95)
+script = ExtResource("4")
+size = Vector3(4.5, 2.9, 0.9)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand5a" type="Node3D" parent="Props" unique_id=1430721652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, -4.95)
+script = ExtResource("4")
+size = Vector3(4.54, 0.85, 0.94)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail5a" type="Node3D" parent="Props" unique_id=584871155]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0.85, -4.95)
+script = ExtResource("4")
+size = Vector3(4.56, 0.07, 0.96)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall6a" type="Node3D" parent="Props" unique_id=2105770275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.1, 0, -4.95)
+script = ExtResource("4")
+size = Vector3(5.4, 2.9, 0.9)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand6a" type="Node3D" parent="Props" unique_id=1661353477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.1, 0, -4.95)
+script = ExtResource("4")
+size = Vector3(5.44, 0.85, 0.94)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail6a" type="Node3D" parent="Props" unique_id=337212591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.1, 0.85, -4.95)
+script = ExtResource("4")
+size = Vector3(5.46, 0.07, 0.96)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall7a" type="Node3D" parent="Props" unique_id=606555696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, -4.05)
+script = ExtResource("4")
+size = Vector3(3.6, 2.9, 0.9)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand7a" type="Node3D" parent="Props" unique_id=842239085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, -4.05)
+script = ExtResource("4")
+size = Vector3(3.64, 0.85, 0.94)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail7a" type="Node3D" parent="Props" unique_id=374381424]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0.85, -4.05)
+script = ExtResource("4")
+size = Vector3(3.66, 0.07, 0.96)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall8a" type="Node3D" parent="Props" unique_id=896645592]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, -4.05)
+script = ExtResource("4")
+size = Vector3(4.5, 2.9, 0.9)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand8a" type="Node3D" parent="Props" unique_id=176464148]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, -4.05)
+script = ExtResource("4")
+size = Vector3(4.54, 0.85, 0.94)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail8a" type="Node3D" parent="Props" unique_id=2024911215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0.85, -4.05)
+script = ExtResource("4")
+size = Vector3(4.56, 0.07, 0.96)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall9a" type="Node3D" parent="Props" unique_id=788943471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, -2.7)
+script = ExtResource("4")
+size = Vector3(2.7, 2.9, 1.8)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand9a" type="Node3D" parent="Props" unique_id=477310901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, -2.7)
+script = ExtResource("4")
+size = Vector3(2.74, 0.85, 1.84)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail9a" type="Node3D" parent="Props" unique_id=318784236]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0.85, -2.7)
+script = ExtResource("4")
+size = Vector3(2.76, 0.07, 1.86)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall10a" type="Node3D" parent="Props" unique_id=1173633901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -1.35)
+script = ExtResource("4")
+size = Vector3(3.6, 2.9, 4.5)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand10a" type="Node3D" parent="Props" unique_id=2097357011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -1.35)
+script = ExtResource("4")
+size = Vector3(3.64, 0.85, 4.54)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail10a" type="Node3D" parent="Props" unique_id=1096789897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0.85, -1.35)
+script = ExtResource("4")
+size = Vector3(3.66, 0.07, 4.56)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall11a" type="Node3D" parent="Props" unique_id=1338671157]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.9, 0, 2.25)
+script = ExtResource("4")
+size = Vector3(1.8, 2.9, 8.1)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand11a" type="Node3D" parent="Props" unique_id=1924096309]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.9, 0, 2.25)
+script = ExtResource("4")
+size = Vector3(1.84, 0.85, 8.14)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail11a" type="Node3D" parent="Props" unique_id=950413709]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.9, 0.85, 2.25)
+script = ExtResource("4")
+size = Vector3(1.86, 0.07, 8.16)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall11b" type="Node3D" parent="Props" unique_id=601840233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.9, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(1.8, 0.9, 2.7)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand11b" type="Node3D" parent="Props" unique_id=548743531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.9, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(1.84, 0.648, 2.74)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail11b" type="Node3D" parent="Props" unique_id=2015722988]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.9, 0.648, 7.65)
+script = ExtResource("4")
+size = Vector3(1.86, 0.07, 2.76)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall12a" type="Node3D" parent="Props" unique_id=1034162106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, -0.45)
+script = ExtResource("4")
+size = Vector3(0.9, 2.9, 2.7)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand12a" type="Node3D" parent="Props" unique_id=1737950793]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, -0.45)
+script = ExtResource("4")
+size = Vector3(0.94, 0.85, 2.74)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail12a" type="Node3D" parent="Props" unique_id=2086308033]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0.85, -0.45)
+script = ExtResource("4")
+size = Vector3(0.96, 0.07, 2.76)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall13a" type="Node3D" parent="Props" unique_id=811971867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, 3.6)
+script = ExtResource("4")
+size = Vector3(2.7, 2.9, 5.4)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand13a" type="Node3D" parent="Props" unique_id=415528583]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, 3.6)
+script = ExtResource("4")
+size = Vector3(2.74, 0.85, 5.44)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail13a" type="Node3D" parent="Props" unique_id=233050723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0.85, 3.6)
+script = ExtResource("4")
+size = Vector3(2.76, 0.07, 5.46)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall13b" type="Node3D" parent="Props" unique_id=1737542101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(2.7, 0.9, 2.7)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand13b" type="Node3D" parent="Props" unique_id=757099033]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(2.74, 0.648, 2.74)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail13b" type="Node3D" parent="Props" unique_id=1585193710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0.648, 7.65)
+script = ExtResource("4")
+size = Vector3(2.76, 0.07, 2.76)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall14a" type="Node3D" parent="Props" unique_id=2091078722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, 4.5)
+script = ExtResource("4")
+size = Vector3(0.9, 2.9, 3.6)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand14a" type="Node3D" parent="Props" unique_id=868615673]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, 4.5)
+script = ExtResource("4")
+size = Vector3(0.94, 0.85, 3.64)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail14a" type="Node3D" parent="Props" unique_id=820165653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0.85, 4.5)
+script = ExtResource("4")
+size = Vector3(0.96, 0.07, 3.66)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall14b" type="Node3D" parent="Props" unique_id=844052279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(0.9, 0.9, 2.7)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand14b" type="Node3D" parent="Props" unique_id=533836852]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(0.94, 0.648, 2.74)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail14b" type="Node3D" parent="Props" unique_id=8333504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0.648, 7.65)
+script = ExtResource("4")
+size = Vector3(0.96, 0.07, 2.76)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall15a" type="Node3D" parent="Props" unique_id=1252253371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 4.5)
+script = ExtResource("4")
+size = Vector3(0.9, 2.9, 3.6)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand15a" type="Node3D" parent="Props" unique_id=1348385418]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 4.5)
+script = ExtResource("4")
+size = Vector3(0.94, 0.85, 3.64)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail15a" type="Node3D" parent="Props" unique_id=1660101877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0.85, 4.5)
+script = ExtResource("4")
+size = Vector3(0.96, 0.07, 3.66)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall15b" type="Node3D" parent="Props" unique_id=128662945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(0.9, 0.9, 2.7)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand15b" type="Node3D" parent="Props" unique_id=159473153]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(0.94, 0.648, 2.74)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail15b" type="Node3D" parent="Props" unique_id=62754135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0.648, 7.65)
+script = ExtResource("4")
+size = Vector3(0.96, 0.07, 2.76)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall16a" type="Node3D" parent="Props" unique_id=2047200131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, 5.4)
+script = ExtResource("4")
+size = Vector3(0.9, 2.9, 1.8)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand16a" type="Node3D" parent="Props" unique_id=675538086]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, 5.4)
+script = ExtResource("4")
+size = Vector3(0.94, 0.85, 1.84)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail16a" type="Node3D" parent="Props" unique_id=1541890324]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0.85, 5.4)
+script = ExtResource("4")
+size = Vector3(0.96, 0.07, 1.86)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall16b" type="Node3D" parent="Props" unique_id=1121893935]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(0.9, 0.9, 2.7)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand16b" type="Node3D" parent="Props" unique_id=826363523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(0.94, 0.648, 2.74)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail16b" type="Node3D" parent="Props" unique_id=610685753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0.648, 7.65)
+script = ExtResource("4")
+size = Vector3(0.96, 0.07, 2.76)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall17a" type="Node3D" parent="Props" unique_id=1247930245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, 5.4)
+script = ExtResource("4")
+size = Vector3(0.9, 2.9, 1.8)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand17a" type="Node3D" parent="Props" unique_id=333058278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, 5.4)
+script = ExtResource("4")
+size = Vector3(0.94, 0.85, 1.84)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail17a" type="Node3D" parent="Props" unique_id=868893798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0.85, 5.4)
+script = ExtResource("4")
+size = Vector3(0.96, 0.07, 1.86)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall17b" type="Node3D" parent="Props" unique_id=773282733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(0.9, 0.9, 2.7)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand17b" type="Node3D" parent="Props" unique_id=1378754902]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(0.94, 0.648, 2.74)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail17b" type="Node3D" parent="Props" unique_id=1522964012]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0.648, 7.65)
+script = ExtResource("4")
+size = Vector3(0.96, 0.07, 2.76)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall18a" type="Node3D" parent="Props" unique_id=658498581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.3, 0, 5.85)
+script = ExtResource("4")
+size = Vector3(1.8, 2.9, 0.9)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand18a" type="Node3D" parent="Props" unique_id=1469784096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.3, 0, 5.85)
+script = ExtResource("4")
+size = Vector3(1.84, 0.85, 0.94)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail18a" type="Node3D" parent="Props" unique_id=944216943]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.3, 0.85, 5.85)
+script = ExtResource("4")
+size = Vector3(1.86, 0.07, 0.96)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall18b" type="Node3D" parent="Props" unique_id=359468850]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.3, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(1.8, 0.9, 2.7)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand18b" type="Node3D" parent="Props" unique_id=1302987992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.3, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(1.84, 0.648, 2.74)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail18b" type="Node3D" parent="Props" unique_id=1239310166]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.3, 0.648, 7.65)
+script = ExtResource("4")
+size = Vector3(1.86, 0.07, 2.76)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall19a" type="Node3D" parent="Props" unique_id=250874146]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, 0, 5.85)
+script = ExtResource("4")
+size = Vector3(1.8, 2.9, 0.9)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand19a" type="Node3D" parent="Props" unique_id=1152481946]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, 0, 5.85)
+script = ExtResource("4")
+size = Vector3(1.84, 0.85, 0.94)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail19a" type="Node3D" parent="Props" unique_id=550105287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, 0.85, 5.85)
+script = ExtResource("4")
+size = Vector3(1.86, 0.07, 0.96)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall19b" type="Node3D" parent="Props" unique_id=881362515]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(1.8, 0.9, 2.7)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand19b" type="Node3D" parent="Props" unique_id=1854435926]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(1.84, 0.648, 2.74)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail19b" type="Node3D" parent="Props" unique_id=1447293692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, 0.648, 7.65)
+script = ExtResource("4")
+size = Vector3(1.86, 0.07, 2.76)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall20a" type="Node3D" parent="Props" unique_id=1420270714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(2.7, 0.9, 2.7)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand20a" type="Node3D" parent="Props" unique_id=968786173]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(2.74, 0.648, 2.74)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail20a" type="Node3D" parent="Props" unique_id=85816747]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0.648, 7.65)
+script = ExtResource("4")
+size = Vector3(2.76, 0.07, 2.76)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall21a" type="Node3D" parent="Props" unique_id=1862007541]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(2.7, 0.9, 2.7)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand21a" type="Node3D" parent="Props" unique_id=849345630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0, 7.65)
+script = ExtResource("4")
+size = Vector3(2.74, 0.648, 2.74)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail21a" type="Node3D" parent="Props" unique_id=270780332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0.648, 7.65)
+script = ExtResource("4")
+size = Vector3(2.76, 0.07, 2.76)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall22a" type="Node3D" parent="Props" unique_id=1986983775]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.25, 0, 8.1)
+script = ExtResource("4")
+size = Vector3(0.9, 0.9, 1.8)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand22a" type="Node3D" parent="Props" unique_id=1757034617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.25, 0, 8.1)
+script = ExtResource("4")
+size = Vector3(0.94, 0.648, 1.84)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail22a" type="Node3D" parent="Props" unique_id=1395799537]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.25, 0.648, 8.1)
+script = ExtResource("4")
+size = Vector3(0.96, 0.07, 1.86)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Wall23a" type="Node3D" parent="Props" unique_id=64210184]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.35, 0, 8.1)
+script = ExtResource("4")
+size = Vector3(0.9, 0.9, 1.8)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("3")
+collide = false
+fade_when_blocking = true
+
+[node name="WallBand23a" type="Node3D" parent="Props" unique_id=981268639]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.35, 0, 8.1)
+script = ExtResource("4")
+size = Vector3(0.94, 0.648, 1.84)
+color = Color(0.78, 0.76, 0.7, 1)
+collide = false
+
+[node name="WallRail23a" type="Node3D" parent="Props" unique_id=572039557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.35, 0.648, 8.1)
+script = ExtResource("4")
+size = Vector3(0.96, 0.07, 1.86)
+color = Color(0.6, 0.58, 0.55, 1)
+collide = false
+
+[node name="Counter_15_12" type="Node3D" parent="Props" unique_id=190385880]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0.5, 2.25)
+script = ExtResource("4")
+size = Vector3(0.9, 1, 0.9)
+color = Color(0.47, 0.35, 0.25, 1)
+
+[node name="CounterTop_15_12" type="Node3D" parent="Props" unique_id=1014669657]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 1, 2.25)
+script = ExtResource("4")
+size = Vector3(0.9, 0.07, 0.9)
+color = Color(0.84, 0.8, 0.72, 1)
+collide = false
+
+[node name="CounterPanelN_15_12" type="Node3D" parent="Props" unique_id=427887901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0.47, 1.82)
+script = ExtResource("4")
+size = Vector3(0.84, 0.62, 0.04)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="CounterPanelS_15_12" type="Node3D" parent="Props" unique_id=1695202046]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0.47, 2.68)
+script = ExtResource("4")
+size = Vector3(0.84, 0.62, 0.04)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="CounterPanelW_15_12" type="Node3D" parent="Props" unique_id=1283664858]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.72, 0.47, 2.25)
+script = ExtResource("4")
+size = Vector3(0.04, 0.62, 0.84)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="CounterPanelE_15_12" type="Node3D" parent="Props" unique_id=52106202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.58, 0.47, 2.25)
+script = ExtResource("4")
+size = Vector3(0.04, 0.62, 0.84)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="Counter_15_13" type="Node3D" parent="Props" unique_id=603499279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0.5, 3.15)
+script = ExtResource("4")
+size = Vector3(0.9, 1, 0.9)
+color = Color(0.47, 0.35, 0.25, 1)
+
+[node name="CounterTop_15_13" type="Node3D" parent="Props" unique_id=232541176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 1, 3.15)
+script = ExtResource("4")
+size = Vector3(0.9, 0.07, 0.9)
+color = Color(0.84, 0.8, 0.72, 1)
+collide = false
+
+[node name="CounterPanelW_15_13" type="Node3D" parent="Props" unique_id=627084365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.72, 0.47, 3.15)
+script = ExtResource("4")
+size = Vector3(0.04, 0.62, 0.84)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="CounterPanelE_15_13" type="Node3D" parent="Props" unique_id=943669556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.58, 0.47, 3.15)
+script = ExtResource("4")
+size = Vector3(0.04, 0.62, 0.84)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="Counter_15_14" type="Node3D" parent="Props" unique_id=2086606035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0.5, 4.05)
+script = ExtResource("4")
+size = Vector3(0.9, 1, 0.9)
+color = Color(0.47, 0.35, 0.25, 1)
+
+[node name="CounterTop_15_14" type="Node3D" parent="Props" unique_id=1806555524]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 1, 4.05)
+script = ExtResource("4")
+size = Vector3(0.9, 0.07, 0.9)
+color = Color(0.84, 0.8, 0.72, 1)
+collide = false
+
+[node name="CounterPanelW_15_14" type="Node3D" parent="Props" unique_id=140738172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.72, 0.47, 4.05)
+script = ExtResource("4")
+size = Vector3(0.04, 0.62, 0.84)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="CounterPanelE_15_14" type="Node3D" parent="Props" unique_id=1061406995]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.58, 0.47, 4.05)
+script = ExtResource("4")
+size = Vector3(0.04, 0.62, 0.84)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="Counter_15_15" type="Node3D" parent="Props" unique_id=1624023374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0.5, 4.95)
+script = ExtResource("4")
+size = Vector3(0.9, 1, 0.9)
+color = Color(0.47, 0.35, 0.25, 1)
+
+[node name="CounterTop_15_15" type="Node3D" parent="Props" unique_id=1409470690]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 1, 4.95)
+script = ExtResource("4")
+size = Vector3(0.9, 0.07, 0.9)
+color = Color(0.84, 0.8, 0.72, 1)
+collide = false
+
+[node name="CounterPanelW_15_15" type="Node3D" parent="Props" unique_id=435645889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.72, 0.47, 4.95)
+script = ExtResource("4")
+size = Vector3(0.04, 0.62, 0.84)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="CounterPanelE_15_15" type="Node3D" parent="Props" unique_id=34341819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.58, 0.47, 4.95)
+script = ExtResource("4")
+size = Vector3(0.04, 0.62, 0.84)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="Counter_15_16" type="Node3D" parent="Props" unique_id=1685431106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0.5, 5.85)
+script = ExtResource("4")
+size = Vector3(0.9, 1, 0.9)
+color = Color(0.47, 0.35, 0.25, 1)
+
+[node name="CounterTop_15_16" type="Node3D" parent="Props" unique_id=31658668]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 1, 5.85)
+script = ExtResource("4")
+size = Vector3(0.9, 0.07, 0.9)
+color = Color(0.84, 0.8, 0.72, 1)
+collide = false
+
+[node name="CounterPanelW_15_16" type="Node3D" parent="Props" unique_id=818175622]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.72, 0.47, 5.85)
+script = ExtResource("4")
+size = Vector3(0.04, 0.62, 0.84)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="CounterPanelE_15_16" type="Node3D" parent="Props" unique_id=1207847145]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.58, 0.47, 5.85)
+script = ExtResource("4")
+size = Vector3(0.04, 0.62, 0.84)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="Counter_16_12" type="Node3D" parent="Props" unique_id=571488445]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.05, 0.5, 2.25)
+script = ExtResource("4")
+size = Vector3(0.9, 1, 0.9)
+color = Color(0.47, 0.35, 0.25, 1)
+
+[node name="CounterTop_16_12" type="Node3D" parent="Props" unique_id=354494056]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.05, 1, 2.25)
+script = ExtResource("4")
+size = Vector3(0.9, 0.07, 0.9)
+color = Color(0.84, 0.8, 0.72, 1)
+collide = false
+
+[node name="CounterPanelN_16_12" type="Node3D" parent="Props" unique_id=1388204254]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.05, 0.47, 1.82)
+script = ExtResource("4")
+size = Vector3(0.84, 0.62, 0.04)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="CounterPanelS_16_12" type="Node3D" parent="Props" unique_id=773337369]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.05, 0.47, 2.68)
+script = ExtResource("4")
+size = Vector3(0.84, 0.62, 0.04)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="Counter_17_12" type="Node3D" parent="Props" unique_id=729473288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0.5, 2.25)
+script = ExtResource("4")
+size = Vector3(0.9, 1, 0.9)
+color = Color(0.47, 0.35, 0.25, 1)
+
+[node name="CounterTop_17_12" type="Node3D" parent="Props" unique_id=103470147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 1, 2.25)
+script = ExtResource("4")
+size = Vector3(0.9, 0.07, 0.9)
+color = Color(0.84, 0.8, 0.72, 1)
+collide = false
+
+[node name="CounterPanelN_17_12" type="Node3D" parent="Props" unique_id=75552440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0.47, 1.82)
+script = ExtResource("4")
+size = Vector3(0.84, 0.62, 0.04)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="CounterPanelS_17_12" type="Node3D" parent="Props" unique_id=1049628880]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0.47, 2.68)
+script = ExtResource("4")
+size = Vector3(0.84, 0.62, 0.04)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="Counter_18_12" type="Node3D" parent="Props" unique_id=535138327]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0.5, 2.25)
+script = ExtResource("4")
+size = Vector3(0.9, 1, 0.9)
+color = Color(0.47, 0.35, 0.25, 1)
+
+[node name="CounterTop_18_12" type="Node3D" parent="Props" unique_id=1965562998]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 1, 2.25)
+script = ExtResource("4")
+size = Vector3(0.9, 0.07, 0.9)
+color = Color(0.84, 0.8, 0.72, 1)
+collide = false
+
+[node name="CounterPanelN_18_12" type="Node3D" parent="Props" unique_id=1906811089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0.47, 1.82)
+script = ExtResource("4")
+size = Vector3(0.84, 0.62, 0.04)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="CounterPanelS_18_12" type="Node3D" parent="Props" unique_id=263355595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0.47, 2.68)
+script = ExtResource("4")
+size = Vector3(0.84, 0.62, 0.04)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="Counter_19_12" type="Node3D" parent="Props" unique_id=325384108]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0.5, 2.25)
+script = ExtResource("4")
+size = Vector3(0.9, 1, 0.9)
+color = Color(0.47, 0.35, 0.25, 1)
+
+[node name="CounterTop_19_12" type="Node3D" parent="Props" unique_id=1713880730]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 1, 2.25)
+script = ExtResource("4")
+size = Vector3(0.9, 0.07, 0.9)
+color = Color(0.84, 0.8, 0.72, 1)
+collide = false
+
+[node name="CounterPanelN_19_12" type="Node3D" parent="Props" unique_id=331315392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0.47, 1.82)
+script = ExtResource("4")
+size = Vector3(0.84, 0.62, 0.04)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="CounterPanelS_19_12" type="Node3D" parent="Props" unique_id=225369374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0.47, 2.68)
+script = ExtResource("4")
+size = Vector3(0.84, 0.62, 0.04)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="Counter_20_12" type="Node3D" parent="Props" unique_id=1793971874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0.5, 2.25)
+script = ExtResource("4")
+size = Vector3(0.9, 1, 0.9)
+color = Color(0.47, 0.35, 0.25, 1)
+
+[node name="CounterTop_20_12" type="Node3D" parent="Props" unique_id=995153341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 1, 2.25)
+script = ExtResource("4")
+size = Vector3(0.9, 0.07, 0.9)
+color = Color(0.84, 0.8, 0.72, 1)
+collide = false
+
+[node name="CounterPanelN_20_12" type="Node3D" parent="Props" unique_id=387677609]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0.47, 1.82)
+script = ExtResource("4")
+size = Vector3(0.84, 0.62, 0.04)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="CounterPanelS_20_12" type="Node3D" parent="Props" unique_id=123305577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0.47, 2.68)
+script = ExtResource("4")
+size = Vector3(0.84, 0.62, 0.04)
+color = Color(0.58, 0.42, 0.29, 1)
+collide = false
+
+[node name="Stairs2FStep0" type="Node3D" parent="Props" unique_id=1169671647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.49, 0, -0.45)
+script = ExtResource("4")
+size = Vector3(0.2, 0.14, 0.774)
+color = Color(0.34, 0.32, 0.4, 1)
+collide = false
+
+[node name="Stairs2FStep1" type="Node3D" parent="Props" unique_id=1413024775]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.67, 0, -0.45)
+script = ExtResource("4")
+size = Vector3(0.2, 0.28, 0.774)
+color = Color(0.54, 0.52, 0.62, 1)
+collide = false
+
+[node name="Stairs2FStep2" type="Node3D" parent="Props" unique_id=28604966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, -0.45)
+script = ExtResource("4")
+size = Vector3(0.2, 0.42, 0.774)
+color = Color(0.34, 0.32, 0.4, 1)
+collide = false
+
+[node name="Stairs2FStep3" type="Node3D" parent="Props" unique_id=1887291595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.03, 0, -0.45)
+script = ExtResource("4")
+size = Vector3(0.2, 0.56, 0.774)
+color = Color(0.54, 0.52, 0.62, 1)
+collide = false
+
+[node name="Stairs2FStep4" type="Node3D" parent="Props" unique_id=1523655023]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.21, 0, -0.45)
+script = ExtResource("4")
+size = Vector3(0.2, 0.7, 0.774)
+color = Color(0.34, 0.32, 0.4, 1)
+collide = false
+
+[node name="Stairs2FCheekN" type="Node3D" parent="Props" unique_id=1485239904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, -0.873)
+script = ExtResource("4")
+size = Vector3(0.882, 0.32, 0.09)
+color = Color(0.7, 0.68, 0.72, 1)
+collide = false
+
+[node name="Stairs2FCheekS" type="Node3D" parent="Props" unique_id=1695741005]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, -0.027)
+script = ExtResource("4")
+size = Vector3(0.882, 0.32, 0.09)
+color = Color(0.7, 0.68, 0.72, 1)
+collide = false
+
+[node name="Stairs2FArch" type="Node3D" parent="Props" unique_id=1773168396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.315, 0, -0.45)
+script = ExtResource("4")
+size = Vector3(0.035, 1.85, 0.738)
+color = Color(0.045, 0.04, 0.065, 1)
+collide = false
+
+[node name="Stairs2FJambN" type="Node3D" parent="Props" unique_id=969713731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.315, 0, -0.855)
+script = ExtResource("4")
+size = Vector3(0.09, 1.85, 0.09)
+color = Color(0.7, 0.68, 0.72, 1)
+collide = false
+
+[node name="Stairs2FJambS" type="Node3D" parent="Props" unique_id=207226928]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.315, 0, -0.045)
+script = ExtResource("4")
+size = Vector3(0.09, 1.85, 0.09)
+color = Color(0.7, 0.68, 0.72, 1)
+collide = false
+
+[node name="Stairs2FLintel" type="Node3D" parent="Props" unique_id=2095726257]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.315, 1.85, -0.45)
+script = ExtResource("4")
+size = Vector3(0.09, 0.12, 0.882)
+color = Color(0.7, 0.68, 0.72, 1)
+collide = false
+
+[node name="WallBlock0" type="Node3D" parent="Props" unique_id=1169164510]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8.1)
+visible = false
+script = ExtResource("4")
+size = Vector3(21.4, 2.9, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock1" type="Node3D" parent="Props" unique_id=1731798657]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0, -6.75)
+visible = false
+script = ExtResource("4")
+size = Vector3(7.9, 2.9, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock2" type="Node3D" parent="Props" unique_id=2031992653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.3, 0, -6.75)
+visible = false
+script = ExtResource("4")
+size = Vector3(8.8, 2.9, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock3" type="Node3D" parent="Props" unique_id=1873465083]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, -5.85)
+visible = false
+script = ExtResource("4")
+size = Vector3(6.1, 2.9, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock4" type="Node3D" parent="Props" unique_id=467195761]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.2, 0, -5.85)
+visible = false
+script = ExtResource("4")
+size = Vector3(7, 2.9, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock5" type="Node3D" parent="Props" unique_id=400117582]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, -4.95)
+visible = false
+script = ExtResource("4")
+size = Vector3(4.3, 2.9, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock6" type="Node3D" parent="Props" unique_id=315620110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.1, 0, -4.95)
+visible = false
+script = ExtResource("4")
+size = Vector3(5.2, 2.9, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock7" type="Node3D" parent="Props" unique_id=232476672]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, -4.05)
+visible = false
+script = ExtResource("4")
+size = Vector3(3.4, 2.9, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock8" type="Node3D" parent="Props" unique_id=895334917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, -4.05)
+visible = false
+script = ExtResource("4")
+size = Vector3(4.3, 2.9, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock9" type="Node3D" parent="Props" unique_id=221853075]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, -2.7)
+visible = false
+script = ExtResource("4")
+size = Vector3(2.5, 2.9, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock10" type="Node3D" parent="Props" unique_id=862479321]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -1.35)
+visible = false
+script = ExtResource("4")
+size = Vector3(3.4, 2.9, 4.3)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock11" type="Node3D" parent="Props" unique_id=933180800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.9, 0, 3.6)
+visible = false
+script = ExtResource("4")
+size = Vector3(1.6, 2.9, 10.6)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock12" type="Node3D" parent="Props" unique_id=338861757]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, -0.45)
+visible = false
+script = ExtResource("4")
+size = Vector3(0.7, 2.9, 2.5)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock13" type="Node3D" parent="Props" unique_id=1499436991]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, 4.95)
+visible = false
+script = ExtResource("4")
+size = Vector3(2.5, 2.9, 7.9)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock14" type="Node3D" parent="Props" unique_id=2095909598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, 5.85)
+visible = false
+script = ExtResource("4")
+size = Vector3(0.7, 2.9, 6.1)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock15" type="Node3D" parent="Props" unique_id=630748721]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 5.85)
+visible = false
+script = ExtResource("4")
+size = Vector3(0.7, 2.9, 6.1)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock16" type="Node3D" parent="Props" unique_id=1492545248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, 6.75)
+visible = false
+script = ExtResource("4")
+size = Vector3(0.7, 2.9, 4.3)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock17" type="Node3D" parent="Props" unique_id=1788280531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, 6.75)
+visible = false
+script = ExtResource("4")
+size = Vector3(0.7, 2.9, 4.3)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock18" type="Node3D" parent="Props" unique_id=173908008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.3, 0, 7.2)
+visible = false
+script = ExtResource("4")
+size = Vector3(1.6, 2.9, 3.4)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock19" type="Node3D" parent="Props" unique_id=2061625710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, 0, 7.2)
+visible = false
+script = ExtResource("4")
+size = Vector3(1.6, 2.9, 3.4)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock20" type="Node3D" parent="Props" unique_id=1551239734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, 7.65)
+visible = false
+script = ExtResource("4")
+size = Vector3(2.5, 2.9, 2.5)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock21" type="Node3D" parent="Props" unique_id=326857027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0, 7.65)
+visible = false
+script = ExtResource("4")
+size = Vector3(2.5, 2.9, 2.5)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock22" type="Node3D" parent="Props" unique_id=286946982]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.25, 0, 8.1)
+visible = false
+script = ExtResource("4")
+size = Vector3(0.7, 2.9, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="WallBlock23" type="Node3D" parent="Props" unique_id=1054848786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.35, 0, 8.1)
+visible = false
+script = ExtResource("4")
+size = Vector3(0.7, 2.9, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Lamp0" type="OmniLight3D" parent="." unique_id=1515401132]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 2.1, 6.75)
+light_color = Color(1, 0.8, 0.52, 1)
+light_energy = 1.05
+omni_range = 9.0
+
+[node name="Lamp1" type="OmniLight3D" parent="." unique_id=281379155]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 2.1, -4.95)
+light_color = Color(0.78, 0.86, 1, 1)
+light_energy = 1.05
+omni_range = 9.0
+
+[node name="NPC_Worker" parent="." unique_id=1320214303 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, 3.03)
+npc_name = "Worker"
+sprite_sheet = ExtResource("6")
+lines = PackedStringArray("POKéMON TOWER was erected in the\nmemory of POKéMON that died.")
+start_facing = 3
+
+[node name="NPC_Channeler" parent="." unique_id=1050937347 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, -2.25)
+npc_name = "Channeler"
+sprite_sheet = ExtResource("7")
+lines = PackedStringArray("I am a CHANNELER.", "There are spirits up to mischief.\nI sense them high in the TOWER.")
+start_facing = 1
+
+[node name="NPC_Woman" parent="." unique_id=396011367 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0, -3.15)
+npc_name = "Woman"
+sprite_sheet = ExtResource("8")
+lines = PackedStringArray("My GROWLITHE…\nWhy did you die?")
+start_facing = 3
+
+[node name="NPC_Woman2" parent="." unique_id=1216985891 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, -1.35)
+npc_name = "Woman"
+sprite_sheet = ExtResource("8")
+lines = PackedStringArray("Did you come to pay respects?", "Bless your POKéMON-loving heart,\nson.")
+wander_radius = 0.9
+
+[node name="NPC_BaldingMan" parent="." unique_id=852677562 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.15, 0, 2.25)
+npc_name = "Balding Man"
+sprite_sheet = ExtResource("9")
+lines = PackedStringArray("I came to pray for my dearly\ndeparted CLEFAIRY.", "Sniff!\nI\'m awash in tears…")
+wander_radius = 1.8
+
+[node name="TowerAmbience" type="Node3D" parent="." unique_id=1009484590]
+script = ExtResource("10")
+spots = PackedVector3Array()
+mist_clouds = PackedVector3Array()
+
+[node name="Stairs2F" parent="." unique_id=466477422 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, -0.45)
+target_scene = "res://scenes/interiors/lavender_interiors.tscn"
+target_spawn = "lv_tower_2f_2"
+
+[node name="lv_tower_in" type="Marker3D" parent="." unique_id=2033706160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0, 6.75)
+script = ExtResource("12")
+facing = 3
+
+[node name="lv_tower_1f_1" type="Marker3D" parent="." unique_id=1377708600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.65, 0, -0.45)
+script = ExtResource("12")
+
+[node name="ExitDoor" parent="." unique_id=1851922421 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0, 8.55)
+target_scene = "res://scenes/world/overworld.tscn"
+target_spawn = "lv_tower_door"

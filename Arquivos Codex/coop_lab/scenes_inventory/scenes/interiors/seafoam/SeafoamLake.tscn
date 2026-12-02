@@ -1,0 +1,3362 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://m7wldfr8fec3" path="res://scripts/room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dra5xxeim7aph" path="res://assets/textures/interior/cave_floor_ice.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dwo135dhm8vr1" path="res://assets/textures/interior/cave_band_sf_b1f.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bdnkcm8popto" path="res://assets/textures/interior/cave_wall.png" id="4"]
+[ext_resource type="Script" uid="uid://d1l5p7hown3so" path="res://scripts/interiors/prop_model.gd" id="5"]
+[ext_resource type="Script" uid="uid://bb4cnwqjekehv" path="res://scripts/prop.gd" id="6"]
+[ext_resource type="Script" uid="uid://b3thag1pwxb7w" path="res://scripts/spawn_zone.gd" id="7"]
+[ext_resource type="Script" uid="uid://duiuago7coixe" path="res://scripts/world/item_pickup.gd" id="8"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="9"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="10"]
+
+[node name="SeafoamLake" type="Node3D" unique_id=1803862329]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 56, 0, 0)
+metadata/music = "music/viridian_forest"
+metadata/env = "res://resources/look/seafoam_env.tres"
+metadata/sun_scale = 0.0
+metadata/field = "rock"
+
+[node name="Room" type="Node3D" parent="." unique_id=1533928171]
+script = ExtResource("1")
+water = [Rect2(-11.7, -9.9, 24.3, 20.7)]
+water_style = "cave_bright"
+size = Vector2(46.8, 30.6)
+floor_texture = ExtResource("2")
+floor_band_texture = ExtResource("3")
+wall_texture = ExtResource("4")
+wall_tint = Color(0, 0, 0, 1)
+exit_width = 0.0
+
+[node name="Props" type="Node3D" parent="." unique_id=1187366332]
+
+[node name="SfStairEastUp" type="Node3D" parent="Props" unique_id=331554981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.55, 0, -5.4)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/ladder_up"
+model_scale = 0.45
+collide = false
+
+[node name="SfStairWestUp" type="Node3D" parent="Props" unique_id=460475508]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.55, 0, -5.4)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/ladder_up"
+model_scale = 0.45
+collide = false
+
+[node name="Cornerb1f_21_0" type="Node3D" parent="Props" unique_id=1901588054]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, -14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_22_0" type="Node3D" parent="Props" unique_id=756806546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.15, 0, -14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_23_0" type="Node3D" parent="Props" unique_id=144771464]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.25, 0, -14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_24_0" type="Node3D" parent="Props" unique_id=789177290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.35, 0, -14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_25_0" type="Node3D" parent="Props" unique_id=2007438971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0, -14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_26_0" type="Node3D" parent="Props" unique_id=165933543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 0, -14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_27_0" type="Node3D" parent="Props" unique_id=894393930]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.35, 0, -14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_28_0" type="Node3D" parent="Props" unique_id=1404270211]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.25, 0, -14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_29_0" type="Node3D" parent="Props" unique_id=1639440382]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0, -14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_30_0" type="Node3D" parent="Props" unique_id=1801621680]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.05, 0, -14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_31_0" type="Node3D" parent="Props" unique_id=1924747106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0, -14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_20_1" type="Node3D" parent="Props" unique_id=427408338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.95, 0, -13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_21_1" type="Node3D" parent="Props" unique_id=652386982]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, -13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_22_1" type="Node3D" parent="Props" unique_id=1337220358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.15, 0, -13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_23_1" type="Node3D" parent="Props" unique_id=1667480902]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.25, 0, -13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_24_1" type="Node3D" parent="Props" unique_id=1612023597]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.35, 0, -13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_25_1" type="Node3D" parent="Props" unique_id=1326712819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0, -13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_26_1" type="Node3D" parent="Props" unique_id=1515504758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 0, -13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_27_1" type="Node3D" parent="Props" unique_id=406070098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.35, 0, -13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_28_1" type="Node3D" parent="Props" unique_id=636015836]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.25, 0, -13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_29_1" type="Node3D" parent="Props" unique_id=693036689]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0, -13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_30_1" type="Node3D" parent="Props" unique_id=2129988228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.05, 0, -13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_31_1" type="Node3D" parent="Props" unique_id=97554108]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0, -13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_32_1" type="Node3D" parent="Props" unique_id=1878340021]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, -13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_20_2" type="Node3D" parent="Props" unique_id=141343128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.95, 0, -13.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_21_2" type="Node3D" parent="Props" unique_id=1136093663]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, -13.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_31_2" type="Node3D" parent="Props" unique_id=860376883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0, -13.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_32_2" type="Node3D" parent="Props" unique_id=1082419059]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, -13.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_20_3" type="Node3D" parent="Props" unique_id=1622987992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.95, 0, -12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_21_3" type="Node3D" parent="Props" unique_id=2146956865]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, -12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_31_3" type="Node3D" parent="Props" unique_id=1593308098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0, -12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_32_3" type="Node3D" parent="Props" unique_id=549492359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, -12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_19_4" type="Node3D" parent="Props" unique_id=1214651746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.85, 0, -11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_20_4" type="Node3D" parent="Props" unique_id=1360338078]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.95, 0, -11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_21_4" type="Node3D" parent="Props" unique_id=146547090]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, -11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_31_4" type="Node3D" parent="Props" unique_id=1237375874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0, -11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_32_4" type="Node3D" parent="Props" unique_id=179632904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, -11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_33_4" type="Node3D" parent="Props" unique_id=889376130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, -11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_16_5" type="Node3D" parent="Props" unique_id=283549288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, -10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_17_5" type="Node3D" parent="Props" unique_id=2092973641]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, -10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_18_5" type="Node3D" parent="Props" unique_id=1385637658]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0, -10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_19_5" type="Node3D" parent="Props" unique_id=1430607389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.85, 0, -10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_20_5" type="Node3D" parent="Props" unique_id=1961405178]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.95, 0, -10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_21_5" type="Node3D" parent="Props" unique_id=1525623218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, -10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_31_5" type="Node3D" parent="Props" unique_id=1554087206]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0, -10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_32_5" type="Node3D" parent="Props" unique_id=1291479496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, -10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_33_5" type="Node3D" parent="Props" unique_id=1618126856]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, -10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_34_5" type="Node3D" parent="Props" unique_id=1125137402]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, -10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_35_5" type="Node3D" parent="Props" unique_id=1698275272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, -10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_36_5" type="Node3D" parent="Props" unique_id=689814685]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, -10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_15_6" type="Node3D" parent="Props" unique_id=40525704]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, -9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_16_6" type="Node3D" parent="Props" unique_id=1572255971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, -9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_17_6" type="Node3D" parent="Props" unique_id=1291491519]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, -9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_18_6" type="Node3D" parent="Props" unique_id=1979542265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0, -9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_19_6" type="Node3D" parent="Props" unique_id=225703632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.85, 0, -9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_33_6" type="Node3D" parent="Props" unique_id=724034888]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, -9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_34_6" type="Node3D" parent="Props" unique_id=2129957426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, -9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_35_6" type="Node3D" parent="Props" unique_id=1584300543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, -9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_36_6" type="Node3D" parent="Props" unique_id=89287608]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, -9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_37_6" type="Node3D" parent="Props" unique_id=277491245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, -9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_14_7" type="Node3D" parent="Props" unique_id=1287971029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, -8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_15_7" type="Node3D" parent="Props" unique_id=929243476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, -8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_16_7" type="Node3D" parent="Props" unique_id=793638129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, -8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_36_7" type="Node3D" parent="Props" unique_id=1243434273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, -8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_37_7" type="Node3D" parent="Props" unique_id=999335758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, -8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_38_7" type="Node3D" parent="Props" unique_id=1187225617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.25, 0, -8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_13_8" type="Node3D" parent="Props" unique_id=993699780]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.25, 0, -7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_14_8" type="Node3D" parent="Props" unique_id=43637538]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, -7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_15_8" type="Node3D" parent="Props" unique_id=996951772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, -7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_37_8" type="Node3D" parent="Props" unique_id=460743516]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, -7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_38_8" type="Node3D" parent="Props" unique_id=991635428]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.25, 0, -7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_39_8" type="Node3D" parent="Props" unique_id=727827150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.15, 0, -7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_3_9" type="Node3D" parent="Props" unique_id=2063234690]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.25, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_4_9" type="Node3D" parent="Props" unique_id=27446549]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.35, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_5_9" type="Node3D" parent="Props" unique_id=1428100121]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.45, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_6_9" type="Node3D" parent="Props" unique_id=1398530748]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.55, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_7_9" type="Node3D" parent="Props" unique_id=1937161501]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.65, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_8_9" type="Node3D" parent="Props" unique_id=1097827942]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.75, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_9_9" type="Node3D" parent="Props" unique_id=319160025]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.85, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_10_9" type="Node3D" parent="Props" unique_id=2122379993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.95, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_11_9" type="Node3D" parent="Props" unique_id=898866538]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.05, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_12_9" type="Node3D" parent="Props" unique_id=813497922]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.15, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_13_9" type="Node3D" parent="Props" unique_id=1079726924]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.25, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_14_9" type="Node3D" parent="Props" unique_id=1651992791]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_38_9" type="Node3D" parent="Props" unique_id=1023316953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.25, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_39_9" type="Node3D" parent="Props" unique_id=1648326377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.15, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_40_9" type="Node3D" parent="Props" unique_id=1429125708]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.05, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_41_9" type="Node3D" parent="Props" unique_id=716093790]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.95, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_42_9" type="Node3D" parent="Props" unique_id=31793809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.85, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_43_9" type="Node3D" parent="Props" unique_id=575880746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.75, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_44_9" type="Node3D" parent="Props" unique_id=2097984550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.65, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_45_9" type="Node3D" parent="Props" unique_id=497211993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.55, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_46_9" type="Node3D" parent="Props" unique_id=880681518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.45, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_47_9" type="Node3D" parent="Props" unique_id=1727238463]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.35, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_48_9" type="Node3D" parent="Props" unique_id=463191520]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.25, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_49_9" type="Node3D" parent="Props" unique_id=160845235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.15, 0, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_2_10" type="Node3D" parent="Props" unique_id=2006276548]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_3_10" type="Node3D" parent="Props" unique_id=196472893]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.25, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_4_10" type="Node3D" parent="Props" unique_id=117012128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.35, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_5_10" type="Node3D" parent="Props" unique_id=1871896496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.45, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_6_10" type="Node3D" parent="Props" unique_id=1418365798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.55, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_7_10" type="Node3D" parent="Props" unique_id=1823851935]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.65, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_8_10" type="Node3D" parent="Props" unique_id=1164055537]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.75, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_9_10" type="Node3D" parent="Props" unique_id=87996929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.85, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_10_10" type="Node3D" parent="Props" unique_id=410248242]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.95, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_11_10" type="Node3D" parent="Props" unique_id=1256276358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.05, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_12_10" type="Node3D" parent="Props" unique_id=1646282370]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.15, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sew_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_13_10" type="Node3D" parent="Props" unique_id=1086924677]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.25, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_39_10" type="Node3D" parent="Props" unique_id=345650838]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.15, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_40_10" type="Node3D" parent="Props" unique_id=903348611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.05, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sew_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_41_10" type="Node3D" parent="Props" unique_id=894464272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.95, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_42_10" type="Node3D" parent="Props" unique_id=1540273435]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.85, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_43_10" type="Node3D" parent="Props" unique_id=1364323473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.75, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_44_10" type="Node3D" parent="Props" unique_id=1420532666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.65, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_45_10" type="Node3D" parent="Props" unique_id=129344701]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.55, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_46_10" type="Node3D" parent="Props" unique_id=1934538688]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.45, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_47_10" type="Node3D" parent="Props" unique_id=827992501]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.35, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_48_10" type="Node3D" parent="Props" unique_id=1123731782]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.25, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_49_10" type="Node3D" parent="Props" unique_id=590448695]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.15, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_50_10" type="Node3D" parent="Props" unique_id=1076363912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_1_11" type="Node3D" parent="Props" unique_id=1630252087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.05, 0, -4.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_2_11" type="Node3D" parent="Props" unique_id=772315762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 0, -4.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_3_11" type="Node3D" parent="Props" unique_id=472948553]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.25, 0, -4.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_12_11" type="Node3D" parent="Props" unique_id=1972590506]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.15, 0, -4.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_13_11" type="Node3D" parent="Props" unique_id=1042995110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.25, 0, -4.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_39_11" type="Node3D" parent="Props" unique_id=934423758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.15, 0, -4.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_40_11" type="Node3D" parent="Props" unique_id=1827126612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.05, 0, -4.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_se"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_49_11" type="Node3D" parent="Props" unique_id=725988310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.15, 0, -4.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_50_11" type="Node3D" parent="Props" unique_id=230726421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, -4.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_51_11" type="Node3D" parent="Props" unique_id=118235020]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.95, 0, -4.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_1_12" type="Node3D" parent="Props" unique_id=1248413620]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.05, 0, -4.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_2_12" type="Node3D" parent="Props" unique_id=1736037348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 0, -4.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_50_12" type="Node3D" parent="Props" unique_id=193874124]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, -4.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_51_12" type="Node3D" parent="Props" unique_id=228816255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.95, 0, -4.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_1_13" type="Node3D" parent="Props" unique_id=1336100675]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.05, 0, -3.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_2_13" type="Node3D" parent="Props" unique_id=1220836758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 0, -3.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_50_13" type="Node3D" parent="Props" unique_id=346335331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, -3.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_51_13" type="Node3D" parent="Props" unique_id=2125926620]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.95, 0, -3.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_1_14" type="Node3D" parent="Props" unique_id=102188340]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.05, 0, -2.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_2_14" type="Node3D" parent="Props" unique_id=700658105]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 0, -2.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_50_14" type="Node3D" parent="Props" unique_id=1954061627]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, -2.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_51_14" type="Node3D" parent="Props" unique_id=548251973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.95, 0, -2.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_1_15" type="Node3D" parent="Props" unique_id=1447052333]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.05, 0, -1.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_2_15" type="Node3D" parent="Props" unique_id=1254699081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 0, -1.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_50_15" type="Node3D" parent="Props" unique_id=730435775]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, -1.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_51_15" type="Node3D" parent="Props" unique_id=1999895974]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.95, 0, -1.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_1_16" type="Node3D" parent="Props" unique_id=971249423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.05, 0, -0.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_2_16" type="Node3D" parent="Props" unique_id=784295359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 0, -0.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_50_16" type="Node3D" parent="Props" unique_id=988433207]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, -0.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_51_16" type="Node3D" parent="Props" unique_id=254256598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.95, 0, -0.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_1_17" type="Node3D" parent="Props" unique_id=2083842559]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.05, 0, 0.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_2_17" type="Node3D" parent="Props" unique_id=1098919371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 0, 0.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_50_17" type="Node3D" parent="Props" unique_id=927203990]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, 0.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_51_17" type="Node3D" parent="Props" unique_id=209762546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.95, 0, 0.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_1_18" type="Node3D" parent="Props" unique_id=697607910]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.05, 0, 1.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_2_18" type="Node3D" parent="Props" unique_id=1797864578]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 0, 1.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_50_18" type="Node3D" parent="Props" unique_id=969972631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, 1.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_51_18" type="Node3D" parent="Props" unique_id=1048819857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.95, 0, 1.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_1_19" type="Node3D" parent="Props" unique_id=809994170]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.05, 0, 2.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_2_19" type="Node3D" parent="Props" unique_id=235766345]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 0, 2.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_50_19" type="Node3D" parent="Props" unique_id=476515465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, 2.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_51_19" type="Node3D" parent="Props" unique_id=327611796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.95, 0, 2.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_1_20" type="Node3D" parent="Props" unique_id=452895106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.05, 0, 3.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_2_20" type="Node3D" parent="Props" unique_id=497974262]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 0, 3.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_50_20" type="Node3D" parent="Props" unique_id=1681727957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, 3.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_51_20" type="Node3D" parent="Props" unique_id=2119608953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.95, 0, 3.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_1_21" type="Node3D" parent="Props" unique_id=1094422961]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.05, 0, 4.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_2_21" type="Node3D" parent="Props" unique_id=86420343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 0, 4.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_50_21" type="Node3D" parent="Props" unique_id=966674972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, 4.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_51_21" type="Node3D" parent="Props" unique_id=1535181983]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.95, 0, 4.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_1_22" type="Node3D" parent="Props" unique_id=1950642844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.05, 0, 4.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_2_22" type="Node3D" parent="Props" unique_id=2009192117]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 0, 4.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_50_22" type="Node3D" parent="Props" unique_id=489409485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, 4.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_51_22" type="Node3D" parent="Props" unique_id=1561021597]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.95, 0, 4.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_1_23" type="Node3D" parent="Props" unique_id=531433213]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.05, 0, 5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_2_23" type="Node3D" parent="Props" unique_id=119525925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 0, 5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_3_23" type="Node3D" parent="Props" unique_id=880829541]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.25, 0, 5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_12_23" type="Node3D" parent="Props" unique_id=180442009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.15, 0, 5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_13_23" type="Node3D" parent="Props" unique_id=84200196]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.25, 0, 5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_39_23" type="Node3D" parent="Props" unique_id=1976600012]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.15, 0, 5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_40_23" type="Node3D" parent="Props" unique_id=1318874541]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.05, 0, 5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_49_23" type="Node3D" parent="Props" unique_id=1523094353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.15, 0, 5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_50_23" type="Node3D" parent="Props" unique_id=21972639]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, 5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_51_23" type="Node3D" parent="Props" unique_id=334699917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.95, 0, 5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_2_24" type="Node3D" parent="Props" unique_id=980138343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_3_24" type="Node3D" parent="Props" unique_id=40725232]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.25, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_4_24" type="Node3D" parent="Props" unique_id=1609050265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.35, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_5_24" type="Node3D" parent="Props" unique_id=1084607409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.45, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_6_24" type="Node3D" parent="Props" unique_id=1679574100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.55, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_7_24" type="Node3D" parent="Props" unique_id=1345868123]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.65, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_8_24" type="Node3D" parent="Props" unique_id=1204771028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.75, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_9_24" type="Node3D" parent="Props" unique_id=1404599356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.85, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_10_24" type="Node3D" parent="Props" unique_id=1343054091]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.95, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_11_24" type="Node3D" parent="Props" unique_id=1480476806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.05, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_12_24" type="Node3D" parent="Props" unique_id=1492219312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.15, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_nw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_13_24" type="Node3D" parent="Props" unique_id=630345557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.25, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_39_24" type="Node3D" parent="Props" unique_id=1288393388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.15, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_40_24" type="Node3D" parent="Props" unique_id=2055729523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.05, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_41_24" type="Node3D" parent="Props" unique_id=1209388441]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.95, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_42_24" type="Node3D" parent="Props" unique_id=493579395]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.85, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_43_24" type="Node3D" parent="Props" unique_id=65078186]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.75, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_44_24" type="Node3D" parent="Props" unique_id=1676363096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.65, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_45_24" type="Node3D" parent="Props" unique_id=420834527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.55, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_46_24" type="Node3D" parent="Props" unique_id=1406165190]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.45, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_47_24" type="Node3D" parent="Props" unique_id=2050658688]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.35, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_48_24" type="Node3D" parent="Props" unique_id=2028386990]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.25, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_49_24" type="Node3D" parent="Props" unique_id=623261535]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.15, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_nw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_50_24" type="Node3D" parent="Props" unique_id=157918966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_2_25" type="Node3D" parent="Props" unique_id=1570091560]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 0, 7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_3_25" type="Node3D" parent="Props" unique_id=504366759]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.25, 0, 7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_12_25" type="Node3D" parent="Props" unique_id=1826014006]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.15, 0, 7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_13_25" type="Node3D" parent="Props" unique_id=1661991778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.25, 0, 7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_14_25" type="Node3D" parent="Props" unique_id=174469896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, 7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_38_25" type="Node3D" parent="Props" unique_id=1989244840]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.25, 0, 7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_39_25" type="Node3D" parent="Props" unique_id=443706773]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.15, 0, 7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_40_25" type="Node3D" parent="Props" unique_id=804980745]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.05, 0, 7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_49_25" type="Node3D" parent="Props" unique_id=1514276299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.15, 0, 7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_50_25" type="Node3D" parent="Props" unique_id=738505827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, 7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_3_26" type="Node3D" parent="Props" unique_id=2087607180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.25, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_4_26" type="Node3D" parent="Props" unique_id=92066558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.35, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_5_26" type="Node3D" parent="Props" unique_id=1859178848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.45, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_6_26" type="Node3D" parent="Props" unique_id=290410195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.55, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_7_26" type="Node3D" parent="Props" unique_id=832870609]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.65, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_8_26" type="Node3D" parent="Props" unique_id=1874981989]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.75, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_9_26" type="Node3D" parent="Props" unique_id=201341389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.85, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_10_26" type="Node3D" parent="Props" unique_id=359338458]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.95, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_11_26" type="Node3D" parent="Props" unique_id=363710467]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.05, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_12_26" type="Node3D" parent="Props" unique_id=738915903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.15, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_13_26" type="Node3D" parent="Props" unique_id=307707513]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.25, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_14_26" type="Node3D" parent="Props" unique_id=288167245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_15_26" type="Node3D" parent="Props" unique_id=16982681]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_37_26" type="Node3D" parent="Props" unique_id=1965421288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_38_26" type="Node3D" parent="Props" unique_id=1126201133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.25, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_nw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_39_26" type="Node3D" parent="Props" unique_id=1637479644]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.15, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_40_26" type="Node3D" parent="Props" unique_id=2116534682]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.05, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_41_26" type="Node3D" parent="Props" unique_id=1657341276]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.95, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_42_26" type="Node3D" parent="Props" unique_id=317963466]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.85, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_43_26" type="Node3D" parent="Props" unique_id=1209929247]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.75, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_44_26" type="Node3D" parent="Props" unique_id=840452445]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.65, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_45_26" type="Node3D" parent="Props" unique_id=1826350308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.55, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_46_26" type="Node3D" parent="Props" unique_id=464904610]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.45, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_47_26" type="Node3D" parent="Props" unique_id=1891602109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.35, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_48_26" type="Node3D" parent="Props" unique_id=1237218684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.25, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_49_26" type="Node3D" parent="Props" unique_id=1920527721]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.15, 0, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_13_27" type="Node3D" parent="Props" unique_id=647760753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.25, 0, 9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_14_27" type="Node3D" parent="Props" unique_id=368092785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, 9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_15_27" type="Node3D" parent="Props" unique_id=1404088388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, 9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_16_27" type="Node3D" parent="Props" unique_id=1553838353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, 9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_36_27" type="Node3D" parent="Props" unique_id=1516207972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, 9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_37_27" type="Node3D" parent="Props" unique_id=1930391856]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, 9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_nw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_38_27" type="Node3D" parent="Props" unique_id=383592834]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.25, 0, 9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_39_27" type="Node3D" parent="Props" unique_id=1382866702]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.15, 0, 9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_14_28" type="Node3D" parent="Props" unique_id=1484829032]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, 10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_15_28" type="Node3D" parent="Props" unique_id=1161048036]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, 10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_16_28" type="Node3D" parent="Props" unique_id=649540937]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, 10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_17_28" type="Node3D" parent="Props" unique_id=1704907331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, 10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_18_28" type="Node3D" parent="Props" unique_id=1914368656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0, 10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_19_28" type="Node3D" parent="Props" unique_id=729675316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.85, 0, 10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_33_28" type="Node3D" parent="Props" unique_id=920916827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, 10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_34_28" type="Node3D" parent="Props" unique_id=1453665792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_35_28" type="Node3D" parent="Props" unique_id=1227289564]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, 10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_36_28" type="Node3D" parent="Props" unique_id=1025246346]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, 10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_nw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_37_28" type="Node3D" parent="Props" unique_id=1145930185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, 10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_38_28" type="Node3D" parent="Props" unique_id=925685428]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.25, 0, 10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_15_29" type="Node3D" parent="Props" unique_id=1815608516]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, 11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_16_29" type="Node3D" parent="Props" unique_id=458261525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, 11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_19_29" type="Node3D" parent="Props" unique_id=1627963425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.85, 0, 11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_20_29" type="Node3D" parent="Props" unique_id=464695941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.95, 0, 11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_21_29" type="Node3D" parent="Props" unique_id=1403872010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, 11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_31_29" type="Node3D" parent="Props" unique_id=1277738665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0, 11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_32_29" type="Node3D" parent="Props" unique_id=677675792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, 11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_33_29" type="Node3D" parent="Props" unique_id=1557169433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, 11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_nw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_36_29" type="Node3D" parent="Props" unique_id=1186530885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, 11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_37_29" type="Node3D" parent="Props" unique_id=1478498426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, 11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_16_30" type="Node3D" parent="Props" unique_id=1390517190]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, 12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_17_30" type="Node3D" parent="Props" unique_id=1306049084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, 12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_18_30" type="Node3D" parent="Props" unique_id=1124605266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0, 12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_19_30" type="Node3D" parent="Props" unique_id=345698008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.85, 0, 12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_21_30" type="Node3D" parent="Props" unique_id=852992621]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, 12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_31_30" type="Node3D" parent="Props" unique_id=1223710787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0, 12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_33_30" type="Node3D" parent="Props" unique_id=35331631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, 12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_34_30" type="Node3D" parent="Props" unique_id=313137035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_35_30" type="Node3D" parent="Props" unique_id=426439915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, 12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_36_30" type="Node3D" parent="Props" unique_id=577965011]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, 12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_19_31" type="Node3D" parent="Props" unique_id=919639509]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.85, 0, 13.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_20_31" type="Node3D" parent="Props" unique_id=492668428]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.95, 0, 13.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_21_31" type="Node3D" parent="Props" unique_id=1836742637]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, 13.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_31_31" type="Node3D" parent="Props" unique_id=253248999]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0, 13.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_32_31" type="Node3D" parent="Props" unique_id=983212362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, 13.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_33_31" type="Node3D" parent="Props" unique_id=321157930]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, 13.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_20_32" type="Node3D" parent="Props" unique_id=1504775571]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.95, 0, 13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_21_32" type="Node3D" parent="Props" unique_id=867853832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, 13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_31_32" type="Node3D" parent="Props" unique_id=1236714168]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0, 13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_32_32" type="Node3D" parent="Props" unique_id=1109531852]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, 13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_20_33" type="Node3D" parent="Props" unique_id=328741703]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.95, 0, 14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_21_33" type="Node3D" parent="Props" unique_id=80930924]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, 14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_22_33" type="Node3D" parent="Props" unique_id=1265617503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.15, 0, 14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_23_33" type="Node3D" parent="Props" unique_id=21207185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.25, 0, 14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_24_33" type="Node3D" parent="Props" unique_id=118844169]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.35, 0, 14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_25_33" type="Node3D" parent="Props" unique_id=1435476537]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0, 14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_26_33" type="Node3D" parent="Props" unique_id=1497163443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 0, 14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_27_33" type="Node3D" parent="Props" unique_id=821853897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.35, 0, 14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_28_33" type="Node3D" parent="Props" unique_id=1539753652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.25, 0, 14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_29_33" type="Node3D" parent="Props" unique_id=610552275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0, 14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_30_33" type="Node3D" parent="Props" unique_id=40958801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.05, 0, 14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvb1f_31_33" type="Node3D" parent="Props" unique_id=1241344993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0, 14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_env_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerb1f_32_33" type="Node3D" parent="Props" unique_id=1400481437]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, 14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/wall_envd_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="RockTopb1f1_0" type="Node3D" parent="Props" unique_id=1162454909]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.2, 0.912, 7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/rock_fill"
+model_scale = 0.9
+model_stretch = Vector3(8, 1, 1)
+model_uv_scale = Vector2(8, 1)
+collide = false
+
+[node name="RockTopb1f1_1" type="Node3D" parent="Props" unique_id=1068731554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.2, 0.912, 11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/rock_fill"
+model_scale = 0.9
+model_stretch = Vector3(2, 1, 1)
+model_uv_scale = Vector2(2, 1)
+collide = false
+
+[node name="RockTopb1f1_2" type="Node3D" parent="Props" unique_id=117191547]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.95, 0.912, 12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/rock_fill"
+model_scale = 0.9
+collide = false
+
+[node name="RockTopb1f1_3" type="Node3D" parent="Props" unique_id=2049041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0.912, 12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/rock_fill"
+model_scale = 0.9
+collide = false
+
+[node name="RockTopb1f1_4" type="Node3D" parent="Props" unique_id=576298081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.1, 0.912, 11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/rock_fill"
+model_scale = 0.9
+model_stretch = Vector3(2, 1, 1)
+model_uv_scale = Vector2(2, 1)
+collide = false
+
+[node name="RockTopb1f1_5" type="Node3D" parent="Props" unique_id=376236317]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.1, 0.912, 7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/rock_fill"
+model_scale = 0.9
+model_stretch = Vector3(8, 1, 1)
+model_uv_scale = Vector2(8, 1)
+collide = false
+
+[node name="Voidb1f2_0" type="Node3D" parent="Props" unique_id=91372221]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.95, 1.812, -14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(4.725, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_1" type="Node3D" parent="Props" unique_id=1875803931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.4, 1.812, -13.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(4.5, 1, 0.3375)
+collide = false
+
+[node name="Voidb1f2_2" type="Node3D" parent="Props" unique_id=1066214608]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.85, 1.812, -11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(4.275, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_3" type="Node3D" parent="Props" unique_id=1567658860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.2, 1.812, -10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(3.6, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_4" type="Node3D" parent="Props" unique_id=157484359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.65, 1.812, -9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(3.375, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_5" type="Node3D" parent="Props" unique_id=772535061]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.1, 1.812, -8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(3.15, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_6" type="Node3D" parent="Props" unique_id=73751646]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.55, 1.812, -7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(2.925, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_7" type="Node3D" parent="Props" unique_id=1143797068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.05, 1.812, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(0.675, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_8" type="Node3D" parent="Props" unique_id=119662936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.5, 1.812, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(0.45, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_9" type="Node3D" parent="Props" unique_id=1685634264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.95, 1.812, 4.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(0.225, 1, 2.5875)
+collide = false
+
+[node name="Voidb1f2_10" type="Node3D" parent="Props" unique_id=1675363474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.05, 1.812, 10.8)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(0.225, 1, 1.125)
+collide = false
+
+[node name="Voidb1f2_11" type="Node3D" parent="Props" unique_id=756219754]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.15, 1.812, 11.7)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(0.225, 1, 0.9)
+collide = false
+
+[node name="Voidb1f2_12" type="Node3D" parent="Props" unique_id=206668234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.2, 1.812, 12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(2.25, 1, 0.7875)
+collide = false
+
+[node name="Voidb1f2_13" type="Node3D" parent="Props" unique_id=1627139375]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.25, 1.812, 12.6)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(0.225, 1, 0.675)
+collide = false
+
+[node name="Voidb1f2_14" type="Node3D" parent="Props" unique_id=176189792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 1.812, 13.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(0.225, 1, 0.5625)
+collide = false
+
+[node name="Voidb1f2_15" type="Node3D" parent="Props" unique_id=173402132]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 1.812, 13.5)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(0.225, 1, 0.45)
+collide = false
+
+[node name="Voidb1f2_16" type="Node3D" parent="Props" unique_id=606001397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 1.812, 13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(0.675, 1, 0.3375)
+collide = false
+
+[node name="Voidb1f2_17" type="Node3D" parent="Props" unique_id=491643818]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.85, 1.812, 14.4)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(0.225, 1, 0.225)
+collide = false
+
+[node name="Voidb1f2_18" type="Node3D" parent="Props" unique_id=1507789529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.4, 1.812, -14.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(4.5, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_19" type="Node3D" parent="Props" unique_id=1364925214]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.85, 1.812, -13.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(4.275, 1, 0.3375)
+collide = false
+
+[node name="Voidb1f2_20" type="Node3D" parent="Props" unique_id=930054876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.85, 1.812, 14.4)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(4.275, 1, 0.225)
+collide = false
+
+[node name="Voidb1f2_21" type="Node3D" parent="Props" unique_id=1245263081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.3, 1.812, -11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(4.05, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_22" type="Node3D" parent="Props" unique_id=151787453]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.3, 1.812, 13.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(4.05, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_23" type="Node3D" parent="Props" unique_id=315532154]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.65, 1.812, -10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(3.375, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_24" type="Node3D" parent="Props" unique_id=442639746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.65, 1.812, 12.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(3.375, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_25" type="Node3D" parent="Props" unique_id=2037986070]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.1, 1.812, -9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(3.15, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_26" type="Node3D" parent="Props" unique_id=765108371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.1, 1.812, 11.25)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(3.15, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_27" type="Node3D" parent="Props" unique_id=2094321173]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.55, 1.812, -8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(2.925, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_28" type="Node3D" parent="Props" unique_id=1661391607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.55, 1.812, 10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(2.925, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_29" type="Node3D" parent="Props" unique_id=1172795151]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 1.812, -7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(2.7, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_30" type="Node3D" parent="Props" unique_id=1223800662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 1.812, 9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(2.7, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_31" type="Node3D" parent="Props" unique_id=652867863]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.5, 1.812, -6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(0.45, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_32" type="Node3D" parent="Props" unique_id=1743621922]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.5, 1.812, 8.55)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(0.45, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_33" type="Node3D" parent="Props" unique_id=1828746108]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.95, 1.812, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(0.225, 1, 0.1125)
+collide = false
+
+[node name="Voidb1f2_34" type="Node3D" parent="Props" unique_id=1908425318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.95, 1.812, 7.2)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/void"
+model_stretch = Vector3(0.225, 1, 0.225)
+collide = false
+
+[node name="Wallb1fBlock0" type="Node3D" parent="Props" unique_id=1870795446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -14.4)
+visible = false
+script = ExtResource("6")
+size = Vector3(46.6, 1.8, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock1" type="Node3D" parent="Props" unique_id=977158221]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.5, 0, -11.7)
+visible = false
+script = ExtResource("6")
+size = Vector3(19.6, 1.8, 3.4)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock2" type="Node3D" parent="Props" unique_id=1713801962]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.95, 0, -11.7)
+visible = false
+script = ExtResource("6")
+size = Vector3(18.7, 1.8, 3.4)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock3" type="Node3D" parent="Props" unique_id=1269094056]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.4, 0, -9.45)
+visible = false
+script = ExtResource("6")
+size = Vector3(17.8, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock4" type="Node3D" parent="Props" unique_id=200159151]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.85, 0, -9.45)
+visible = false
+script = ExtResource("6")
+size = Vector3(16.9, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock5" type="Node3D" parent="Props" unique_id=1298577392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.75, 0, -8.55)
+visible = false
+script = ExtResource("6")
+size = Vector3(15.1, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock6" type="Node3D" parent="Props" unique_id=390864]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.2, 0, -8.55)
+visible = false
+script = ExtResource("6")
+size = Vector3(14.2, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock7" type="Node3D" parent="Props" unique_id=283663719]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.2, 0, -7.65)
+visible = false
+script = ExtResource("6")
+size = Vector3(14.2, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock8" type="Node3D" parent="Props" unique_id=1514363140]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.65, 0, -7.65)
+visible = false
+script = ExtResource("6")
+size = Vector3(13.3, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock9" type="Node3D" parent="Props" unique_id=781991749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.65, 0, -6.75)
+visible = false
+script = ExtResource("6")
+size = Vector3(13.3, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock10" type="Node3D" parent="Props" unique_id=1264394235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.1, 0, -6.75)
+visible = false
+script = ExtResource("6")
+size = Vector3(12.4, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock11" type="Node3D" parent="Props" unique_id=1088185577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.1, 0, -5.85)
+visible = false
+script = ExtResource("6")
+size = Vector3(12.4, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock12" type="Node3D" parent="Props" unique_id=428575055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.55, 0, -5.85)
+visible = false
+script = ExtResource("6")
+size = Vector3(11.5, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock13" type="Node3D" parent="Props" unique_id=1624593069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.6, 0, -4.95)
+visible = false
+script = ExtResource("6")
+size = Vector3(3.4, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock14" type="Node3D" parent="Props" unique_id=1834483255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.7, 0, -4.95)
+visible = false
+script = ExtResource("6")
+size = Vector3(1.6, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock15" type="Node3D" parent="Props" unique_id=395168755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.6, 0, -4.95)
+visible = false
+script = ExtResource("6")
+size = Vector3(1.6, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock16" type="Node3D" parent="Props" unique_id=1821683279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, -4.95)
+visible = false
+script = ExtResource("6")
+size = Vector3(2.5, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock17" type="Node3D" parent="Props" unique_id=1750480188]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.05, 0, 5.4)
+visible = false
+script = ExtResource("6")
+size = Vector3(2.5, 1.8, 19.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock18" type="Node3D" parent="Props" unique_id=1774547731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.5, 0, 5.4)
+visible = false
+script = ExtResource("6")
+size = Vector3(1.6, 1.8, 19.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock19" type="Node3D" parent="Props" unique_id=1670401687]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.25, 0, 10.35)
+visible = false
+script = ExtResource("6")
+size = Vector3(0.7, 1.8, 9.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock20" type="Node3D" parent="Props" unique_id=1967932909]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.7, 0, 10.35)
+visible = false
+script = ExtResource("6")
+size = Vector3(1.6, 1.8, 9.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock21" type="Node3D" parent="Props" unique_id=671529338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.6, 0, 10.35)
+visible = false
+script = ExtResource("6")
+size = Vector3(1.6, 1.8, 9.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock22" type="Node3D" parent="Props" unique_id=284321588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.15, 0, 10.35)
+visible = false
+script = ExtResource("6")
+size = Vector3(0.7, 1.8, 9.7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock23" type="Node3D" parent="Props" unique_id=1859715874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.2, 0, 10.8)
+visible = false
+script = ExtResource("6")
+size = Vector3(7, 1.8, 8.8)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock24" type="Node3D" parent="Props" unique_id=650989150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.1, 0, 10.8)
+visible = false
+script = ExtResource("6")
+size = Vector3(7, 1.8, 8.8)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock25" type="Node3D" parent="Props" unique_id=674891552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, 11.25)
+visible = false
+script = ExtResource("6")
+size = Vector3(0.7, 1.8, 7.9)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock26" type="Node3D" parent="Props" unique_id=956298930]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.25, 0, 11.25)
+visible = false
+script = ExtResource("6")
+size = Vector3(0.7, 1.8, 7.9)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock27" type="Node3D" parent="Props" unique_id=1646504307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, 11.7)
+visible = false
+script = ExtResource("6")
+size = Vector3(0.7, 1.8, 7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock28" type="Node3D" parent="Props" unique_id=683661179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, 11.7)
+visible = false
+script = ExtResource("6")
+size = Vector3(0.7, 1.8, 7)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock29" type="Node3D" parent="Props" unique_id=1099977134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, 12.15)
+visible = false
+script = ExtResource("6")
+size = Vector3(0.7, 1.8, 6.1)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock30" type="Node3D" parent="Props" unique_id=1870227880]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, 12.15)
+visible = false
+script = ExtResource("6")
+size = Vector3(0.7, 1.8, 6.1)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock31" type="Node3D" parent="Props" unique_id=463747357]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0, 12.6)
+visible = false
+script = ExtResource("6")
+size = Vector3(2.5, 1.8, 5.2)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock32" type="Node3D" parent="Props" unique_id=1034239792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 12.6)
+visible = false
+script = ExtResource("6")
+size = Vector3(2.5, 1.8, 5.2)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock33" type="Node3D" parent="Props" unique_id=1347351925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, 13.05)
+visible = false
+script = ExtResource("6")
+size = Vector3(1.6, 1.8, 4.3)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock34" type="Node3D" parent="Props" unique_id=395333156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, 0, 13.05)
+visible = false
+script = ExtResource("6")
+size = Vector3(1.6, 1.8, 4.3)
+color = Color(0, 0, 0, 1)
+
+[node name="Wallb1fBlock35" type="Node3D" parent="Props" unique_id=598939226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 0, 14.85)
+visible = false
+script = ExtResource("6")
+size = Vector3(7.9, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="RockCardb1f_35_27" type="Node3D" parent="Props" unique_id=1482332917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, 9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/rock_card"
+model_scale = 0.9
+collide = false
+billboard = true
+
+[node name="RockCardb1f_30_2" type="Node3D" parent="Props" unique_id=694999159]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.05, 0, -13.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/rock_card"
+model_scale = 0.9
+collide = false
+billboard = true
+
+[node name="RockCardb1f_3_12" type="Node3D" parent="Props" unique_id=1167507039]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.25, 0, -4.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/rock_card_small"
+model_scale = 0.9
+collide = false
+billboard = true
+
+[node name="RockCardb1f_32_6" type="Node3D" parent="Props" unique_id=1969679416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, -9.45)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/rock_card"
+model_scale = 0.9
+collide = false
+billboard = true
+
+[node name="RockCardb1f_4_23" type="Node3D" parent="Props" unique_id=842193312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.35, 0, 5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/rock_card_small"
+model_scale = 0.9
+collide = false
+billboard = true
+
+[node name="RockCardb1f_36_8" type="Node3D" parent="Props" unique_id=1355134970]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, -7.65)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/rock_card"
+model_scale = 0.9
+collide = false
+billboard = true
+
+[node name="RockCardb1f_14_24" type="Node3D" parent="Props" unique_id=280462340]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/rock_card"
+model_scale = 0.9
+collide = false
+billboard = true
+
+[node name="RockCardb1f_30_32" type="Node3D" parent="Props" unique_id=1592303535]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.05, 0, 13.95)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/rock_card"
+model_scale = 0.9
+collide = false
+billboard = true
+
+[node name="RockCardb1f_38_10" type="Node3D" parent="Props" unique_id=13208071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.25, 0, -5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/rock_card"
+model_scale = 0.9
+collide = false
+billboard = true
+
+[node name="RockCardb1f_32_28" type="Node3D" parent="Props" unique_id=2089987539]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, 10.35)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/rock_card"
+model_scale = 0.9
+collide = false
+billboard = true
+
+[node name="FloorPatchb1f_31_24" type="Node3D" parent="Props" unique_id=124129331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0.01, 6.75)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/floor_patch_big"
+model_scale = 0.9
+collide = false
+
+[node name="FloorPatchb1f_36_12" type="Node3D" parent="Props" unique_id=782495781]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0.01, -4.05)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/floor_patch_big"
+model_scale = 0.9
+collide = false
+
+[node name="FloorPatchb1f_30_20" type="Node3D" parent="Props" unique_id=1058785446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.05, 0.01, 3.15)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/floor_patch_big"
+model_scale = 0.9
+collide = false
+
+[node name="FloorPatchb1f_31_23" type="Node3D" parent="Props" unique_id=30948343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0.01, 5.85)
+script = ExtResource("5")
+base = "res://assets/models/"
+model = "hgss/seafoam/floor_patch"
+model_scale = 0.9
+collide = false
+
+[node name="Lamp0" type="OmniLight3D" parent="." unique_id=962178460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.1, 2.4, 0)
+light_color = Color(0.7, 0.88, 1, 1)
+light_energy = 1.6
+light_size = 0.5
+omni_range = 11.0
+
+[node name="Lamp1" type="OmniLight3D" parent="." unique_id=20286145]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.1, 2.4, 0)
+light_color = Color(0.7, 0.88, 1, 1)
+light_energy = 1.6
+light_size = 0.5
+omni_range = 11.0
+
+[node name="Lamp2" type="OmniLight3D" parent="." unique_id=1454695654]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 2.8, 0.45)
+light_color = Color(0.6, 0.85, 1, 1)
+light_energy = 1.2
+light_size = 0.5
+omni_range = 16.0
+
+[node name="SfBank1" type="Node3D" parent="." unique_id=1370416158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.15, 0, 3.15)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/seafoam.json"
+size = Vector2(4.5, 4.5)
+max_alive = 2
+roam_radius = 4.0
+
+[node name="SfBank2" type="Node3D" parent="." unique_id=1815721834]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.35, 0, -2.25)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/seafoam.json"
+size = Vector2(4.5, 4.5)
+max_alive = 2
+roam_radius = 4.0
+
+[node name="SfBank3" type="Node3D" parent="." unique_id=1171120407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.05, 0, 3.15)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/seafoam.json"
+size = Vector2(4.5, 4.5)
+max_alive = 2
+roam_radius = 4.0
+
+[node name="SfNookN1" type="Node3D" parent="." unique_id=632636630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0, -11.25)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/seafoam.json"
+size = Vector2(3.5, 3.5)
+max_alive = 1
+roam_radius = 2.0
+
+[node name="SfNookS1" type="Node3D" parent="." unique_id=1069567824]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.35, 0, 12.15)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/seafoam.json"
+size = Vector2(3.5, 3.5)
+max_alive = 1
+roam_radius = 2.0
+
+[node name="SfLake1" type="Node3D" parent="." unique_id=810599062]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.95, 0, -4.05)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/seafoam_water.json"
+size = Vector2(5, 4)
+max_alive = 1
+roam_radius = 3.0
+mode = "swim"
+
+[node name="SfLake2" type="Node3D" parent="." unique_id=923055946]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, -4.05)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/seafoam_water.json"
+size = Vector2(5, 4)
+max_alive = 1
+roam_radius = 3.0
+mode = "swim"
+
+[node name="SfLake3" type="Node3D" parent="." unique_id=829248718]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.95, 0, 4.95)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/seafoam_water.json"
+size = Vector2(5, 4)
+max_alive = 1
+roam_radius = 3.0
+mode = "swim"
+
+[node name="SfLake4" type="Node3D" parent="." unique_id=113473660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, 4.95)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/seafoam_water.json"
+size = Vector2(5, 4)
+max_alive = 1
+roam_radius = 3.0
+mode = "swim"
+
+[node name="SfLake5" type="Node3D" parent="." unique_id=938058486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 0, -6.75)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/seafoam_water.json"
+size = Vector2(5, 4)
+max_alive = 1
+roam_radius = 3.0
+mode = "swim"
+
+[node name="Item_NorthNook" type="Node3D" parent="." unique_id=723015517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 0, -12.6)
+script = ExtResource("8")
+uid = "sf_nugget"
+item_id = "nugget"
+
+[node name="Item_SouthNook" type="Node3D" parent="." unique_id=1006076710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 0, 12.6)
+script = ExtResource("8")
+uid = "sf_full_restore"
+item_id = "full_restore"
+
+[node name="Item_WestBank" type="Node3D" parent="." unique_id=1536494206]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.35, 0, 4.05)
+script = ExtResource("8")
+uid = "sf_water_stone"
+item_id = "water_stone"
+hidden = true
+ball_visible = false
+
+[node name="SfStairEast" parent="." unique_id=295574104 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.55, 0, -4.95)
+target_scene = "res://scenes/interiors/seafoam_interiors.tscn"
+target_spawn = "sf_east_up"
+
+[node name="SfStairWest" parent="." unique_id=1688165704 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.55, 0, -4.95)
+target_scene = "res://scenes/interiors/seafoam_interiors.tscn"
+target_spawn = "sf_west_up"
+
+[node name="sf_east_stair" type="Marker3D" parent="." unique_id=381500264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.75, 0, -4.05)
+script = ExtResource("10")
+
+[node name="sf_east_stair2" type="Marker3D" parent="." unique_id=1301550830]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.75, 0, -4.05)
+script = ExtResource("10")
+
+[node name="sf_west_stair" type="Marker3D" parent="." unique_id=1069810515]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.35, 0, -3.15)
+script = ExtResource("10")

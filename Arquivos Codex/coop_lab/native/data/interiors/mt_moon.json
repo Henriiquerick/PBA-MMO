@@ -1,0 +1,125 @@
+{
+ "town": "mt_moon",
+ "scene": "res://scenes/interiors/mt_moon_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "PokemonCenter",
+   "scene": "res://scenes/interiors/mt_moon/PokemonCenter.tscn",
+   "rect": [
+    -7.5,
+    -3.5,
+    15,
+    7
+   ],
+   "spawns": [
+    "mm_center_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "MtMoon1F",
+   "scene": "res://scenes/interiors/mt_moon/MtMoon1F.tscn",
+   "rect": [
+    34.4,
+    -18.0,
+    43.2,
+    36.0
+   ],
+   "spawns": [
+    "mm_1f_west_in",
+    "mm_1f_from_b1f_1",
+    "mm_1f_from_b1f_2",
+    "mm_1f_from_b1f_3"
+   ],
+   "next": [
+    "MtMoonB1F"
+   ],
+   "field": "rock"
+  },
+  {
+   "node": "MtMoonB1F",
+   "scene": "res://scenes/interiors/mt_moon/MtMoonB1F.tscn",
+   "rect": [
+    90.4,
+    -18.0,
+    43.2,
+    36.0
+   ],
+   "spawns": [
+    "mm_b1f_east_in",
+    "mm_b1f_from_1f_1",
+    "mm_b1f_from_1f_2",
+    "mm_b1f_from_1f_3",
+    "mm_b1f_from_b2f_1",
+    "mm_b1f_from_b2f_2",
+    "mm_b1f_from_b2f_3",
+    "mm_b1f_from_b2f_4"
+   ],
+   "next": [
+    "MtMoon1F",
+    "MtMoonB2F"
+   ],
+   "field": "rock"
+  },
+  {
+   "node": "MtMoonB2F",
+   "scene": "res://scenes/interiors/mt_moon/MtMoonB2F.tscn",
+   "rect": [
+    146.4,
+    -18.0,
+    43.2,
+    36.0
+   ],
+   "spawns": [
+    "mm_b2f_in",
+    "mm_b2f_from_b1f_1",
+    "mm_b2f_from_b1f_2",
+    "mm_b2f_from_b1f_3",
+    "mm_b2f_from_b1f_4",
+    "mm_b2f_from_den",
+    "mm_b2f_from_grove"
+   ],
+   "next": [
+    "MtMoonB1F",
+    "MtMoonOnixDen",
+    "MtMoonGrove"
+   ],
+   "field": "rock"
+  },
+  {
+   "node": "MtMoonGrove",
+   "scene": "res://scenes/interiors/mt_moon/MtMoonGrove.tscn",
+   "rect": [
+    215.5,
+    -8.5,
+    17.0,
+    17.0
+   ],
+   "spawns": [
+    "mm_grove_in"
+   ],
+   "next": [
+    "MtMoonB2F"
+   ],
+   "field": "rock"
+  },
+  {
+   "node": "MtMoonOnixDen",
+   "scene": "res://scenes/interiors/mt_moon/MtMoonOnixDen.tscn",
+   "rect": [
+    271.0,
+    -7.2,
+    18.0,
+    14.4
+   ],
+   "spawns": [
+    "mm_den_in"
+   ],
+   "next": [
+    "MtMoonB2F"
+   ],
+   "field": "rock"
+  }
+ ]
+}

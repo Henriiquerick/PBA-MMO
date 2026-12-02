@@ -1,0 +1,196 @@
+{
+ "town": "silph_co",
+ "scene": "res://scenes/interiors/silph_co_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "Silph1F",
+   "scene": "res://scenes/interiors/silph_co/Silph1F.tscn",
+   "rect": [
+    -16.0,
+    -16.0,
+    32,
+    32
+   ],
+   "spawns": [
+    "silph_1f_in",
+    "silph_1f_stairs",
+    "silph_1f_lift"
+   ],
+   "next": [
+    "Silph2F"
+   ]
+  },
+  {
+   "node": "Silph2F",
+   "scene": "res://scenes/interiors/silph_co/Silph2F.tscn",
+   "rect": [
+    40.0,
+    -16.0,
+    32,
+    32
+   ],
+   "spawns": [
+    "silph_2f_in",
+    "silph_2f_stairs",
+    "silph_2f_lift"
+   ],
+   "next": [
+    "Silph1F",
+    "Silph3F"
+   ]
+  },
+  {
+   "node": "Silph3F",
+   "scene": "res://scenes/interiors/silph_co/Silph3F.tscn",
+   "rect": [
+    96.0,
+    -16.0,
+    32,
+    32
+   ],
+   "spawns": [
+    "silph_3f_in",
+    "silph_3f_stairs",
+    "silph_3f_lift"
+   ],
+   "next": [
+    "Silph2F",
+    "Silph4F"
+   ]
+  },
+  {
+   "node": "Silph4F",
+   "scene": "res://scenes/interiors/silph_co/Silph4F.tscn",
+   "rect": [
+    152.0,
+    -16.0,
+    32,
+    32
+   ],
+   "spawns": [
+    "silph_4f_in",
+    "silph_4f_stairs",
+    "silph_4f_lift"
+   ],
+   "next": [
+    "Silph3F",
+    "Silph5F"
+   ]
+  },
+  {
+   "node": "Silph5F",
+   "scene": "res://scenes/interiors/silph_co/Silph5F.tscn",
+   "rect": [
+    208.0,
+    -16.0,
+    32,
+    32
+   ],
+   "spawns": [
+    "silph_5f_in",
+    "silph_5f_stairs",
+    "silph_5f_lift"
+   ],
+   "next": [
+    "Silph4F",
+    "Silph6F"
+   ]
+  },
+  {
+   "node": "Silph6F",
+   "scene": "res://scenes/interiors/silph_co/Silph6F.tscn",
+   "rect": [
+    264.0,
+    -16.0,
+    32,
+    32
+   ],
+   "spawns": [
+    "silph_6f_in",
+    "silph_6f_stairs",
+    "silph_6f_lift"
+   ],
+   "next": [
+    "Silph5F",
+    "Silph7F"
+   ]
+  },
+  {
+   "node": "Silph7F",
+   "scene": "res://scenes/interiors/silph_co/Silph7F.tscn",
+   "rect": [
+    320.0,
+    -16.0,
+    32,
+    32
+   ],
+   "spawns": [
+    "silph_7f_in",
+    "silph_7f_stairs",
+    "silph_7f_lift"
+   ],
+   "next": [
+    "Silph6F",
+    "Silph8F"
+   ]
+  },
+  {
+   "node": "Silph8F",
+   "scene": "res://scenes/interiors/silph_co/Silph8F.tscn",
+   "rect": [
+    376.0,
+    -16.0,
+    32,
+    32
+   ],
+   "spawns": [
+    "silph_8f_in",
+    "silph_8f_stairs",
+    "silph_8f_lift"
+   ],
+   "next": [
+    "Silph7F",
+    "Silph9F"
+   ]
+  },
+  {
+   "node": "Silph9F",
+   "scene": "res://scenes/interiors/silph_co/Silph9F.tscn",
+   "rect": [
+    432.0,
+    -16.0,
+    32,
+    32
+   ],
+   "spawns": [
+    "silph_9f_in",
+    "silph_9f_stairs",
+    "silph_9f_lift"
+   ],
+   "next": [
+    "Silph8F",
+    "Silph10F"
+   ]
+  },
+  {
+   "node": "Silph10F",
+   "scene": "res://scenes/interiors/silph_co/Silph10F.tscn",
+   "rect": [
+    488.0,
+    -16.0,
+    32,
+    32
+   ],
+   "spawns": [
+    "silph_10f_in",
+    "silph_10f_stairs",
+    "silph_10f_exec",
+    "silph_10f_lift"
+   ],
+   "next": [
+    "Silph9F"
+   ]
+  }
+ ]
+}

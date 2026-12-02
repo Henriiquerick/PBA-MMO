@@ -1,0 +1,22 @@
+{
+ "town": "route_12",
+ "scene": "res://scenes/interiors/route_12_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "Route12NorthGate",
+   "scene": "res://scenes/interiors/route_12/Route12NorthGate.tscn",
+   "rect": [
+    -8.125,
+    -6.25,
+    16.25,
+    12.5
+   ],
+   "spawns": [
+    "r12_gate_s_in",
+    "r12_gate_n_in"
+   ],
+   "next": []
+  }
+ ]
+}

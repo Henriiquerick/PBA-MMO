@@ -1,0 +1,3512 @@
+{
+ "id": "vermilion_city",
+ "name": "VERMILION CITY",
+ "rect": [
+  432,
+  -116,
+  96,
+  80
+ ],
+ "neighbors": [
+  "route_6",
+  "route_11"
+ ],
+ "paths": [
+  [
+   478,
+   -116,
+   3,
+   23
+  ],
+  [
+   444,
+   -93,
+   39,
+   3
+  ],
+  [
+   444,
+   -89.9,
+   28,
+   3.200000000000003
+  ],
+  [
+   462,
+   -90,
+   3,
+   20
+  ],
+  [
+   444,
+   -82,
+   40,
+   3
+  ],
+  [
+   484,
+   -82,
+   21,
+   3
+  ],
+  [
+   505,
+   -77.5,
+   23,
+   3.0
+  ],
+  [
+   444,
+   -70,
+   34,
+   3
+  ],
+  [
+   478,
+   -70,
+   6,
+   3
+  ],
+  [
+   502,
+   -82,
+   3,
+   8
+  ],
+  [
+   502,
+   -71,
+   3,
+   3
+  ],
+  [
+   464,
+   -70,
+   40,
+   10.5
+  ],
+  [
+   477,
+   -58,
+   4,
+   11.399999999999999
+  ],
+  [
+   512,
+   -61,
+   6,
+   2
+  ],
+  [
+   444,
+   -95.98,
+   38,
+   2.980000000000004
+  ],
+  [
+   444,
+   -83.98,
+   38,
+   1.980000000000004
+  ],
+  [
+   448.2,
+   -96,
+   1.8000000000000114,
+   3
+  ],
+  [
+   455.2,
+   -96,
+   3.400000000000034,
+   3
+  ],
+  [
+   463.5,
+   -96,
+   2.6999999999999886,
+   3
+  ],
+  [
+   450.4,
+   -84,
+   2.8000000000000114,
+   2
+  ],
+  [
+   444,
+   -84,
+   4.199999999999989,
+   2
+  ],
+  [
+   457.0,
+   -84,
+   15.0,
+   2
+  ],
+  [
+   461.5,
+   -99.4,
+   4.5,
+   3.4000000000000057
+  ],
+  [
+   446,
+   -72,
+   30,
+   2
+  ],
+  [
+   484,
+   -78,
+   21,
+   8
+  ],
+  [
+   484,
+   -70,
+   20,
+   10.5
+  ],
+  [
+   508.5,
+   -71.5,
+   13.0,
+   4.0
+  ],
+  [
+   446,
+   -66,
+   10,
+   6
+  ],
+  [
+   445,
+   -95.9,
+   2,
+   2.9000000000000057
+  ],
+  [
+   451.5,
+   -95.9,
+   2.0,
+   2.9000000000000057
+  ],
+  [
+   459.5,
+   -95.9,
+   2.0,
+   2.9000000000000057
+  ],
+  [
+   467,
+   -95.9,
+   2,
+   2.9000000000000057
+  ],
+  [
+   447,
+   -83.9,
+   2,
+   1.9000000000000057
+  ],
+  [
+   454,
+   -83.9,
+   2,
+   1.9000000000000057
+  ],
+  [
+   469,
+   -83.9,
+   2,
+   1.9000000000000057
+  ],
+  [
+   451,
+   -71.9,
+   2,
+   1.9000000000000057
+  ],
+  [
+   467,
+   -71.9,
+   2,
+   1.9000000000000057
+  ],
+  [
+   497.0,
+   -91.1,
+   2.0,
+   9.099999999999994
+  ]
+ ],
+ "courts": [],
+ "water": [
+  {
+   "rect": [
+    432,
+    -116,
+    10,
+    58
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    442,
+    -113,
+    28,
+    5
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    432,
+    -58,
+    44,
+    22
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    476,
+    -58,
+    6,
+    22
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    482,
+    -58,
+    43,
+    22
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    506,
+    -66,
+    8,
+    8
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    524,
+    -66,
+    1.5,
+    8
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    514,
+    -66,
+    10,
+    2
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    514,
+    -59,
+    10,
+    1
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  }
+ ],
+ "buildings": [
+  {
+   "id": "house1",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    446.0,
+    -97.172
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_scene": "res://scenes/interiors/vermilion_interiors.tscn",
+    "target_spawn": "vm_house1_in",
+    "spawn": "house1_door"
+   }
+  },
+  {
+   "id": "pokecenter",
+   "model": "hgss/vermilion_city/pokecenter",
+   "pos": [
+    452.5,
+    -97.724
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "POKéMON\nCENTER",
+    "color": "#d8423a",
+    "ball": true,
+    "side": 1
+   },
+   "door": {
+    "target_scene": "res://scenes/interiors/vermilion_interiors.tscn",
+    "target_spawn": "vm_center_in",
+    "spawn": "pokecenter_door"
+   }
+  },
+  {
+   "id": "house2",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    460.5,
+    -97.172
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_scene": "res://scenes/interiors/vermilion_interiors.tscn",
+    "target_spawn": "vm_house2_in",
+    "spawn": "house2_door"
+   }
+  },
+  {
+   "id": "house3",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    468.0,
+    -97.172
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_scene": "res://scenes/interiors/vermilion_interiors.tscn",
+    "target_spawn": "vm_house3_in",
+    "spawn": "house3_door"
+   }
+  },
+  {
+   "id": "fan_club",
+   "model": "hgss/vermilion_city/fan_club",
+   "pos": [
+    448.0,
+    -85.604
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "POKéMON\nFAN CLUB",
+    "color": "#3f76b5",
+    "ball": false,
+    "side": 1
+   },
+   "door": {
+    "target_scene": "res://scenes/interiors/vermilion_interiors.tscn",
+    "target_spawn": "vm_club_in",
+    "spawn": "fan_club_door"
+   }
+  },
+  {
+   "id": "house4",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    455.0,
+    -85.172
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_scene": "res://scenes/interiors/vermilion_interiors.tscn",
+    "target_spawn": "vm_house4_in",
+    "spawn": "house4_door"
+   }
+  },
+  {
+   "id": "pokemart",
+   "model": "hgss/vermilion_city/pokemart",
+   "pos": [
+    470.0,
+    -85.14
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "POKé\nMART",
+    "color": "#2f6cc9",
+    "ball": false,
+    "side": 1
+   },
+   "door": {
+    "target_scene": "res://scenes/interiors/vermilion_interiors.tscn",
+    "target_spawn": "vm_mart_in",
+    "spawn": "pokemart_door"
+   }
+  },
+  {
+   "id": "gym",
+   "model": "hgss/vermilion_city/gym",
+   "pos": [
+    452.0,
+    -73.768
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "VERMILION CITY\nPOKéMON GYM\nLEADER: LT. SURGE",
+    "color": "#c9a03a",
+    "ball": false,
+    "side": 1
+   },
+   "door": {
+    "target_scene": "res://scenes/interiors/vermilion_interiors.tscn",
+    "target_spawn": "vm_gym_in",
+    "spawn": "gym_door",
+    "requires_flag": "vm_pokemon_freed",
+    "locked_lines": [
+     "The GYM is shut.",
+     "A card on the door: 'Closed while the\nLEADER is away. No challengers today.'"
+    ]
+   }
+  },
+  {
+   "id": "house5",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    468.0,
+    -73.172
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_scene": "res://scenes/interiors/vermilion_interiors.tscn",
+    "target_spawn": "vm_house5_in",
+    "spawn": "house5_door"
+   }
+  },
+  {
+   "id": "battle_tower",
+   "model": "hgss/custom/battle_tower",
+   "pos": [
+    498.0,
+    -94.5
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "BATTLE\nTOWER",
+    "color": "#344e67",
+    "ball": true,
+    "side": 1
+   },
+   "door": {
+    "target_scene": "res://scenes/interiors/vermilion_interiors.tscn",
+    "target_spawn": "vm_tower_in",
+    "spawn": "battle_tower_door",
+    "requires_flag": "thunder_badge",
+    "locked_lines": [
+     "Opening soon! Come back after earning the THUNDER BADGE."
+    ]
+   }
+  }
+ ],
+ "tree_lines": [],
+ "trees": [
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    522.0,
+    -88.0
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    519.5,
+    -90.0
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    523.5,
+    -91.5
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    517.0,
+    -92.5
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    521.0,
+    -93.5
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    515.5,
+    -89.0
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    487.0,
+    -114.0
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    484.87710896295687,
+    -107.50786358713019
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    487.41884163677855,
+    -109.25712932079165
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    487.37462418747157,
+    -108.19807984733198
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    486.76003297195484,
+    -108.02052036655516
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    484.43885862634016,
+    -107.57386383686558
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    492.14780468979245,
+    -114.61473221693623
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    494.19543105881627,
+    -110.30265928386167
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    492.3679642442105,
+    -114.83163201228436
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    495.07044752307917,
+    -114.96360832416582
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    494.7529880868056,
+    -110.45490214238397
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    494.34511498922745,
+    -113.98040568132534
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    492.6156368955327,
+    -111.74525937830103
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    492.0778203557629,
+    -115.01177979837504
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    502.789432383297,
+    -114.30558807751159
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    501.58888201161193,
+    -115.83912394431566
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    502.71936965895907,
+    -114.40588764051358
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    500.0851642828773,
+    -114.0496260187115
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    501.43106220478876,
+    -113.74031608732587
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    501.6312271067104,
+    -116.47466583531101
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    511.403535195095,
+    -103.53356894175144
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    510.86674357905594,
+    -108.37823600670498
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    509.28947380492303,
+    -106.48633465124638
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    511.5743874349645,
+    -104.95070547752653
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    513.4416095659506,
+    -106.95640685147612
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    509.1257042740249,
+    -106.35339467027424
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    512.857561068834,
+    -106.45238923781996
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    511.4929883263028,
+    -103.77801917100355
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    520.8712019950841,
+    -108.4584221362171
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    521.7838094635235,
+    -108.33285421214684
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    521.1359083055469,
+    -110.50184030472352
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    521.1188498447696,
+    -110.23478576554888
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    522.0353471087825,
+    -110.09785573082908
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    523.1182014266193,
+    -108.60513841891772
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    520.7710389190905,
+    -110.0658893321306
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    521.9082479399468,
+    -95.4834547278151
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    518.0795456829362,
+    -97.56048314386791
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    518.4082825822129,
+    -97.87658865972446
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    518.5736404526959,
+    -96.05977218715277
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    517.5884001606696,
+    -96.2589475205211
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    517.8552508279818,
+    -96.63021396725652
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    511.56509553746116,
+    -88.88929499518235
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    510.8055608422687,
+    -88.97245793843226
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    511.48674859095115,
+    -90.05039159645764
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    511.5225439772395,
+    -90.94403695293838
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    512.0897735275734,
+    -91.80730241651584
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    497.9448721982215,
+    -112.89399355025704
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    496.49502539066594,
+    -109.73665420472885
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    495.7319003102372,
+    -112.06869107448414
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    494.6235783867682,
+    -113.37946121353112
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    497.80427052097093,
+    -112.23397782546967
+   ],
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/tree",
+   "pos": [
+    496.0339381105724,
+    -109.77308323948596
+   ],
+   "y": 2.4
+  }
+ ],
+ "props": [
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    494.0,
+    -72.5
+   ],
+   "scale": 0.8,
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_stall",
+   "pos": [
+    448.6,
+    -65.4
+   ],
+   "scale": 1.0,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_sign_berries",
+   "pos": [
+    447.0,
+    -63.8
+   ],
+   "scale": 1.0,
+   "rot": 180,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_stall",
+   "pos": [
+    453.4,
+    -65.4
+   ],
+   "scale": 1.0,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_sign_ingredients",
+   "pos": [
+    455.0,
+    -63.8
+   ],
+   "scale": 1.0,
+   "rot": 180,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    507.0,
+    -115.0
+   ],
+   "scale": 0.8,
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    509.0,
+    -113.0
+   ],
+   "scale": 0.8,
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    511.0,
+    -115.5
+   ],
+   "scale": 0.8,
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    523.0,
+    -114.0
+   ],
+   "scale": 0.8,
+   "y": 2.4
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    526.0,
+    -112.0
+   ],
+   "scale": 0.8,
+   "y": 2.4
+  },
+  {
+   "model": "hgss/vermilion_city/harbor_gate",
+   "pos": [
+    498.0,
+    -74.0
+   ],
+   "scale": 0.8,
+   "rot": -90.0,
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/vermilion_city/yacht",
+   "pos": [
+    466.0,
+    -44.0
+   ],
+   "scale": 0.8,
+   "rot": 25,
+   "on_path": true,
+   "water_decor": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/vermilion_city/yacht",
+   "pos": [
+    441.0,
+    -34.0
+   ],
+   "scale": 0.8,
+   "rot": -60,
+   "on_path": true,
+   "water_decor": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/vermilion_city/yacht",
+   "pos": [
+    479.0,
+    -44.0
+   ],
+   "scale": 1.8,
+   "rot": 0,
+   "dy": -1.6,
+   "on_path": true,
+   "collide": "box",
+   "water_decor": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/crate",
+   "pos": [
+    475.2,
+    -62.7
+   ],
+   "scale": 0.33,
+   "rot": 4,
+   "dy": 0.0,
+   "on_path": true,
+   "hidden_by_flag": "vm_pokemon_freed",
+   "group": "pier_crew",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/crate",
+   "pos": [
+    476.2,
+    -62.7
+   ],
+   "scale": 0.33,
+   "rot": 0,
+   "dy": 0.0,
+   "on_path": true,
+   "hidden_by_flag": "vm_pokemon_freed",
+   "group": "pier_crew",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/crate",
+   "pos": [
+    477.2,
+    -62.7
+   ],
+   "scale": 0.33,
+   "rot": -5,
+   "dy": 0.0,
+   "on_path": true,
+   "hidden_by_flag": "vm_pokemon_freed",
+   "group": "pier_crew",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/crate",
+   "pos": [
+    475.7,
+    -62.7
+   ],
+   "scale": 0.33,
+   "rot": 8,
+   "dy": 0.58,
+   "on_path": true,
+   "hidden_by_flag": "vm_pokemon_freed",
+   "group": "pier_crew",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/crate",
+   "pos": [
+    476.7,
+    -62.7
+   ],
+   "scale": 0.33,
+   "rot": -3,
+   "dy": 0.58,
+   "on_path": true,
+   "hidden_by_flag": "vm_pokemon_freed",
+   "group": "pier_crew",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    435.0,
+    -112.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    437.0,
+    -106.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    434.5,
+    -100.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    437.0,
+    -94.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    434.0,
+    -88.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    437.5,
+    -82.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    434.5,
+    -76.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    437.0,
+    -70.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    435.0,
+    -62.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    444.9,
+    -74.0
+   ],
+   "scale": 1.0,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    446.0,
+    -114.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    450.0,
+    -112.5
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    455.0,
+    -114.5
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    460.0,
+    -112.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    464.0,
+    -114.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    468.0,
+    -111.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    448.0,
+    -108.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    458.0,
+    -109.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    466.0,
+    -106.5
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    452.0,
+    -106.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    474.0,
+    -110.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    476.0,
+    -106.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    462.0,
+    -105.0
+   ],
+   "scale": 1.0,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    469.92723526527664,
+    -104.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    470.99929340832045,
+    -104.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    472.0674191234941,
+    -104.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    473.069744060994,
+    -104.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    474.04224355230355,
+    -104.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    475.0900000303691,
+    -104.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    475.9553591993777,
+    -104.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    476.9338257821095,
+    -104.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    468.5,
+    -105.0
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    476.5,
+    -104.2
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    489.9901298902502,
+    -84.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    490.955032564589,
+    -84.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    491.94281607543064,
+    -84.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    492.982796960149,
+    -84.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    494.0251467116475,
+    -84.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    494.9987750733974,
+    -84.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    495.96307432907264,
+    -84.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    500.90629715513904,
+    -84.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    502.07456581087047,
+    -84.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    502.90829767983894,
+    -84.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    504.04172618580026,
+    -84.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    505.0141163920674,
+    -84.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    505.96180607028197,
+    -84.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    493.0,
+    -98.0
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    503.0,
+    -99.0
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    503.0,
+    -92.0
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    492.5,
+    -93.0
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    504.0,
+    -87.0
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    510.0,
+    -73.6
+   ],
+   "scale": 0.9,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    520.0,
+    -73.6
+   ],
+   "scale": 0.9,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    509.0,
+    -72.9
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    521.0,
+    -72.9
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    509.0,
+    -68.6
+   ],
+   "scale": 1.0,
+   "rot": 0,
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    521.0,
+    -68.6
+   ],
+   "scale": 1.0,
+   "rot": 0,
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    486.0,
+    -76.5
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    494.0,
+    -76.5
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    486.0,
+    -71.5
+   ],
+   "scale": 1.0,
+   "rot": 0,
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    494.0,
+    -71.5
+   ],
+   "scale": 1.0,
+   "rot": 0,
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/camp_board",
+   "pos": [
+    490.0,
+    -77.0
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    468.0,
+    -63.0
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "on_path": true,
+   "on_water": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    480.0,
+    -63.0
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "on_path": true,
+   "on_water": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    492.0,
+    -63.0
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "on_path": true,
+   "on_water": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    504.0,
+    -63.0
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "on_path": true,
+   "on_water": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    472.0,
+    -60.0
+   ],
+   "scale": 1.0,
+   "rot": 180,
+   "on_path": true,
+   "on_water": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    486.0,
+    -60.0
+   ],
+   "scale": 1.0,
+   "rot": 180,
+   "on_path": true,
+   "on_water": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    500.0,
+    -60.0
+   ],
+   "scale": 1.0,
+   "rot": 180,
+   "on_path": true,
+   "on_water": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    488.0,
+    -62.5
+   ],
+   "scale": 0.8,
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    472.5,
+    -50.0
+   ],
+   "scale": 0.8,
+   "on_path": true,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    485.5,
+    -50.0
+   ],
+   "scale": 0.8,
+   "on_path": true,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    472.5,
+    -42.0
+   ],
+   "scale": 0.8,
+   "on_path": true,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    485.5,
+    -42.0
+   ],
+   "scale": 0.8,
+   "on_path": true,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    474.5,
+    -60.4
+   ],
+   "scale": 1.0,
+   "rot": 90,
+   "on_path": true,
+   "on_water": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    483.5,
+    -60.4
+   ],
+   "scale": 1.0,
+   "rot": -90,
+   "on_path": true,
+   "on_water": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    516.0,
+    -62.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    521.0,
+    -60.5
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    524.0,
+    -63.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    518.5,
+    -59.0
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    457.2,
+    -73.4
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    459.0,
+    -63.5
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    460.0,
+    -66.4
+   ],
+   "scale": 0.8,
+   "water_decor": true,
+   "dy": -0.45,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    446.6,
+    -73.4
+   ],
+   "scale": 1.0,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    445.0,
+    -66.0
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    457.0,
+    -66.0
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    445.0,
+    -62.0
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    457.0,
+    -62.0
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    451.0,
+    -63.0
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    456.0,
+    -65.0
+   ],
+   "scale": 1.0,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    452.0,
+    -78.4
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    472.0,
+    -78.4
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    480.0,
+    -78.4
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "y": 0.0
+  }
+ ],
+ "fences": [
+  {
+   "from": [
+    444.0,
+    -104.0
+   ],
+   "to": [
+    452.0,
+    -104.0
+   ]
+  },
+  {
+   "from": [
+    490.0,
+    -100.0
+   ],
+   "to": [
+    497.0,
+    -100.0
+   ]
+  },
+  {
+   "from": [
+    499.0,
+    -100.0
+   ],
+   "to": [
+    506.0,
+    -100.0
+   ]
+  },
+  {
+   "from": [
+    490.0,
+    -100.0
+   ],
+   "to": [
+    490.0,
+    -85.0
+   ]
+  },
+  {
+   "from": [
+    506.0,
+    -100.0
+   ],
+   "to": [
+    506.0,
+    -85.0
+   ]
+  },
+  {
+   "from": [
+    490.0,
+    -85.0
+   ],
+   "to": [
+    497.0,
+    -85.0
+   ]
+  },
+  {
+   "from": [
+    499.0,
+    -85.0
+   ],
+   "to": [
+    506.0,
+    -85.0
+   ]
+  },
+  {
+   "from": [
+    506.0,
+    -74.0
+   ],
+   "to": [
+    514.0,
+    -74.0
+   ]
+  },
+  {
+   "from": [
+    516.0,
+    -74.0
+   ],
+   "to": [
+    524.0,
+    -74.0
+   ]
+  },
+  {
+   "from": [
+    506.0,
+    -74.0
+   ],
+   "to": [
+    506.0,
+    -66.6
+   ]
+  },
+  {
+   "from": [
+    524.0,
+    -74.0
+   ],
+   "to": [
+    524.0,
+    -66.6
+   ]
+  },
+  {
+   "from": [
+    506.0,
+    -66.6
+   ],
+   "to": [
+    524.0,
+    -66.6
+   ]
+  }
+ ],
+ "flower_beds": [
+  {
+   "center": [
+    516.0,
+    -90.0
+   ],
+   "radius": 0.9,
+   "count": 6,
+   "tile": true
+  },
+  {
+   "center": [
+    490.0,
+    -111.0
+   ],
+   "radius": 0.9,
+   "count": 6,
+   "tile": true
+  },
+  {
+   "center": [
+    494.0,
+    -106.0
+   ],
+   "radius": 0.8,
+   "count": 6,
+   "tile": true
+  },
+  {
+   "center": [
+    519.0,
+    -61.5
+   ],
+   "radius": 0.8,
+   "count": 6,
+   "tile": true
+  },
+  {
+   "center": [
+    448.0,
+    -65.5
+   ],
+   "radius": 0.8,
+   "count": 6,
+   "tile": true
+  },
+  {
+   "center": [
+    454.5,
+    -64.0
+   ],
+   "radius": 0.8,
+   "count": 6,
+   "tile": true
+  }
+ ],
+ "ledges": [],
+ "ledge_lines": [],
+ "walls": [
+  [
+   432,
+   -116.5,
+   24,
+   1.5
+  ],
+  [
+   504,
+   -116.5,
+   24,
+   1.5
+  ],
+  [
+   431.5,
+   -116,
+   1.5,
+   80
+  ],
+  [
+   526.5,
+   -116,
+   1.5,
+   20
+  ],
+  [
+   526.5,
+   -56,
+   1.5,
+   20
+  ],
+  [
+   432,
+   -36.5,
+   96,
+   1.5
+  ]
+ ],
+ "tall_grass": [],
+ "plateaus": [
+  {
+   "id": "vm_bluff",
+   "rect": [
+    486,
+    -116,
+    42,
+    12
+   ],
+   "h": 2.4,
+   "ramps": [],
+   "ledges": [],
+   "open": []
+  },
+  {
+   "id": "vm_bluff_e",
+   "rect": [
+    516,
+    -116,
+    12,
+    34
+   ],
+   "h": 2.4,
+   "ramps": [],
+   "ledges": [],
+   "open": []
+  }
+ ],
+ "spawn_zones": [
+  {
+   "name": "WestBaySwim",
+   "pos": [
+    437.0,
+    -86.0
+   ],
+   "max": 4,
+   "table": "vermilion_bay_water",
+   "mode": "swim",
+   "size": [
+    14.0,
+    14.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "NorthBaySwim",
+   "pos": [
+    456.0,
+    -112.0
+   ],
+   "max": 2,
+   "table": "vermilion_bay_water",
+   "mode": "swim",
+   "size": [
+    12.5,
+    12.5
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "HarbourSwim",
+   "pos": [
+    464.0,
+    -48.0
+   ],
+   "max": 4,
+   "table": "vermilion_harbor_water",
+   "mode": "swim",
+   "size": [
+    16.0,
+    16.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "NorthBeach",
+   "pos": [
+    458.0,
+    -105.8
+   ],
+   "size": [
+    24,
+    3.2
+   ],
+   "max": 2,
+   "table": "vermilion_shore",
+   "y": 0.0
+  },
+  {
+   "name": "Promenade",
+   "pos": [
+    488.0,
+    -62.0
+   ],
+   "size": [
+    44,
+    8
+   ],
+   "max": 4,
+   "table": "vermilion_shore",
+   "on_water": true,
+   "y": 0.0
+  },
+  {
+   "name": "Islet",
+   "pos": [
+    519.0,
+    -62.0
+   ],
+   "size": [
+    12,
+    8
+   ],
+   "max": 2,
+   "table": "vermilion_shore",
+   "y": 0.0
+  },
+  {
+   "name": "EastWood",
+   "pos": [
+    506.0,
+    -100.0
+   ],
+   "size": [
+    40,
+    28
+   ],
+   "max": 6,
+   "table": "vermilion_wood",
+   "y": 0.0
+  },
+  {
+   "name": "Substation",
+   "pos": [
+    515.0,
+    -70.0
+   ],
+   "size": [
+    16,
+    6
+   ],
+   "max": 3,
+   "table": "vermilion_power",
+   "y": 0.0
+  }
+ ],
+ "npcs": [
+  {
+   "name": "Woman",
+   "node": "NPC_Woman",
+   "pos": [
+    470.0,
+    -92.0
+   ],
+   "sprite": "npc_woman.png",
+   "facing": 0,
+   "lines": [
+    "We're careful about pollution here.",
+    "We've heard GRIMER multiplies in\ntoxic sludge."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Old Man",
+   "node": "NPC_OldMan1",
+   "pos": [
+    466.0,
+    -95.0
+   ],
+   "sprite": "npc_oldman.png",
+   "facing": 0,
+   "lines": [
+    "Did you see the S.S. ANNE moored\nin the harbor?"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Chairman",
+   "node": "NPC_VmPresident",
+   "pos": [
+    450.4,
+    -70.4
+   ],
+   "sprite": "npc_fan_club_chairman.png",
+   "facing": 0,
+   "story_event": "vm_president",
+   "hidden_by_flag": "vm_president_met",
+   "lines": [
+    "Oh! You there - you're a POKéMON\nTRAINER, aren't you?",
+    "POKéMON have been disappearing\nfrom this town.",
+    "Come to the FAN CLUB with me.\nI'll explain inside."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Sailor",
+   "node": "NPC_Sailor",
+   "pos": [
+    492.0,
+    -60.0
+   ],
+   "sprite": "npc_hiker.png",
+   "lines": [
+    "The S.S. ANNE is a famous luxury\ncruise ship.",
+    "It visits VERMILION once a year."
+   ],
+   "on_water": true,
+   "y": 0.0
+  },
+  {
+   "name": "Ferry Sailor",
+   "node": "NPC_FerrySailor",
+   "pos": [
+    480.4,
+    -50.6
+   ],
+   "sprite": "npc_hiker.png",
+   "facing": 3,
+   "lines": [
+    "Welcome to the S.S. ANNE!",
+    "Nobody boards without an S.S. TICKET.\nNo ticket? Go ask BILL in CERULEAN."
+   ],
+   "on_water": true,
+   "y": 0.0
+  },
+  {
+   "name": "Oaks Aide",
+   "node": "NPC_OaksAide",
+   "pos": [
+    474.0,
+    -104.0
+   ],
+   "sprite": "npc_scientist.png",
+   "facing": 0,
+   "lines": [
+    "Oh, hello, {PLAYER}! How are you doing?",
+    "It's me, one of PROF. OAK's AIDES.",
+    "Did you meet the other AIDE? He had a package from PROF. OAK for you.",
+    "He said he'd look for you around ROUTE 2."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Harbor Guard",
+   "node": "NPC_HarborGuard",
+   "pos": [
+    520.0,
+    -80.5
+   ],
+   "sprite": "npc_clerk.png",
+   "facing": 1,
+   "lines": [
+    "The road east is ROUTE 11.",
+    "DIGLETT'S CAVE is just past the first bend."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Fisherman",
+   "node": "NPC_Fisherman",
+   "pos": [
+    455.9,
+    -62.3
+   ],
+   "sprite": "npc_hiker.png",
+   "facing": 2,
+   "lines": [
+    "The harbour bites best at sunset.",
+    "The FISHING GURU in the house by the\nCENTER hands out rods."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Berry Merchant",
+   "node": "NPC_MarketBerries",
+   "pos": [
+    448.6,
+    -64.2
+   ],
+   "sprite": "npc_woman.png",
+   "facing": 0,
+   "action": 2,
+   "shop": "vermilion_berries",
+   "lines": [
+    "Hi there! May I help you?"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Ingredient Merchant",
+   "node": "NPC_MarketIngredients",
+   "pos": [
+    453.4,
+    -64.2
+   ],
+   "sprite": "npc_balding_man.png",
+   "facing": 0,
+   "action": 2,
+   "shop": "vermilion_ingredients",
+   "lines": [
+    "Hi there! May I help you?"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Crew",
+   "node": "NPC_Crew1",
+   "pos": [
+    469.8,
+    -63.4
+   ],
+   "sprite": "npc_worker.png",
+   "facing": 2,
+   "hidden_by_flag": "vm_pokemon_freed",
+   "script": "res://scripts/world/pier_crew.gd",
+   "loop_points": [
+    [
+     469.8,
+     -63.4
+    ],
+    [
+     476.2,
+     -63.7
+    ],
+    [
+     478.6,
+     -62.6
+    ],
+    [
+     479.0,
+     -58.6
+    ],
+    [
+     479.0,
+     -47.4
+    ],
+    [
+     479.0,
+     -58.6
+    ],
+    [
+     478.6,
+     -62.6
+    ],
+    [
+     476.2,
+     -63.7
+    ],
+    [
+     469.8,
+     -63.4
+    ]
+   ],
+   "carry_index": 1,
+   "hatch_index": 4,
+   "inside_time": 1.4,
+   "start_delay": 0.0,
+   "lines": [
+    "Watch the crates, kid. They're heavier\nthan they look."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Crew",
+   "node": "NPC_Crew2",
+   "pos": [
+    468.6,
+    -61.2
+   ],
+   "sprite": "npc_worker.png",
+   "facing": 2,
+   "hidden_by_flag": "vm_pokemon_freed",
+   "script": "res://scripts/world/pier_crew.gd",
+   "loop_points": [
+    [
+     468.6,
+     -61.2
+    ],
+    [
+     476.2,
+     -63.7
+    ],
+    [
+     478.6,
+     -62.6
+    ],
+    [
+     479.0,
+     -58.6
+    ],
+    [
+     479.0,
+     -47.4
+    ],
+    [
+     479.0,
+     -58.6
+    ],
+    [
+     478.6,
+     -62.6
+    ],
+    [
+     476.2,
+     -63.7
+    ],
+    [
+     468.6,
+     -61.2
+    ]
+   ],
+   "carry_index": 1,
+   "hatch_index": 4,
+   "inside_time": 3.2,
+   "start_delay": 3.0,
+   "lines": [
+    "Gangway's slick after the tide.\nKeep to the middle."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Crew",
+   "node": "NPC_Crew3",
+   "pos": [
+    471.4,
+    -64.8
+   ],
+   "sprite": "npc_worker.png",
+   "facing": 2,
+   "hidden_by_flag": "vm_pokemon_freed",
+   "script": "res://scripts/world/pier_crew.gd",
+   "loop_points": [
+    [
+     471.4,
+     -64.8
+    ],
+    [
+     476.2,
+     -63.7
+    ],
+    [
+     478.6,
+     -62.6
+    ],
+    [
+     479.0,
+     -58.6
+    ],
+    [
+     479.0,
+     -47.4
+    ],
+    [
+     479.0,
+     -58.6
+    ],
+    [
+     478.6,
+     -62.6
+    ],
+    [
+     476.2,
+     -63.7
+    ],
+    [
+     471.4,
+     -64.8
+    ]
+   ],
+   "carry_index": 1,
+   "hatch_index": 4,
+   "inside_time": 5.0,
+   "start_delay": 6.0,
+   "lines": [
+    "Ship sails tonight. Same as every year,\nand no less work for it."
+   ],
+   "y": 0.0
+  }
+ ],
+ "signs": [
+  {
+   "name": "CitySign",
+   "pos": [
+    474.0,
+    -112.0
+   ],
+   "title": "Sign",
+   "lines": [
+    "VERMILION CITY",
+    "The Port of Exquisite Sunsets"
+   ],
+   "model": "hgss/vermilion_city/sign_board",
+   "model_scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "name": "FanClubSign",
+   "pos": [
+    445.0,
+    -86.8
+   ],
+   "title": "Sign",
+   "lines": [
+    "POKéMON FAN CLUB",
+    "All POKéMON fans welcome!"
+   ],
+   "model": "hgss/vermilion_city/sign_board",
+   "model_scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "name": "GymSign",
+   "pos": [
+    446.5,
+    -70.5
+   ],
+   "title": "Sign",
+   "lines": [
+    "VERMILION CITY POKéMON GYM",
+    "LEADER: LT. SURGE The Lightning American!"
+   ],
+   "model": "hgss/vermilion_city/sign_board",
+   "model_scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "name": "HarborSign",
+   "pos": [
+    497.0,
+    -74.0
+   ],
+   "title": "Sign",
+   "lines": [
+    "VERMILION HARBOR"
+   ],
+   "model": "hgss/vermilion_city/sign_board",
+   "model_scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "name": "Route11Notice",
+   "pos": [
+    524.5,
+    -83.0
+   ],
+   "title": "Sign",
+   "lines": [
+    "NOTICE!",
+    "ROUTE 12 may be blocked off by a sleeping POKéMON.",
+    "Detour through ROCK TUNNEL to LAVENDER TOWN.",
+    "VERMILION POLICE"
+   ],
+   "model": "hgss/vermilion_city/sign_board",
+   "model_scale": 0.8,
+   "y": 2.4
+  },
+  {
+   "name": "TrainerTips",
+   "pos": [
+    466.0,
+    -89.2
+   ],
+   "title": "Sign",
+   "lines": [
+    "TRAINER TIPS",
+    "Press START to open the MENU."
+   ],
+   "model": "hgss/vermilion_city/sign_board",
+   "model_scale": 0.8,
+   "y": 0.0
+  }
+ ],
+ "arrivals": [
+  {
+   "name": "vm_north",
+   "pos": [
+    479.5,
+    -110.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "vm_east",
+   "pos": [
+    522.0,
+    -80.5
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "vm_harbor",
+   "pos": [
+    479.0,
+    -50.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "vm_ss_anne",
+   "pos": [
+    479.0,
+    -48.2
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "vm_gym",
+   "pos": [
+    452.0,
+    -69.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "vm_promenade",
+   "pos": [
+    480.0,
+    -62.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "vm_plaza_n",
+   "pos": [
+    479.0,
+    -69.0
+   ],
+   "y": 0.0
+  }
+ ],
+ "items": [
+  {
+   "uid": "vm_max_ether",
+   "item": "max_ether",
+   "count": 1,
+   "pos": [
+    451.0,
+    -88.5
+   ],
+   "hidden": true,
+   "y": 0.0
+  },
+  {
+   "uid": "vm_pearl",
+   "item": "pearl",
+   "count": 1,
+   "on_water": true,
+   "pos": [
+    504.0,
+    -60.0
+   ],
+   "hidden": true,
+   "y": 0.0
+  },
+  {
+   "uid": "vm_tinymushroom",
+   "item": "tiny_mushroom",
+   "count": 1,
+   "pos": [
+    494.5,
+    -110.0
+   ],
+   "hidden": true,
+   "y": 2.4
+  },
+  {
+   "uid": "vm_stardust",
+   "item": "stardust",
+   "count": 1,
+   "pos": [
+    521.0,
+    -62.0
+   ],
+   "hidden": true,
+   "y": 0.0
+  }
+ ],
+ "triggers": [
+  {
+   "node": "VermilionGreenTrigger",
+   "event": "vermilion_green",
+   "pos": [
+    479.0,
+    -58.8
+   ],
+   "size": [
+    7,
+    3,
+    1.3
+   ],
+   "requires": [
+    "starter_stolen"
+   ],
+   "blocks": [
+    "vermilion_green_done"
+   ],
+   "y": 0.0
+  }
+ ],
+ "cut_trees": [],
+ "trainers": [],
+ "flag_walls": [],
+ "statics": [],
+ "sun_shafts": [],
+ "doors": [
+  {
+   "id": "ss_anne_hatch",
+   "pos": [
+    479.0,
+    -46.7
+   ],
+   "target_scene": "res://scenes/interiors/ss_anne_interiors.tscn",
+   "target_spawn": "ssa_1f_in",
+   "spawn": "ssa_gangway",
+   "spawn_pos": [
+    479.0,
+    -48.2
+   ],
+   "requires_item": "ss_ticket",
+   "pass_flag": "ss_anne_boarded",
+   "item_locked_lines": [
+    "SAILOR: Hold it. Nobody boards the\nS.S. ANNE without an S.S. TICKET.",
+    "No ticket? BILL in CERULEAN hands\nthem out. Go ask him."
+   ],
+   "y": 0.0
+  }
+ ],
+ "markers": [
+  {
+   "name": "VermilionGreenArena",
+   "pos": [
+    484.6,
+    -66.6
+   ],
+   "arena": [
+    8.0,
+    8.0
+   ]
+  },
+  {
+   "name": "VermilionGreenSpot",
+   "pos": [
+    479.0,
+    -52.5
+   ]
+  },
+  {
+   "name": "VermilionGreenMeet",
+   "pos": [
+    479.0,
+    -56.4
+   ]
+  }
+ ],
+ "look": {
+  "env": "res://resources/look/overworld_env.tres",
+  "sun_energy": 1.6,
+  "path_tint": "#e2d3ab",
+  "path_mix": 0.75,
+  "ground": {
+   "tint_a": "#d7cfae",
+   "tint_b": "#a9b7a4",
+   "tint_c": "#efe6c9",
+   "desaturate": 0.08
+  },
+  "rock_palette": {
+   "dirt": "#8d8a80",
+   "grass": "#8a9279"
+  },
+  "tree_palette": {
+   "leafsGreen": "#5d8455",
+   "leafsDark": "#3d5f3c",
+   "grass": "#5f7f52",
+   "woodBark": "#5a5140",
+   "woodBarkDark": "#443d30"
+  }
+ },
+ "paving": [
+  {
+   "rect": [
+    478,
+    -116,
+    3,
+    23
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    444,
+    -93,
+    39,
+    3
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    444,
+    -89.9,
+    28,
+    3.200000000000003
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    462,
+    -90,
+    3,
+    20
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    444,
+    -82,
+    40,
+    3
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    484,
+    -82,
+    21,
+    3
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    505,
+    -77.5,
+    23,
+    3.0
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    444,
+    -70,
+    34,
+    3
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    478,
+    -70,
+    6,
+    3
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    502,
+    -82,
+    3,
+    8
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    502,
+    -71,
+    3,
+    3
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    464,
+    -70,
+    40,
+    10.5
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    444,
+    -95.98,
+    38,
+    2.980000000000004
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    444,
+    -83.98,
+    38,
+    1.980000000000004
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    448.2,
+    -96,
+    1.8000000000000114,
+    3
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    455.2,
+    -96,
+    3.400000000000034,
+    3
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    463.5,
+    -96,
+    2.6999999999999886,
+    3
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    450.4,
+    -84,
+    2.8000000000000114,
+    2
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    444,
+    -84,
+    4.199999999999989,
+    2
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    457.0,
+    -84,
+    15.0,
+    2
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    461.5,
+    -99.4,
+    4.5,
+    3.4000000000000057
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    446,
+    -72,
+    30,
+    2
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    484,
+    -78,
+    21,
+    8
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    484,
+    -70,
+    20,
+    10.5
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    508.5,
+    -71.5,
+    13.0,
+    4.0
+   ],
+   "tex": "slabs"
+  },
+  {
+   "rect": [
+    446,
+    -66,
+    10,
+    6
+   ],
+   "tex": "slabs"
+  }
+ ],
+ "bridges": [
+  {
+   "rect": [
+    477,
+    -58,
+    4,
+    11.4
+   ],
+   "dir": "ns",
+   "model": "wood"
+  },
+  {
+   "rect": [
+    503,
+    -61,
+    15,
+    2
+   ],
+   "dir": "ew",
+   "model": "wood"
+  }
+ ]
+}

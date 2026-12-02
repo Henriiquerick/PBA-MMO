@@ -1,0 +1,981 @@
+{
+ "id": "route_16",
+ "name": "ROUTE 16",
+ "rect": [
+  168,
+  -286,
+  96,
+  40
+ ],
+ "neighbors": [
+  "celadon_city",
+  "route_17"
+ ],
+ "paths": [
+  [
+   219.0,
+   -261.5,
+   45.0,
+   3.0
+  ],
+  [
+   223.5,
+   -271.5,
+   3.0,
+   13.0
+  ],
+  [
+   219.0,
+   -271.5,
+   35.5,
+   3.0
+  ],
+  [
+   176.0,
+   -262.0,
+   37.0,
+   4.0
+  ],
+  [
+   174.0,
+   -262.0,
+   4.0,
+   16.0
+  ],
+  [
+   174.0,
+   -275.0,
+   19.0,
+   3.0
+  ],
+  [
+   190.0,
+   -275.0,
+   3.0,
+   7.0
+  ],
+  [
+   190.0,
+   -271.5,
+   23.0,
+   3.0
+  ],
+  [
+   188.5,
+   -276.2,
+   3.0,
+   2.1999999999999886
+  ]
+ ],
+ "courts": [],
+ "water": [
+  {
+   "rect": [
+    168.0,
+    -286.0,
+    4.0,
+    40.0
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  }
+ ],
+ "buildings": [
+  {
+   "id": "r16_gate_north",
+   "model": "hgss/route_2/gatehouse",
+   "scale": 0.8,
+   "pos": [
+    216.0,
+    -270.0
+   ],
+   "rot": 90.0,
+   "door_dx": 0.0,
+   "door": {
+    "target_scene": "res://scenes/interiors/route_16_interiors.tscn",
+    "target_spawn": "r16_gate_in",
+    "spawn": "r16_gate_north"
+   },
+   "back_door": {
+    "target_scene": "res://scenes/interiors/route_16_interiors.tscn",
+    "target_spawn": "r16_gate_w_in",
+    "spawn": "r16_gate_w_out"
+   }
+  },
+  {
+   "id": "r16_gate_south",
+   "model": "hgss/route_2/gatehouse",
+   "scale": 0.8,
+   "pos": [
+    216.0,
+    -260.0
+   ],
+   "rot": 90.0,
+   "door_dx": 0.0,
+   "door": {
+    "target_scene": "res://scenes/interiors/route_16_interiors.tscn",
+    "target_spawn": "r16_cycling_in",
+    "spawn": "r16_gate_south"
+   },
+   "back_door": {
+    "target_scene": "res://scenes/interiors/route_16_interiors.tscn",
+    "target_spawn": "r16_cycling_w_in",
+    "spawn": "r16_cycling_w_out"
+   }
+  },
+  {
+   "id": "r16_fly_house",
+   "model": "hgss/lavender_town/house_a",
+   "scale": 0.8,
+   "pos": [
+    190.0,
+    -279.0
+   ],
+   "door_dx": 0.0,
+   "door": {
+    "target_scene": "res://scenes/interiors/route_16_interiors.tscn",
+    "target_spawn": "r16_house_in",
+    "spawn": "r16_house_door"
+   }
+  }
+ ],
+ "tree_lines": [
+  {
+   "from": [
+    173.5,
+    -285.5
+   ],
+   "to": [
+    263.0,
+    -285.5
+   ],
+   "rows": 3,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    263.0,
+    -285.5
+   ],
+   "to": [
+    263.0,
+    -267.0
+   ],
+   "rows": 4,
+   "out": [
+    -1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    181.0,
+    -255.2
+   ],
+   "to": [
+    263.0,
+    -255.2
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    210.0,
+    -265.0
+   ],
+   "to": [
+    221.5,
+    -265.0
+   ],
+   "rows": 1,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    217.0,
+    -282.0
+   ],
+   "to": [
+    217.0,
+    -273.2
+   ],
+   "rows": 1,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    217.0,
+    -267.2
+   ],
+   "to": [
+    217.0,
+    -262.8
+   ],
+   "rows": 1,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    217.0,
+    -257.0
+   ],
+   "to": [
+    217.0,
+    -255.6
+   ],
+   "rows": 1,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    173.0,
+    -266.0
+   ],
+   "to": [
+    212.0,
+    -266.0
+   ],
+   "rows": 2,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  }
+ ],
+ "trees": [],
+ "props": [
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    169.0,
+    -266.0
+   ],
+   "scale": 0.7200000000000001,
+   "rot": 99,
+   "on_water": true,
+   "water_decor": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    171.0,
+    -266.0
+   ],
+   "scale": 0.7200000000000001,
+   "rot": 101,
+   "on_water": true,
+   "water_decor": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    229.0,
+    -263.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    231.0,
+    -263.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    229.0,
+    -256.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    231.0,
+    -256.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  }
+ ],
+ "fences": [
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    206.0,
+    -262.5
+   ],
+   "to": [
+    174.0,
+    -262.5
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    206.0,
+    -257.5
+   ],
+   "to": [
+    178.6,
+    -257.5
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    178.6,
+    -257.5
+   ],
+   "to": [
+    178.6,
+    -246.5
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    173.4,
+    -262.5
+   ],
+   "to": [
+    173.4,
+    -246.5
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    226.5,
+    -264.0
+   ],
+   "to": [
+    263.0,
+    -264.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    173.5,
+    -278.0
+   ],
+   "to": [
+    186.6,
+    -278.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    193.4,
+    -278.0
+   ],
+   "to": [
+    206.0,
+    -278.0
+   ]
+  }
+ ],
+ "flower_beds": [
+  {
+   "center": [
+    196.0,
+    -276.4
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    200.0,
+    -276.4
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    186.0,
+    -276.4
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    258.0,
+    -262.8
+   ],
+   "radius": 0.8,
+   "tile": true
+  }
+ ],
+ "ledges": [],
+ "ledge_lines": [],
+ "walls": [
+  [
+   168.0,
+   -266.8,
+   45.5,
+   3.0
+  ],
+  [
+   213.5,
+   -286.0,
+   5.0,
+   14.0
+  ],
+  [
+   213.5,
+   -268.0,
+   5.0,
+   6.0
+  ],
+  [
+   213.5,
+   -258.0,
+   5.0,
+   11.0
+  ],
+  [
+   168.0,
+   -286.0,
+   96.0,
+   1.0
+  ],
+  [
+   168.0,
+   -286.0,
+   1.0,
+   40.0
+  ],
+  [
+   263.0,
+   -286.0,
+   1.0,
+   24.5
+  ],
+  [
+   263.0,
+   -258.5,
+   1.0,
+   12.5
+  ],
+  [
+   168.0,
+   -247.0,
+   5.5,
+   1.0
+  ],
+  [
+   178.5,
+   -247.0,
+   85.5,
+   1.0
+  ]
+ ],
+ "tall_grass": [
+  {
+   "pos": [
+    240.0,
+    -274.5
+   ],
+   "size": [
+    8,
+    4
+   ],
+   "table": "route_16",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    249.0,
+    -274.5
+   ],
+   "size": [
+    6,
+    4
+   ],
+   "table": "route_16",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    243.0,
+    -260.0
+   ],
+   "size": [
+    6,
+    3
+   ],
+   "table": "route_16",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    182.0,
+    -268.5
+   ],
+   "size": [
+    8,
+    3
+   ],
+   "table": "route_16",
+   "y": 0.0
+  }
+ ],
+ "plateaus": [],
+ "spawn_zones": [
+  {
+   "name": "R16Spur",
+   "pos": [
+    240.0,
+    -271.0
+   ],
+   "size": [
+    24,
+    7
+   ],
+   "max": 3,
+   "table": "route_16",
+   "y": 0.0
+  },
+  {
+   "name": "R16EastLawn",
+   "pos": [
+    247.0,
+    -265.5
+   ],
+   "size": [
+    30,
+    3
+   ],
+   "max": 2,
+   "table": "route_16_grove",
+   "y": 0.0
+  },
+  {
+   "name": "R16TopRoad",
+   "pos": [
+    190.0,
+    -268.0
+   ],
+   "size": [
+    30,
+    6
+   ],
+   "max": 3,
+   "table": "route_16_grove",
+   "y": 0.0
+  },
+  {
+   "name": "R16Sea",
+   "pos": [
+    170.0,
+    -266.0
+   ],
+   "size": [
+    3,
+    36
+   ],
+   "max": 2,
+   "table": "route_16_water",
+   "mode": "swim",
+   "y": 0.0
+  }
+ ],
+ "npcs": [
+  {
+   "name": "Celadon Kid",
+   "node": "NPC_R16Kid",
+   "pos": [
+    238.5,
+    -262.9
+   ],
+   "sprite": "npc_youngster.png",
+   "facing": 1,
+   "lines": [
+    "A huge POKéMON is sleeping right across the road to the CYCLING ROAD gate.",
+    "Nobody can get it to budge. Maybe some kind of flute would wake it up."
+   ],
+   "y": 0.0
+  }
+ ],
+ "signs": [
+  {
+   "name": "Route16Sign",
+   "pos": [
+    180.0,
+    -252.5
+   ],
+   "title": "Sign",
+   "model": "hgss/route_1/sign_route",
+   "model_scale": 0.8,
+   "lines": [
+    "ROUTE 16",
+    "CELADON CITY - FUCHSIA CITY"
+   ],
+   "frlg": "Route16_EventScript_RouteSign",
+   "y": 0.0
+  },
+  {
+   "name": "CyclingRoadSign",
+   "pos": [
+    234.0,
+    -264.7
+   ],
+   "title": "Sign",
+   "model": "hgss/route_1/sign_route",
+   "model_scale": 0.8,
+   "lines": [
+    "Enjoy the slope!",
+    "CYCLING ROAD"
+   ],
+   "frlg": "Route16_EventScript_CyclingRoadSign",
+   "y": 0.0
+  }
+ ],
+ "arrivals": [
+  {
+   "name": "r16_east",
+   "pos": [
+    260.0,
+    -260.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "r16_spur",
+   "pos": [
+    230.0,
+    -270.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "r16_snorlax",
+   "pos": [
+    227.6,
+    -260.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "r16_west",
+   "pos": [
+    200.0,
+    -260.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "r16_top",
+   "pos": [
+    196.0,
+    -272.5
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "r16_leg",
+   "pos": [
+    176.0,
+    -253.0
+   ],
+   "y": 0.0
+  }
+ ],
+ "items": [
+  {
+   "uid": "r16_super_potion",
+   "item": "super_potion",
+   "count": 1,
+   "pos": [
+    231.0,
+    -266.2
+   ],
+   "hidden": false,
+   "y": 0.0
+  },
+  {
+   "uid": "r16_ether",
+   "item": "ether",
+   "count": 1,
+   "pos": [
+    175.6,
+    -273.2
+   ],
+   "hidden": true,
+   "y": 0.0
+  },
+  {
+   "uid": "r16_leftovers",
+   "item": "leftovers",
+   "count": 1,
+   "pos": [
+    230.0,
+    -260.0
+   ],
+   "hidden": true,
+   "y": 0.0
+  }
+ ],
+ "triggers": [],
+ "cut_trees": [],
+ "trainers": [
+  {
+   "id": "route16_lea_jed",
+   "node": "Trainer_lea_jed",
+   "pos": [
+    229.0,
+    -276.0
+   ],
+   "facing": 0,
+   "sight": 5.0,
+   "avoidable": true,
+   "y": 0.0
+  },
+  {
+   "id": "route16_lao",
+   "node": "Trainer_lao",
+   "pos": [
+    204.0,
+    -261.75
+   ],
+   "facing": 0,
+   "sight": 5.0,
+   "y": 0.0
+  },
+  {
+   "id": "route16_koji",
+   "node": "Trainer_koji",
+   "pos": [
+    197.0,
+    -258.25
+   ],
+   "facing": 3,
+   "sight": 5.0,
+   "y": 0.0
+  },
+  {
+   "id": "route16_luke",
+   "node": "Trainer_luke",
+   "pos": [
+    190.0,
+    -261.75
+   ],
+   "facing": 0,
+   "sight": 5.0,
+   "y": 0.0
+  },
+  {
+   "id": "route16_hideo",
+   "node": "Trainer_hideo",
+   "pos": [
+    183.0,
+    -258.25
+   ],
+   "facing": 3,
+   "sight": 5.0,
+   "y": 0.0
+  },
+  {
+   "id": "route16_ruben",
+   "node": "Trainer_ruben",
+   "pos": [
+    177.75,
+    -257.5
+   ],
+   "facing": 1,
+   "sight": 5.0,
+   "y": 0.0
+  },
+  {
+   "id": "route16_camron",
+   "node": "Trainer_camron",
+   "pos": [
+    174.25,
+    -251.0
+   ],
+   "facing": 2,
+   "sight": 5.0,
+   "y": 0.0
+  }
+ ],
+ "flag_walls": [
+  {
+   "rect": [
+    228.0,
+    -286.0,
+    4.0,
+    39.0
+   ],
+   "until_flag": "static_r16_snorlax"
+  }
+ ],
+ "statics": [
+  {
+   "uid": "r16_snorlax",
+   "species": "Snorlax",
+   "level": 30,
+   "pos": [
+    230.0,
+    -260.0
+   ],
+   "hidden": false,
+   "facing": 0,
+   "sleeper": true,
+   "blocking": true,
+   "talk_message": "A POKéMON is sprawled out in a deep and comfortable slumber.",
+   "y": 0.0
+  }
+ ],
+ "sun_shafts": [],
+ "doors": [],
+ "markers": [
+  {
+   "name": "R16RingLeaJed",
+   "pos": [
+    230.0,
+    -273.5
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R16RingLao",
+   "pos": [
+    205.5,
+    -260.0
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R16RingKoji",
+   "pos": [
+    198.5,
+    -260.0
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R16RingLuke",
+   "pos": [
+    191.5,
+    -260.0
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R16RingHideo",
+   "pos": [
+    184.5,
+    -260.0
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R16RingRuben",
+   "pos": [
+    176.0,
+    -257.5
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R16RingCamron",
+   "pos": [
+    176.0,
+    -251.0
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  }
+ ]
+}

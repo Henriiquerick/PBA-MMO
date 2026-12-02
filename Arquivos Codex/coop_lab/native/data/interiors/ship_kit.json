@@ -1,0 +1,21 @@
+{
+ "town": "ship_kit",
+ "scene": "res://scenes/interiors/ship_kit_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "ShipCabin",
+   "scene": "res://scenes/interiors/ship_kit/ShipCabin.tscn",
+   "rect": [
+    -3.0,
+    -2.5,
+    6,
+    5
+   ],
+   "spawns": [
+    "ship_cabin_in"
+   ],
+   "next": []
+  }
+ ]
+}

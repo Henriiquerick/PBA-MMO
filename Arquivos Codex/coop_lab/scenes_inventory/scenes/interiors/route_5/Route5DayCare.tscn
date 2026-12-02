@@ -1,0 +1,367 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://m7wldfr8fec3" path="res://scripts/room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://53aud63kbbr3" path="res://assets/textures/interior/floor_wood.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cljtape4sbnaj" path="res://assets/textures/interior/wallpaper_cream.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://b67vwqwmm27as" path="res://assets/textures/window_mask.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cthkjov7j0sx8" path="res://assets/textures/interior/window_view.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://boeyvd6su0iwh" path="res://assets/textures/interior/window_view_night.png" id="6"]
+[ext_resource type="Script" uid="uid://d1l5p7hown3so" path="res://scripts/interiors/prop_model.gd" id="7"]
+[ext_resource type="Script" uid="uid://bb4cnwqjekehv" path="res://scripts/prop.gd" id="8"]
+[ext_resource type="Script" uid="uid://d3p6b35spht2p" path="res://scripts/world/pc_terminal.gd" id="9"]
+[ext_resource type="Script" uid="uid://bgexylkbqb5a4" path="res://scripts/interiors/window_light.gd" id="10"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="11"]
+[ext_resource type="Texture2D" uid="uid://dnugcwqfl5a5o" path="res://assets/sprites/npc_gentleman.png" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/creature.tscn" id="13"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="14"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="15"]
+
+[node name="Route5DayCare" type="Node3D" unique_id=1844779459]
+metadata/music = "music/indoors"
+metadata/sun_scale = 0.0
+
+[node name="Room" type="Node3D" parent="." unique_id=684459163]
+script = ExtResource("1")
+size = Vector2(15, 7.5)
+floor_texture = ExtResource("2")
+wall_texture = ExtResource("3")
+exit_x = -1.875
+exit_width = 2.0
+window_side = 1
+window_offset = 2.4
+window_size = Vector2(1.4, 1.2)
+window_y = 1.75
+window_mask = ExtResource("4")
+window_view = ExtResource("5")
+window_view_night = ExtResource("6")
+window_curtain = Color(0.52, 0.7, 0.5, 1)
+wainscot_height = 0.8
+wainscot_color = Color(0.52, 0.7, 0.5, 1)
+
+[node name="Props" type="Node3D" parent="." unique_id=941992130]
+
+[node name="RecordShelf" type="Node3D" parent="Props" unique_id=179176697]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.75, 0, -3.37)
+script = ExtResource("7")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "shelf"
+
+[node name="SupplyShelf" type="Node3D" parent="Props" unique_id=1567004574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.375, 0, -3.37)
+script = ExtResource("7")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "bedroom_shelf"
+
+[node name="Desk0" type="Node3D" parent="Props" unique_id=1885023212]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.385, 0, -1.405)
+script = ExtResource("7")
+model = "furniture/kitchenBar"
+model_stretch = Vector3(2.9069767, 1.2380953, 4.7619047)
+collide = false
+
+[node name="Desk1" type="Node3D" parent="Props" unique_id=399626266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.135, 0, -1.405)
+script = ExtResource("7")
+model = "furniture/kitchenBar"
+model_stretch = Vector3(2.9069767, 1.2380953, 4.7619047)
+collide = false
+
+[node name="Desk2" type="Node3D" parent="Props" unique_id=44645579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.885, 0, -1.405)
+script = ExtResource("7")
+model = "furniture/kitchenBar"
+model_stretch = Vector3(2.9069767, 1.2380953, 4.7619047)
+collide = false
+
+[node name="Desk3" type="Node3D" parent="Props" unique_id=35528391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.635, 0, -1.405)
+script = ExtResource("7")
+model = "furniture/kitchenBar"
+model_stretch = Vector3(2.9069767, 1.2380953, 4.7619047)
+collide = false
+
+[node name="DeskBlocker" type="Node3D" parent="Props" unique_id=1626757560]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1, 0, -1.8)
+visible = false
+script = ExtResource("8")
+size = Vector3(5, 0.52, 1)
+color = Color(0, 0, 0, 1)
+
+[node name="PCMachine" type="Node3D" parent="Props" unique_id=2024422751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0.52, -1.8)
+script = ExtResource("7")
+base = "res://assets/models/center_kit/"
+model = "pc"
+rot = 90.0
+
+[node name="PC" type="Node3D" parent="Props" unique_id=427840013]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 1.2, -1.8)
+script = ExtResource("9")
+
+[node name="Ledger" type="Node3D" parent="Props" unique_id=1010268714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0.53, -1.8)
+script = ExtResource("8")
+size = Vector3(0.6, 0.03, 0.45)
+color = Color(0.96, 0.95, 0.88, 1)
+collide = false
+
+[node name="Bell" type="Node3D" parent="Props" unique_id=830116631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6, 0.53, -1.6)
+script = ExtResource("8")
+size = Vector3(0.14, 0.1, 0.14)
+color = Color(0.92, 0.76, 0.3, 1)
+collide = false
+
+[node name="FeedShelf" type="Node3D" parent="Props" unique_id=1051984198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0, -3.37)
+script = ExtResource("7")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "shelf"
+
+[node name="FeedCounter" type="Node3D" parent="Props" unique_id=568498477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, -3.37)
+script = ExtResource("7")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "22_kitchen_sink"
+
+[node name="PhotoBoard" type="Node3D" parent="Props" unique_id=996835885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.625, 1.55, -3.71)
+script = ExtResource("8")
+size = Vector3(1.6, 1, 0.05)
+color = Color(0.78, 0.62, 0.42, 1)
+collide = false
+
+[node name="Photo1" type="Node3D" parent="Props" unique_id=821963088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.125, 1.7, -3.68)
+script = ExtResource("8")
+size = Vector3(0.36, 0.28, 0.02)
+color = Color(0.62, 0.8, 0.94, 1)
+collide = false
+
+[node name="Photo2" type="Node3D" parent="Props" unique_id=1052260138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.875, 1.42, -3.68)
+script = ExtResource("8")
+size = Vector3(0.36, 0.28, 0.02)
+color = Color(0.96, 0.78, 0.55, 1)
+collide = false
+
+[node name="Photo3" type="Node3D" parent="Props" unique_id=1070936100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.25, 1.75, -3.68)
+script = ExtResource("8")
+size = Vector3(0.3, 0.24, 0.02)
+color = Color(0.7, 0.9, 0.62, 1)
+collide = false
+
+[node name="ToyShelf" type="Node3D" parent="Props" unique_id=2005553971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, -3.37)
+script = ExtResource("7")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "bedroom_shelf"
+
+[node name="FeedCrate1" type="Node3D" parent="Props" unique_id=2039315645]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.875, 0, -1)
+script = ExtResource("7")
+base = "res://assets/models/kenney/furniture/"
+model = "cardboardBoxClosed"
+model_scale = 2.6
+
+[node name="FeedCrate2" type="Node3D" parent="Props" unique_id=2129191074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.875, 0, 0.5)
+script = ExtResource("7")
+base = "res://assets/models/kenney/furniture/"
+model = "cardboardBoxOpen"
+rot = 90.0
+model_scale = 2.4
+
+[node name="Bin" type="Node3D" parent="Props" unique_id=1129134720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.875, 0, 2.5)
+script = ExtResource("7")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "bin"
+model_scale = 0.75
+
+[node name="Table" type="Node3D" parent="Props" unique_id=365175391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 0)
+script = ExtResource("7")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "00_table_1"
+model_stretch = Vector3(2.7272727, 1, 2.5)
+collide = false
+
+[node name="TableBlocker" type="Node3D" parent="Props" unique_id=731846397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 0)
+visible = false
+script = ExtResource("8")
+size = Vector3(2.3, 0.75, 2.1)
+color = Color(0, 0, 0, 1)
+
+[node name="ChairW" type="Node3D" parent="Props" unique_id=1902244968]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 0, 0)
+script = ExtResource("7")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "18_sofa_4"
+rot = 90.0
+model_scale = 0.65
+
+[node name="ChairE" type="Node3D" parent="Props" unique_id=792907713]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.25, 0, 0)
+script = ExtResource("7")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "18_sofa_4"
+rot = 270.0
+model_scale = 0.65
+
+[node name="TeaPot" type="Node3D" parent="Props" unique_id=996984831]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.125, 0.78, -0.25)
+script = ExtResource("8")
+size = Vector3(0.22, 0.18, 0.22)
+color = Color(0.95, 0.95, 0.92, 1)
+collide = false
+
+[node name="Biscuits" type="Node3D" parent="Props" unique_id=466859645]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.76, 0.25)
+script = ExtResource("8")
+size = Vector3(0.34, 0.04, 0.34)
+color = Color(0.86, 0.66, 0.4, 1)
+collide = false
+
+[node name="PlayMat" type="Node3D" parent="Props" unique_id=1010610928]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.625, 0, -2)
+script = ExtResource("7")
+base = "res://assets/models/kenney/furniture/"
+model = "rugRound"
+model_scale = 3.2
+collide = false
+carpet_color = Color(0.52, 0.7, 0.5, 1)
+
+[node name="BedCushion1" type="Node3D" parent="Props" unique_id=205494073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -2.5)
+script = ExtResource("7")
+base = "res://assets/models/kenney/furniture/"
+model = "pillowLong"
+rot = 10.0
+model_scale = 4.0
+collide = false
+carpet_color = Color(0.95, 0.8, 0.55, 1)
+
+[node name="BedCushion2" type="Node3D" parent="Props" unique_id=400845235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 0, -1.25)
+script = ExtResource("7")
+base = "res://assets/models/kenney/furniture/"
+model = "pillowLong"
+rot = -20.0
+model_scale = 4.0
+collide = false
+carpet_color = Color(0.62, 0.76, 0.94, 1)
+
+[node name="ToyBear" type="Node3D" parent="Props" unique_id=365365827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, -3)
+script = ExtResource("7")
+base = "res://assets/models/kenney/furniture/"
+model = "bear"
+rot = 200.0
+model_scale = 2.0
+
+[node name="BowlFood" type="Node3D" parent="Props" unique_id=30984876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.25, 0.04, -0.875)
+script = ExtResource("8")
+size = Vector3(0.34, 0.08, 0.34)
+color = Color(0.84, 0.36, 0.3, 1)
+collide = false
+
+[node name="BowlWater" type="Node3D" parent="Props" unique_id=614162339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.875, 0.04, -1)
+script = ExtResource("8")
+size = Vector3(0.34, 0.08, 0.34)
+color = Color(0.36, 0.56, 0.86, 1)
+collide = false
+
+[node name="PlantE" type="Node3D" parent="Props" unique_id=300212475]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.875, 0, 2.5)
+script = ExtResource("7")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "plant"
+model_scale = 0.65
+
+[node name="PlantW" type="Node3D" parent="Props" unique_id=1725276064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 2.875)
+script = ExtResource("7")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "plant"
+model_scale = 0.6
+
+[node name="Doormat" type="Node3D" parent="Props" unique_id=604223559]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.875, 0.004, 3.25)
+script = ExtResource("7")
+base = "res://assets/models/kenney/furniture/"
+model = "rugDoormat"
+model_scale = 3.4
+collide = false
+carpet_color = Color(0.62, 0.44, 0.28, 1)
+
+[node name="WindowLight" type="Node3D" parent="." unique_id=1910884947]
+transform = Transform3D(-0.9486833, 0.1911759, -0.25189635, 0, 0.79656625, 0.60455126, 0.31622776, 0.5735277, -0.7556891, 2.4, 1.75, -3.5)
+script = ExtResource("10")
+cookie = ExtResource("4")
+win_size = Vector2(1.4, 1.2)
+length = 12.0
+energy = 9.0
+spot_angle = 38.0
+track_period_energy = true
+
+[node name="Lamp0" type="OmniLight3D" parent="." unique_id=535891508]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 3, 0)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 0.85
+light_size = 0.5
+shadow_enabled = true
+omni_range = 11.0
+
+[node name="Lamp1" type="OmniLight3D" parent="." unique_id=458871063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 3, 0)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 0.8
+light_size = 0.5
+shadow_enabled = true
+omni_range = 11.0
+
+[node name="NPC_DayCareLady" parent="." unique_id=1696073048 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, -2.68)
+npc_name = "Day-Care Lady"
+lines = PackedStringArray("Welcome to the POKéMON DAY CARE!")
+action = 8
+
+[node name="NPC_DayCareMan" parent="." unique_id=431209698 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 0, 0.875)
+npc_name = "Day-Care Man"
+sprite_sheet = ExtResource("12")
+lines = PackedStringArray("The missus keeps the books at the desk.", "I keep the boarders company. They grow up so fast!")
+start_facing = 2
+
+[node name="BoarderJigglypuff" parent="." unique_id=1584063582 instance=ExtResource("13")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -2.375)
+species = "Jigglypuff"
+level = 12
+move_speed = 1.2
+trainer_owned = true
+owner_name = "Mira"
+talk_lines = PackedStringArray("Jigglypuff: Puu...", "It is napping on its cushion.")
+
+[node name="BoarderPidgey" parent="." unique_id=314521260 instance=ExtResource("13")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.75, 0, -0.375)
+species = "Pidgey"
+level = 10
+move_speed = 1.2
+trainer_owned = true
+owner_name = "Teo"
+talk_lines = PackedStringArray("Pidgey: Pii!", "It pecks at the food bowl.")
+
+[node name="r5_daycare_in" type="Marker3D" parent="." unique_id=1471984035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.875, 0, 2.85)
+script = ExtResource("14")
+facing = 3
+
+[node name="ExitDoor" parent="." unique_id=300589406 instance=ExtResource("15")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.875, 0, 5.15)
+target_scene = "res://scenes/world/overworld.tscn"
+target_spawn = "r5_daycare_door"

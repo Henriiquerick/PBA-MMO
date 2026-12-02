@@ -1,0 +1,3264 @@
+{
+ "_source": "pret/pokefirered master",
+ "_note": "$ text terminators dropped; \\n \\l \\p and {PLAYER}/{RIVAL} kept exactly as pret writes them",
+ "floors": {
+  "1f": {
+   "map": "MAP_POKEMON_TOWER_1F",
+   "name": "PokemonTower_1F",
+   "music": "MUS_POKE_TOWER",
+   "npc_scripts": {
+    "PokemonTower_1F_EventScript_Channeler": {
+     "trainer": null,
+     "texts": [
+      {
+       "label": "PokemonTower_1F_Text_SenseSpiritsUpToMischief",
+       "lines": [
+        "I am a CHANNELER.\\p",
+        "There are spirits up to mischief.\\n",
+        "I sense them high in the TOWER."
+       ],
+       "text": "I am a CHANNELER.\\pThere are spirits up to mischief.\\nI sense them high in the TOWER."
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "msgbox PokemonTower_1F_Text_SenseSpiritsUpToMischief, MSGBOX_NPC",
+      "end"
+     ]
+    },
+    "PokemonTower_1F_EventScript_Woman1": {
+     "trainer": null,
+     "texts": [
+      {
+       "label": "PokemonTower_1F_Text_GrowlitheWhyDidYouDie",
+       "lines": [
+        "My GROWLITHE\u2026\\n",
+        "Why did you die?"
+       ],
+       "text": "My GROWLITHE\u2026\\nWhy did you die?"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "msgbox PokemonTower_1F_Text_GrowlitheWhyDidYouDie, MSGBOX_NPC",
+      "end"
+     ]
+    },
+    "PokemonTower_1F_EventScript_BaldingMan": {
+     "trainer": null,
+     "texts": [
+      {
+       "label": "PokemonTower_1F_Text_CameToPrayForDepartedClefairy",
+       "lines": [
+        "I came to pray for my dearly\\n",
+        "departed CLEFAIRY.\\p",
+        "Sniff!\\n",
+        "I'm awash in tears\u2026"
+       ],
+       "text": "I came to pray for my dearly\\ndeparted CLEFAIRY.\\pSniff!\\nI'm awash in tears\u2026"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "msgbox PokemonTower_1F_Text_CameToPrayForDepartedClefairy, MSGBOX_NPC",
+      "end"
+     ]
+    },
+    "PokemonTower_1F_EventScript_Woman2": {
+     "trainer": null,
+     "texts": [
+      {
+       "label": "PokemonTower_1F_Text_ComeToPayRespectsGirl",
+       "lines": [
+        "Did you come to pay respects?\\p",
+        "Bless your POK\u00e9MON-loving heart,\\n",
+        "girl."
+       ],
+       "text": "Did you come to pay respects?\\pBless your POK\u00e9MON-loving heart,\\ngirl."
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "lock",
+      "faceplayer",
+      "checkplayergender",
+      "goto_if_eq VAR_RESULT, MALE, PokemonTower_1F_EventScript_Woman2MalePlayer",
+      "msgbox PokemonTower_1F_Text_ComeToPayRespectsGirl",
+      "release",
+      "end"
+     ]
+    },
+    "PokemonTower_1F_EventScript_Woman2MalePlayer": {
+     "trainer": null,
+     "texts": [
+      {
+       "label": "PokemonTower_1F_Text_ComeToPayRespectsSon",
+       "lines": [
+        "Did you come to pay respects?\\p",
+        "Bless your POK\u00e9MON-loving heart,\\n",
+        "son."
+       ],
+       "text": "Did you come to pay respects?\\pBless your POK\u00e9MON-loving heart,\\nson."
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "msgbox PokemonTower_1F_Text_ComeToPayRespectsSon",
+      "release",
+      "end"
+     ]
+    },
+    "PokemonTower_1F_EventScript_WorkerF": {
+     "trainer": null,
+     "texts": [
+      {
+       "label": "PokemonTower_1F_Text_ErectedInMemoryOfDeadMons",
+       "lines": [
+        "POK\u00e9MON TOWER was erected in the\\n",
+        "memory of POK\u00e9MON that died."
+       ],
+       "text": "POK\u00e9MON TOWER was erected in the\\nmemory of POK\u00e9MON that died."
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "msgbox PokemonTower_1F_Text_ErectedInMemoryOfDeadMons, MSGBOX_NPC",
+      "end"
+     ]
+    }
+   },
+   "trainers": {},
+   "items": [],
+   "hidden_items": [],
+   "triggers": []
+  },
+  "2f": {
+   "map": "MAP_POKEMON_TOWER_2F",
+   "name": "PokemonTower_2F",
+   "music": "MUS_POKE_TOWER",
+   "npc_scripts": {
+    "PokemonTower_2F_EventScript_Channeler": {
+     "trainer": null,
+     "texts": [
+      {
+       "label": "PokemonTower_2F_Text_SilphScopeCouldUnmaskGhosts",
+       "lines": [
+        "Even we could not identify the\\n",
+        "wayward ghosts.\\p",
+        "A SILPH SCOPE might be able to\\n",
+        "unmask them."
+       ],
+       "text": "Even we could not identify the\\nwayward ghosts.\\pA SILPH SCOPE might be able to\\nunmask them."
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "msgbox PokemonTower_2F_Text_SilphScopeCouldUnmaskGhosts, MSGBOX_NPC",
+      "end"
+     ]
+    },
+    "PokemonTower_2F_EventScript_RivalTriggerRight": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [
+      "VAR_TEMP_1, 0"
+     ],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "lockall",
+      "setvar VAR_TEMP_1, 0",
+      "goto PokemonTower_2F_EventScript_Rival",
+      "end"
+     ]
+    },
+    "PokemonTower_2F_EventScript_RivalTriggerDown": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [
+      "VAR_TEMP_1, 1"
+     ],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "lockall",
+      "setvar VAR_TEMP_1, 1",
+      "goto PokemonTower_2F_EventScript_Rival",
+      "end"
+     ]
+    },
+    "PokemonTower_2F_EventScript_Rival": {
+     "trainer": null,
+     "texts": [
+      {
+       "label": "PokemonTower_2F_Text_RivalIntro",
+       "lines": [
+        "{RIVAL}: Hey, {PLAYER}!\\n",
+        "What brings you here?\\l",
+        "Is your POK\u00e9MON dead?\\p",
+        "Hey! It's alive!\\p",
+        "I can at least make them faint!\\n",
+        "Let's go!"
+       ],
+       "text": "{RIVAL}: Hey, {PLAYER}!\\nWhat brings you here?\\lIs your POK\u00e9MON dead?\\pHey! It's alive!\\pI can at least make them faint!\\nLet's go!"
+      },
+      {
+       "label": "PokemonTower_2F_Text_RivalPostBattle",
+       "lines": [
+        "How's your POK\u00e9DEX coming?\\n",
+        "I just caught a CUBONE!\\p",
+        "I can't find the bigger MAROWAK.\\n",
+        "Where could they be?\\p",
+        "I bet there aren't any left!\\p",
+        "Well, I better get going.\\n",
+        "I've got a lot to accomplish,\\l",
+        "unlike you.\\p",
+        "Smell ya later!"
+       ],
+       "text": "How's your POK\u00e9DEX coming?\\nI just caught a CUBONE!\\pI can't find the bigger MAROWAK.\\nWhere could they be?\\pI bet there aren't any left!\\pWell, I better get going.\\nI've got a lot to accomplish,\\lunlike you.\\pSmell ya later!"
+      }
+     ],
+     "setvar": [
+      "VAR_LAST_TALKED, LOCALID_POKEMON_TOWER_RIVAL",
+      "VAR_MAP_SCENE_POKEMON_TOWER_2F, 1"
+     ],
+     "setflag": [],
+     "clearflag": [],
+     "special": [
+      "playse SE_EXIT"
+     ],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [
+      "LOCALID_POKEMON_TOWER_RIVAL"
+     ],
+     "commands": [
+      "textcolor NPC_TEXT_COLOR_MALE",
+      "playbgm MUS_ENCOUNTER_RIVAL, 0",
+      "call_if_eq VAR_TEMP_1, 0, PokemonTower_2F_EventScript_RivalFacePlayerRight",
+      "call_if_eq VAR_TEMP_1, 1, PokemonTower_2F_EventScript_RivalFacePlayerDown",
+      "applymovement LOCALID_POKEMON_TOWER_RIVAL, Common_Movement_ExclamationMark",
+      "waitmovement 0",
+      "applymovement LOCALID_POKEMON_TOWER_RIVAL, Common_Movement_Delay48",
+      "waitmovement 0",
+      "msgbox PokemonTower_2F_Text_RivalIntro",
+      "setvar VAR_LAST_TALKED, LOCALID_POKEMON_TOWER_RIVAL",
+      "call_if_eq VAR_STARTER_MON, 2, PokemonTower_2F_EventScript_RivalSquirtle",
+      "call_if_eq VAR_STARTER_MON, 1, PokemonTower_2F_EventScript_RivalBulbasaur",
+      "call_if_eq VAR_STARTER_MON, 0, PokemonTower_2F_EventScript_RivalCharmander",
+      "msgbox PokemonTower_2F_Text_RivalPostBattle",
+      "closemessage",
+      "playbgm MUS_RIVAL_EXIT, 0",
+      "call_if_eq VAR_TEMP_1, 0, PokemonTower_2F_EventScript_RivalExitRight",
+      "call_if_eq VAR_TEMP_1, 1, PokemonTower_2F_EventScript_RivalExitDown",
+      "playse SE_EXIT",
+      "delay 25",
+      "fadedefaultbgm",
+      "removeobject LOCALID_POKEMON_TOWER_RIVAL",
+      "setvar VAR_MAP_SCENE_POKEMON_TOWER_2F, 1",
+      "releaseall",
+      "end"
+     ]
+    },
+    "PokemonTower_2F_EventScript_RivalFacePlayerRight": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "applymovement LOCALID_POKEMON_TOWER_RIVAL, Common_Movement_WalkInPlaceFasterRight",
+      "applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft",
+      "waitmovement 0",
+      "return"
+     ]
+    },
+    "PokemonTower_2F_EventScript_RivalFacePlayerDown": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "applymovement LOCALID_POKEMON_TOWER_RIVAL, Common_Movement_WalkInPlaceFasterDown",
+      "applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp",
+      "waitmovement 0",
+      "return"
+     ]
+    },
+    "PokemonTower_2F_EventScript_RivalSquirtle": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_no_intro TRAINER_RIVAL_POKEMON_TOWER_SQUIRTLE, PokemonTower_2F_Text_RivalDefeat",
+      "return"
+     ]
+    },
+    "PokemonTower_2F_EventScript_RivalBulbasaur": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_no_intro TRAINER_RIVAL_POKEMON_TOWER_BULBASAUR, PokemonTower_2F_Text_RivalDefeat",
+      "return"
+     ]
+    },
+    "PokemonTower_2F_EventScript_RivalCharmander": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_no_intro TRAINER_RIVAL_POKEMON_TOWER_CHARMANDER, PokemonTower_2F_Text_RivalDefeat",
+      "return"
+     ]
+    },
+    "PokemonTower_2F_EventScript_RivalExitRight": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "applymovement LOCALID_POKEMON_TOWER_RIVAL, PokemonTower_2F_Movement_RivalExitRight",
+      "waitmovement 0",
+      "return"
+     ]
+    },
+    "PokemonTower_2F_EventScript_RivalExitDown": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "applymovement LOCALID_POKEMON_TOWER_RIVAL, PokemonTower_2F_Movement_RivalExitDown",
+      "waitmovement 0",
+      "return"
+     ]
+    }
+   },
+   "trainers": {},
+   "items": [],
+   "hidden_items": [],
+   "triggers": [
+    {
+     "x": 17,
+     "y": 5,
+     "script": "PokemonTower_2F_EventScript_RivalTriggerRight",
+     "var": "VAR_MAP_SCENE_POKEMON_TOWER_2F",
+     "var_value": "0"
+    },
+    {
+     "x": 16,
+     "y": 6,
+     "script": "PokemonTower_2F_EventScript_RivalTriggerDown",
+     "var": "VAR_MAP_SCENE_POKEMON_TOWER_2F",
+     "var_value": "0"
+    }
+   ]
+  },
+  "3f": {
+   "map": "MAP_POKEMON_TOWER_3F",
+   "name": "PokemonTower_3F",
+   "music": "MUS_POKE_TOWER",
+   "npc_scripts": {
+    "PokemonTower_3F_EventScript_Patricia": {
+     "trainer": "TRAINER_CHANNELER_PATRICIA",
+     "texts": [
+      {
+       "label": "PokemonTower_3F_Text_PatriciaPostBattle",
+       "lines": [
+        "The others above\u2026\\n",
+        "They must have been possessed."
+       ],
+       "text": "The others above\u2026\\nThey must have been possessed."
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_single TRAINER_CHANNELER_PATRICIA, PokemonTower_3F_Text_PatriciaIntro, PokemonTower_3F_Text_PatriciaDefeat",
+      "msgbox PokemonTower_3F_Text_PatriciaPostBattle, MSGBOX_AUTOCLOSE",
+      "end"
+     ]
+    },
+    "PokemonTower_3F_EventScript_Carly": {
+     "trainer": "TRAINER_CHANNELER_CARLY",
+     "texts": [
+      {
+       "label": "PokemonTower_3F_Text_CarlyPostBattle",
+       "lines": [
+        "Sorry!\\n",
+        "I was possessed!"
+       ],
+       "text": "Sorry!\\nI was possessed!"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_single TRAINER_CHANNELER_CARLY, PokemonTower_3F_Text_CarlyIntro, PokemonTower_3F_Text_CarlyDefeat",
+      "msgbox PokemonTower_3F_Text_CarlyPostBattle, MSGBOX_AUTOCLOSE",
+      "end"
+     ]
+    },
+    "PokemonTower_3F_EventScript_Hope": {
+     "trainer": "TRAINER_CHANNELER_HOPE",
+     "texts": [
+      {
+       "label": "PokemonTower_3F_Text_HopePostBattle",
+       "lines": [
+        "The ghosts can be identified by\\n",
+        "the SILPH SCOPE."
+       ],
+       "text": "The ghosts can be identified by\\nthe SILPH SCOPE."
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_single TRAINER_CHANNELER_HOPE, PokemonTower_3F_Text_HopeIntro, PokemonTower_3F_Text_HopeDefeat",
+      "msgbox PokemonTower_3F_Text_HopePostBattle, MSGBOX_AUTOCLOSE",
+      "end"
+     ]
+    }
+   },
+   "trainers": {
+    "TRAINER_CHANNELER_PATRICIA": {
+     "script": "PokemonTower_3F_EventScript_Patricia",
+     "trainer_class": "TRAINER_CLASS_CHANNELER",
+     "pic": "TRAINER_PIC_CHANNELER",
+     "trainer_name": "PATRICIA",
+     "ai_flags": [
+      "AI_SCRIPT_CHECK_BAD_MOVE"
+     ],
+     "items": [],
+     "party": [
+      {
+       "species": "Gastly",
+       "level": 22,
+       "held_item": null,
+       "moves": null
+      }
+     ],
+     "intro": "Be gone!\\nMalevolent spirit!",
+     "defeat": "Whew!\\nThe spirit left!",
+     "after_battle_script": null,
+     "after_battle": "The others above\u2026\\nThey must have been possessed.",
+     "battle_kind": "single"
+    },
+    "TRAINER_CHANNELER_CARLY": {
+     "script": "PokemonTower_3F_EventScript_Carly",
+     "trainer_class": "TRAINER_CLASS_CHANNELER",
+     "pic": "TRAINER_PIC_CHANNELER",
+     "trainer_name": "CARLY",
+     "ai_flags": [
+      "AI_SCRIPT_CHECK_BAD_MOVE"
+     ],
+     "items": [],
+     "party": [
+      {
+       "species": "Gastly",
+       "level": 24,
+       "held_item": null,
+       "moves": null
+      }
+     ],
+     "intro": "Kekeke\u2026\\nKwaaah!",
+     "defeat": "Hmm?\\nWhat am I doing?",
+     "after_battle_script": null,
+     "after_battle": "Sorry!\\nI was possessed!",
+     "battle_kind": "single"
+    },
+    "TRAINER_CHANNELER_HOPE": {
+     "script": "PokemonTower_3F_EventScript_Hope",
+     "trainer_class": "TRAINER_CLASS_CHANNELER",
+     "pic": "TRAINER_PIC_CHANNELER",
+     "trainer_name": "HOPE",
+     "ai_flags": [
+      "AI_SCRIPT_CHECK_BAD_MOVE"
+     ],
+     "items": [],
+     "party": [
+      {
+       "species": "Gastly",
+       "level": 23,
+       "held_item": null,
+       "moves": null
+      }
+     ],
+     "intro": "Urrg\u2026 Awaa\u2026\\nHuhu\u2026 Graa\u2026",
+     "defeat": "Hwa!\\nI'm saved!",
+     "after_battle_script": null,
+     "after_battle": "The ghosts can be identified by\\nthe SILPH SCOPE.",
+     "battle_kind": "single"
+    }
+   },
+   "items": [
+    {
+     "script": "PokemonTower_3F_EventScript_ItemEscapeRope",
+     "x": 13,
+     "y": 2,
+     "item": "ITEM_ESCAPE_ROPE",
+     "quantity": 1,
+     "flag": "FLAG_HIDE_POKEMON_TOWER_3F_ESCAPE_ROPE",
+     "quantity_note": "finditem without a count = 1"
+    }
+   ],
+   "hidden_items": [],
+   "triggers": []
+  },
+  "4f": {
+   "map": "MAP_POKEMON_TOWER_4F",
+   "name": "PokemonTower_4F",
+   "music": "MUS_POKE_TOWER",
+   "npc_scripts": {
+    "PokemonTower_4F_EventScript_Paula": {
+     "trainer": "TRAINER_CHANNELER_PAULA",
+     "texts": [
+      {
+       "label": "PokemonTower_4F_Text_PaulaPostBattle",
+       "lines": [
+        "I must have been dreaming\u2026"
+       ],
+       "text": "I must have been dreaming\u2026"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_single TRAINER_CHANNELER_PAULA, PokemonTower_4F_Text_PaulaIntro, PokemonTower_4F_Text_PaulaDefeat",
+      "msgbox PokemonTower_4F_Text_PaulaPostBattle, MSGBOX_AUTOCLOSE",
+      "end"
+     ]
+    },
+    "PokemonTower_4F_EventScript_Laurel": {
+     "trainer": "TRAINER_CHANNELER_LAUREL",
+     "texts": [
+      {
+       "label": "PokemonTower_4F_Text_LaurelPostBattle",
+       "lines": [
+        "We can't determine the identity of\\n",
+        "the ghosts\u2026"
+       ],
+       "text": "We can't determine the identity of\\nthe ghosts\u2026"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_single TRAINER_CHANNELER_LAUREL, PokemonTower_4F_Text_LaurelIntro, PokemonTower_4F_Text_LaurelDefeat",
+      "msgbox PokemonTower_4F_Text_LaurelPostBattle, MSGBOX_AUTOCLOSE",
+      "end"
+     ]
+    },
+    "PokemonTower_4F_EventScript_Jody": {
+     "trainer": "TRAINER_CHANNELER_JODY",
+     "texts": [
+      {
+       "label": "PokemonTower_4F_Text_JodyPostBattle",
+       "lines": [
+        "May the departed POK\u00e9MON rest in\\n",
+        "peace\u2026"
+       ],
+       "text": "May the departed POK\u00e9MON rest in\\npeace\u2026"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_single TRAINER_CHANNELER_JODY, PokemonTower_4F_Text_JodyIntro, PokemonTower_4F_Text_JodyDefeat",
+      "msgbox PokemonTower_4F_Text_JodyPostBattle, MSGBOX_AUTOCLOSE",
+      "end"
+     ]
+    }
+   },
+   "trainers": {
+    "TRAINER_CHANNELER_LAUREL": {
+     "script": "PokemonTower_4F_EventScript_Laurel",
+     "trainer_class": "TRAINER_CLASS_CHANNELER",
+     "pic": "TRAINER_PIC_CHANNELER",
+     "trainer_name": "LAUREL",
+     "ai_flags": [
+      "AI_SCRIPT_CHECK_BAD_MOVE"
+     ],
+     "items": [],
+     "party": [
+      {
+       "species": "Gastly",
+       "level": 23,
+       "held_item": null,
+       "moves": null
+      },
+      {
+       "species": "Gastly",
+       "level": 23,
+       "held_item": null,
+       "moves": null
+      }
+     ],
+     "intro": "Be cursed with me!\\nKwaaah!",
+     "defeat": "What!",
+     "after_battle_script": null,
+     "after_battle": "We can't determine the identity of\\nthe ghosts\u2026",
+     "battle_kind": "single"
+    },
+    "TRAINER_CHANNELER_JODY": {
+     "script": "PokemonTower_4F_EventScript_Jody",
+     "trainer_class": "TRAINER_CLASS_CHANNELER",
+     "pic": "TRAINER_PIC_CHANNELER",
+     "trainer_name": "JODY",
+     "ai_flags": [
+      "AI_SCRIPT_CHECK_BAD_MOVE"
+     ],
+     "items": [],
+     "party": [
+      {
+       "species": "Gastly",
+       "level": 22,
+       "held_item": null,
+       "moves": null
+      }
+     ],
+     "intro": "Huhuhu\u2026\\nBeat me not!",
+     "defeat": "Huh?\\nWho? What?",
+     "after_battle_script": null,
+     "after_battle": "May the departed POK\u00e9MON rest in\\npeace\u2026",
+     "battle_kind": "single"
+    },
+    "TRAINER_CHANNELER_PAULA": {
+     "script": "PokemonTower_4F_EventScript_Paula",
+     "trainer_class": "TRAINER_CLASS_CHANNELER",
+     "pic": "TRAINER_PIC_CHANNELER",
+     "trainer_name": "PAULA",
+     "ai_flags": [
+      "AI_SCRIPT_CHECK_BAD_MOVE"
+     ],
+     "items": [],
+     "party": [
+      {
+       "species": "Gastly",
+       "level": 24,
+       "held_item": null,
+       "moves": null
+      }
+     ],
+     "intro": "Ghost! No!\\nKwaaah!",
+     "defeat": "Where is the ghost?",
+     "after_battle_script": null,
+     "after_battle": "I must have been dreaming\u2026",
+     "battle_kind": "single"
+    }
+   },
+   "items": [
+    {
+     "script": "PokemonTower_4F_EventScript_ItemElixir",
+     "x": 12,
+     "y": 11,
+     "item": "ITEM_ELIXIR",
+     "quantity": 1,
+     "flag": "FLAG_HIDE_POKEMON_TOWER_4F_ELIXIR",
+     "quantity_note": "finditem without a count = 1"
+    },
+    {
+     "script": "PokemonTower_4F_EventScript_ItemAwakening",
+     "x": 8,
+     "y": 11,
+     "item": "ITEM_AWAKENING",
+     "quantity": 1,
+     "flag": "FLAG_HIDE_POKEMON_TOWER_4F_AWAKENING",
+     "quantity_note": "finditem without a count = 1"
+    },
+    {
+     "script": "PokemonTower_4F_EventScript_ItemGreatBall",
+     "x": 11,
+     "y": 16,
+     "item": "ITEM_GREAT_BALL",
+     "quantity": 1,
+     "flag": "FLAG_HIDE_POKEMON_TOWER_4F_GREAT_BALL",
+     "quantity_note": "finditem without a count = 1"
+    }
+   ],
+   "hidden_items": [],
+   "triggers": []
+  },
+  "5f": {
+   "map": "MAP_POKEMON_TOWER_5F",
+   "name": "PokemonTower_5F",
+   "music": "MUS_POKE_TOWER",
+   "npc_scripts": {
+    "PokemonTower_5F_EventScript_Channeler": {
+     "trainer": null,
+     "texts": [
+      {
+       "label": "PokemonTower_5F_Text_RestHereInPurifiedSpace",
+       "lines": [
+        "Come, child!\\n",
+        "I have purified this space.\\l",
+        "You can rest here."
+       ],
+       "text": "Come, child!\\nI have purified this space.\\lYou can rest here."
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "msgbox PokemonTower_5F_Text_RestHereInPurifiedSpace, MSGBOX_NPC",
+      "end"
+     ]
+    },
+    "PokemonTower_5F_EventScript_PurifiedZone": {
+     "trainer": null,
+     "texts": [
+      {
+       "label": "PokemonTower_5F_Text_PurifiedZoneMonsFullyHealed",
+       "lines": [
+        "Entered the purified and protected\\n",
+        "zone.\\p",
+        "{PLAYER}'s POK\u00e9MON were fully\\n",
+        "healed."
+       ],
+       "text": "Entered the purified and protected\\nzone.\\p{PLAYER}'s POK\u00e9MON were fully\\nhealed."
+      }
+     ],
+     "setvar": [
+      "VAR_TEMP_1, 1"
+     ],
+     "setflag": [],
+     "clearflag": [],
+     "special": [
+      "fadescreen FADE_TO_WHITE",
+      "special HealPlayerParty",
+      "fadescreen FADE_FROM_WHITE"
+     ],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "lockall",
+      "fadescreen FADE_TO_WHITE",
+      "special HealPlayerParty",
+      "fadescreen FADE_FROM_WHITE",
+      "msgbox PokemonTower_5F_Text_PurifiedZoneMonsFullyHealed",
+      "setvar VAR_TEMP_1, 1",
+      "releaseall",
+      "end"
+     ]
+    },
+    "PokemonTower_5F_EventScript_ExitPurifiedZone": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [
+      "VAR_TEMP_1, 0"
+     ],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "lockall",
+      "setvar VAR_TEMP_1, 0",
+      "releaseall",
+      "end"
+     ]
+    },
+    "PokemonTower_5F_EventScript_Tammy": {
+     "trainer": "TRAINER_CHANNELER_TAMMY",
+     "texts": [
+      {
+       "label": "PokemonTower_5F_Text_TammyPostBattle",
+       "lines": [
+        "I was under possession."
+       ],
+       "text": "I was under possession."
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_single TRAINER_CHANNELER_TAMMY, PokemonTower_5F_Text_TammyIntro, PokemonTower_5F_Text_TammyDefeat",
+      "msgbox PokemonTower_5F_Text_TammyPostBattle, MSGBOX_AUTOCLOSE",
+      "end"
+     ]
+    },
+    "PokemonTower_5F_EventScript_Ruth": {
+     "trainer": "TRAINER_CHANNELER_RUTH",
+     "texts": [
+      {
+       "label": "PokemonTower_5F_Text_RuthPostBattle",
+       "lines": [
+        "I was possessed."
+       ],
+       "text": "I was possessed."
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_single TRAINER_CHANNELER_RUTH, PokemonTower_5F_Text_RuthIntro, PokemonTower_5F_Text_RuthDefeat",
+      "msgbox PokemonTower_5F_Text_RuthPostBattle, MSGBOX_AUTOCLOSE",
+      "end"
+     ]
+    },
+    "PokemonTower_5F_EventScript_Karina": {
+     "trainer": "TRAINER_CHANNELER_KARINA",
+     "texts": [
+      {
+       "label": "PokemonTower_5F_Text_KarinaPostBattle",
+       "lines": [
+        "I regained my senses."
+       ],
+       "text": "I regained my senses."
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_single TRAINER_CHANNELER_KARINA, PokemonTower_5F_Text_KarinaIntro, PokemonTower_5F_Text_KarinaDefeat",
+      "msgbox PokemonTower_5F_Text_KarinaPostBattle, MSGBOX_AUTOCLOSE",
+      "end"
+     ]
+    },
+    "PokemonTower_5F_EventScript_Janae": {
+     "trainer": "TRAINER_CHANNELER_JANAE",
+     "texts": [
+      {
+       "label": "PokemonTower_5F_Text_JanaePostBattle",
+       "lines": [
+        "I fell to evil spirits despite my\\n",
+        "training in the mountains\u2026"
+       ],
+       "text": "I fell to evil spirits despite my\\ntraining in the mountains\u2026"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_single TRAINER_CHANNELER_JANAE, PokemonTower_5F_Text_JanaeIntro, PokemonTower_5F_Text_JanaeDefeat",
+      "msgbox PokemonTower_5F_Text_JanaePostBattle, MSGBOX_AUTOCLOSE",
+      "end"
+     ]
+    }
+   },
+   "trainers": {
+    "TRAINER_CHANNELER_RUTH": {
+     "script": "PokemonTower_5F_EventScript_Ruth",
+     "trainer_class": "TRAINER_CLASS_CHANNELER",
+     "pic": "TRAINER_PIC_CHANNELER",
+     "trainer_name": "RUTH",
+     "ai_flags": [
+      "AI_SCRIPT_CHECK_BAD_MOVE"
+     ],
+     "items": [],
+     "party": [
+      {
+       "species": "Gastly",
+       "level": 22,
+       "held_item": null,
+       "moves": null
+      }
+     ],
+     "intro": "You\u2026shall\u2026\\njoin\u2026us\u2026",
+     "defeat": "What a nightmare!",
+     "after_battle_script": null,
+     "after_battle": "I was possessed.",
+     "battle_kind": "single"
+    },
+    "TRAINER_CHANNELER_TAMMY": {
+     "script": "PokemonTower_5F_EventScript_Tammy",
+     "trainer_class": "TRAINER_CLASS_CHANNELER",
+     "pic": "TRAINER_PIC_CHANNELER",
+     "trainer_name": "TAMMY",
+     "ai_flags": [
+      "AI_SCRIPT_CHECK_BAD_MOVE"
+     ],
+     "items": [],
+     "party": [
+      {
+       "species": "Haunter",
+       "level": 23,
+       "held_item": null,
+       "moves": null
+      }
+     ],
+     "intro": "Give\u2026me\u2026\\nyour\u2026all\u2026",
+     "defeat": "Gasp!",
+     "after_battle_script": null,
+     "after_battle": "I was under possession.",
+     "battle_kind": "single"
+    },
+    "TRAINER_CHANNELER_KARINA": {
+     "script": "PokemonTower_5F_EventScript_Karina",
+     "trainer_class": "TRAINER_CLASS_CHANNELER",
+     "pic": "TRAINER_PIC_CHANNELER",
+     "trainer_name": "KARINA",
+     "ai_flags": [
+      "AI_SCRIPT_CHECK_BAD_MOVE"
+     ],
+     "items": [],
+     "party": [
+      {
+       "species": "Gastly",
+       "level": 24,
+       "held_item": null,
+       "moves": null
+      }
+     ],
+     "intro": "Zombies!",
+     "defeat": "Ha?",
+     "after_battle_script": null,
+     "after_battle": "I regained my senses.",
+     "battle_kind": "single"
+    },
+    "TRAINER_CHANNELER_JANAE": {
+     "script": "PokemonTower_5F_EventScript_Janae",
+     "trainer_class": "TRAINER_CLASS_CHANNELER",
+     "pic": "TRAINER_PIC_CHANNELER",
+     "trainer_name": "JANAE",
+     "ai_flags": [
+      "AI_SCRIPT_CHECK_BAD_MOVE"
+     ],
+     "items": [],
+     "party": [
+      {
+       "species": "Gastly",
+       "level": 22,
+       "held_item": null,
+       "moves": null
+      }
+     ],
+     "intro": "Urgah\u2026\\nUrff\u2026",
+     "defeat": "Whoo!",
+     "after_battle_script": null,
+     "after_battle": "I fell to evil spirits despite my\\ntraining in the mountains\u2026",
+     "battle_kind": "single"
+    }
+   },
+   "items": [
+    {
+     "script": "PokemonTower_5F_EventScript_ItemNugget",
+     "x": 6,
+     "y": 16,
+     "item": "ITEM_NUGGET",
+     "quantity": 1,
+     "flag": "FLAG_HIDE_POKEMON_TOWER_5F_NUGGET",
+     "quantity_note": "finditem without a count = 1"
+    },
+    {
+     "script": "PokemonTower_5F_EventScript_ItemCleanseTag",
+     "x": 11,
+     "y": 9,
+     "item": "ITEM_CLEANSE_TAG",
+     "quantity": 1,
+     "flag": "FLAG_HIDE_POKEMON_TOWER_5F_CLEANSE_TAG",
+     "quantity_note": "finditem without a count = 1"
+    }
+   ],
+   "hidden_items": [
+    {
+     "type": "hidden_item",
+     "x": 7,
+     "y": 3,
+     "item": "ITEM_BIG_MUSHROOM",
+     "flag": "FLAG_HIDDEN_ITEM_POKEMON_TOWER_5F_BIG_MUSHROOM",
+     "quantity": 1,
+     "underfoot": false
+    }
+   ],
+   "triggers": [
+    {
+     "x": 10,
+     "y": 8,
+     "script": "PokemonTower_5F_EventScript_PurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "0"
+    },
+    {
+     "x": 11,
+     "y": 8,
+     "script": "PokemonTower_5F_EventScript_PurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "0"
+    },
+    {
+     "x": 12,
+     "y": 8,
+     "script": "PokemonTower_5F_EventScript_PurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "0"
+    },
+    {
+     "x": 10,
+     "y": 9,
+     "script": "PokemonTower_5F_EventScript_PurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "0"
+    },
+    {
+     "x": 9,
+     "y": 8,
+     "script": "PokemonTower_5F_EventScript_ExitPurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "1"
+    },
+    {
+     "x": 12,
+     "y": 9,
+     "script": "PokemonTower_5F_EventScript_PurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "0"
+    },
+    {
+     "x": 10,
+     "y": 10,
+     "script": "PokemonTower_5F_EventScript_PurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "0"
+    },
+    {
+     "x": 11,
+     "y": 10,
+     "script": "PokemonTower_5F_EventScript_PurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "0"
+    },
+    {
+     "x": 12,
+     "y": 10,
+     "script": "PokemonTower_5F_EventScript_PurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "0"
+    },
+    {
+     "x": 9,
+     "y": 9,
+     "script": "PokemonTower_5F_EventScript_ExitPurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "1"
+    },
+    {
+     "x": 9,
+     "y": 10,
+     "script": "PokemonTower_5F_EventScript_ExitPurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "1"
+    },
+    {
+     "x": 10,
+     "y": 11,
+     "script": "PokemonTower_5F_EventScript_ExitPurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "1"
+    },
+    {
+     "x": 11,
+     "y": 11,
+     "script": "PokemonTower_5F_EventScript_ExitPurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "1"
+    },
+    {
+     "x": 12,
+     "y": 11,
+     "script": "PokemonTower_5F_EventScript_ExitPurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "1"
+    },
+    {
+     "x": 13,
+     "y": 8,
+     "script": "PokemonTower_5F_EventScript_ExitPurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "1"
+    },
+    {
+     "x": 13,
+     "y": 9,
+     "script": "PokemonTower_5F_EventScript_ExitPurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "1"
+    },
+    {
+     "x": 13,
+     "y": 10,
+     "script": "PokemonTower_5F_EventScript_ExitPurifiedZone",
+     "var": "VAR_TEMP_1",
+     "var_value": "1"
+    }
+   ]
+  },
+  "6f": {
+   "map": "MAP_POKEMON_TOWER_6F",
+   "name": "PokemonTower_6F",
+   "music": "MUS_POKE_TOWER",
+   "npc_scripts": {
+    "PokemonTower_6F_EventScript_MarowakGhost": {
+     "trainer": null,
+     "texts": [
+      {
+       "label": "PokemonTower_6F_Text_BeGoneIntruders",
+       "lines": [
+        "Be gone\u2026\\n",
+        "Intruders\u2026"
+       ],
+       "text": "Be gone\u2026\\nIntruders\u2026"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [
+      "special StartMarowakBattle",
+      "special QuestLog_CutRecording"
+     ],
+     "wildbattle": {
+      "species": "Marowak",
+      "level": 30
+     },
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "lockall",
+      "textcolor NPC_TEXT_COLOR_MON",
+      "msgbox PokemonTower_6F_Text_BeGoneIntruders",
+      "goto_if_questlog EventScript_ReleaseEnd",
+      "setwildbattle SPECIES_MAROWAK, 30",
+      "special StartMarowakBattle",
+      "waitstate",
+      "special QuestLog_CutRecording",
+      "goto_if_eq VAR_RESULT, FALSE, PokemonTower_6F_EventScript_DefeatedMarowakGhost  @ VAR_RESULT set by CB2_EndMarowakBattle",
+      "applymovement LOCALID_PLAYER, PokemonTower_6F_Movement_ForcePlayerUp",
+      "waitmovement 0",
+      "releaseall",
+      "end"
+     ]
+    },
+    "PokemonTower_6F_EventScript_DefeatedMarowakGhost": {
+     "trainer": null,
+     "texts": [
+      {
+       "label": "PokemonTower_6F_Text_MothersSpiritWasCalmed",
+       "lines": [
+        "The mother's spirit was calmed.\\p",
+        "It departed to the afterlife\u2026"
+       ],
+       "text": "The mother's spirit was calmed.\\pIt departed to the afterlife\u2026"
+      }
+     ],
+     "setvar": [
+      "VAR_MAP_SCENE_POKEMON_TOWER_6F, 1"
+     ],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "message PokemonTower_6F_Text_GhostWasCubonesMother",
+      "waitmessage",
+      "waitse",
+      "playmoncry SPECIES_MAROWAK, CRY_MODE_NORMAL",
+      "waitbuttonpress",
+      "waitmoncry",
+      "msgbox PokemonTower_6F_Text_MothersSpiritWasCalmed",
+      "setvar VAR_MAP_SCENE_POKEMON_TOWER_6F, 1",
+      "releaseall",
+      "end"
+     ]
+    },
+    "PokemonTower_6F_EventScript_Angelica": {
+     "trainer": "TRAINER_CHANNELER_ANGELICA",
+     "texts": [
+      {
+       "label": "PokemonTower_6F_Text_AngelicaPostBattle",
+       "lines": [
+        "I feel anemic and weak\u2026"
+       ],
+       "text": "I feel anemic and weak\u2026"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_single TRAINER_CHANNELER_ANGELICA, PokemonTower_6F_Text_AngelicaIntro, PokemonTower_6F_Text_AngelicaDefeat",
+      "msgbox PokemonTower_6F_Text_AngelicaPostBattle, MSGBOX_AUTOCLOSE",
+      "end"
+     ]
+    },
+    "PokemonTower_6F_EventScript_Emilia": {
+     "trainer": "TRAINER_CHANNELER_EMILIA",
+     "texts": [
+      {
+       "label": "PokemonTower_6F_Text_EmiliaPostBattle",
+       "lines": [
+        "My hair didn't fall out!\\n",
+        "It was a malevolent spirit!"
+       ],
+       "text": "My hair didn't fall out!\\nIt was a malevolent spirit!"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_single TRAINER_CHANNELER_EMILIA, PokemonTower_6F_Text_EmiliaIntro, PokemonTower_6F_Text_EmiliaDefeat",
+      "msgbox PokemonTower_6F_Text_EmiliaPostBattle, MSGBOX_AUTOCLOSE",
+      "end"
+     ]
+    },
+    "PokemonTower_6F_EventScript_Jennifer": {
+     "trainer": "TRAINER_CHANNELER_JENNIFER",
+     "texts": [
+      {
+       "label": "PokemonTower_6F_Text_JenniferPostBattle",
+       "lines": [
+        "What's going on here?"
+       ],
+       "text": "What's going on here?"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_single TRAINER_CHANNELER_JENNIFER, PokemonTower_6F_Text_JenniferIntro, PokemonTower_6F_Text_JenniferDefeat",
+      "msgbox PokemonTower_6F_Text_JenniferPostBattle, MSGBOX_AUTOCLOSE",
+      "end"
+     ]
+    }
+   },
+   "trainers": {
+    "TRAINER_CHANNELER_ANGELICA": {
+     "script": "PokemonTower_6F_EventScript_Angelica",
+     "trainer_class": "TRAINER_CLASS_CHANNELER",
+     "pic": "TRAINER_PIC_CHANNELER",
+     "trainer_name": "ANGELICA",
+     "ai_flags": [
+      "AI_SCRIPT_CHECK_BAD_MOVE"
+     ],
+     "items": [],
+     "party": [
+      {
+       "species": "Gastly",
+       "level": 22,
+       "held_item": null,
+       "moves": null
+      },
+      {
+       "species": "Gastly",
+       "level": 22,
+       "held_item": null,
+       "moves": null
+      },
+      {
+       "species": "Gastly",
+       "level": 22,
+       "held_item": null,
+       "moves": null
+      }
+     ],
+     "intro": "Give\u2026me\u2026\\nblood\u2026",
+     "defeat": "Groan!",
+     "after_battle_script": null,
+     "after_battle": "I feel anemic and weak\u2026",
+     "battle_kind": "single"
+    },
+    "TRAINER_CHANNELER_JENNIFER": {
+     "script": "PokemonTower_6F_EventScript_Jennifer",
+     "trainer_class": "TRAINER_CLASS_CHANNELER",
+     "pic": "TRAINER_PIC_CHANNELER",
+     "trainer_name": "JENNIFER",
+     "ai_flags": [
+      "AI_SCRIPT_CHECK_BAD_MOVE"
+     ],
+     "items": [],
+     "party": [
+      {
+       "species": "Gastly",
+       "level": 24,
+       "held_item": null,
+       "moves": null
+      }
+     ],
+     "intro": "Ke\u2026ke\u2026ke\u2026\\nke\u2026ke\u2026ke!",
+     "defeat": "Keee!",
+     "after_battle_script": null,
+     "after_battle": "What's going on here?",
+     "battle_kind": "single"
+    },
+    "TRAINER_CHANNELER_EMILIA": {
+     "script": "PokemonTower_6F_EventScript_Emilia",
+     "trainer_class": "TRAINER_CLASS_CHANNELER",
+     "pic": "TRAINER_PIC_CHANNELER",
+     "trainer_name": "EMILIA",
+     "ai_flags": [
+      "AI_SCRIPT_CHECK_BAD_MOVE"
+     ],
+     "items": [],
+     "party": [
+      {
+       "species": "Gastly",
+       "level": 24,
+       "held_item": null,
+       "moves": null
+      }
+     ],
+     "intro": "Urff\u2026\\nKwaah!",
+     "defeat": "Something fell out!",
+     "after_battle_script": null,
+     "after_battle": "My hair didn't fall out!\\nIt was a malevolent spirit!",
+     "battle_kind": "single"
+    }
+   },
+   "items": [
+    {
+     "script": "PokemonTower_6F_EventScript_ItemRareCandy",
+     "x": 5,
+     "y": 15,
+     "item": "ITEM_RARE_CANDY",
+     "quantity": 1,
+     "flag": "FLAG_HIDE_POKEMON_TOWER_6F_RARE_CANDY",
+     "quantity_note": "finditem without a count = 1"
+    },
+    {
+     "script": "PokemonTower_6F_EventScript_ItemXAccuracy",
+     "x": 15,
+     "y": 15,
+     "item": "ITEM_X_ACCURACY",
+     "quantity": 1,
+     "flag": "FLAG_HIDE_POKEMON_TOWER_6F_X_ACCURACY",
+     "quantity_note": "finditem without a count = 1"
+    }
+   ],
+   "hidden_items": [],
+   "triggers": [
+    {
+     "x": 11,
+     "y": 15,
+     "script": "PokemonTower_6F_EventScript_MarowakGhost",
+     "var": "VAR_MAP_SCENE_POKEMON_TOWER_6F",
+     "var_value": "0"
+    },
+    {
+     "x": 12,
+     "y": 16,
+     "script": "PokemonTower_6F_EventScript_MarowakGhost",
+     "var": "VAR_MAP_SCENE_POKEMON_TOWER_6F",
+     "var_value": "0"
+    }
+   ]
+  },
+  "7f": {
+   "map": "MAP_POKEMON_TOWER_7F",
+   "name": "PokemonTower_7F",
+   "music": "MUS_POKE_TOWER",
+   "npc_scripts": {
+    "PokemonTower_7F_EventScript_MrFuji": {
+     "trainer": null,
+     "texts": [
+      {
+       "label": "PokemonTower_7F_Text_MrFujiThankYouFollowMe",
+       "lines": [
+        "MR. FUJI: Heh?\\n",
+        "You came to save me?\\p",
+        "Thank you. But, I came here of my\\n",
+        "own free will.\\p",
+        "I came to calm the spirit of\\n",
+        "CUBONE's mother.\\p",
+        "I think MAROWAK's spirit has\\n",
+        "finally left us.\\p",
+        "I must thank you for your kind\\n",
+        "concern.\\p",
+        "Follow me to my home, POK\u00e9MON\\n",
+        "HOUSE, at the foot of this tower."
+       ],
+       "text": "MR. FUJI: Heh?\\nYou came to save me?\\pThank you. But, I came here of my\\nown free will.\\pI came to calm the spirit of\\nCUBONE's mother.\\pI think MAROWAK's spirit has\\nfinally left us.\\pI must thank you for your kind\\nconcern.\\pFollow me to my home, POK\u00e9MON\\nHOUSE, at the foot of this tower."
+      }
+     ],
+     "setvar": [],
+     "setflag": [
+      "FLAG_HIDE_TOWER_FUJI",
+      "FLAG_RESCUED_MR_FUJI"
+     ],
+     "clearflag": [
+      "FLAG_HIDE_POKEHOUSE_FUJI"
+     ],
+     "special": [],
+     "wildbattle": null,
+     "warp": {
+      "map": "MAP_LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE",
+      "x": 4,
+      "y": 7
+     },
+     "removeobject": [],
+     "commands": [
+      "lock",
+      "faceplayer",
+      "famechecker FAMECHECKER_MRFUJI, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005",
+      "setflag FLAG_HIDE_TOWER_FUJI",
+      "clearflag FLAG_HIDE_POKEHOUSE_FUJI",
+      "setflag FLAG_RESCUED_MR_FUJI",
+      "msgbox PokemonTower_7F_Text_MrFujiThankYouFollowMe",
+      "closemessage",
+      "warp MAP_LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE, 4, 7",
+      "waitstate",
+      "release",
+      "end"
+     ]
+    },
+    "PokemonTower_7F_EventScript_Grunt1": {
+     "trainer": "TRAINER_TEAM_ROCKET_GRUNT_19",
+     "texts": [
+      {
+       "label": "PokemonTower_7F_Text_Grunt1PostBattle",
+       "lines": [
+        "I'm not going to forget this!"
+       ],
+       "text": "I'm not going to forget this!"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_19, PokemonTower_7F_Text_Grunt1Intro, PokemonTower_7F_Text_Grunt1Defeat, PokemonTower_7F_EventScript_DefeatedGrunt1",
+      "msgbox PokemonTower_7F_Text_Grunt1PostBattle, MSGBOX_AUTOCLOSE",
+      "end"
+     ]
+    },
+    "PokemonTower_7F_EventScript_DefeatedGrunt1": {
+     "trainer": null,
+     "texts": [
+      {
+       "label": "PokemonTower_7F_Text_Grunt1PostBattle",
+       "lines": [
+        "I'm not going to forget this!"
+       ],
+       "text": "I'm not going to forget this!"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "msgbox PokemonTower_7F_Text_Grunt1PostBattle",
+      "closemessage",
+      "getplayerxy VAR_0x8004, VAR_0x8005",
+      "goto_if_eq VAR_0x8004, 10, PokemonTower_7F_EventScript_Grunt1ExitMid",
+      "goto_if_eq VAR_0x8004, 11, PokemonTower_7F_EventScript_Grunt1ExitRight",
+      "goto_if_eq VAR_0x8004, 9, PokemonTower_7F_EventScript_Grunt1ExitLeft",
+      "applymovement LOCALID_POKEMON_TOWER_GRUNT1, PokemonTower_7F_Movement_Grunt1Exit",
+      "waitmovement 0",
+      "goto PokemonTower_7F_EventScript_RemoveGrunt1",
+      "end"
+     ]
+    },
+    "PokemonTower_7F_EventScript_Grunt1ExitMid": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "applymovement LOCALID_POKEMON_TOWER_GRUNT1, PokemonTower_7F_Movement_Grunt1ExitMid",
+      "waitmovement 0",
+      "goto PokemonTower_7F_EventScript_RemoveGrunt1",
+      "end"
+     ]
+    },
+    "PokemonTower_7F_EventScript_Grunt1ExitRight": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "applymovement LOCALID_POKEMON_TOWER_GRUNT1, PokemonTower_7F_Movement_Grunt1ExitRight",
+      "waitmovement 0",
+      "goto PokemonTower_7F_EventScript_RemoveGrunt1",
+      "end"
+     ]
+    },
+    "PokemonTower_7F_EventScript_Grunt1ExitLeft": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [
+      "playse SE_EXIT"
+     ],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "applymovement LOCALID_POKEMON_TOWER_GRUNT1, PokemonTower_7F_Movement_Grunt1ExitLeft",
+      "waitmovement 0",
+      "playse SE_EXIT",
+      "delay 25",
+      "goto PokemonTower_7F_EventScript_RemoveGrunt1",
+      "end"
+     ]
+    },
+    "PokemonTower_7F_EventScript_RemoveGrunt1": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [
+      "LOCALID_POKEMON_TOWER_GRUNT1"
+     ],
+     "commands": [
+      "removeobject LOCALID_POKEMON_TOWER_GRUNT1",
+      "release",
+      "end"
+     ]
+    },
+    "PokemonTower_7F_EventScript_Grunt2": {
+     "trainer": "TRAINER_TEAM_ROCKET_GRUNT_20",
+     "texts": [
+      {
+       "label": "PokemonTower_7F_Text_Grunt2PostBattle",
+       "lines": [
+        "POK\u00e9MON are only good for making\\n",
+        "money. Why not use them?\\p",
+        "You stay out of our business!"
+       ],
+       "text": "POK\u00e9MON are only good for making\\nmoney. Why not use them?\\pYou stay out of our business!"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_20, PokemonTower_7F_Text_Grunt2Intro, PokemonTower_7F_Text_Grunt2Defeat, PokemonTower_7F_EventScript_DefeatedGrunt2",
+      "msgbox PokemonTower_7F_Text_Grunt2PostBattle, MSGBOX_AUTOCLOSE",
+      "end"
+     ]
+    },
+    "PokemonTower_7F_EventScript_DefeatedGrunt2": {
+     "trainer": null,
+     "texts": [
+      {
+       "label": "PokemonTower_7F_Text_Grunt2PostBattle",
+       "lines": [
+        "POK\u00e9MON are only good for making\\n",
+        "money. Why not use them?\\p",
+        "You stay out of our business!"
+       ],
+       "text": "POK\u00e9MON are only good for making\\nmoney. Why not use them?\\pYou stay out of our business!"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "famechecker FAMECHECKER_MRFUJI, 1",
+      "msgbox PokemonTower_7F_Text_Grunt2PostBattle",
+      "closemessage",
+      "getplayerxy VAR_0x8004, VAR_0x8005",
+      "goto_if_eq VAR_0x8004, 12, PokemonTower_7F_EventScript_Grunt2ExitLeft",
+      "goto_if_eq VAR_0x8004, 13, PokemonTower_7F_EventScript_Grunt2ExitRight",
+      "applymovement LOCALID_POKEMON_TOWER_GRUNT2, PokemonTower_7F_Movement_Grunt2Exit",
+      "waitmovement 0",
+      "goto PokemonTower_7F_EventScript_RemoveGrunt2",
+      "end"
+     ]
+    },
+    "PokemonTower_7F_EventScript_Grunt2ExitLeft": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "applymovement LOCALID_POKEMON_TOWER_GRUNT2, PokemonTower_7F_Movement_Grunt2ExitLeft",
+      "waitmovement 0",
+      "goto PokemonTower_7F_EventScript_RemoveGrunt2",
+      "end"
+     ]
+    },
+    "PokemonTower_7F_EventScript_Grunt2ExitRight": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "applymovement LOCALID_POKEMON_TOWER_GRUNT2, PokemonTower_7F_Movement_Grunt2ExitRight",
+      "waitmovement 0",
+      "goto PokemonTower_7F_EventScript_RemoveGrunt2",
+      "end"
+     ]
+    },
+    "PokemonTower_7F_EventScript_RemoveGrunt2": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [
+      "LOCALID_POKEMON_TOWER_GRUNT2"
+     ],
+     "commands": [
+      "removeobject LOCALID_POKEMON_TOWER_GRUNT2",
+      "release",
+      "end"
+     ]
+    },
+    "PokemonTower_7F_EventScript_Grunt3": {
+     "trainer": "TRAINER_TEAM_ROCKET_GRUNT_21",
+     "texts": [
+      {
+       "label": "PokemonTower_7F_Text_Grunt3PostBattle",
+       "lines": [
+        "You're not getting away with this!"
+       ],
+       "text": "You're not getting away with this!"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_21, PokemonTower_7F_Text_Grunt3Intro, PokemonTower_7F_Text_Grunt3Defeat, PokemonTower_7F_EventScript_DefeatedGrunt3",
+      "msgbox PokemonTower_7F_Text_Grunt3PostBattle, MSGBOX_AUTOCLOSE",
+      "end"
+     ]
+    },
+    "PokemonTower_7F_EventScript_DefeatedGrunt3": {
+     "trainer": null,
+     "texts": [
+      {
+       "label": "PokemonTower_7F_Text_Grunt3PostBattle",
+       "lines": [
+        "You're not getting away with this!"
+       ],
+       "text": "You're not getting away with this!"
+      }
+     ],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "msgbox PokemonTower_7F_Text_Grunt3PostBattle",
+      "closemessage",
+      "getplayerxy VAR_0x8004, VAR_0x8005",
+      "goto_if_eq VAR_0x8004, 10, PokemonTower_7F_EventScript_Grunt3ExitRight",
+      "goto_if_eq VAR_0x8004, 9, PokemonTower_7F_EventScript_Grunt3ExitLeft",
+      "applymovement LOCALID_POKEMON_TOWER_GRUNT3, PokemonTower_7F_Movement_Grunt3Exit",
+      "waitmovement 0",
+      "goto PokemonTower_7F_EventScript_RemoveGrunt3",
+      "end"
+     ]
+    },
+    "PokemonTower_7F_EventScript_Grunt3ExitRight": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "applymovement LOCALID_POKEMON_TOWER_GRUNT3, PokemonTower_7F_Movement_Grunt3ExitRight",
+      "waitmovement 0",
+      "goto PokemonTower_7F_EventScript_RemoveGrunt3",
+      "end"
+     ]
+    },
+    "PokemonTower_7F_EventScript_Grunt3ExitLeft": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [],
+     "commands": [
+      "applymovement LOCALID_POKEMON_TOWER_GRUNT3, PokemonTower_7F_Movement_Grunt3ExitLeft",
+      "waitmovement 0",
+      "goto PokemonTower_7F_EventScript_RemoveGrunt3",
+      "end"
+     ]
+    },
+    "PokemonTower_7F_EventScript_RemoveGrunt3": {
+     "trainer": null,
+     "texts": [],
+     "setvar": [],
+     "setflag": [],
+     "clearflag": [],
+     "special": [],
+     "wildbattle": null,
+     "warp": null,
+     "removeobject": [
+      "LOCALID_POKEMON_TOWER_GRUNT3"
+     ],
+     "commands": [
+      "removeobject LOCALID_POKEMON_TOWER_GRUNT3",
+      "release",
+      "end"
+     ]
+    }
+   },
+   "trainers": {
+    "TRAINER_TEAM_ROCKET_GRUNT_19": {
+     "script": "PokemonTower_7F_EventScript_Grunt1",
+     "trainer_class": "TRAINER_CLASS_TEAM_ROCKET",
+     "pic": "TRAINER_PIC_ROCKET_GRUNT_M",
+     "trainer_name": "GRUNT",
+     "ai_flags": [
+      "AI_SCRIPT_CHECK_BAD_MOVE"
+     ],
+     "items": [],
+     "party": [
+      {
+       "species": "Zubat",
+       "level": 25,
+       "held_item": null,
+       "moves": null
+      },
+      {
+       "species": "Zubat",
+       "level": 25,
+       "held_item": null,
+       "moves": null
+      },
+      {
+       "species": "Golbat",
+       "level": 25,
+       "held_item": null,
+       "moves": null
+      }
+     ],
+     "intro": "What do you want?\\nWhy are you here?",
+     "defeat": "I give up!",
+     "after_battle_script": "PokemonTower_7F_EventScript_DefeatedGrunt1",
+     "after_battle": "I'm not going to forget this!",
+     "battle_kind": "single"
+    },
+    "TRAINER_TEAM_ROCKET_GRUNT_20": {
+     "script": "PokemonTower_7F_EventScript_Grunt2",
+     "trainer_class": "TRAINER_CLASS_TEAM_ROCKET",
+     "pic": "TRAINER_PIC_ROCKET_GRUNT_M",
+     "trainer_name": "GRUNT",
+     "ai_flags": [
+      "AI_SCRIPT_CHECK_BAD_MOVE"
+     ],
+     "items": [],
+     "party": [
+      {
+       "species": "Koffing",
+       "level": 26,
+       "held_item": null,
+       "moves": null
+      },
+      {
+       "species": "Drowzee",
+       "level": 26,
+       "held_item": null,
+       "moves": null
+      }
+     ],
+     "intro": "This old guy marched right up to\\nour HIDEOUT.\\pThen, he starts ranting about how\\nTEAM ROCKET's abusing POK\u00e9MON.\\pSo, we're just talking it over as\\nadults.",
+     "defeat": "Please!\\nNo more!",
+     "after_battle_script": "PokemonTower_7F_EventScript_DefeatedGrunt2",
+     "after_battle": "POK\u00e9MON are only good for making\\nmoney. Why not use them?\\pYou stay out of our business!",
+     "battle_kind": "single"
+    },
+    "TRAINER_TEAM_ROCKET_GRUNT_21": {
+     "script": "PokemonTower_7F_EventScript_Grunt3",
+     "trainer_class": "TRAINER_CLASS_TEAM_ROCKET",
+     "pic": "TRAINER_PIC_ROCKET_GRUNT_M",
+     "trainer_name": "GRUNT",
+     "ai_flags": [
+      "AI_SCRIPT_CHECK_BAD_MOVE"
+     ],
+     "items": [],
+     "party": [
+      {
+       "species": "Zubat",
+       "level": 23,
+       "held_item": null,
+       "moves": null
+      },
+      {
+       "species": "Rattata",
+       "level": 23,
+       "held_item": null,
+       "moves": null
+      },
+      {
+       "species": "Raticate",
+       "level": 23,
+       "held_item": null,
+       "moves": null
+      },
+      {
+       "species": "Zubat",
+       "level": 23,
+       "held_item": null,
+       "moves": null
+      }
+     ],
+     "intro": "You're not saving anyone, kid!",
+     "defeat": "Don't fight us ROCKETS!",
+     "after_battle_script": "PokemonTower_7F_EventScript_DefeatedGrunt3",
+     "after_battle": "You're not getting away with this!",
+     "battle_kind": "single"
+    }
+   },
+   "items": [],
+   "hidden_items": [
+    {
+     "type": "hidden_item",
+     "x": 11,
+     "y": 4,
+     "item": "ITEM_SOOTHE_BELL",
+     "flag": "FLAG_HIDDEN_ITEM_POKEMON_TOWER_7F_SOOTHE_BELL",
+     "quantity": 1,
+     "underfoot": true
+    }
+   ],
+   "triggers": []
+  }
+ },
+ "purified_zone": {
+  "enter_script": "PokemonTower_5F_EventScript_PurifiedZone",
+  "exit_script": "PokemonTower_5F_EventScript_ExitPurifiedZone",
+  "var": "VAR_TEMP_1",
+  "enter_commands": [
+   "lockall",
+   "fadescreen FADE_TO_WHITE",
+   "special HealPlayerParty",
+   "fadescreen FADE_FROM_WHITE",
+   "msgbox PokemonTower_5F_Text_PurifiedZoneMonsFullyHealed",
+   "setvar VAR_TEMP_1, 1",
+   "releaseall",
+   "end"
+  ],
+  "exit_commands": [
+   "lockall",
+   "setvar VAR_TEMP_1, 0",
+   "releaseall",
+   "end"
+  ],
+  "enter_text": "Entered the purified and protected\\nzone.\\p{PLAYER}'s POK\u00e9MON were fully\\nhealed.",
+  "note": "5F has 17 coord triggers, all on VAR_TEMP_1. Every trigger with var_value 0 calls PurifiedZone: lockall, fadescreen FADE_TO_WHITE, special HealPlayerParty (full party heal), fadescreen FADE_FROM_WHITE, msgbox 'Entered the purified and protected zone...', setvar VAR_TEMP_1 1, releaseall. Every trigger with var_value 1 calls ExitPurifiedZone: lockall, setvar VAR_TEMP_1 0, releaseall. So the 8 tiles where var_value is 0 are the enter tiles and the 9 tiles where it is 1 are the exit tiles; a trigger only fires when the current VAR_TEMP_1 matches var_value, which is why the zone is entered once (healed once) and re-arms only after stepping off. It is not a rectangle: enter tiles are rows 8-10, x 10-12 minus (11,9); exit tiles are x 9 (rows 8-10), x 13 (rows 8-10), row 11 (x 10-12). See enter_tiles / exit_tiles.",
+  "enter_tiles": [
+   [
+    10,
+    8
+   ],
+   [
+    11,
+    8
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    10,
+    9
+   ],
+   [
+    12,
+    9
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    11,
+    10
+   ],
+   [
+    12,
+    10
+   ]
+  ],
+  "exit_tiles": [
+   [
+    9,
+    8
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    10,
+    11
+   ],
+   [
+    11,
+    11
+   ],
+   [
+    12,
+    11
+   ],
+   [
+    13,
+    8
+   ],
+   [
+    13,
+    9
+   ],
+   [
+    13,
+    10
+   ]
+  ]
+ },
+ "marowak_ghost": {
+  "script": "PokemonTower_6F_EventScript_MarowakGhost",
+  "triggers": [
+   [
+    11,
+    15
+   ],
+   [
+    12,
+    16
+   ]
+  ],
+  "var": "VAR_MAP_SCENE_POKEMON_TOWER_6F",
+  "var_value": 0,
+  "wild_species": "Marowak",
+  "wild_level": 30,
+  "intro_text": "Be gone\u2026\\nIntruders\u2026",
+  "silph_scope_check": null,
+  "silph_scope_note": "There is NO Silph Scope check in scripts.inc. StartMarowakBattle in src/battle_setup.c checks CheckBagHasItem(ITEM_SILPH_SCOPE, 1): with the Scope the battle is BATTLE_TYPE_GHOST | BATTLE_TYPE_GHOST_UNVEILED and the Marowak (level 30, female, Serious) is created; without it the battle is BATTLE_TYPE_GHOST only, so the ghost is fought but cannot be identified/hit normally. The text shown either way is the same 'Be gone... Intruders...'.",
+  "defeat_texts": [
+   "The ghost was the restless spirit\\nof CUBONE's mother!",
+   "The mother's spirit was calmed.\\pIt departed to the afterlife\u2026"
+  ],
+  "sets_flag_var": [
+   "VAR_MAP_SCENE_POKEMON_TOWER_6F, 1"
+  ]
+ },
+ "mr_fuji": {
+  "script": "PokemonTower_7F_EventScript_MrFuji",
+  "text": "MR. FUJI: Heh?\\nYou came to save me?\\pThank you. But, I came here of my\\nown free will.\\pI came to calm the spirit of\\nCUBONE's mother.\\pI think MAROWAK's spirit has\\nfinally left us.\\pI must thank you for your kind\\nconcern.\\pFollow me to my home, POK\u00e9MON\\nHOUSE, at the foot of this tower.",
+  "setflag": [
+   "FLAG_HIDE_TOWER_FUJI",
+   "FLAG_RESCUED_MR_FUJI"
+  ],
+  "clearflag": [
+   "FLAG_HIDE_POKEHOUSE_FUJI"
+  ],
+  "warp": {
+   "map": "MAP_LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE",
+   "x": 4,
+   "y": 7
+  },
+  "ends_with": [
+   "warp MAP_LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE, 4, 7",
+   "waitstate",
+   "release",
+   "end"
+  ],
+  "note": "Fuji's script is the end of the tower: it sets FLAG_HIDE_TOWER_FUJI, clears FLAG_HIDE_POKEHOUSE_FUJI, sets FLAG_RESCUED_MR_FUJI, shows his thank-you text and warps the player to MAP_LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE (4,7). It does NOT give the Pok\u00e9 Flute; the flute is handed out in that Volunteer House script (not part of the tower data).",
+  "grunts": {
+   "PokemonTower_7F_EventScript_Grunt1": "TRAINER_TEAM_ROCKET_GRUNT_19",
+   "PokemonTower_7F_EventScript_Grunt2": "TRAINER_TEAM_ROCKET_GRUNT_20",
+   "PokemonTower_7F_EventScript_Grunt3": "TRAINER_TEAM_ROCKET_GRUNT_21"
+  },
+  "grunt_exit_movements": [
+   "PokemonTower_7F_Movement_Grunt1Exit",
+   "PokemonTower_7F_Movement_Grunt1ExitLeft",
+   "PokemonTower_7F_Movement_Grunt1ExitMid",
+   "PokemonTower_7F_Movement_Grunt1ExitRight",
+   "PokemonTower_7F_Movement_Grunt2Exit",
+   "PokemonTower_7F_Movement_Grunt2ExitLeft",
+   "PokemonTower_7F_Movement_Grunt2ExitRight",
+   "PokemonTower_7F_Movement_Grunt3Exit",
+   "PokemonTower_7F_Movement_Grunt3ExitLeft",
+   "PokemonTower_7F_Movement_Grunt3ExitRight"
+  ]
+ },
+ "rival": {
+  "script": "PokemonTower_2F_EventScript_Rival",
+  "trigger_scripts": [
+   "PokemonTower_2F_EventScript_RivalTriggerRight",
+   "PokemonTower_2F_EventScript_RivalTriggerDown"
+  ],
+  "var": "VAR_MAP_SCENE_POKEMON_TOWER_2F",
+  "starter_mapping": {
+   "VAR_STARTER_MON == 2": "TRAINER_RIVAL_POKEMON_TOWER_SQUIRTLE",
+   "VAR_STARTER_MON == 1": "TRAINER_RIVAL_POKEMON_TOWER_BULBASAUR",
+   "VAR_STARTER_MON == 0": "TRAINER_RIVAL_POKEMON_TOWER_CHARMANDER"
+  },
+  "after_battle_text": "How's your POK\u00e9DEX coming?\\nI just caught a CUBONE!\\pI can't find the bigger MAROWAK.\\nWhere could they be?\\pI bet there aren't any left!\\pWell, I better get going.\\nI've got a lot to accomplish,\\lunlike you.\\pSmell ya later!",
+  "parties": {
+   "TRAINER_RIVAL_POKEMON_TOWER_SQUIRTLE": {
+    "trainer_class": "TRAINER_CLASS_RIVAL_LATE",
+    "pic": "TRAINER_PIC_RIVAL_LATE",
+    "trainer_name": "TERRY",
+    "ai_flags": [
+     "AI_SCRIPT_CHECK_BAD_MOVE",
+     "AI_SCRIPT_TRY_TO_FAINT",
+     "AI_SCRIPT_CHECK_VIABILITY"
+    ],
+    "party": [
+     {
+      "species": "Pidgeotto",
+      "level": 25,
+      "held_item": null,
+      "moves": null
+     },
+     {
+      "species": "Growlithe",
+      "level": 23,
+      "held_item": null,
+      "moves": null
+     },
+     {
+      "species": "Exeggcute",
+      "level": 22,
+      "held_item": null,
+      "moves": null
+     },
+     {
+      "species": "Kadabra",
+      "level": 20,
+      "held_item": null,
+      "moves": null
+     },
+     {
+      "species": "Wartortle",
+      "level": 25,
+      "held_item": null,
+      "moves": null
+     }
+    ],
+    "defeat": "What?\\nYou stinker!\\pI took it easy on you, too!"
+   },
+   "TRAINER_RIVAL_POKEMON_TOWER_BULBASAUR": {
+    "trainer_class": "TRAINER_CLASS_RIVAL_LATE",
+    "pic": "TRAINER_PIC_RIVAL_LATE",
+    "trainer_name": "TERRY",
+    "ai_flags": [
+     "AI_SCRIPT_CHECK_BAD_MOVE",
+     "AI_SCRIPT_TRY_TO_FAINT",
+     "AI_SCRIPT_CHECK_VIABILITY"
+    ],
+    "party": [
+     {
+      "species": "Pidgeotto",
+      "level": 25,
+      "held_item": null,
+      "moves": null
+     },
+     {
+      "species": "Gyarados",
+      "level": 23,
+      "held_item": null,
+      "moves": null
+     },
+     {
+      "species": "Growlithe",
+      "level": 22,
+      "held_item": null,
+      "moves": null
+     },
+     {
+      "species": "Kadabra",
+      "level": 20,
+      "held_item": null,
+      "moves": null
+     },
+     {
+      "species": "Ivysaur",
+      "level": 25,
+      "held_item": null,
+      "moves": null
+     }
+    ],
+    "defeat": "What?\\nYou stinker!\\pI took it easy on you, too!"
+   },
+   "TRAINER_RIVAL_POKEMON_TOWER_CHARMANDER": {
+    "trainer_class": "TRAINER_CLASS_RIVAL_LATE",
+    "pic": "TRAINER_PIC_RIVAL_LATE",
+    "trainer_name": "TERRY",
+    "ai_flags": [
+     "AI_SCRIPT_CHECK_BAD_MOVE",
+     "AI_SCRIPT_TRY_TO_FAINT",
+     "AI_SCRIPT_CHECK_VIABILITY"
+    ],
+    "party": [
+     {
+      "species": "Pidgeotto",
+      "level": 25,
+      "held_item": null,
+      "moves": null
+     },
+     {
+      "species": "Exeggcute",
+      "level": 23,
+      "held_item": null,
+      "moves": null
+     },
+     {
+      "species": "Gyarados",
+      "level": 22,
+      "held_item": null,
+      "moves": null
+     },
+     {
+      "species": "Kadabra",
+      "level": 20,
+      "held_item": null,
+      "moves": null
+     },
+     {
+      "species": "Charmeleon",
+      "level": 25,
+      "held_item": null,
+      "moves": null
+     }
+    ],
+    "defeat": "What?\\nYou stinker!\\pI took it easy on you, too!"
+   }
+  }
+ },
+ "wild": {
+  "tables": {
+   "3f": {
+    "fire_red": {
+     "base_label": "sPokemonTower3F_FireRed",
+     "encounter_rate": 2,
+     "slots": [
+      {
+       "slot": 1,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 15,
+       "max_level": 15
+      },
+      {
+       "slot": 2,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 16,
+       "max_level": 16
+      },
+      {
+       "slot": 3,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 4,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 13,
+       "max_level": 13
+      },
+      {
+       "slot": 5,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 14,
+       "max_level": 14
+      },
+      {
+       "slot": 6,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 7,
+       "rate": 5,
+       "species": "Gastly",
+       "min_level": 19,
+       "max_level": 19
+      },
+      {
+       "slot": 8,
+       "rate": 5,
+       "species": "Cubone",
+       "min_level": 15,
+       "max_level": 15
+      },
+      {
+       "slot": 9,
+       "rate": 4,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 10,
+       "rate": 4,
+       "species": "Cubone",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 11,
+       "rate": 1,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 12,
+       "rate": 1,
+       "species": "Haunter",
+       "min_level": 20,
+       "max_level": 20
+      }
+     ]
+    },
+    "leaf_green": {
+     "base_label": "sPokemonTower3F_LeafGreen",
+     "encounter_rate": 2,
+     "slots": [
+      {
+       "slot": 1,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 15,
+       "max_level": 15
+      },
+      {
+       "slot": 2,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 16,
+       "max_level": 16
+      },
+      {
+       "slot": 3,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 4,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 13,
+       "max_level": 13
+      },
+      {
+       "slot": 5,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 14,
+       "max_level": 14
+      },
+      {
+       "slot": 6,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 7,
+       "rate": 5,
+       "species": "Gastly",
+       "min_level": 19,
+       "max_level": 19
+      },
+      {
+       "slot": 8,
+       "rate": 5,
+       "species": "Cubone",
+       "min_level": 15,
+       "max_level": 15
+      },
+      {
+       "slot": 9,
+       "rate": 4,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 10,
+       "rate": 4,
+       "species": "Cubone",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 11,
+       "rate": 1,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 12,
+       "rate": 1,
+       "species": "Haunter",
+       "min_level": 20,
+       "max_level": 20
+      }
+     ]
+    },
+    "identical": true
+   },
+   "4f": {
+    "fire_red": {
+     "base_label": "sPokemonTower4F_FireRed",
+     "encounter_rate": 4,
+     "slots": [
+      {
+       "slot": 1,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 15,
+       "max_level": 15
+      },
+      {
+       "slot": 2,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 16,
+       "max_level": 16
+      },
+      {
+       "slot": 3,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 4,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 13,
+       "max_level": 13
+      },
+      {
+       "slot": 5,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 14,
+       "max_level": 14
+      },
+      {
+       "slot": 6,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 7,
+       "rate": 5,
+       "species": "Haunter",
+       "min_level": 20,
+       "max_level": 20
+      },
+      {
+       "slot": 8,
+       "rate": 5,
+       "species": "Cubone",
+       "min_level": 15,
+       "max_level": 15
+      },
+      {
+       "slot": 9,
+       "rate": 4,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 10,
+       "rate": 4,
+       "species": "Cubone",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 11,
+       "rate": 1,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 12,
+       "rate": 1,
+       "species": "Gastly",
+       "min_level": 19,
+       "max_level": 19
+      }
+     ]
+    },
+    "leaf_green": {
+     "base_label": "sPokemonTower4F_LeafGreen",
+     "encounter_rate": 4,
+     "slots": [
+      {
+       "slot": 1,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 15,
+       "max_level": 15
+      },
+      {
+       "slot": 2,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 16,
+       "max_level": 16
+      },
+      {
+       "slot": 3,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 4,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 13,
+       "max_level": 13
+      },
+      {
+       "slot": 5,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 14,
+       "max_level": 14
+      },
+      {
+       "slot": 6,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 7,
+       "rate": 5,
+       "species": "Haunter",
+       "min_level": 20,
+       "max_level": 20
+      },
+      {
+       "slot": 8,
+       "rate": 5,
+       "species": "Cubone",
+       "min_level": 15,
+       "max_level": 15
+      },
+      {
+       "slot": 9,
+       "rate": 4,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 10,
+       "rate": 4,
+       "species": "Cubone",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 11,
+       "rate": 1,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 12,
+       "rate": 1,
+       "species": "Gastly",
+       "min_level": 19,
+       "max_level": 19
+      }
+     ]
+    },
+    "identical": true
+   },
+   "5f": {
+    "fire_red": {
+     "base_label": "sPokemonTower5F_FireRed",
+     "encounter_rate": 6,
+     "slots": [
+      {
+       "slot": 1,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 15,
+       "max_level": 15
+      },
+      {
+       "slot": 2,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 16,
+       "max_level": 16
+      },
+      {
+       "slot": 3,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 4,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 13,
+       "max_level": 13
+      },
+      {
+       "slot": 5,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 14,
+       "max_level": 14
+      },
+      {
+       "slot": 6,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 7,
+       "rate": 5,
+       "species": "Haunter",
+       "min_level": 20,
+       "max_level": 20
+      },
+      {
+       "slot": 8,
+       "rate": 5,
+       "species": "Cubone",
+       "min_level": 15,
+       "max_level": 15
+      },
+      {
+       "slot": 9,
+       "rate": 4,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 10,
+       "rate": 4,
+       "species": "Cubone",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 11,
+       "rate": 1,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 12,
+       "rate": 1,
+       "species": "Gastly",
+       "min_level": 19,
+       "max_level": 19
+      }
+     ]
+    },
+    "leaf_green": {
+     "base_label": "sPokemonTower5F_LeafGreen",
+     "encounter_rate": 6,
+     "slots": [
+      {
+       "slot": 1,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 15,
+       "max_level": 15
+      },
+      {
+       "slot": 2,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 16,
+       "max_level": 16
+      },
+      {
+       "slot": 3,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 4,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 13,
+       "max_level": 13
+      },
+      {
+       "slot": 5,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 14,
+       "max_level": 14
+      },
+      {
+       "slot": 6,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 7,
+       "rate": 5,
+       "species": "Haunter",
+       "min_level": 20,
+       "max_level": 20
+      },
+      {
+       "slot": 8,
+       "rate": 5,
+       "species": "Cubone",
+       "min_level": 15,
+       "max_level": 15
+      },
+      {
+       "slot": 9,
+       "rate": 4,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 10,
+       "rate": 4,
+       "species": "Cubone",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 11,
+       "rate": 1,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 12,
+       "rate": 1,
+       "species": "Gastly",
+       "min_level": 19,
+       "max_level": 19
+      }
+     ]
+    },
+    "identical": true
+   },
+   "6f": {
+    "fire_red": {
+     "base_label": "sPokemonTower6F_FireRed",
+     "encounter_rate": 8,
+     "slots": [
+      {
+       "slot": 1,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 16,
+       "max_level": 16
+      },
+      {
+       "slot": 2,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 3,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 4,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 14,
+       "max_level": 14
+      },
+      {
+       "slot": 5,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 15,
+       "max_level": 15
+      },
+      {
+       "slot": 6,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 19,
+       "max_level": 19
+      },
+      {
+       "slot": 7,
+       "rate": 5,
+       "species": "Haunter",
+       "min_level": 21,
+       "max_level": 21
+      },
+      {
+       "slot": 8,
+       "rate": 5,
+       "species": "Cubone",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 9,
+       "rate": 4,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 10,
+       "rate": 4,
+       "species": "Cubone",
+       "min_level": 19,
+       "max_level": 19
+      },
+      {
+       "slot": 11,
+       "rate": 1,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 12,
+       "rate": 1,
+       "species": "Haunter",
+       "min_level": 23,
+       "max_level": 23
+      }
+     ]
+    },
+    "leaf_green": {
+     "base_label": "sPokemonTower6F_LeafGreen",
+     "encounter_rate": 8,
+     "slots": [
+      {
+       "slot": 1,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 16,
+       "max_level": 16
+      },
+      {
+       "slot": 2,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 3,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 4,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 14,
+       "max_level": 14
+      },
+      {
+       "slot": 5,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 15,
+       "max_level": 15
+      },
+      {
+       "slot": 6,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 19,
+       "max_level": 19
+      },
+      {
+       "slot": 7,
+       "rate": 5,
+       "species": "Haunter",
+       "min_level": 21,
+       "max_level": 21
+      },
+      {
+       "slot": 8,
+       "rate": 5,
+       "species": "Cubone",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 9,
+       "rate": 4,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 10,
+       "rate": 4,
+       "species": "Cubone",
+       "min_level": 19,
+       "max_level": 19
+      },
+      {
+       "slot": 11,
+       "rate": 1,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 12,
+       "rate": 1,
+       "species": "Haunter",
+       "min_level": 23,
+       "max_level": 23
+      }
+     ]
+    },
+    "identical": true
+   },
+   "7f": {
+    "fire_red": {
+     "base_label": "sPokemonTower7F_FireRed",
+     "encounter_rate": 10,
+     "slots": [
+      {
+       "slot": 1,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 16,
+       "max_level": 16
+      },
+      {
+       "slot": 2,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 3,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 4,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 15,
+       "max_level": 15
+      },
+      {
+       "slot": 5,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 19,
+       "max_level": 19
+      },
+      {
+       "slot": 6,
+       "rate": 10,
+       "species": "Haunter",
+       "min_level": 23,
+       "max_level": 23
+      },
+      {
+       "slot": 7,
+       "rate": 5,
+       "species": "Cubone",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 8,
+       "rate": 5,
+       "species": "Cubone",
+       "min_level": 19,
+       "max_level": 19
+      },
+      {
+       "slot": 9,
+       "rate": 4,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 10,
+       "rate": 4,
+       "species": "Haunter",
+       "min_level": 23,
+       "max_level": 23
+      },
+      {
+       "slot": 11,
+       "rate": 1,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 12,
+       "rate": 1,
+       "species": "Haunter",
+       "min_level": 25,
+       "max_level": 25
+      }
+     ]
+    },
+    "leaf_green": {
+     "base_label": "sPokemonTower7F_LeafGreen",
+     "encounter_rate": 10,
+     "slots": [
+      {
+       "slot": 1,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 16,
+       "max_level": 16
+      },
+      {
+       "slot": 2,
+       "rate": 20,
+       "species": "Gastly",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 3,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 4,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 15,
+       "max_level": 15
+      },
+      {
+       "slot": 5,
+       "rate": 10,
+       "species": "Gastly",
+       "min_level": 19,
+       "max_level": 19
+      },
+      {
+       "slot": 6,
+       "rate": 10,
+       "species": "Haunter",
+       "min_level": 23,
+       "max_level": 23
+      },
+      {
+       "slot": 7,
+       "rate": 5,
+       "species": "Cubone",
+       "min_level": 17,
+       "max_level": 17
+      },
+      {
+       "slot": 8,
+       "rate": 5,
+       "species": "Cubone",
+       "min_level": 19,
+       "max_level": 19
+      },
+      {
+       "slot": 9,
+       "rate": 4,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 10,
+       "rate": 4,
+       "species": "Haunter",
+       "min_level": 23,
+       "max_level": 23
+      },
+      {
+       "slot": 11,
+       "rate": 1,
+       "species": "Gastly",
+       "min_level": 18,
+       "max_level": 18
+      },
+      {
+       "slot": 12,
+       "rate": 1,
+       "species": "Haunter",
+       "min_level": 25,
+       "max_level": 25
+      }
+     ]
+    },
+    "identical": true
+   }
+  },
+  "no_wild_floors": [
+   "1f",
+   "2f"
+  ],
+  "note": "pret has no wild table for 1F or 2F."
+ }
+}

@@ -1,0 +1,995 @@
+{
+  "rocket_pocket_1": [
+    "scenes\\world\\zones\\cerulean_city.tscn"
+  ],
+  "rocket_pocket_2": [
+    "scenes\\world\\zones\\cerulean_city.tscn"
+  ],
+  "rocket_pocket_boss": [
+    "scenes\\world\\zones\\cerulean_city.tscn"
+  ],
+  "route10_mark": [
+    "scenes\\world\\zones\\route_10.tscn"
+  ],
+  "route10_heidi": [
+    "scenes\\world\\zones\\route_10.tscn"
+  ],
+  "route10_carol": [
+    "scenes\\world\\zones\\route_10.tscn"
+  ],
+  "route10_clark": [
+    "scenes\\world\\zones\\route_10.tscn"
+  ],
+  "route10_trent": [
+    "scenes\\world\\zones\\route_10.tscn"
+  ],
+  "route10_herman": [
+    "scenes\\world\\zones\\route_10.tscn"
+  ],
+  "route11_hugo": [
+    "scenes\\world\\zones\\route_11.tscn"
+  ],
+  "route11_eddie": [
+    "scenes\\world\\zones\\route_11.tscn"
+  ],
+  "route11_dave": [
+    "scenes\\world\\zones\\route_11.tscn"
+  ],
+  "route11_dillon": [
+    "scenes\\world\\zones\\route_11.tscn"
+  ],
+  "route11_bernie": [
+    "scenes\\world\\zones\\route_11.tscn"
+  ],
+  "route11_jasper": [
+    "scenes\\world\\zones\\route_11.tscn"
+  ],
+  "route11_braxton": [
+    "scenes\\world\\zones\\route_11.tscn"
+  ],
+  "route11_darian": [
+    "scenes\\world\\zones\\route_11.tscn"
+  ],
+  "route11_yasu": [
+    "scenes\\world\\zones\\route_11.tscn"
+  ],
+  "route11_dirk": [
+    "scenes\\world\\zones\\route_11.tscn"
+  ],
+  "route12_ned": [
+    "scenes\\world\\zones\\route_12.tscn"
+  ],
+  "route12_chip": [
+    "scenes\\world\\zones\\route_12.tscn"
+  ],
+  "route12_hank": [
+    "scenes\\world\\zones\\route_12.tscn"
+  ],
+  "route12_elliot": [
+    "scenes\\world\\zones\\route_12.tscn"
+  ],
+  "route12_gia_jes": [
+    "scenes\\world\\zones\\route_12.tscn"
+  ],
+  "route12_luca": [
+    "scenes\\world\\zones\\route_12.tscn"
+  ],
+  "route12_justin": [
+    "scenes\\world\\zones\\route_12.tscn"
+  ],
+  "route12_andrew": [
+    "scenes\\world\\zones\\route_12.tscn"
+  ],
+  "route13_alma": [
+    "scenes\\world\\zones\\route_13.tscn"
+  ],
+  "route13_sebastian": [
+    "scenes\\world\\zones\\route_13.tscn"
+  ],
+  "route13_susie": [
+    "scenes\\world\\zones\\route_13.tscn"
+  ],
+  "route13_sheila": [
+    "scenes\\world\\zones\\route_13.tscn"
+  ],
+  "route13_lola": [
+    "scenes\\world\\zones\\route_13.tscn"
+  ],
+  "route13_valerie": [
+    "scenes\\world\\zones\\route_13.tscn"
+  ],
+  "route13_gwen": [
+    "scenes\\world\\zones\\route_13.tscn"
+  ],
+  "route13_robert": [
+    "scenes\\world\\zones\\route_13.tscn"
+  ],
+  "route13_perry": [
+    "scenes\\world\\zones\\route_13.tscn"
+  ],
+  "route13_jared": [
+    "scenes\\world\\zones\\route_13.tscn"
+  ],
+  "route14_carter": [
+    "scenes\\world\\zones\\route_14.tscn"
+  ],
+  "route14_mitch": [
+    "scenes\\world\\zones\\route_14.tscn"
+  ],
+  "route14_beck": [
+    "scenes\\world\\zones\\route_14.tscn"
+  ],
+  "route14_marlon": [
+    "scenes\\world\\zones\\route_14.tscn"
+  ],
+  "route14_isaac": [
+    "scenes\\world\\zones\\route_14.tscn"
+  ],
+  "route14_malik": [
+    "scenes\\world\\zones\\route_14.tscn"
+  ],
+  "route14_gerald": [
+    "scenes\\world\\zones\\route_14.tscn"
+  ],
+  "route14_lukas": [
+    "scenes\\world\\zones\\route_14.tscn"
+  ],
+  "route14_donald": [
+    "scenes\\world\\zones\\route_14.tscn"
+  ],
+  "route14_benny": [
+    "scenes\\world\\zones\\route_14.tscn"
+  ],
+  "route14_kiri_jan": [
+    "scenes\\world\\zones\\route_14.tscn"
+  ],
+  "route15_ernest": [
+    "scenes\\world\\zones\\route_15.tscn"
+  ],
+  "route15_alex": [
+    "scenes\\world\\zones\\route_15.tscn"
+  ],
+  "route15_grace": [
+    "scenes\\world\\zones\\route_15.tscn"
+  ],
+  "route15_olivia": [
+    "scenes\\world\\zones\\route_15.tscn"
+  ],
+  "route15_kindra": [
+    "scenes\\world\\zones\\route_15.tscn"
+  ],
+  "route15_chester": [
+    "scenes\\world\\zones\\route_15.tscn"
+  ],
+  "route15_edwin": [
+    "scenes\\world\\zones\\route_15.tscn"
+  ],
+  "route15_yazmin": [
+    "scenes\\world\\zones\\route_15.tscn"
+  ],
+  "route15_becky": [
+    "scenes\\world\\zones\\route_15.tscn"
+  ],
+  "route15_ron_mya": [
+    "scenes\\world\\zones\\route_15.tscn"
+  ],
+  "route15_celia": [
+    "scenes\\world\\zones\\route_15.tscn"
+  ],
+  "route16_lea_jed": [
+    "scenes\\world\\zones\\route_16.tscn"
+  ],
+  "route16_lao": [
+    "scenes\\world\\zones\\route_16.tscn"
+  ],
+  "route16_koji": [
+    "scenes\\world\\zones\\route_16.tscn"
+  ],
+  "route16_luke": [
+    "scenes\\world\\zones\\route_16.tscn"
+  ],
+  "route16_hideo": [
+    "scenes\\world\\zones\\route_16.tscn"
+  ],
+  "route16_ruben": [
+    "scenes\\world\\zones\\route_16.tscn"
+  ],
+  "route16_camron": [
+    "scenes\\world\\zones\\route_16.tscn"
+  ],
+  "route17_isaiah": [
+    "scenes\\world\\zones\\route_17.tscn"
+  ],
+  "route17_virgil": [
+    "scenes\\world\\zones\\route_17.tscn"
+  ],
+  "route17_raul": [
+    "scenes\\world\\zones\\route_17.tscn"
+  ],
+  "route17_billy": [
+    "scenes\\world\\zones\\route_17.tscn"
+  ],
+  "route17_nikolas": [
+    "scenes\\world\\zones\\route_17.tscn"
+  ],
+  "route17_jamal": [
+    "scenes\\world\\zones\\route_17.tscn"
+  ],
+  "route17_zeek": [
+    "scenes\\world\\zones\\route_17.tscn"
+  ],
+  "route17_corey": [
+    "scenes\\world\\zones\\route_17.tscn"
+  ],
+  "route17_jaxon": [
+    "scenes\\world\\zones\\route_17.tscn"
+  ],
+  "route17_william": [
+    "scenes\\world\\zones\\route_17.tscn"
+  ],
+  "route18_wilton": [
+    "scenes\\world\\zones\\route_18.tscn"
+  ],
+  "route18_ramiro": [
+    "scenes\\world\\zones\\route_18.tscn"
+  ],
+  "route18_jacob": [
+    "scenes\\world\\zones\\route_18.tscn"
+  ],
+  "route19_richard": [
+    "scenes\\world\\zones\\route_19.tscn"
+  ],
+  "route19_reece": [
+    "scenes\\world\\zones\\route_19.tscn"
+  ],
+  "route19_tony": [
+    "scenes\\world\\zones\\route_19.tscn"
+  ],
+  "route19_david": [
+    "scenes\\world\\zones\\route_19.tscn"
+  ],
+  "route19_douglas": [
+    "scenes\\world\\zones\\route_19.tscn"
+  ],
+  "route19_matthew": [
+    "scenes\\world\\zones\\route_19.tscn"
+  ],
+  "route19_lia": [
+    "scenes\\world\\zones\\route_19.tscn"
+  ],
+  "route19_luc": [
+    "scenes\\world\\zones\\route_19.tscn"
+  ],
+  "route19_axle": [
+    "scenes\\world\\zones\\route_19.tscn"
+  ],
+  "route19_alice": [
+    "scenes\\world\\zones\\route_19.tscn"
+  ],
+  "route19_anya": [
+    "scenes\\world\\zones\\route_19.tscn"
+  ],
+  "route19_connie": [
+    "scenes\\world\\zones\\route_19.tscn"
+  ],
+  "bug_catcher_drew": [
+    "scenes\\world\\zones\\route_2.tscn"
+  ],
+  "youngster_ryan": [
+    "scenes\\world\\zones\\route_2.tscn"
+  ],
+  "youngster_dane": [
+    "scenes\\world\\zones\\route_2.tscn"
+  ],
+  "lass_faye": [
+    "scenes\\world\\zones\\route_2.tscn"
+  ],
+  "route20_barry": [
+    "scenes\\world\\zones\\route_20.tscn"
+  ],
+  "route20_darrin": [
+    "scenes\\world\\zones\\route_20.tscn"
+  ],
+  "route20_shirley": [
+    "scenes\\world\\zones\\route_20.tscn"
+  ],
+  "route20_tiffany": [
+    "scenes\\world\\zones\\route_20.tscn"
+  ],
+  "route20_irene": [
+    "scenes\\world\\zones\\route_20.tscn"
+  ],
+  "route20_roger": [
+    "scenes\\world\\zones\\route_20.tscn"
+  ],
+  "route20_nora": [
+    "scenes\\world\\zones\\route_20.tscn"
+  ],
+  "route20_dean": [
+    "scenes\\world\\zones\\route_20.tscn"
+  ],
+  "route20_missy": [
+    "scenes\\world\\zones\\route_20.tscn"
+  ],
+  "route20_melissa": [
+    "scenes\\world\\zones\\route_20.tscn"
+  ],
+  "route21_wade": [
+    "scenes\\world\\zones\\route_21.tscn"
+  ],
+  "route21_ronald": [
+    "scenes\\world\\zones\\route_21.tscn"
+  ],
+  "route21_lil": [
+    "scenes\\world\\zones\\route_21.tscn"
+  ],
+  "route21_ian": [
+    "scenes\\world\\zones\\route_21.tscn"
+  ],
+  "route21_spencer": [
+    "scenes\\world\\zones\\route_21.tscn"
+  ],
+  "route21_claude": [
+    "scenes\\world\\zones\\route_21.tscn"
+  ],
+  "route21_nolan": [
+    "scenes\\world\\zones\\route_21.tscn"
+  ],
+  "route21_jack": [
+    "scenes\\world\\zones\\route_21.tscn"
+  ],
+  "route21_roland": [
+    "scenes\\world\\zones\\route_21.tscn"
+  ],
+  "route21_jerome": [
+    "scenes\\world\\zones\\route_21.tscn"
+  ],
+  "cooltrainer_naomi": [
+    "scenes\\world\\zones\\route_23.tscn"
+  ],
+  "black_belt_daisuke": [
+    "scenes\\world\\zones\\route_23.tscn"
+  ],
+  "tamer_vincent": [
+    "scenes\\world\\zones\\route_23.tscn"
+  ],
+  "cooltrainer_caroline": [
+    "scenes\\world\\zones\\route_23.tscn"
+  ],
+  "cooltrainer_rolando": [
+    "scenes\\world\\zones\\route_23.tscn"
+  ],
+  "route24_cale": [
+    "scenes\\world\\zones\\route_24.tscn"
+  ],
+  "route24_ali": [
+    "scenes\\world\\zones\\route_24.tscn"
+  ],
+  "route24_timmy": [
+    "scenes\\world\\zones\\route_24.tscn"
+  ],
+  "route24_reli": [
+    "scenes\\world\\zones\\route_24.tscn"
+  ],
+  "route24_ethan": [
+    "scenes\\world\\zones\\route_24.tscn"
+  ],
+  "route24_rocket": [
+    "scenes\\world\\zones\\route_24.tscn"
+  ],
+  "route24_shane": [
+    "scenes\\world\\zones\\route_24.tscn"
+  ],
+  "route25_franklin": [
+    "scenes\\world\\zones\\route_25.tscn"
+  ],
+  "route25_joey": [
+    "scenes\\world\\zones\\route_25.tscn"
+  ],
+  "route25_dan": [
+    "scenes\\world\\zones\\route_25.tscn"
+  ],
+  "route25_flint": [
+    "scenes\\world\\zones\\route_25.tscn"
+  ],
+  "route25_chad": [
+    "scenes\\world\\zones\\route_25.tscn"
+  ],
+  "route25_haley": [
+    "scenes\\world\\zones\\route_25.tscn"
+  ],
+  "route25_wayne": [
+    "scenes\\world\\zones\\route_25.tscn"
+  ],
+  "route25_kelsey": [
+    "scenes\\world\\zones\\route_25.tscn"
+  ],
+  "route25_nob": [
+    "scenes\\world\\zones\\route_25.tscn"
+  ],
+  "lass_janice": [
+    "scenes\\world\\zones\\route_3.tscn"
+  ],
+  "bug_catcher_colton": [
+    "scenes\\world\\zones\\route_3.tscn"
+  ],
+  "youngster_ben": [
+    "scenes\\world\\zones\\route_3.tscn"
+  ],
+  "bug_catcher_greg": [
+    "scenes\\world\\zones\\route_3.tscn"
+  ],
+  "youngster_calvin": [
+    "scenes\\world\\zones\\route_3.tscn"
+  ],
+  "lass_sally": [
+    "scenes\\world\\zones\\route_3.tscn"
+  ],
+  "bug_catcher_james": [
+    "scenes\\world\\zones\\route_3.tscn"
+  ],
+  "lass_robin": [
+    "scenes\\world\\zones\\route_3.tscn"
+  ],
+  "hiker_narrows": [
+    "scenes\\world\\zones\\route_4.tscn"
+  ],
+  "lass_crissy": [
+    "scenes\\world\\zones\\route_4.tscn"
+  ],
+  "route6_keigo": [
+    "scenes\\world\\zones\\route_6.tscn"
+  ],
+  "route6_ricky": [
+    "scenes\\world\\zones\\route_6.tscn"
+  ],
+  "route6_nancy": [
+    "scenes\\world\\zones\\route_6.tscn"
+  ],
+  "route6_elijah": [
+    "scenes\\world\\zones\\route_6.tscn"
+  ],
+  "route6_isabelle": [
+    "scenes\\world\\zones\\route_6.tscn"
+  ],
+  "route6_jeff": [
+    "scenes\\world\\zones\\route_6.tscn"
+  ],
+  "route8_julia": [
+    "scenes\\world\\zones\\route_8.tscn"
+  ],
+  "route8_rich": [
+    "scenes\\world\\zones\\route_8.tscn"
+  ],
+  "route8_glenn": [
+    "scenes\\world\\zones\\route_8.tscn"
+  ],
+  "route8_eli_anne": [
+    "scenes\\world\\zones\\route_8.tscn"
+  ],
+  "route8_paige": [
+    "scenes\\world\\zones\\route_8.tscn"
+  ],
+  "route8_leslie": [
+    "scenes\\world\\zones\\route_8.tscn"
+  ],
+  "route8_andrea": [
+    "scenes\\world\\zones\\route_8.tscn"
+  ],
+  "route8_megan": [
+    "scenes\\world\\zones\\route_8.tscn"
+  ],
+  "route8_jaren": [
+    "scenes\\world\\zones\\route_8.tscn"
+  ],
+  "route8_stan": [
+    "scenes\\world\\zones\\route_8.tscn"
+  ],
+  "route8_ricardo": [
+    "scenes\\world\\zones\\route_8.tscn"
+  ],
+  "route8_aidan": [
+    "scenes\\world\\zones\\route_8.tscn"
+  ],
+  "route9_alicia": [
+    "scenes\\world\\zones\\route_9.tscn"
+  ],
+  "route9_jeremy": [
+    "scenes\\world\\zones\\route_9.tscn"
+  ],
+  "route9_brent": [
+    "scenes\\world\\zones\\route_9.tscn"
+  ],
+  "route9_chris": [
+    "scenes\\world\\zones\\route_9.tscn"
+  ],
+  "route9_drew": [
+    "scenes\\world\\zones\\route_9.tscn"
+  ],
+  "route9_conner": [
+    "scenes\\world\\zones\\route_9.tscn"
+  ],
+  "route9_brice": [
+    "scenes\\world\\zones\\route_9.tscn"
+  ],
+  "route9_caitlin": [
+    "scenes\\world\\zones\\route_9.tscn"
+  ],
+  "route9_alan": [
+    "scenes\\world\\zones\\route_9.tscn"
+  ],
+  "bug_catcher_rick": [
+    "scenes\\world\\zones\\viridian_forest.tscn"
+  ],
+  "bug_catcher_doug": [
+    "scenes\\world\\zones\\viridian_forest.tscn"
+  ],
+  "bug_catcher_anthony": [
+    "scenes\\world\\zones\\viridian_forest.tscn"
+  ],
+  "bug_catcher_charlie": [
+    "scenes\\world\\zones\\viridian_forest.tscn"
+  ],
+  "bug_catcher_sammy": [
+    "scenes\\world\\zones\\viridian_forest.tscn"
+  ],
+  "cgc_grunt": [
+    "scenes\\interiors\\celadon\\CeladonGameCorner.tscn"
+  ],
+  "cg_beauty_lori": [
+    "scenes\\interiors\\celadon_gym\\CeladonGym.tscn"
+  ],
+  "cg_lass_lisa": [
+    "scenes\\interiors\\celadon_gym\\CeladonGym.tscn"
+  ],
+  "cg_beauty_tamia": [
+    "scenes\\interiors\\celadon_gym\\CeladonGym.tscn"
+  ],
+  "cg_cooltrainer_mary": [
+    "scenes\\interiors\\celadon_gym\\CeladonGym.tscn"
+  ],
+  "cg_picnicker_tina": [
+    "scenes\\interiors\\celadon_gym\\CeladonGym.tscn"
+  ],
+  "cg_lass_kay": [
+    "scenes\\interiors\\celadon_gym\\CeladonGym.tscn"
+  ],
+  "cg_beauty_bridget": [
+    "scenes\\interiors\\celadon_gym\\CeladonGym.tscn"
+  ],
+  "erika": [
+    "scenes\\interiors\\celadon_gym\\CeladonGym.tscn"
+  ],
+  "swimmer_luis": [
+    "scenes\\interiors\\cerulean\\CeruleanGym.tscn"
+  ],
+  "picnicker_diana": [
+    "scenes\\interiors\\cerulean\\CeruleanGym.tscn"
+  ],
+  "misty": [
+    "scenes\\interiors\\cerulean\\CeruleanGym.tscn"
+  ],
+  "burglar_quinn": [
+    "scenes\\interiors\\cinnabar\\CinnabarGym.tscn"
+  ],
+  "super_nerd_avery": [
+    "scenes\\interiors\\cinnabar\\CinnabarGym.tscn"
+  ],
+  "burglar_ramon": [
+    "scenes\\interiors\\cinnabar\\CinnabarGym.tscn"
+  ],
+  "burglar_dusty": [
+    "scenes\\interiors\\cinnabar\\CinnabarGym.tscn"
+  ],
+  "blaine": [
+    "scenes\\interiors\\cinnabar\\CinnabarGym.tscn"
+  ],
+  "juggler_kirk": [
+    "scenes\\interiors\\fuchsia\\FuchsiaGym.tscn"
+  ],
+  "tamer_phil": [
+    "scenes\\interiors\\fuchsia\\FuchsiaGym.tscn"
+  ],
+  "tamer_edgar": [
+    "scenes\\interiors\\fuchsia\\FuchsiaGym.tscn"
+  ],
+  "juggler_kayden": [
+    "scenes\\interiors\\fuchsia\\FuchsiaGym.tscn"
+  ],
+  "koga": [
+    "scenes\\interiors\\fuchsia\\FuchsiaGym.tscn"
+  ],
+  "channeler_patricia": [
+    "scenes\\interiors\\lavender\\PokemonTower3F.tscn"
+  ],
+  "channeler_carly": [
+    "scenes\\interiors\\lavender\\PokemonTower3F.tscn"
+  ],
+  "channeler_hope": [
+    "scenes\\interiors\\lavender\\PokemonTower3F.tscn"
+  ],
+  "channeler_laurel": [
+    "scenes\\interiors\\lavender\\PokemonTower4F.tscn"
+  ],
+  "channeler_jody": [
+    "scenes\\interiors\\lavender\\PokemonTower4F.tscn"
+  ],
+  "channeler_paula": [
+    "scenes\\interiors\\lavender\\PokemonTower4F.tscn"
+  ],
+  "channeler_ruth": [
+    "scenes\\interiors\\lavender\\PokemonTower5F.tscn"
+  ],
+  "channeler_tammy": [
+    "scenes\\interiors\\lavender\\PokemonTower5F.tscn"
+  ],
+  "channeler_karina": [
+    "scenes\\interiors\\lavender\\PokemonTower5F.tscn"
+  ],
+  "channeler_janae": [
+    "scenes\\interiors\\lavender\\PokemonTower5F.tscn"
+  ],
+  "rocket_grunt_tower_1": [
+    "scenes\\interiors\\lavender\\PokemonTower7F.tscn"
+  ],
+  "rocket_grunt_tower_2": [
+    "scenes\\interiors\\lavender\\PokemonTower7F.tscn"
+  ],
+  "rocket_grunt_tower_3": [
+    "scenes\\interiors\\lavender\\PokemonTower7F.tscn"
+  ],
+  "lass_iris": [
+    "scenes\\interiors\\mt_moon\\MtMoon1F.tscn"
+  ],
+  "bug_catcher_robby": [
+    "scenes\\interiors\\mt_moon\\MtMoon1F.tscn"
+  ],
+  "super_nerd_jovan": [
+    "scenes\\interiors\\mt_moon\\MtMoon1F.tscn"
+  ],
+  "lass_miriam": [
+    "scenes\\interiors\\mt_moon\\MtMoon1F.tscn"
+  ],
+  "bug_catcher_kent": [
+    "scenes\\interiors\\mt_moon\\MtMoon1F.tscn"
+  ],
+  "youngster_josh": [
+    "scenes\\interiors\\mt_moon\\MtMoon1F.tscn"
+  ],
+  "hiker_marcos": [
+    "scenes\\interiors\\mt_moon\\MtMoon1F.tscn"
+  ],
+  "rocket_1": [
+    "scenes\\interiors\\mt_moon\\MtMoonB2F.tscn"
+  ],
+  "rocket_2": [
+    "scenes\\interiors\\mt_moon\\MtMoonB2F.tscn"
+  ],
+  "rocket_3": [
+    "scenes\\interiors\\mt_moon\\MtMoonB2F.tscn"
+  ],
+  "rocket_4": [
+    "scenes\\interiors\\mt_moon\\MtMoonB2F.tscn"
+  ],
+  "rocket_proton": [
+    "scenes\\interiors\\mt_moon\\MtMoonB2F.tscn"
+  ],
+  "brock": [
+    "scenes\\interiors\\pewter\\PewterGym.tscn"
+  ],
+  "camper_liam": [
+    "scenes\\interiors\\pewter\\PewterGym.tscn"
+  ],
+  "hiker_dudley": [
+    "scenes\\interiors\\pewter\\PewterGym.tscn"
+  ],
+  "rh_b1_grunt1": [
+    "scenes\\interiors\\rocket_hideout\\RocketHideoutB1F.tscn"
+  ],
+  "rh_b1_grunt2": [
+    "scenes\\interiors\\rocket_hideout\\RocketHideoutB1F.tscn"
+  ],
+  "rh_b1_sci1": [
+    "scenes\\interiors\\rocket_hideout\\RocketHideoutB1F.tscn"
+  ],
+  "rh_b1_grunt3": [
+    "scenes\\interiors\\rocket_hideout\\RocketHideoutB1F.tscn"
+  ],
+  "rh_b2_grunt1": [
+    "scenes\\interiors\\rocket_hideout\\RocketHideoutB2F.tscn"
+  ],
+  "rh_b2_grunt2": [
+    "scenes\\interiors\\rocket_hideout\\RocketHideoutB2F.tscn"
+  ],
+  "rh_b2_sci1": [
+    "scenes\\interiors\\rocket_hideout\\RocketHideoutB2F.tscn"
+  ],
+  "rh_b2_sci2": [
+    "scenes\\interiors\\rocket_hideout\\RocketHideoutB2F.tscn"
+  ],
+  "rh_b2_ariana": [
+    "scenes\\interiors\\rocket_hideout\\RocketHideoutB2F.tscn"
+  ],
+  "rock_tunnel_ashton": [
+    "scenes\\interiors\\rock_tunnel\\RockTunnel1F.tscn"
+  ],
+  "rock_tunnel_lenny": [
+    "scenes\\interiors\\rock_tunnel\\RockTunnel1F.tscn"
+  ],
+  "rock_tunnel_oliver": [
+    "scenes\\interiors\\rock_tunnel\\RockTunnel1F.tscn"
+  ],
+  "rock_tunnel_lucas": [
+    "scenes\\interiors\\rock_tunnel\\RockTunnel1F.tscn"
+  ],
+  "rock_tunnel_dana": [
+    "scenes\\interiors\\rock_tunnel\\RockTunnel1F.tscn"
+  ],
+  "rock_tunnel_ariana": [
+    "scenes\\interiors\\rock_tunnel\\RockTunnel1F.tscn"
+  ],
+  "rock_tunnel_leah": [
+    "scenes\\interiors\\rock_tunnel\\RockTunnel1F.tscn"
+  ],
+  "rock_tunnel_cooper": [
+    "scenes\\interiors\\rock_tunnel\\RockTunnelB1F.tscn"
+  ],
+  "rock_tunnel_dudley": [
+    "scenes\\interiors\\rock_tunnel\\RockTunnelB1F.tscn"
+  ],
+  "rock_tunnel_sofia": [
+    "scenes\\interiors\\rock_tunnel\\RockTunnelB1F.tscn"
+  ],
+  "rock_tunnel_eric": [
+    "scenes\\interiors\\rock_tunnel\\RockTunnelB1F.tscn"
+  ],
+  "rock_tunnel_allen": [
+    "scenes\\interiors\\rock_tunnel\\RockTunnelB1F.tscn"
+  ],
+  "rock_tunnel_steve": [
+    "scenes\\interiors\\rock_tunnel\\RockTunnelB1F.tscn"
+  ],
+  "rock_tunnel_martha": [
+    "scenes\\interiors\\rock_tunnel\\RockTunnelB1F.tscn"
+  ],
+  "rock_tunnel_winston": [
+    "scenes\\interiors\\rock_tunnel\\RockTunnelB1F.tscn"
+  ],
+  "black_belt_mike": [
+    "scenes\\interiors\\saffron\\SaffronDojo.tscn"
+  ],
+  "black_belt_hideki": [
+    "scenes\\interiors\\saffron\\SaffronDojo.tscn"
+  ],
+  "black_belt_aaron": [
+    "scenes\\interiors\\saffron\\SaffronDojo.tscn"
+  ],
+  "black_belt_hitoshi": [
+    "scenes\\interiors\\saffron\\SaffronDojo.tscn"
+  ],
+  "black_belt_koichi": [
+    "scenes\\interiors\\saffron\\SaffronDojo.tscn"
+  ],
+  "psychic_tyron": [
+    "scenes\\interiors\\saffron\\SaffronGym.tscn"
+  ],
+  "channeler_amanda": [
+    "scenes\\interiors\\saffron\\SaffronGym.tscn"
+  ],
+  "psychic_johan": [
+    "scenes\\interiors\\saffron\\SaffronGym.tscn"
+  ],
+  "psychic_preston": [
+    "scenes\\interiors\\saffron\\SaffronGym.tscn"
+  ],
+  "sabrina": [
+    "scenes\\interiors\\saffron\\SaffronGym.tscn"
+  ],
+  "silph_10f_r1": [
+    "scenes\\interiors\\silph_co\\Silph10F.tscn"
+  ],
+  "silph_10f_r2": [
+    "scenes\\interiors\\silph_co\\Silph10F.tscn"
+  ],
+  "silph_1f_r1": [
+    "scenes\\interiors\\silph_co\\Silph1F.tscn"
+  ],
+  "silph_1f_r2": [
+    "scenes\\interiors\\silph_co\\Silph1F.tscn"
+  ],
+  "silph_2f_r1": [
+    "scenes\\interiors\\silph_co\\Silph2F.tscn"
+  ],
+  "silph_2f_r2": [
+    "scenes\\interiors\\silph_co\\Silph2F.tscn"
+  ],
+  "silph_2f_r3": [
+    "scenes\\interiors\\silph_co\\Silph2F.tscn"
+  ],
+  "silph_3f_r1": [
+    "scenes\\interiors\\silph_co\\Silph3F.tscn"
+  ],
+  "silph_3f_r2": [
+    "scenes\\interiors\\silph_co\\Silph3F.tscn"
+  ],
+  "silph_3f_r3": [
+    "scenes\\interiors\\silph_co\\Silph3F.tscn"
+  ],
+  "silph_3f_r4": [
+    "scenes\\interiors\\silph_co\\Silph3F.tscn"
+  ],
+  "silph_3f_e1": [
+    "scenes\\interiors\\silph_co\\Silph3F.tscn"
+  ],
+  "silph_4f_r1": [
+    "scenes\\interiors\\silph_co\\Silph4F.tscn"
+  ],
+  "silph_4f_r2": [
+    "scenes\\interiors\\silph_co\\Silph4F.tscn"
+  ],
+  "silph_4f_r3": [
+    "scenes\\interiors\\silph_co\\Silph4F.tscn"
+  ],
+  "silph_5f_r1": [
+    "scenes\\interiors\\silph_co\\Silph5F.tscn"
+  ],
+  "silph_5f_r2": [
+    "scenes\\interiors\\silph_co\\Silph5F.tscn"
+  ],
+  "silph_5f_r3": [
+    "scenes\\interiors\\silph_co\\Silph5F.tscn"
+  ],
+  "silph_5f_r4": [
+    "scenes\\interiors\\silph_co\\Silph5F.tscn"
+  ],
+  "silph_5f_e1": [
+    "scenes\\interiors\\silph_co\\Silph5F.tscn"
+  ],
+  "silph_6f_r1": [
+    "scenes\\interiors\\silph_co\\Silph6F.tscn"
+  ],
+  "silph_6f_r2": [
+    "scenes\\interiors\\silph_co\\Silph6F.tscn"
+  ],
+  "silph_6f_r3": [
+    "scenes\\interiors\\silph_co\\Silph6F.tscn"
+  ],
+  "silph_6f_r4": [
+    "scenes\\interiors\\silph_co\\Silph6F.tscn"
+  ],
+  "silph_7f_r1": [
+    "scenes\\interiors\\silph_co\\Silph7F.tscn"
+  ],
+  "silph_7f_r2": [
+    "scenes\\interiors\\silph_co\\Silph7F.tscn"
+  ],
+  "silph_7f_r3": [
+    "scenes\\interiors\\silph_co\\Silph7F.tscn"
+  ],
+  "silph_8f_r1": [
+    "scenes\\interiors\\silph_co\\Silph8F.tscn"
+  ],
+  "silph_8f_r2": [
+    "scenes\\interiors\\silph_co\\Silph8F.tscn"
+  ],
+  "silph_8f_r3": [
+    "scenes\\interiors\\silph_co\\Silph8F.tscn"
+  ],
+  "silph_8f_r4": [
+    "scenes\\interiors\\silph_co\\Silph8F.tscn"
+  ],
+  "silph_9f_r1": [
+    "scenes\\interiors\\silph_co\\Silph9F.tscn"
+  ],
+  "silph_9f_r2": [
+    "scenes\\interiors\\silph_co\\Silph9F.tscn"
+  ],
+  "silph_9f_r3": [
+    "scenes\\interiors\\silph_co\\Silph9F.tscn"
+  ],
+  "silph_9f_r4": [
+    "scenes\\interiors\\silph_co\\Silph9F.tscn"
+  ],
+  "silph_9f_e1": [
+    "scenes\\interiors\\silph_co\\Silph9F.tscn"
+  ],
+  "ss_anne_ann": [
+    "scenes\\interiors\\ss_anne\\SSAnne1FCabin2.tscn"
+  ],
+  "ss_anne_tyler": [
+    "scenes\\interiors\\ss_anne\\SSAnne1FCabin2.tscn"
+  ],
+  "ss_anne_arthur": [
+    "scenes\\interiors\\ss_anne\\SSAnne1FCabin5.tscn"
+  ],
+  "ss_anne_thomas": [
+    "scenes\\interiors\\ss_anne\\SSAnne1FCabin7.tscn"
+  ],
+  "ss_anne_blue": [
+    "scenes\\interiors\\ss_anne\\SSAnne2F.tscn"
+  ],
+  "ss_anne_dale": [
+    "scenes\\interiors\\ss_anne\\SSAnne2FCabin2.tscn"
+  ],
+  "ss_anne_brooks": [
+    "scenes\\interiors\\ss_anne\\SSAnne2FCabin2.tscn"
+  ],
+  "ss_anne_lamar": [
+    "scenes\\interiors\\ss_anne\\SSAnne2FCabin4.tscn"
+  ],
+  "ss_anne_dawn": [
+    "scenes\\interiors\\ss_anne\\SSAnne2FCabin4.tscn"
+  ],
+  "ss_anne_barny": [
+    "scenes\\interiors\\ss_anne\\SSAnneB1FCabin1.tscn"
+  ],
+  "ss_anne_phillip": [
+    "scenes\\interiors\\ss_anne\\SSAnneB1FCabin1.tscn"
+  ],
+  "ss_anne_huey": [
+    "scenes\\interiors\\ss_anne\\SSAnneB1FCabin2.tscn"
+  ],
+  "ss_anne_dylan": [
+    "scenes\\interiors\\ss_anne\\SSAnneB1FCabin3.tscn"
+  ],
+  "ss_anne_duncan": [
+    "scenes\\interiors\\ss_anne\\SSAnneB1FCabin4.tscn"
+  ],
+  "ss_anne_leonard": [
+    "scenes\\interiors\\ss_anne\\SSAnneB1FCabin4.tscn"
+  ],
+  "rocket_ship_1": [
+    "scenes\\interiors\\ss_anne\\SSAnneCargoHold.tscn"
+  ],
+  "rocket_ship_2": [
+    "scenes\\interiors\\ss_anne\\SSAnneCargoHold.tscn"
+  ],
+  "rocket_ship_3": [
+    "scenes\\interiors\\ss_anne\\SSAnneCargoHold.tscn"
+  ],
+  "rocket_ship_4": [
+    "scenes\\interiors\\ss_anne\\SSAnneCargoHold.tscn"
+  ],
+  "ss_anne_trevor": [
+    "scenes\\interiors\\ss_anne\\SSAnneDeck.tscn"
+  ],
+  "ss_anne_edmond": [
+    "scenes\\interiors\\ss_anne\\SSAnneDeck.tscn"
+  ],
+  "vm_gym_dwayne": [
+    "scenes\\interiors\\vermilion\\VermilionGym.tscn"
+  ],
+  "vm_gym_baily": [
+    "scenes\\interiors\\vermilion\\VermilionGym.tscn"
+  ],
+  "vm_gym_tucker": [
+    "scenes\\interiors\\vermilion\\VermilionGym.tscn"
+  ],
+  "surge": [
+    "scenes\\interiors\\vermilion\\VermilionGym.tscn"
+  ],
+  "pokemaniac_dawson": [
+    "scenes\\interiors\\victory_road\\VictoryRoad2F.tscn"
+  ],
+  "juggler_gregory": [
+    "scenes\\interiors\\victory_road\\VictoryRoad2F.tscn"
+  ],
+  "juggler_nelson": [
+    "scenes\\interiors\\victory_road\\VictoryRoad2F.tscn"
+  ],
+  "cooltrainer_george": [
+    "scenes\\interiors\\victory_road\\VictoryRoad3F.tscn"
+  ],
+  "cooltrainer_colby": [
+    "scenes\\interiors\\victory_road\\VictoryRoad3F.tscn"
+  ],
+  "cooltrainer_alexa": [
+    "scenes\\interiors\\victory_road\\VictoryRoad3F.tscn"
+  ],
+  "cooltrainer_ray_tyra": [
+    "scenes\\interiors\\victory_road\\VictoryRoad3F.tscn"
+  ],
+  "giovanni_gym": [
+    "scenes\\interiors\\viridian\\ViridianGym.tscn"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+ "town": "cerulean",
+ "scene": "res://scenes/interiors/cerulean_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "CeruleanGym",
+   "scene": "res://scenes/interiors/cerulean/CeruleanGym.tscn",
+   "rect": [
+    -12.0,
+    -8.5,
+    24.0,
+    17.0
+   ],
+   "spawns": [
+    "pw_gym_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "CeruleanHouse1",
+   "scene": "res://scenes/interiors/cerulean/CeruleanHouse1.tscn",
+   "rect": [
+    49.75,
+    -4.375,
+    12.5,
+    8.75
+   ],
+   "spawns": [
+    "ce_house1_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "CeruleanHouse2",
+   "scene": "res://scenes/interiors/cerulean/CeruleanHouse2.tscn",
+   "rect": [
+    105.75,
+    -3.75,
+    12.5,
+    7.5
+   ],
+   "spawns": [
+    "ce_house2_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "CeruleanHouse3",
+   "scene": "res://scenes/interiors/cerulean/CeruleanHouse3.tscn",
+   "rect": [
+    161.125,
+    -3.75,
+    13.75,
+    7.5
+   ],
+   "spawns": [
+    "ce_house3_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "CeruleanHouse4",
+   "scene": "res://scenes/interiors/cerulean/CeruleanHouse4.tscn",
+   "rect": [
+    217.125,
+    -3.75,
+    13.75,
+    7.5
+   ],
+   "spawns": [
+    "ce_house4_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "CeruleanHouse5",
+   "scene": "res://scenes/interiors/cerulean/CeruleanHouse5.tscn",
+   "rect": [
+    273.125,
+    -3.75,
+    13.75,
+    7.5
+   ],
+   "spawns": [
+    "ce_house5_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "CeruleanHouse6",
+   "scene": "res://scenes/interiors/cerulean/CeruleanHouse6.tscn",
+   "rect": [
+    329.125,
+    -3.75,
+    13.75,
+    7.5
+   ],
+   "spawns": [
+    "ce_house6_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "CeruleanHouse7",
+   "scene": "res://scenes/interiors/cerulean/CeruleanHouse7.tscn",
+   "rect": [
+    385.125,
+    -3.75,
+    13.75,
+    7.5
+   ],
+   "spawns": [
+    "ce_house7_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PokemonCenter",
+   "scene": "res://scenes/interiors/cerulean/PokemonCenter.tscn",
+   "rect": [
+    440.5,
+    -3.5,
+    15,
+    7
+   ],
+   "spawns": [
+    "ce_center_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PokeMart",
+   "scene": "res://scenes/interiors/cerulean/PokeMart.tscn",
+   "rect": [
+    498.5,
+    -3.0,
+    11,
+    6
+   ],
+   "spawns": [
+    "ce_mart_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "CeruleanBikeShop",
+   "scene": "res://scenes/interiors/cerulean/CeruleanBikeShop.tscn",
+   "rect": [
+    553.125,
+    -4.375,
+    13.75,
+    8.75
+   ],
+   "spawns": [
+    "ce_bike_in"
+   ],
+   "next": []
+  }
+ ]
+}

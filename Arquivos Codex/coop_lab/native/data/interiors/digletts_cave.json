@@ -1,0 +1,63 @@
+{
+ "town": "digletts_cave",
+ "scene": "res://scenes/interiors/digletts_cave_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "DiglettsCaveNorth",
+   "scene": "res://scenes/interiors/digletts_cave/DiglettsCaveNorth.tscn",
+   "rect": [
+    -4.5,
+    -3.6,
+    9.0,
+    7.2
+   ],
+   "spawns": [
+    "dc_north_in",
+    "dc_north_up"
+   ],
+   "next": [
+    "DiglettsCave"
+   ],
+   "field": "rock"
+  },
+  {
+   "node": "DiglettsCaveSouth",
+   "scene": "res://scenes/interiors/digletts_cave/DiglettsCaveSouth.tscn",
+   "rect": [
+    51.5,
+    -3.6,
+    9.0,
+    7.2
+   ],
+   "spawns": [
+    "dc_south_in",
+    "dc_south_up"
+   ],
+   "next": [
+    "DiglettsCave"
+   ],
+   "field": "rock"
+  },
+  {
+   "node": "DiglettsCave",
+   "scene": "res://scenes/interiors/digletts_cave/DiglettsCave.tscn",
+   "rect": [
+    73.75,
+    -36.0,
+    76.5,
+    72.0
+   ],
+   "spawns": [
+    "dc_north_stair",
+    "dc_north_stair",
+    "dc_south_stair"
+   ],
+   "next": [
+    "DiglettsCaveNorth",
+    "DiglettsCaveSouth"
+   ],
+   "field": "rock"
+  }
+ ]
+}

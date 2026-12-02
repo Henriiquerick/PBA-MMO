@@ -1,0 +1,740 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://m7wldfr8fec3" path="res://scripts/room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bpx1ckyte6svi" path="res://assets/textures/interior/floor_lab.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bhopn6ufrfh6w" path="res://assets/textures/interior/wall_lab.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://b67vwqwmm27as" path="res://assets/textures/window_mask.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cthkjov7j0sx8" path="res://assets/textures/interior/window_view.png" id="5"]
+[ext_resource type="Script" uid="uid://bb4cnwqjekehv" path="res://scripts/prop.gd" id="6"]
+[ext_resource type="Script" uid="uid://d1l5p7hown3so" path="res://scripts/interiors/prop_model.gd" id="7"]
+[ext_resource type="Script" uid="uid://bgexylkbqb5a4" path="res://scripts/interiors/window_light.gd" id="8"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="9"]
+[ext_resource type="Texture2D" uid="uid://cerermfgsa1w8" path="res://assets/sprites/npc_scientist.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://co62ewey52f7y" path="res://assets/sprites/npc_blaine.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://ccsf6wddmu3t3" path="res://assets/sprites/npc_oldman.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://8vy80ugtrobf" path="res://assets/sprites/npc_woman.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://c8rg6c7e56aet" path="res://assets/sprites/npc_super_nerd.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://cnqf781ybynr0" path="res://assets/sprites/npc_kid.png" id="15"]
+[ext_resource type="Script" uid="uid://cfra8s1cw4euk" path="res://scripts/world/sign_post.gd" id="16"]
+[ext_resource type="Script" uid="uid://c2emrqjhvd58b" path="res://scripts/world/story_trigger.gd" id="17"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="18"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="19"]
+
+[node name="CinnabarLab" type="Node3D" unique_id=773549272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 112, 0, 0)
+metadata/music = "music/lab"
+
+[node name="Room" type="Node3D" parent="." unique_id=2131723256]
+script = ExtResource("1")
+size = Vector2(47, 15)
+wall_height = 3.4
+floor_texture = ExtResource("2")
+wall_texture = ExtResource("3")
+exit_width = 3.0
+window_side = 1
+window_offset = -14.0
+window_size = Vector2(1.5, 1.2)
+window_y = 1.75
+window_mask = ExtResource("4")
+window_view = ExtResource("5")
+window_curtain = Color(0.95, 0.85, 0.45, 1)
+wainscot_height = 0.7
+wainscot_color = Color(0.56, 0.7, 0.78, 1)
+
+[node name="Props" type="Node3D" parent="." unique_id=1675967107]
+
+[node name="PartA" type="Node3D" parent="Props" unique_id=1756817378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, -3)
+script = ExtResource("6")
+size = Vector3(1, 2.9, 9)
+color = Color(0.84, 0.88, 0.92, 1)
+
+[node name="PartB" type="Node3D" parent="Props" unique_id=19242917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -3)
+script = ExtResource("6")
+size = Vector3(1, 2.9, 9)
+color = Color(0.84, 0.88, 0.92, 1)
+
+[node name="SouthA" type="Node3D" parent="Props" unique_id=1184930187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 1)
+script = ExtResource("6")
+size = Vector3(7, 1.9, 1)
+color = Color(0.84, 0.88, 0.92, 1)
+
+[node name="SouthB" type="Node3D" parent="Props" unique_id=44866221]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 1)
+script = ExtResource("6")
+size = Vector3(15, 1.9, 1)
+color = Color(0.84, 0.88, 0.92, 1)
+
+[node name="SouthC" type="Node3D" parent="Props" unique_id=1865644898]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 1)
+script = ExtResource("6")
+size = Vector3(15, 1.9, 1)
+color = Color(0.84, 0.88, 0.92, 1)
+
+[node name="SouthD" type="Node3D" parent="Props" unique_id=1783304758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, 1)
+script = ExtResource("6")
+size = Vector3(7, 1.9, 1)
+color = Color(0.84, 0.88, 0.92, 1)
+
+[node name="HallMachineCol" type="Node3D" parent="Props" unique_id=282683016]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.5, 1, 3.5)
+visible = false
+script = ExtResource("6")
+size = Vector3(2, 2, 2)
+color = Color(0, 0, 0, 1)
+
+[node name="HallMachine0" type="Node3D" parent="Props" unique_id=1078348556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21.5, 0, 3.5)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "bw2_machine02"
+model_scale = 1.15
+collide = false
+
+[node name="HallNookCol" type="Node3D" parent="Props" unique_id=2060599423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23, 1, 2)
+visible = false
+script = ExtResource("6")
+size = Vector3(1, 2, 1)
+color = Color(0, 0, 0, 1)
+
+[node name="HallNook0" type="Node3D" parent="Props" unique_id=1134667921]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23, 0, 2)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "server1"
+collide = false
+
+[node name="WallShelf3" type="Node3D" parent="Props" unique_id=1090794832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 1.78)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "Bookshelf"
+model_scale = 0.69
+collide = false
+
+[node name="WallShelf4" type="Node3D" parent="Props" unique_id=1295902391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, 1.78)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "Bookshelf"
+model_scale = 0.69
+collide = false
+
+[node name="WallShelf17" type="Node3D" parent="Props" unique_id=929935795]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 1.78)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "Bookshelf"
+model_scale = 0.69
+collide = false
+
+[node name="WallShelf19" type="Node3D" parent="Props" unique_id=1168114159]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 1.78)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "Bookshelf"
+model_scale = 0.69
+collide = false
+
+[node name="WallShelf27" type="Node3D" parent="Props" unique_id=1792583980]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 1.78)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "Bookshelf"
+model_scale = 0.69
+collide = false
+
+[node name="WallShelf28" type="Node3D" parent="Props" unique_id=1065788688]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 1.78)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "Bookshelf"
+model_scale = 0.69
+collide = false
+
+[node name="WallShelf35" type="Node3D" parent="Props" unique_id=480282392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 1.78)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "Bookshelf"
+model_scale = 0.69
+collide = false
+
+[node name="WallShelf37" type="Node3D" parent="Props" unique_id=1984732211]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 1.78)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "Bookshelf"
+model_scale = 0.69
+collide = false
+
+[node name="WallShelf43" type="Node3D" parent="Props" unique_id=1156986264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, 1.78)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "Bookshelf"
+model_scale = 0.69
+collide = false
+
+[node name="WallShelf44" type="Node3D" parent="Props" unique_id=1278141682]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 0, 1.78)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "Bookshelf"
+model_scale = 0.69
+collide = false
+
+[node name="WallServer9" type="Node3D" parent="Props" unique_id=1973270974]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0, 1.95)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "server1"
+collide = false
+
+[node name="WallServer13" type="Node3D" parent="Props" unique_id=1245888815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, 1.95)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "server1"
+collide = false
+
+[node name="WallServer25" type="Node3D" parent="Props" unique_id=524793016]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 1.95)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "server1"
+collide = false
+
+[node name="WallServer29" type="Node3D" parent="Props" unique_id=1824288366]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 1.95)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "server1"
+collide = false
+
+[node name="WallServer41" type="Node3D" parent="Props" unique_id=63443283]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 1.95)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "server1"
+collide = false
+
+[node name="WallServer45" type="Node3D" parent="Props" unique_id=153568214]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, 1.95)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "server1"
+collide = false
+
+[node name="WallBoard" type="Node3D" parent="Props" unique_id=299343775]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 1, 1.52)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "WhiteBoard"
+model_scale = 0.4
+collide = false
+
+[node name="FujiPhoto" type="Node3D" parent="Props" unique_id=190633130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 1.2, 1.56)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "PictureFrame"
+model_scale = 1.3
+collide = false
+
+[node name="HallPlant4" type="Node3D" parent="Props" unique_id=1751338448]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, 7)
+script = ExtResource("7")
+model = "furniture/pottedPlant"
+model_scale = 2.4
+
+[node name="HallPlant10" type="Node3D" parent="Props" unique_id=132348335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, 7)
+script = ExtResource("7")
+model = "furniture/pottedPlant"
+model_scale = 2.4
+
+[node name="HallPlant16" type="Node3D" parent="Props" unique_id=116822588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 7)
+script = ExtResource("7")
+model = "furniture/pottedPlant"
+model_scale = 2.4
+
+[node name="HallPlant30" type="Node3D" parent="Props" unique_id=1994608307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 7)
+script = ExtResource("7")
+model = "furniture/pottedPlant"
+model_scale = 2.4
+
+[node name="HallPlant36" type="Node3D" parent="Props" unique_id=340941467]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 7)
+script = ExtResource("7")
+model = "furniture/pottedPlant"
+model_scale = 2.4
+
+[node name="HallPlant42" type="Node3D" parent="Props" unique_id=717838661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, 7)
+script = ExtResource("7")
+model = "furniture/pottedPlant"
+model_scale = 2.4
+
+[node name="Doormat" type="Node3D" parent="Props" unique_id=1554526064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.004, 7)
+script = ExtResource("7")
+model = "furniture/rugDoormat"
+model_scale = 2.0
+collide = false
+carpet_color = Color(0.56, 0.7, 0.78, 1)
+
+[node name="MeetingTableCol" type="Node3D" parent="Props" unique_id=210693555]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 1, -4)
+visible = false
+script = ExtResource("6")
+size = Vector3(3, 2, 3)
+color = Color(0, 0, 0, 1)
+
+[node name="MeetingTable0" type="Node3D" parent="Props" unique_id=1639592714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, -4)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "PokemonTable"
+model_scale = 1.386
+collide = false
+
+[node name="DeskWCol" type="Node3D" parent="Props" unique_id=2096554095]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.5, 1, 0)
+visible = false
+script = ExtResource("6")
+size = Vector3(2, 2, 1)
+color = Color(0, 0, 0, 1)
+
+[node name="DeskW0" type="Node3D" parent="Props" unique_id=2019480855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.5, 0, 0)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "LabDesk"
+collide = false
+
+[node name="DeskECol" type="Node3D" parent="Props" unique_id=770613843]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.5, 1, 0)
+visible = false
+script = ExtResource("6")
+size = Vector3(2, 2, 1)
+color = Color(0, 0, 0, 1)
+
+[node name="DeskE0" type="Node3D" parent="Props" unique_id=1410544014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.5, 0, 0)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "LabDesk"
+collide = false
+
+[node name="ChairN" type="Node3D" parent="Props" unique_id=1801352548]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, -5.75)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "RollingChair"
+rot = 180.0
+model_scale = 0.8
+collide = false
+
+[node name="ChairW" type="Node3D" parent="Props" unique_id=1116295062]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.55, 0, -4)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "RollingChair"
+rot = 90.0
+model_scale = 0.8
+collide = false
+
+[node name="ChairE" type="Node3D" parent="Props" unique_id=560491303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.45, 0, -4)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "RollingChair"
+rot = -90.0
+model_scale = 0.8
+collide = false
+
+[node name="ShelfA" type="Node3D" parent="Props" unique_id=338692675]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -21, 0, -7.2)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "Bookshelf"
+model_scale = 0.69
+collide = false
+
+[node name="ShelfB" type="Node3D" parent="Props" unique_id=1749931153]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, -7.2)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "Bookshelf"
+model_scale = 0.69
+collide = false
+
+[node name="LoungePlantNW" type="Node3D" parent="Props" unique_id=2084158000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23, 0, -7)
+script = ExtResource("7")
+model = "furniture/pottedPlant"
+model_scale = 2.4
+
+[node name="LoungePlantNE" type="Node3D" parent="Props" unique_id=886541202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 0, -7)
+script = ExtResource("7")
+model = "furniture/pottedPlant"
+model_scale = 2.4
+
+[node name="MachineWCol" type="Node3D" parent="Props" unique_id=2098857470]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 1, -4)
+visible = false
+script = ExtResource("6")
+size = Vector3(2, 2, 3)
+color = Color(0, 0, 0, 1)
+
+[node name="MachineW0" type="Node3D" parent="Props" unique_id=540328032]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, -4)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "dp_machine4"
+collide = false
+
+[node name="TankCCol" type="Node3D" parent="Props" unique_id=212593780]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1, -4)
+visible = false
+script = ExtResource("6")
+size = Vector3(2, 2, 3)
+color = Color(0, 0, 0, 1)
+
+[node name="TankC0" type="Node3D" parent="Props" unique_id=473370032]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, -4)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "lab_tank"
+collide = false
+
+[node name="CounterECol" type="Node3D" parent="Props" unique_id=386196373]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 1, -5)
+visible = false
+script = ExtResource("6")
+size = Vector3(3, 2, 1)
+color = Color(0, 0, 0, 1)
+
+[node name="CounterE0" type="Node3D" parent="Props" unique_id=164901131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.49, 0, -5)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "LabDesk"
+collide = false
+
+[node name="CounterE1" type="Node3D" parent="Props" unique_id=468816392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.05, 0, -5)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "dp_machine2"
+collide = false
+
+[node name="DisplayCol" type="Node3D" parent="Props" unique_id=1406586511]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 1, -2.5)
+visible = false
+script = ExtResource("6")
+size = Vector3(4, 2, 2)
+color = Color(0, 0, 0, 1)
+
+[node name="Display0" type="Node3D" parent="Props" unique_id=105936663]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.7, 0, -2.5)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "bw2_machine01"
+collide = false
+
+[node name="Display1" type="Node3D" parent="Props" unique_id=1617709932]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.7, 0, -2.5)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "dp_machine1"
+collide = false
+
+[node name="AmberPipe" type="Node3D" parent="Props" unique_id=576772710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -7.2)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "lab_tank"
+model_scale = 0.3
+collide = false
+
+[node name="Terminal" type="Node3D" parent="Props" unique_id=1638725649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -7.2)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "ComputerDesk"
+model_scale = 0.5
+collide = false
+
+[node name="TerminalMonitor" type="Node3D" parent="Props" unique_id=785471091]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0.4, -7.28)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "ComputerMonitor"
+model_scale = 0.5
+collide = false
+
+[node name="ResurrectionCol" type="Node3D" parent="Props" unique_id=21072182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5, 1, -4)
+visible = false
+script = ExtResource("6")
+size = Vector3(2, 2, 3)
+color = Color(0, 0, 0, 1)
+
+[node name="Resurrection0" type="Node3D" parent="Props" unique_id=2082056979]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5, 0, -4)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "CloneMachine"
+collide = false
+
+[node name="BankECol" type="Node3D" parent="Props" unique_id=676236024]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 1, -3)
+visible = false
+script = ExtResource("6")
+size = Vector3(3, 2, 3)
+color = Color(0, 0, 0, 1)
+
+[node name="BankE0" type="Node3D" parent="Props" unique_id=132237349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 0, -3)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "bw2_machine01"
+collide = false
+
+[node name="BankNECol" type="Node3D" parent="Props" unique_id=2066256237]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.5, 1, -7)
+visible = false
+script = ExtResource("6")
+size = Vector3(2, 2, 1)
+color = Color(0, 0, 0, 1)
+
+[node name="BankNE0" type="Node3D" parent="Props" unique_id=1249163390]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.5, 0, -7)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "dp_machine1"
+collide = false
+
+[node name="BankNE2Col" type="Node3D" parent="Props" unique_id=703860440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.5, 1, -6)
+visible = false
+script = ExtResource("6")
+size = Vector3(2, 2, 1)
+color = Color(0, 0, 0, 1)
+
+[node name="BankNE20" type="Node3D" parent="Props" unique_id=799916490]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.5, 0, -6)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "LabDesk"
+collide = false
+
+[node name="BankWCol" type="Node3D" parent="Props" unique_id=1412672577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1, -5)
+visible = false
+script = ExtResource("6")
+size = Vector3(3, 2, 1)
+color = Color(0, 0, 0, 1)
+
+[node name="BankW0" type="Node3D" parent="Props" unique_id=17244096]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.49, 0, -5)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "LabDesk"
+collide = false
+
+[node name="BankW1" type="Node3D" parent="Props" unique_id=2058816840]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.05, 0, -5)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "server1"
+collide = false
+
+[node name="BankSWCol" type="Node3D" parent="Props" unique_id=1174395498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1, -2)
+visible = false
+script = ExtResource("6")
+size = Vector3(3, 2, 1)
+color = Color(0, 0, 0, 1)
+
+[node name="BankSW0" type="Node3D" parent="Props" unique_id=891066530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.49, 0, -2)
+script = ExtResource("7")
+base = "res://assets/models/pokemon/oaks_lab/"
+model = "LabDesk"
+collide = false
+
+[node name="BankSW1" type="Node3D" parent="Props" unique_id=97525855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.05, 0, -2)
+script = ExtResource("7")
+base = "res://assets/models/gym_kit/"
+model = "dp_machine2"
+collide = false
+
+[node name="WindowLight" type="Node3D" parent="." unique_id=1149248123]
+transform = Transform3D(-0.9486833, 0.1911759, -0.25189635, 0, 0.79656625, 0.60455126, 0.31622776, 0.5735277, -0.7556891, -14, 1.75, -7.25)
+script = ExtResource("8")
+cookie = ExtResource("4")
+win_size = Vector2(1.5, 1.2)
+length = 12.0
+energy = 9.0
+spot_angle = 38.0
+
+[node name="Lamp0" type="OmniLight3D" parent="." unique_id=233856633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6, 0)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 0.8
+omni_range = 47.0
+
+[node name="NPC_HallScientist" parent="." unique_id=528157447 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 5)
+npc_name = "Scientist"
+sprite_sheet = ExtResource("10")
+lines = PackedStringArray("We study POKéMON extensively every day.", "People often bring us rare POKéMON for examination.")
+
+[node name="BLAINE" parent="." unique_id=1091229059 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 5)
+npc_name = "BLAINE"
+sprite_sheet = ExtResource("11")
+lines = PackedStringArray("BLAINE: Hah!")
+requires_flag = "soul_badge"
+hidden_by_flag = "blaine_lab_done"
+
+[node name="NPC_LoungeScientist" parent="." unique_id=316223968 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, -6)
+npc_name = "Scientist"
+sprite_sheet = ExtResource("10")
+lines = PackedStringArray("I found this most remarkable fossil inside MT. MOON.", "I think it\'s of a rare, prehistoric POKéMON.")
+
+[node name="NPC_Clifton" parent="." unique_id=431835760 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, -3)
+npc_name = "Clifton"
+sprite_sheet = ExtResource("12")
+lines = PackedStringArray("Huh? Do you have a RAICHU?")
+action = 7
+trade_wants = "Raichu"
+trade_gives = "Electrode"
+trade_nickname = "ESPHERE"
+trade_ot = "CLIFTON"
+
+[node name="NPC_Norma" parent="." unique_id=87124914 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -4)
+npc_name = "Norma"
+sprite_sheet = ExtResource("13")
+lines = PackedStringArray("Hello! I\'m looking for a VENONAT.")
+action = 7
+trade_wants = "Venonat"
+trade_gives = "Tangela"
+trade_nickname = "TANGENY"
+trade_ot = "NORMA"
+
+[node name="NPC_Maniac" parent="." unique_id=581013074 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -5)
+npc_name = "Poke Maniac"
+sprite_sheet = ExtResource("14")
+lines = PackedStringArray("Tch-tch-tch!")
+story_event = "metronome_tutor"
+
+[node name="NPC_ResearchScientist" parent="." unique_id=1513475162 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -6)
+npc_name = "Scientist"
+sprite_sheet = ExtResource("10")
+lines = PackedStringArray("EEVEE can evolve into one of three kinds of POKéMON.")
+
+[node name="NPC_FossilScientist" parent="." unique_id=328243454 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 0, -6)
+npc_name = "Scientist"
+sprite_sheet = ExtResource("10")
+lines = PackedStringArray("Hiya!")
+story_event = "lab_fossil"
+
+[node name="NPC_Garett" parent="." unique_id=1935990994 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, -1)
+npc_name = "Garett"
+sprite_sheet = ExtResource("15")
+lines = PackedStringArray("Hi! Do you have a PONYTA?")
+action = 7
+trade_wants = "Ponyta"
+trade_gives = "Seel"
+trade_nickname = "SEELOR"
+trade_ot = "GARETT"
+
+[node name="FujiPhotoSign" type="Node3D" parent="." unique_id=1315985804]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, 3)
+script = ExtResource("16")
+title = "Photo"
+lines = PackedStringArray("A photo of the LAB\'s founder… DR. FUJI?!")
+model = ""
+model_scale = 1.0
+
+[node name="MeetingSign" type="Node3D" parent="." unique_id=554804841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 0, 2)
+script = ExtResource("16")
+lines = PackedStringArray("POKéMON LAB\nMeeting Room")
+model = ""
+model_scale = 1.0
+
+[node name="RDSign" type="Node3D" parent="." unique_id=1597820255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 2)
+script = ExtResource("16")
+lines = PackedStringArray("POKéMON LAB\nR & D Room")
+model = ""
+model_scale = 1.0
+
+[node name="TestingSign" type="Node3D" parent="." unique_id=530558847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, 2)
+script = ExtResource("16")
+lines = PackedStringArray("POKéMON LAB\nTesting Room")
+model = ""
+model_scale = 1.0
+
+[node name="AmberPipeSign" type="Node3D" parent="." unique_id=1774049979]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -6.65)
+script = ExtResource("16")
+title = "Amber"
+lines = PackedStringArray("An amber pipe!")
+model = ""
+model_scale = 1.0
+
+[node name="EmailSign" type="Node3D" parent="." unique_id=539261026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -6.65)
+script = ExtResource("16")
+title = "E-mail"
+lines = PackedStringArray("There\'s an e-mail message.", "… … …\nThere are three legendary bird POKéMON.\nThey are ARTICUNO, ZAPDOS, and MOLTRES.", "Their whereabouts are unknown.\nWe plan to explore the cavern close to CERULEAN.", "From: POKéMON RESEARCH TEAM")
+model = ""
+model_scale = 1.0
+
+[node name="BlaineTrigger" type="Area3D" parent="." unique_id=1220838403]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
+script = ExtResource("17")
+event = "blaine_lab"
+requires_flags = PackedStringArray("soul_badge")
+blocks_flags = PackedStringArray("blaine_lab_done")
+size = Vector3(13, 3, 0.9)
+
+[node name="ReviveLeaving" type="Area3D" parent="." unique_id=1027513022]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7.5)
+script = ExtResource("17")
+event = "lab_revive_ready"
+requires_flags = PackedStringArray()
+blocks_flags = PackedStringArray()
+size = Vector3(3.4, 3, 0.9)
+
+[node name="cn_lab_in" type="Marker3D" parent="." unique_id=1788785170]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6.9)
+script = ExtResource("18")
+facing = 3
+
+[node name="ExitDoor" parent="." unique_id=632997161 instance=ExtResource("19")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8.9)
+target_scene = "res://scenes/world/overworld.tscn"
+target_spawn = "cn_lab_door"

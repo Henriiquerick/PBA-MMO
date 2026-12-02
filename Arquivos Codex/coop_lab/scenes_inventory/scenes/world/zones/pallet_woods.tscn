@@ -1,0 +1,125 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cqrhwq541w4b0" path="res://scripts/world/zone.gd" id="1"]
+[ext_resource type="Script" uid="uid://dsrisntadms64" path="res://scripts/world/world_builder.gd" id="2"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="3"]
+[ext_resource type="Script" uid="uid://clw8juc1sypgx" path="res://scripts/tall_grass.gd" id="4"]
+[ext_resource type="Script" uid="uid://b3thag1pwxb7w" path="res://scripts/spawn_zone.gd" id="5"]
+[ext_resource type="Script" uid="uid://cq5o0taun2ekv" path="res://scripts/world/static_mon.gd" id="6"]
+[ext_resource type="Script" uid="uid://c2emrqjhvd58b" path="res://scripts/world/story_trigger.gd" id="7"]
+
+[node name="Zone_pallet_woods" type="Node3D" unique_id=2057009785]
+script = ExtResource("1")
+zone_id = "pallet_woods"
+display_name = "PALLET WOODS"
+
+[node name="World" type="Node3D" parent="." unique_id=262748967]
+script = ExtResource("2")
+map_file = "res://data/maps/pallet_woods.json"
+
+[node name="Doors" type="Node3D" parent="." unique_id=2074601610]
+
+[node name="woods_east" type="Marker3D" parent="Doors" unique_id=1620363350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24, 0, -2)
+script = ExtResource("3")
+
+[node name="woods_clearing" type="Marker3D" parent="Doors" unique_id=1306286300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -55, 0, -2)
+script = ExtResource("3")
+
+[node name="woods_secret_entry" type="Marker3D" parent="Doors" unique_id=959847021]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.5, 0, 1.5)
+script = ExtResource("3")
+
+[node name="TallGrass" type="Node3D" parent="." unique_id=946457510]
+
+[node name="Grass1" type="Area3D" parent="TallGrass" unique_id=612048760]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.5, 0, 11.25)
+script = ExtResource("4")
+size = Vector2(9, 4.5)
+encounter_table = "res://data/encounters/pallet_woods.json"
+
+[node name="Grass2" type="Area3D" parent="TallGrass" unique_id=1116159302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.5, 0, -11.25)
+script = ExtResource("4")
+size = Vector2(9, 4.5)
+encounter_table = "res://data/encounters/pallet_woods.json"
+
+[node name="Grass3" type="Area3D" parent="TallGrass" unique_id=1361927793]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -61.5, 0, 12.25)
+script = ExtResource("4")
+size = Vector2(9, 4.5)
+encounter_table = "res://data/encounters/pallet_woods.json"
+
+[node name="SpawnZones" type="Node3D" parent="." unique_id=648124639]
+
+[node name="PWGladeEast" type="Node3D" parent="SpawnZones" unique_id=126779395]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37.5, 0, 11.25)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/pallet_woods.json"
+size = Vector2(8, 4)
+max_alive = 2
+
+[node name="PWGladeWest" type="Node3D" parent="SpawnZones" unique_id=1176750947]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -63.5, 0, -11.25)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/pallet_woods.json"
+size = Vector2(8, 4)
+max_alive = 2
+
+[node name="PWGladeSouth" type="Node3D" parent="SpawnZones" unique_id=1857644141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -61.5, 0, 12.25)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/pallet_woods.json"
+size = Vector2(8, 4)
+max_alive = 2
+
+[node name="NPCs" type="Node3D" parent="." unique_id=1049936431]
+
+[node name="Signs" type="Node3D" parent="." unique_id=383969443]
+
+[node name="Items" type="Node3D" parent="." unique_id=1423631506]
+
+[node name="CutTrees" type="Node3D" parent="." unique_id=1688732120]
+
+[node name="Statics" type="Node3D" parent="." unique_id=1972235774]
+
+[node name="Static_pw_nidorino" type="Node3D" parent="Statics" unique_id=1261827867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -73, 0, 0)
+script = ExtResource("6")
+uid = "pw_nidorino"
+species = "Nidorino"
+level = 15
+arena_center = Vector3(-73, 0, 0)
+arena_size = Vector2(12, 12)
+specimen = {
+"ivs": {
+"atk": 31,
+"def": 26,
+"hp": 28,
+"spa": 24,
+"spd": 26,
+"spe": 30
+},
+"nature": "adamant"
+}
+
+[node name="FlagWalls" type="Node3D" parent="." unique_id=262608666]
+
+[node name="Triggers" type="Node3D" parent="." unique_id=1947738014]
+
+[node name="MewMusicTrigger" type="Area3D" parent="Triggers" unique_id=1084604670]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, -2)
+script = ExtResource("7")
+event = "mew_music"
+requires_flags = PackedStringArray()
+blocks_flags = PackedStringArray("night_prologue_done")
+size = Vector3(3, 3, 8)
+
+[node name="MewNightTrigger" type="Area3D" parent="Triggers" unique_id=380205554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52, 0, -2)
+script = ExtResource("7")
+event = "mew_night"
+requires_flags = PackedStringArray()
+blocks_flags = PackedStringArray("night_prologue_done")
+size = Vector3(5, 3, 5)

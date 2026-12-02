@@ -1,0 +1,1111 @@
+{
+ "id": "cinnabar_island",
+ "name": "CINNABAR ISLAND",
+ "rect": [
+  40,
+  214,
+  48,
+  40
+ ],
+ "neighbors": [
+  "route_20",
+  "route_21"
+ ],
+ "paths": [
+  [
+   57.0,
+   226.5,
+   24.0,
+   3.0
+  ],
+  [
+   57.0,
+   236.5,
+   24.0,
+   3.0
+  ],
+  [
+   78.0,
+   229.5,
+   3.0,
+   7.0
+  ],
+  [
+   81.0,
+   226.5,
+   3.0,
+   3.0
+  ],
+  [
+   76.0,
+   224.2,
+   2.0,
+   2.3000000000000114
+  ],
+  [
+   58.5,
+   235.2,
+   2.0,
+   1.3000000000000114
+  ],
+  [
+   66.0,
+   235.2,
+   2.0,
+   1.3000000000000114
+  ],
+  [
+   73.5,
+   235.2,
+   2.0,
+   1.3000000000000114
+  ],
+  [
+   50.0,
+   238.0,
+   7.0,
+   1.5
+  ]
+ ],
+ "courts": [],
+ "water": [
+  {
+   "rect": [
+    40.0,
+    214.0,
+    48.0,
+    3.0
+   ],
+   "level": -0.5,
+   "shores": {
+    "n": "open",
+    "s": "bank",
+    "w": "bank",
+    "e": "open"
+   }
+  },
+  {
+   "rect": [
+    40.0,
+    248.0,
+    48.0,
+    6.0
+   ],
+   "level": -0.5,
+   "shores": {
+    "n": "bank",
+    "s": "bank",
+    "w": "bank",
+    "e": "open"
+   }
+  },
+  {
+   "rect": [
+    40.0,
+    217.0,
+    6.0,
+    31.0
+   ],
+   "level": -0.5,
+   "shores": {
+    "n": "bank",
+    "s": "bank",
+    "w": "bank",
+    "e": "bank"
+   }
+  },
+  {
+   "rect": [
+    84.0,
+    217.0,
+    4.0,
+    31.0
+   ],
+   "level": -0.5,
+   "shores": {
+    "n": "bank",
+    "s": "bank",
+    "w": "bank",
+    "e": "open"
+   }
+  }
+ ],
+ "buildings": [
+  {
+   "id": "cn_gym",
+   "model": "hgss/fuchsia_city/gym",
+   "pos": [
+    77.0,
+    222.08
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "cn_gym_in",
+    "spawn": "cn_gym_door",
+    "target_scene": "res://scenes/interiors/cinnabar_interiors.tscn",
+    "requires_flag": "blaine_lab_done",
+    "locked_lines": [
+     "CINNABAR ISLAND POKéMON GYM",
+     "The door is locked. The leader is out. Maybe someone at the LAB knows where he is."
+    ]
+   },
+   "board": {
+    "text": "CINNABAR ISLAND\nPOKéMON GYM\nLEADER: BLAINE",
+    "color": "#c8452d",
+    "ball": false,
+    "side": 1
+   }
+  },
+  {
+   "id": "cn_lab",
+   "model": "hgss/pallet/lab",
+   "pos": [
+    59.5,
+    233.374
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "cn_lab_in",
+    "spawn": "cn_lab_door",
+    "target_scene": "res://scenes/interiors/cinnabar_interiors.tscn"
+   },
+   "board": {
+    "text": "POKéMON\nLAB",
+    "color": "#3a7ca5",
+    "ball": false,
+    "side": 1
+   }
+  },
+  {
+   "id": "cn_center",
+   "model": "hgss/fuchsia_city/pokecenter",
+   "pos": [
+    67.0,
+    233.126
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "cn_center_in",
+    "spawn": "cn_center_door",
+    "target_scene": "res://scenes/interiors/cinnabar_interiors.tscn"
+   },
+   "board": {
+    "text": "POKéMON\nCENTER",
+    "color": "#d8423a",
+    "ball": true,
+    "side": 1
+   }
+  },
+  {
+   "id": "cn_mart",
+   "model": "hgss/fuchsia_city/pokemart",
+   "pos": [
+    74.5,
+    233.71
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "cn_mart_in",
+    "spawn": "cn_mart_door",
+    "target_scene": "res://scenes/interiors/cinnabar_interiors.tscn"
+   },
+   "board": {
+    "text": "POKé\nMART",
+    "color": "#2f6cc9",
+    "ball": false,
+    "side": 1
+   }
+  }
+ ],
+ "tree_lines": [
+  {
+   "from": [
+    52.0,
+    218.2
+   ],
+   "to": [
+    82.0,
+    218.2
+   ],
+   "rows": 1,
+   "out": [
+    0,
+    -1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  }
+ ],
+ "trees": [],
+ "props": [
+  {
+   "model": "hgss/cerulean_city/cave_mouth",
+   "cave": true,
+   "arch": true,
+   "pos": [
+    51.0,
+    238.2
+   ],
+   "size": [
+    3.2,
+    2.8
+   ],
+   "rot": 0.0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    47.6,
+    219.0
+   ],
+   "scale": 0.96,
+   "rot": 216,
+   "y": 3.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    54.4,
+    219.4
+   ],
+   "scale": 0.96,
+   "rot": 259,
+   "y": 3.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    47.8,
+    233.6
+   ],
+   "scale": 0.96,
+   "rot": 141,
+   "y": 3.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    54.2,
+    234.4
+   ],
+   "scale": 0.96,
+   "rot": 235,
+   "y": 3.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    47.4,
+    227.0
+   ],
+   "scale": 0.96,
+   "rot": 284,
+   "y": 3.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    53.4,
+    243.6
+   ],
+   "scale": 0.8800000000000001,
+   "rot": 66,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    51.6,
+    245.0
+   ],
+   "scale": 0.8800000000000001,
+   "rot": 271,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    82.4,
+    219.2
+   ],
+   "scale": 0.8800000000000001,
+   "rot": 287,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    83.4,
+    220.8
+   ],
+   "scale": 0.8800000000000001,
+   "rot": 279,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    81.6,
+    222.0
+   ],
+   "scale": 0.8800000000000001,
+   "rot": 296,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    47.6,
+    241.0
+   ],
+   "scale": 0.8800000000000001,
+   "rot": 337,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    46.8,
+    243.6
+   ],
+   "scale": 0.8800000000000001,
+   "rot": 244,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/umbrella",
+   "pos": [
+    58.0,
+    244.4
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/umbrella",
+   "pos": [
+    66.0,
+    245.4
+   ],
+   "scale": 0.8,
+   "rot": 180,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/umbrella",
+   "pos": [
+    74.0,
+    244.2
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    62.0,
+    225.0
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    66.0,
+    225.0
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    74.0,
+    225.0
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    80.2,
+    225.0
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    57.8,
+    235.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    61.2,
+    235.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    65.2,
+    235.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    68.8,
+    235.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    72.7,
+    235.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    76.3,
+    235.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    62.0,
+    241.2
+   ],
+   "scale": 1.0,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    70.0,
+    241.2
+   ],
+   "scale": 1.0,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    64.0,
+    221.0
+   ],
+   "scale": 1.0,
+   "rot": 180,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    59.0,
+    229.7
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    64.0,
+    229.7
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    72.0,
+    229.7
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    80.0,
+    229.7
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_stall",
+   "pos": [
+    72.0,
+    241.5
+   ],
+   "scale": 1.0,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_sign_lum",
+   "pos": [
+    70.45,
+    243.0
+   ],
+   "scale": 1.0,
+   "rot": 180,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_stall",
+   "pos": [
+    75.2,
+    241.5
+   ],
+   "scale": 1.0,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_sign_ingredients",
+   "pos": [
+    76.75,
+    243.0
+   ],
+   "scale": 1.0,
+   "rot": 180,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  }
+ ],
+ "fences": [],
+ "flower_beds": [
+  {
+   "center": [
+    64.6,
+    241.2
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    59.4,
+    241.2
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    72.0,
+    241.4
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    76.8,
+    241.4
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    61.4,
+    221.4
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    66.6,
+    221.4
+   ],
+   "radius": 1.0,
+   "tile": true
+  }
+ ],
+ "ledges": [],
+ "ledge_lines": [],
+ "walls": [
+  [
+   40.0,
+   214.0,
+   6.0,
+   1.0
+  ],
+  [
+   83.0,
+   214.0,
+   5.0,
+   1.0
+  ],
+  [
+   40.0,
+   253.0,
+   48.0,
+   1.0
+  ],
+  [
+   40.0,
+   214.0,
+   1.0,
+   40.0
+  ],
+  [
+   87.0,
+   214.0,
+   1.0,
+   3.0
+  ],
+  [
+   87.0,
+   249.0,
+   1.0,
+   5.0
+  ]
+ ],
+ "tall_grass": [],
+ "plateaus": [
+  {
+   "id": "cn_mountain",
+   "rect": [
+    46.0,
+    217.0,
+    10.0,
+    20.0
+   ],
+   "h": 3.0,
+   "ramps": [],
+   "ledges": [],
+   "open": [],
+   "top": "rock"
+  }
+ ],
+ "spawn_zones": [
+  {
+   "name": "CnSeaW",
+   "pos": [
+    43.0,
+    238.0
+   ],
+   "size": [
+    4.0,
+    14.0
+   ],
+   "max": 2,
+   "table": "cinnabar_water",
+   "mode": "swim",
+   "y": 0.0
+  },
+  {
+   "name": "CnSeaS",
+   "pos": [
+    64.0,
+    251.0
+   ],
+   "size": [
+    38.0,
+    4.0
+   ],
+   "max": 3,
+   "table": "cinnabar_water",
+   "mode": "swim",
+   "y": 0.0
+  },
+  {
+   "name": "CnSeaE",
+   "pos": [
+    86.0,
+    232.0
+   ],
+   "size": [
+    3.0,
+    24.0
+   ],
+   "max": 2,
+   "table": "cinnabar_water",
+   "mode": "swim",
+   "y": 0.0
+  },
+  {
+   "name": "CnBeach",
+   "pos": [
+    66.0,
+    245.5
+   ],
+   "size": [
+    30.0,
+    3.0
+   ],
+   "max": 3,
+   "table": "cinnabar_beach",
+   "y": 0.0
+  },
+  {
+   "name": "CnNorthStreet",
+   "pos": [
+    65.0,
+    228.0
+   ],
+   "size": [
+    30.0,
+    2.5
+   ],
+   "max": 2,
+   "table": "cinnabar_ring",
+   "y": 0.0
+  },
+  {
+   "name": "CnSouthStreet",
+   "pos": [
+    66.0,
+    238.0
+   ],
+   "size": [
+    30.0,
+    2.5
+   ],
+   "max": 2,
+   "table": "cinnabar_ring",
+   "y": 0.0
+  },
+  {
+   "name": "CnGarden",
+   "pos": [
+    68.0,
+    241.2
+   ],
+   "size": [
+    18.0,
+    2.0
+   ],
+   "max": 1,
+   "table": "cinnabar_ring",
+   "y": 0.0
+  }
+ ],
+ "npcs": [
+  {
+   "name": "Woman",
+   "node": "NPC_CnWoman",
+   "pos": [
+    70.0,
+    228.0
+   ],
+   "sprite": "npc_woman.png",
+   "facing": 0,
+   "lines": [
+    "CINNABAR GYM's BLAINE is quite the odd fellow.",
+    "He's lived on the island since way before the LAB was built."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Old Man",
+   "node": "NPC_CnOldMan",
+   "pos": [
+    63.0,
+    238.0
+   ],
+   "sprite": "npc_oldman.png",
+   "facing": 0,
+   "lines": [
+    "Scientists conduct experiments in the LAB.",
+    "They even bring fossils back to life there!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Berry Merchant",
+   "node": "NPC_MarketBerries",
+   "pos": [
+    72.0,
+    242.7
+   ],
+   "sprite": "npc_woman.png",
+   "facing": 0,
+   "action": 2,
+   "shop": "cinnabar_berries",
+   "lines": [
+    "Hi there! May I help you?"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Ingredient Merchant",
+   "node": "NPC_MarketIngredients",
+   "pos": [
+    75.2,
+    242.7
+   ],
+   "sprite": "npc_balding_man.png",
+   "facing": 0,
+   "action": 2,
+   "shop": "cinnabar_ingredients",
+   "lines": [
+    "Hi there! May I help you?"
+   ],
+   "y": 0.0
+  }
+ ],
+ "signs": [
+  {
+   "name": "CinnabarEastSign",
+   "pos": [
+    79.0,
+    231.6
+   ],
+   "title": "Sign",
+   "model": "hgss/fuchsia_city/sign_board",
+   "model_scale": 0.8,
+   "lines": [
+    "CINNABAR ISLAND",
+    "The Fiery Town of Burning Desire"
+   ],
+   "frlg": "CinnabarIsland_EventScript_IslandSign",
+   "y": 0.0
+  },
+  {
+   "name": "CinnabarIslandSign",
+   "pos": [
+    70.0,
+    225.6
+   ],
+   "title": "Sign",
+   "model": "hgss/fuchsia_city/sign_board",
+   "model_scale": 0.8,
+   "lines": [
+    "CINNABAR ISLAND",
+    "The Fiery Town of Burning Desire"
+   ],
+   "frlg": "CinnabarIsland_EventScript_IslandSign",
+   "y": 0.0
+  },
+  {
+   "name": "PokemonLabSign",
+   "pos": [
+    62.8,
+    235.4
+   ],
+   "title": "Sign",
+   "model": "hgss/fuchsia_city/sign_board",
+   "model_scale": 0.8,
+   "lines": [
+    "POKéMON LAB"
+   ],
+   "frlg": "CinnabarIsland_EventScript_PokemonLabSign",
+   "y": 0.0
+  },
+  {
+   "name": "CinnabarGymSign",
+   "pos": [
+    81.0,
+    225.2
+   ],
+   "title": "Sign",
+   "model": "hgss/fuchsia_city/sign_board",
+   "model_scale": 0.8,
+   "lines": [
+    "CINNABAR ISLAND POKéMON GYM",
+    "LEADER: BLAINE The Hotheaded Quiz Master!"
+   ],
+   "frlg": "CinnabarIsland_EventScript_GymSign",
+   "y": 0.0
+  }
+ ],
+ "arrivals": [
+  {
+   "name": "cn_center",
+   "pos": [
+    66.0,
+    228.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "cn_south",
+   "pos": [
+    66.0,
+    238.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "cn_landing",
+   "pos": [
+    80.5,
+    232.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "cn_beach",
+   "pos": [
+    66.0,
+    244.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "cn_volcano",
+   "pos": [
+    51.0,
+    240.4
+   ],
+   "y": 0.0
+  }
+ ],
+ "items": [],
+ "triggers": [
+  {
+   "node": "CinnabarGreenTrigger",
+   "event": "cinnabar_green",
+   "pos": [
+    77.0,
+    226.8
+   ],
+   "size": [
+    3.0,
+    3,
+    0.8
+   ],
+   "requires": [
+    "volcano_badge"
+   ],
+   "blocks": [
+    "saffron_open"
+   ],
+   "y": 0.0
+  }
+ ],
+ "cut_trees": [],
+ "trainers": [],
+ "flag_walls": [],
+ "statics": [],
+ "sun_shafts": [],
+ "doors": [
+  {
+   "id": "volcano",
+   "pos": [
+    51.0,
+    238.2
+   ],
+   "spawn": "cn_volcano",
+   "target_scene": "res://scenes/interiors/volcano_interiors.tscn",
+   "target_spawn": "vc_in",
+   "y": 0.0
+  }
+ ],
+ "markers": [
+  {
+   "name": "CnLanding",
+   "pos": [
+    82.0,
+    232.0
+   ],
+   "arena": [
+    4,
+    4
+   ]
+  }
+ ],
+ "volcanoes": [
+  {
+   "pos": [
+    51.0,
+    226.0
+   ],
+   "y": 3.0,
+   "radius": 4.9,
+   "height": 7.5,
+   "crater": 1.7,
+   "seed": 2121
+  }
+ ],
+ "floor": [
+  {
+   "rect": [
+    51.0,
+    243.0,
+    31.0,
+    5.0
+   ],
+   "tex": "sand",
+   "soft": 1.6,
+   "fade": [
+    1,
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "rect": [
+    80.0,
+    224.0,
+    4.0,
+    20.0
+   ],
+   "tex": "sand",
+   "soft": 0.0,
+   "fade": [
+    1,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Pokémon Battle Advanced"
+config/description="Pokémon Battle Advanced — a private, non-commercial HD-2D Pokémon demo."
+config/version="0.6.2a"
+run/main_scene="res://scenes/front/boot.tscn"
+config/features=PackedStringArray("4.7", "Mobile")
+boot_splash/bg_color=Color(0.0941, 0.1412, 0.3137, 1)
+boot_splash/stretch_mode=0
+boot_splash/image="res://splash.png"
+config/icon="res://icon.png"
+run/main_scene.daily_tower_build="res://scenes/front/daily_boot.tscn"
+config/use_custom_user_dir.daily_tower_build=true
+config/custom_user_dir_name.daily_tower_build="PokemonBattleAdvanced-Daily"
+
+[autoload]
+
+Settings="*res://scripts/settings.gd"
+Game="*res://scripts/game.gd"
+Transitions="*res://scripts/transitions.gd"
+Battle="*res://scripts/battle.gd"
+Encounters="*res://scripts/encounters.gd"
+Creatures="*res://scripts/creature_manager.gd"
+Dialogue="*res://scripts/dialogue.gd"
+Progression="*res://scripts/progression.gd"
+Moves="*res://scripts/moves.gd"
+Vfx="*res://scripts/vfx.gd"
+Audio="*res://scripts/audio.gd"
+Story="*res://scripts/story/story.gd"
+Clock="*res://scripts/clock.gd"
+Debug="*res://scripts/debug.gd"
+Touch="*res://scripts/ui/touch_controls.gd"
+Analytics="*res://scripts/analytics.gd"
+Duckpanel="*uid://b34qbf3vt2wch"
+WaterReflections="*res://scripts/world/water_reflections.gd"
+Net="*res://scripts/net/net.gd"
+BattleTower="*res://scripts/challenges/battle_tower.gd"
+DiscordPresence="*res://scripts/discord_presence.gd"
+
+[beckett]
+
+effort_schema=2
+dock_revealed=true
+auto_reload_scenes=true
+
+[discord_rpc_gd]
+
+auto_enabled_plugin=true
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[editor_overrides]
+
+text_editor/behavior/indent/type=0
+text_editor/behavior/indent/size=4
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/duckpanel/plugin.cfg")
+
+[internationalization]
+
+rendering/root_node_layout_direction=1
+
+[layer_names]
+
+3d_render/layer_20="Pallet 3D decor"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
+lights_and_shadows/directional_shadow/size=2048
+camera/depth_of_field/depth_of_field_bokeh_shape=2
+anti_aliasing/quality/msaa_3d=2
+
+[shader_globals]
+
+foliage_mult={
+"type": "vec3",
+"value": Vector3(1, 1, 1)
+}
+wind_dir={
+"type": "vec2",
+"value": Vector2(1, 0)
+}
+wind_strength={
+"type": "float",
+"value": 1.0
+}
+wind_gust={
+"type": "float",
+"value": 0.0
+}
+wind_time={
+"type": "float",
+"value": 0.0
+}
+cast_shrink={
+"type": "float",
+"value": 1.0
+}
+main_cam_pos={
+"type": "vec3",
+"value": Vector3(0, 0, 0)
+}
+weather_map={
+"type": "sampler2D",
+"value": "res://assets/textures/weather_empty.png"
+}
+weather_rain_map={
+"type": "sampler2D",
+"value": "res://assets/textures/weather_empty.png"
+}
+weather_origin={
+"type": "vec2",
+"value": Vector2(0, 0)
+}
+weather_px={
+"type": "float",
+"value": 2.0
+}
+weather_time={
+"type": "float",
+"value": 0.0
+}

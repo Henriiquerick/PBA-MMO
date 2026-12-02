@@ -1,0 +1,63 @@
+{
+ "town": "cinnabar",
+ "scene": "res://scenes/interiors/cinnabar_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "PokemonCenter",
+   "scene": "res://scenes/interiors/cinnabar/PokemonCenter.tscn",
+   "rect": [
+    -7.5,
+    -3.5,
+    15,
+    7
+   ],
+   "spawns": [
+    "cn_center_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PokeMart",
+   "scene": "res://scenes/interiors/cinnabar/PokeMart.tscn",
+   "rect": [
+    50.5,
+    -3.0,
+    11,
+    6
+   ],
+   "spawns": [
+    "cn_mart_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "CinnabarLab",
+   "scene": "res://scenes/interiors/cinnabar/CinnabarLab.tscn",
+   "rect": [
+    88.5,
+    -7.5,
+    47,
+    15
+   ],
+   "spawns": [
+    "cn_lab_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "CinnabarGym",
+   "scene": "res://scenes/interiors/cinnabar/CinnabarGym.tscn",
+   "rect": [
+    153.0,
+    -14.0,
+    30,
+    28
+   ],
+   "spawns": [
+    "cn_gym_in"
+   ],
+   "next": []
+  }
+ ]
+}

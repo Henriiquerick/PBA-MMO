@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://dm4ylqwquyu3v" path="res://scripts/interiors/silph_final_floor.gd" id="1"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="2"]
+
+[node name="SilphFinalFloor" type="Node3D" unique_id=1624380185]
+script = ExtResource("1")
+metadata/location_name = "SILPH CO. / 11F"
+
+[node name="ElevatorArrival" type="Marker3D" parent="." unique_id=1773857139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0.05, 8.5)
+script = ExtResource("2")
+
+[node name="RooftopBattleArrival" type="Marker3D" parent="." unique_id=443187632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.5, 0.05, 0)
+script = ExtResource("2")

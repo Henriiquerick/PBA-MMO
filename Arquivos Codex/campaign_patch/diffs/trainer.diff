@@ -1,0 +1,34 @@
+--- original/trainer.gd
++++ v9/trainer.gd
+@@ -113,6 +113,8 @@
+ 
+ 
+ func can_see(p: Node3D) -> bool:
++	var lan = get_node_or_null("/root/LanCampaign")
++	if lan != null and lan.blocks_trainer(self): return false
+ 	if _def.is_empty() or _spotting or talking or _beaten() or not _gate_open():
+ 		return false
+ 	if _sight_cd > 0.0 or Game.is_busy() or Battle.in_battle or Game.cutscene:
+@@ -153,6 +155,8 @@
+ 
+ 
+ func _beaten() -> bool:
++	var lan = get_node_or_null("/root/LanCampaign")
++	if lan != null and trainer_id in lan.route_trainers: return false
+ 	if trainer_id == "":
+ 		return false
+ 	if Game.flags.get("trainer_%s" % trainer_id, false):
+@@ -236,6 +240,13 @@
+ 
+ 
+ func _battle_sequence(show_intro: bool) -> String:
++	var lan = get_node_or_null("/root/LanCampaign")
++	if lan != null:
++		if lan.can_trigger(self): return await lan.trainer_encounter(self)
++		_spotting = false
++		Game.cutscene = false
++		if Dialogue.player() != null: Dialogue.player().controls_enabled = true
++		return "aborted"
+ 	var p: = Dialogue.player()
+ 	if p == null or (_beaten() and _rm_tier == 0):
+ 		return "aborted"

@@ -1,0 +1,2113 @@
+{
+ "id": "route_15",
+ "name": "ROUTE 15",
+ "rect": [
+  440,
+  104,
+  128,
+  40
+ ],
+ "neighbors": [
+  "route_14",
+  "fuchsia_city"
+ ],
+ "paths": [
+  [
+   558.0,
+   126.5,
+   10.0,
+   4.0
+  ],
+  [
+   537.0,
+   123.5,
+   25.0,
+   4.0
+  ],
+  [
+   514.5,
+   126.5,
+   26.5,
+   4.0
+  ],
+  [
+   499.5,
+   123.5,
+   19.0,
+   4.0
+  ],
+  [
+   485.5,
+   126.5,
+   18.0,
+   4.0
+  ],
+  [
+   472.0,
+   123.5,
+   17.5,
+   4.0
+  ],
+  [
+   440.0,
+   126.5,
+   36.0,
+   4.0
+  ],
+  [
+   545.0,
+   112.0,
+   20.200000000000045,
+   3.0
+  ],
+  [
+   525.0,
+   114.5,
+   24.0,
+   3.0
+  ],
+  [
+   505.0,
+   112.0,
+   24.0,
+   3.0
+  ],
+  [
+   484.0,
+   114.5,
+   25.0,
+   3.0
+  ],
+  [
+   562.2,
+   112.0,
+   2.9999999999998863,
+   14.5
+  ]
+ ],
+ "courts": [],
+ "water": [],
+ "buildings": [
+  {
+   "id": "r15_west_gate",
+   "model": "hgss/route_2/gatehouse",
+   "pos": [
+    450.0,
+    128.5
+   ],
+   "scale": 0.8,
+   "rot": -90.0,
+   "door_dx": 0.0,
+   "door": {
+    "target_scene": "res://scenes/interiors/route_15_interiors.tscn",
+    "target_spawn": "r15_gate_w_in",
+    "spawn": "r15_gate_w_out"
+   },
+   "back_door": {
+    "target_scene": "res://scenes/interiors/route_15_interiors.tscn",
+    "target_spawn": "r15_gate_w_north_in",
+    "spawn": "r15_gate_w_north_out"
+   }
+  }
+ ],
+ "tree_lines": [
+  {
+   "from": [
+    441.0,
+    105.5
+   ],
+   "to": [
+    466.0,
+    105.5
+   ],
+   "rows": 3,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    466.0,
+    105.5
+   ],
+   "to": [
+    490.0,
+    105.5
+   ],
+   "rows": 2,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    490.0,
+    105.5
+   ],
+   "to": [
+    567.0,
+    105.5
+   ],
+   "rows": 3,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    442.0,
+    105.5
+   ],
+   "to": [
+    442.0,
+    122.5
+   ],
+   "rows": 6,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    442.0,
+    133.0
+   ],
+   "to": [
+    442.0,
+    142.0
+   ],
+   "rows": 5,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    562.7,
+    133.2
+   ],
+   "to": [
+    567.3,
+    133.2
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    558.7,
+    133.2
+   ],
+   "to": [
+    561.3,
+    133.2
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    544.5,
+    130.2
+   ],
+   "to": [
+    554.5,
+    130.2
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    537.7,
+    133.2
+   ],
+   "to": [
+    540.3,
+    133.2
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    519.2,
+    133.2
+   ],
+   "to": [
+    536.3,
+    133.2
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    515.2,
+    133.2
+   ],
+   "to": [
+    517.8,
+    133.2
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    507.0,
+    130.2
+   ],
+   "to": [
+    511.0,
+    130.2
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    500.2,
+    133.2
+   ],
+   "to": [
+    502.8,
+    133.2
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    490.2,
+    133.2
+   ],
+   "to": [
+    498.8,
+    133.2
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    486.2,
+    133.2
+   ],
+   "to": [
+    488.8,
+    133.2
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    479.5,
+    130.2
+   ],
+   "to": [
+    482.0,
+    130.2
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    472.7,
+    133.2
+   ],
+   "to": [
+    475.3,
+    133.2
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    441.7,
+    133.2
+   ],
+   "to": [
+    471.3,
+    133.2
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  }
+ ],
+ "trees": [
+  {
+   "pos": [
+    466.0,
+    109.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    466.0,
+    111.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    466.0,
+    113.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    466.0,
+    115.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    466.0,
+    119.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    466.0,
+    121.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    466.0,
+    123.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  }
+ ],
+ "props": [
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    475.0,
+    114.5
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    480.8,
+    114.5
+   ],
+   "scale": 2.620394519924094,
+   "rot": 179,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    480.71,
+    115.54
+   ],
+   "scale": 2.3359709216107203,
+   "rot": 312,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    480.43,
+    116.54
+   ],
+   "scale": 2.4153770285904317,
+   "rot": 3,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    479.98,
+    117.47
+   ],
+   "scale": 3.062196650464285,
+   "rot": 314,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    479.37,
+    118.32
+   ],
+   "scale": 2.864827889501535,
+   "rot": 97,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    478.62,
+    119.03
+   ],
+   "scale": 2.705183399085664,
+   "rot": 229,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    477.75,
+    119.61
+   ],
+   "scale": 2.851141736693549,
+   "rot": 269,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    476.79,
+    120.02
+   ],
+   "scale": 2.856535983452564,
+   "rot": 227,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    475.78,
+    120.25
+   ],
+   "scale": 3.069886296110628,
+   "rot": 177,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    474.74,
+    120.29
+   ],
+   "scale": 2.461932633515355,
+   "rot": 16,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    473.71,
+    120.15
+   ],
+   "scale": 2.91555023203433,
+   "rot": 40,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    472.72,
+    119.83
+   ],
+   "scale": 2.879800810054624,
+   "rot": 349,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    471.8,
+    119.34
+   ],
+   "scale": 2.406761844311287,
+   "rot": 15,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    470.99,
+    118.69
+   ],
+   "scale": 2.3508965757361624,
+   "rot": 193,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    470.31,
+    117.91
+   ],
+   "scale": 3.0801476569618833,
+   "rot": 47,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    469.77,
+    117.02
+   ],
+   "scale": 2.4546151596556447,
+   "rot": 25,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    469.41,
+    116.04
+   ],
+   "scale": 2.7094141942196703,
+   "rot": 26,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    469.41,
+    112.96
+   ],
+   "scale": 2.8021609561108276,
+   "rot": 63,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    469.77,
+    111.98
+   ],
+   "scale": 2.611599235437073,
+   "rot": 114,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    470.31,
+    111.09
+   ],
+   "scale": 2.6468963722193526,
+   "rot": 336,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    470.99,
+    110.31
+   ],
+   "scale": 2.6549861735151996,
+   "rot": 164,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    471.8,
+    109.66
+   ],
+   "scale": 2.7581094887828574,
+   "rot": 309,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    472.72,
+    109.17
+   ],
+   "scale": 3.0170301640924286,
+   "rot": 239,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    473.71,
+    108.85
+   ],
+   "scale": 2.796409902259725,
+   "rot": 328,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    474.74,
+    108.71
+   ],
+   "scale": 2.66216004384495,
+   "rot": 250,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    475.78,
+    108.75
+   ],
+   "scale": 2.8076488266931396,
+   "rot": 237,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    476.79,
+    108.98
+   ],
+   "scale": 2.8740990113560247,
+   "rot": 72,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    477.75,
+    109.39
+   ],
+   "scale": 2.9255055633712783,
+   "rot": 259,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    478.62,
+    109.97
+   ],
+   "scale": 2.4514044816249316,
+   "rot": 275,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    479.37,
+    110.68
+   ],
+   "scale": 2.3082483545804684,
+   "rot": 78,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    479.98,
+    111.53
+   ],
+   "scale": 2.7866340546936823,
+   "rot": 62,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    480.43,
+    112.46
+   ],
+   "scale": 2.904221544098473,
+   "rot": 219,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    480.71,
+    113.46
+   ],
+   "scale": 2.6850805350618407,
+   "rot": 118,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    556.0,
+    121.6
+   ],
+   "scale": 1.0,
+   "rot": 0,
+   "y": 0.0
+  }
+ ],
+ "fences": [
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    568.0,
+    126.0
+   ],
+   "to": [
+    565.4,
+    126.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    562.0,
+    126.0
+   ],
+   "to": [
+    562.0,
+    126.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    562.0,
+    126.0
+   ],
+   "to": [
+    562.0,
+    123.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    562.0,
+    123.0
+   ],
+   "to": [
+    558.0,
+    123.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    558.0,
+    123.0
+   ],
+   "to": [
+    541.0,
+    123.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    541.0,
+    123.0
+   ],
+   "to": [
+    537.0,
+    123.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    537.0,
+    123.0
+   ],
+   "to": [
+    537.0,
+    126.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    537.0,
+    126.0
+   ],
+   "to": [
+    518.5,
+    126.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    518.5,
+    126.0
+   ],
+   "to": [
+    518.5,
+    123.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    518.5,
+    123.0
+   ],
+   "to": [
+    514.5,
+    123.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    514.5,
+    123.0
+   ],
+   "to": [
+    503.5,
+    123.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    503.5,
+    123.0
+   ],
+   "to": [
+    499.5,
+    123.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    499.5,
+    123.0
+   ],
+   "to": [
+    499.5,
+    126.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    499.5,
+    126.0
+   ],
+   "to": [
+    489.5,
+    126.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    489.5,
+    126.0
+   ],
+   "to": [
+    489.5,
+    123.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    489.5,
+    123.0
+   ],
+   "to": [
+    485.5,
+    123.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    485.5,
+    123.0
+   ],
+   "to": [
+    476.0,
+    123.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    476.0,
+    123.0
+   ],
+   "to": [
+    472.0,
+    123.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    472.0,
+    123.0
+   ],
+   "to": [
+    472.0,
+    126.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    472.0,
+    126.0
+   ],
+   "to": [
+    453.5,
+    126.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    446.5,
+    126.0
+   ],
+   "to": [
+    441.0,
+    126.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    568.0,
+    131.0
+   ],
+   "to": [
+    562.0,
+    131.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    562.0,
+    131.0
+   ],
+   "to": [
+    558.0,
+    131.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    558.0,
+    131.0
+   ],
+   "to": [
+    558.0,
+    128.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    558.0,
+    128.0
+   ],
+   "to": [
+    541.0,
+    128.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    541.0,
+    128.0
+   ],
+   "to": [
+    541.0,
+    131.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    541.0,
+    131.0
+   ],
+   "to": [
+    537.0,
+    131.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    537.0,
+    131.0
+   ],
+   "to": [
+    518.5,
+    131.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    518.5,
+    131.0
+   ],
+   "to": [
+    514.5,
+    131.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    514.5,
+    131.0
+   ],
+   "to": [
+    514.5,
+    128.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    514.5,
+    128.0
+   ],
+   "to": [
+    503.5,
+    128.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    503.5,
+    128.0
+   ],
+   "to": [
+    503.5,
+    131.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    503.5,
+    131.0
+   ],
+   "to": [
+    499.5,
+    131.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    499.5,
+    131.0
+   ],
+   "to": [
+    489.5,
+    131.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    489.5,
+    131.0
+   ],
+   "to": [
+    485.5,
+    131.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    485.5,
+    131.0
+   ],
+   "to": [
+    485.5,
+    128.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    485.5,
+    128.0
+   ],
+   "to": [
+    476.0,
+    128.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    476.0,
+    128.0
+   ],
+   "to": [
+    476.0,
+    131.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    476.0,
+    131.0
+   ],
+   "to": [
+    472.0,
+    131.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    472.0,
+    131.0
+   ],
+   "to": [
+    453.5,
+    131.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    446.5,
+    131.0
+   ],
+   "to": [
+    441.0,
+    131.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    466.0,
+    124.0
+   ],
+   "to": [
+    466.0,
+    126.0
+   ]
+  }
+ ],
+ "flower_beds": [
+  {
+   "center": [
+    478.5,
+    121.6
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    481.6,
+    121.2
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    510.4,
+    121.2
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    512.6,
+    121.2
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    520.5,
+    121.8
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    538.0,
+    121.8
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    541.8,
+    121.4
+   ],
+   "radius": 0.8,
+   "tile": true
+  }
+ ],
+ "ledges": [],
+ "ledge_lines": [
+  {
+   "from": [
+    484.0,
+    119.0
+   ],
+   "to": [
+    562.0,
+    119.0
+   ],
+   "dir": "s"
+  }
+ ],
+ "walls": [
+  [
+   440.0,
+   104.0,
+   128.0,
+   1.0
+  ],
+  [
+   440.0,
+   104.0,
+   1.0,
+   22.5
+  ],
+  [
+   440.0,
+   130.5,
+   1.0,
+   13.5
+  ],
+  [
+   440.0,
+   143.0,
+   128.0,
+   1.0
+  ],
+  [
+   567.0,
+   104.0,
+   1.0,
+   22.5
+  ],
+  [
+   567.0,
+   130.5,
+   1.0,
+   13.5
+  ],
+  [
+   459.0,
+   104.0,
+   1.0,
+   22.0
+  ]
+ ],
+ "tall_grass": [
+  {
+   "pos": [
+    470.0,
+    121.8
+   ],
+   "size": [
+    12.0,
+    2.2
+   ],
+   "table": "route_15",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    493.0,
+    121.8
+   ],
+   "size": [
+    10.0,
+    2.2
+   ],
+   "table": "route_15",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    529.0,
+    121.8
+   ],
+   "size": [
+    6.0,
+    2.2
+   ],
+   "table": "route_15",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    548.0,
+    121.8
+   ],
+   "size": [
+    12.0,
+    2.2
+   ],
+   "table": "route_15",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    512.0,
+    116.8
+   ],
+   "size": [
+    6.0,
+    2.0
+   ],
+   "table": "route_15",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    558.0,
+    116.6
+   ],
+   "size": [
+    8.0,
+    1.8
+   ],
+   "table": "route_15",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    454.5,
+    128.5
+   ],
+   "size": [
+    6.0,
+    4.0
+   ],
+   "table": "route_15",
+   "y": 0.0
+  }
+ ],
+ "plateaus": [],
+ "spawn_zones": [
+  {
+   "name": "R15StripW",
+   "pos": [
+    478.0,
+    121.6
+   ],
+   "size": [
+    34,
+    3
+   ],
+   "max": 2,
+   "table": "route_15_grove",
+   "y": 0.0
+  },
+  {
+   "name": "R15StripC",
+   "pos": [
+    515.0,
+    121.6
+   ],
+   "size": [
+    40,
+    3
+   ],
+   "max": 3,
+   "table": "route_15",
+   "y": 0.0
+  },
+  {
+   "name": "R15StripE",
+   "pos": [
+    548.0,
+    121.6
+   ],
+   "size": [
+    24,
+    3
+   ],
+   "max": 2,
+   "table": "route_15_grove",
+   "y": 0.0
+  },
+  {
+   "name": "R15Terrace",
+   "pos": [
+    520.0,
+    117.5
+   ],
+   "size": [
+    60,
+    4
+   ],
+   "max": 3,
+   "table": "route_15",
+   "y": 0.0
+  },
+  {
+   "name": "R15TerraceE",
+   "pos": [
+    550.0,
+    117.0
+   ],
+   "size": [
+    20,
+    6
+   ],
+   "max": 2,
+   "table": "route_15_grove",
+   "y": 0.0
+  },
+  {
+   "name": "R15Clearing",
+   "pos": [
+    476.0,
+    115.0
+   ],
+   "size": [
+    16,
+    10
+   ],
+   "max": 3,
+   "table": "route_15",
+   "y": 0.0
+  },
+  {
+   "name": "R15Nook",
+   "pos": [
+    462.0,
+    118.0
+   ],
+   "size": [
+    6,
+    12
+   ],
+   "max": 1,
+   "table": "route_15_grove",
+   "y": 0.0
+  }
+ ],
+ "npcs": [
+  {
+   "name": "Cooltrainer",
+   "node": "NPC_R15Birder",
+   "pos": [
+    560.0,
+    121.6
+   ],
+   "sprite": "npc_hiker.png",
+   "facing": 1,
+   "lines": [
+    "A huge bird nests at the far west end of the terrace.",
+    "Climb up by the gap in the ledge, just east of me, and follow the sand road to the clearing."
+   ],
+   "y": 0.0
+  }
+ ],
+ "signs": [
+  {
+   "name": "Route15Sign",
+   "pos": [
+    506.0,
+    121.4
+   ],
+   "title": "Sign",
+   "model": "hgss/route_1/sign_route",
+   "model_scale": 0.8,
+   "lines": [
+    "ROUTE 15",
+    "West to FUCHSIA CITY"
+   ],
+   "frlg": "Route15_EventScript_RouteSign",
+   "y": 0.0
+  }
+ ],
+ "arrivals": [
+  {
+   "name": "r15_east",
+   "pos": [
+    565.0,
+    128.5
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "r15_strip",
+   "pos": [
+    530.0,
+    121.4
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "r15_terrace",
+   "pos": [
+    555.0,
+    113.5
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "r15_clearing",
+   "pos": [
+    488.0,
+    113.5
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "r15_gate",
+   "pos": [
+    458.5,
+    128.5
+   ],
+   "y": 0.0
+  }
+ ],
+ "items": [
+  {
+   "uid": "r15_tm18",
+   "item": "tm18",
+   "count": 1,
+   "pos": [
+    462.0,
+    117.0
+   ],
+   "hidden": false,
+   "needs": "cut",
+   "y": 0.0
+  },
+  {
+   "uid": "r15_great_ball",
+   "item": "great_ball",
+   "count": 1,
+   "pos": [
+    485.0,
+    116.0
+   ],
+   "hidden": false,
+   "y": 0.0
+  },
+  {
+   "uid": "r15_pecha",
+   "item": "pecha_berry",
+   "count": 1,
+   "pos": [
+    508.0,
+    121.4
+   ],
+   "hidden": true,
+   "y": 0.0
+  },
+  {
+   "uid": "r15_super_potion",
+   "item": "super_potion",
+   "count": 1,
+   "pos": [
+    561.5,
+    120.4
+   ],
+   "hidden": false,
+   "y": 0.0
+  },
+  {
+   "uid": "r15_hyper_potion",
+   "item": "hyper_potion",
+   "count": 1,
+   "pos": [
+    479.0,
+    120.8
+   ],
+   "hidden": true,
+   "y": 0.0
+  }
+ ],
+ "triggers": [],
+ "cut_trees": [
+  {
+   "uid": "r15_cut_nook",
+   "pos": [
+    466.0,
+    117.0
+   ],
+   "y": 0.0
+  }
+ ],
+ "trainers": [
+  {
+   "id": "route15_ernest",
+   "node": "Trainer_ernest",
+   "pos": [
+    552.0,
+    123.75
+   ],
+   "facing": 0,
+   "sight": 5.0,
+   "y": 0.0
+  },
+  {
+   "id": "route15_alex",
+   "node": "Trainer_alex",
+   "pos": [
+    544.0,
+    123.75
+   ],
+   "facing": 0,
+   "sight": 5.0,
+   "y": 0.0
+  },
+  {
+   "id": "route15_grace",
+   "node": "Trainer_grace",
+   "pos": [
+    530.0,
+    126.75
+   ],
+   "facing": 0,
+   "sight": 5.0,
+   "y": 0.0
+  },
+  {
+   "id": "route15_olivia",
+   "node": "Trainer_olivia",
+   "pos": [
+    522.0,
+    126.75
+   ],
+   "facing": 0,
+   "sight": 5.0,
+   "y": 0.0
+  },
+  {
+   "id": "route15_kindra",
+   "node": "Trainer_kindra",
+   "pos": [
+    508.0,
+    123.75
+   ],
+   "facing": 0,
+   "sight": 5.0,
+   "y": 0.0
+  },
+  {
+   "id": "route15_chester",
+   "node": "Trainer_chester",
+   "pos": [
+    493.0,
+    130.25
+   ],
+   "facing": 3,
+   "sight": 5.0,
+   "y": 0.0
+  },
+  {
+   "id": "route15_edwin",
+   "node": "Trainer_edwin",
+   "pos": [
+    479.0,
+    123.75
+   ],
+   "facing": 0,
+   "sight": 5.0,
+   "y": 0.0
+  },
+  {
+   "id": "route15_yazmin",
+   "node": "Trainer_yazmin",
+   "pos": [
+    463.0,
+    126.75
+   ],
+   "facing": 0,
+   "sight": 5.0,
+   "y": 0.0
+  },
+  {
+   "id": "route15_becky",
+   "node": "Trainer_becky",
+   "pos": [
+    553.0,
+    111.75
+   ],
+   "facing": 0,
+   "sight": 5.0,
+   "avoidable": true,
+   "y": 0.0
+  },
+  {
+   "id": "route15_ron_mya",
+   "node": "Trainer_ron_mya",
+   "pos": [
+    519.5,
+    111.75
+   ],
+   "facing": 0,
+   "sight": 5.0,
+   "avoidable": true,
+   "y": 0.0
+  },
+  {
+   "id": "route15_celia",
+   "node": "Trainer_celia",
+   "pos": [
+    495.0,
+    114.25
+   ],
+   "facing": 0,
+   "sight": 5.0,
+   "avoidable": true,
+   "y": 0.0
+  }
+ ],
+ "flag_walls": [],
+ "statics": [
+  {
+   "uid": "r15_boss",
+   "species": "Dodrio",
+   "level": 33,
+   "pos": [
+    475.0,
+    114.5
+   ],
+   "hidden": true,
+   "facing": 0,
+   "arena": {
+    "center": [
+     475.0,
+     114.5
+    ],
+    "size": [
+     12.0,
+     12.0
+    ]
+   },
+   "y": 0.0
+  }
+ ],
+ "sun_shafts": [],
+ "doors": [],
+ "markers": [
+  {
+   "name": "R15RingErnest",
+   "pos": [
+    553.5,
+    125.5
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R15RingAlex",
+   "pos": [
+    545.5,
+    125.5
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R15RingGrace",
+   "pos": [
+    531.5,
+    128.5
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R15RingOlivia",
+   "pos": [
+    523.5,
+    128.5
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R15RingKindra",
+   "pos": [
+    509.5,
+    125.5
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R15RingChester",
+   "pos": [
+    494.5,
+    128.5
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R15RingEdwin",
+   "pos": [
+    480.5,
+    125.5
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R15RingYazmin",
+   "pos": [
+    464.5,
+    128.5
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R15RingBecky",
+   "pos": [
+    554.5,
+    113.5
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R15RingRonMya",
+   "pos": [
+    521.0,
+    113.5
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R15RingCelia",
+   "pos": [
+    496.5,
+    116.0
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "town": "fuchsia",
+ "scene": "res://scenes/interiors/fuchsia_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "PokeMart",
+   "scene": "res://scenes/interiors/fuchsia/PokeMart.tscn",
+   "rect": [
+    -5.5,
+    -3.0,
+    11,
+    6
+   ],
+   "spawns": [
+    "fc_mart_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PokemonCenter",
+   "scene": "res://scenes/interiors/fuchsia/PokemonCenter.tscn",
+   "rect": [
+    48.5,
+    -3.5,
+    15,
+    7
+   ],
+   "spawns": [
+    "fc_center_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "FuchsiaHouse1",
+   "scene": "res://scenes/interiors/fuchsia/FuchsiaHouse1.tscn",
+   "rect": [
+    106.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "fc_house1_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "FuchsiaHouse2",
+   "scene": "res://scenes/interiors/fuchsia/FuchsiaHouse2.tscn",
+   "rect": [
+    162.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "fc_house2_in",
+    "fc_house2_back_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "FuchsiaHouse3",
+   "scene": "res://scenes/interiors/fuchsia/FuchsiaHouse3.tscn",
+   "rect": [
+    218.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "fc_house3_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "FuchsiaSafariEntrance",
+   "scene": "res://scenes/interiors/fuchsia/FuchsiaSafariEntrance.tscn",
+   "rect": [
+    275.5,
+    -3.5,
+    9,
+    7
+   ],
+   "spawns": [
+    "fc_safari_in",
+    "fc_safari_back_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "FuchsiaSafariOffice",
+   "scene": "res://scenes/interiors/fuchsia/FuchsiaSafariOffice.tscn",
+   "rect": [
+    326.0,
+    -4.0,
+    20,
+    8
+   ],
+   "spawns": [
+    "fc_safari_office_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "FuchsiaWardensHouse",
+   "scene": "res://scenes/interiors/fuchsia/FuchsiaWardensHouse.tscn",
+   "rect": [
+    385.5,
+    -4.0,
+    13,
+    8
+   ],
+   "spawns": [
+    "fc_warden_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "FuchsiaGym",
+   "scene": "res://scenes/interiors/fuchsia/FuchsiaGym.tscn",
+   "rect": [
+    434.0,
+    -12.0,
+    28,
+    24
+   ],
+   "spawns": [
+    "fc_gym_in"
+   ],
+   "next": []
+  }
+ ]
+}

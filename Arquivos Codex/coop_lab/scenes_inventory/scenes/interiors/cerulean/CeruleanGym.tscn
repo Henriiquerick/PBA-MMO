@@ -1,0 +1,711 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://m7wldfr8fec3" path="res://scripts/room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dbqywpkmxyyvt" path="res://assets/textures/interior/floor_pool.png" id="2"]
+[ext_resource type="Script" uid="uid://yrfg23f4m3e6" path="res://scripts/world/trampoline.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://b3nd7waksdxgd" path="res://assets/textures/interior/rim_canvas.png" id="4"]
+[ext_resource type="Script" uid="uid://dii8e1rbaonah" path="res://scripts/world/buoy.gd" id="5"]
+[ext_resource type="Script" uid="uid://d1l5p7hown3so" path="res://scripts/interiors/prop_model.gd" id="6"]
+[ext_resource type="Script" uid="uid://bb4cnwqjekehv" path="res://scripts/prop.gd" id="7"]
+[ext_resource type="Texture2D" uid="uid://bmxpondg3qdmd" path="res://assets/textures/interior/gym_sky_trees.png" id="8"]
+[ext_resource type="Script" uid="uid://d3p564y65qeaf" path="res://scripts/interiors/sprite_prop.gd" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="10"]
+[ext_resource type="Texture2D" uid="uid://cvwah7p3yxbu1" path="res://assets/sprites/npc_gym_guide.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://dxd2mw0js4nud" path="res://assets/sprites/npc_worker.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://b7n6omo444yle" path="res://assets/sprites/npc_lass.png" id="13"]
+[ext_resource type="Script" uid="uid://cg51640j4full" path="res://scripts/trainer.gd" id="14"]
+[ext_resource type="Texture2D" uid="uid://drks41i7ylux4" path="res://assets/sprites/hd2d/NPC_149_Gym_Leader_Misty.png" id="15"]
+[ext_resource type="Script" uid="uid://yxgvua1cdfmf" path="res://scripts/interiors/pool_sequence.gd" id="16"]
+[ext_resource type="Script" uid="uid://brvq78t3lsuci" path="res://scripts/interiors/cam_bounds.gd" id="17"]
+[ext_resource type="Script" uid="uid://cxq8n5xraeuj5" path="res://scripts/interiors/glass_pane.gd" id="18"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="19"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="20"]
+
+[node name="CeruleanGym" type="Node3D" unique_id=88433974]
+metadata/music = "music/indoors"
+metadata/env = "res://resources/look/cerulean_gym_env.tres"
+metadata/sun_scale = 1.0
+
+[node name="Room" type="Node3D" parent="." unique_id=56408096]
+script = ExtResource("1")
+water = [Rect2(-5, -3.5, 10, 7)]
+water_gaps = [Rect2(-1.3, -1.3, 2.6, 2.6), Rect2(-4.4, -1.6, 3.2, 3.2), Rect2(1.2, -1.6, 3.2, 3.2), Rect2(-1.6, -3.9, 3.2, 3.2), Rect2(-1.6, 0.7, 3.2, 3.2), Rect2(-3.733, -1.7, 3.4, 3.4), Rect2(0.333, -1.7, 3.4, 3.4)]
+size = Vector2(24, 17)
+wall_height = 1.15
+floor_texture = ExtResource("2")
+wall_texture = ExtResource("2")
+wall_tint = Color(0.9, 0.98, 1, 1)
+exit_width = 2.5
+wainscot_height = 1.0
+wainscot_color = Color(0.36, 0.72, 0.74, 1)
+
+[node name="Trampoline" type="StaticBody3D" parent="." unique_id=1666410845]
+script = ExtResource("3")
+pool = Rect2(-5, -3.5, 10, 7)
+band = 0.65
+height = 0.04
+texture = ExtResource("4")
+
+[node name="Buoys" type="Node3D" parent="." unique_id=1444489164]
+
+[node name="Buoy0" type="AnimatableBody3D" parent="Buoys" unique_id=247412521]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, 0)
+script = ExtResource("5")
+radius = 0.7
+water_y = -0.08
+crown = true
+
+[node name="Buoy1" type="AnimatableBody3D" parent="Buoys" unique_id=1240159273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.8, -0.25, 0)
+script = ExtResource("5")
+radius = 1.0
+phase = 1.1
+water_y = -0.08
+
+[node name="Buoy2" type="AnimatableBody3D" parent="Buoys" unique_id=1868417415]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8, -0.25, 0)
+script = ExtResource("5")
+radius = 1.0
+phase = 2.3
+water_y = -0.08
+
+[node name="Buoy3" type="AnimatableBody3D" parent="Buoys" unique_id=1382263495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, -2.3)
+script = ExtResource("5")
+radius = 1.0
+phase = 3.4
+water_y = -0.08
+
+[node name="Buoy4" type="AnimatableBody3D" parent="Buoys" unique_id=1548119604]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, 2.3)
+script = ExtResource("5")
+radius = 1.0
+phase = 4.6
+water_y = -0.08
+
+[node name="Buoy5" type="AnimatableBody3D" parent="Buoys" unique_id=751325918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.033, -0.25, 0)
+script = ExtResource("5")
+radius = 1.1
+phase = 0.6
+water_y = -0.08
+
+[node name="Buoy6" type="AnimatableBody3D" parent="Buoys" unique_id=851368021]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.033, -0.25, 0)
+script = ExtResource("5")
+radius = 1.1
+phase = 1.9
+water_y = -0.08
+
+[node name="Props" type="Node3D" parent="." unique_id=318761108]
+
+[node name="Deck" type="Node3D" parent="Props" unique_id=1408884118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6.88)
+script = ExtResource("6")
+base = "res://assets/models/cerulean_gym_kit/"
+model = "leader_deck"
+model_scale = 6.0
+model_stretch = Vector3(1, 0.48, 0.7)
+collide = false
+
+[node name="DeckTop" type="Node3D" parent="Props" unique_id=1002617777]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.18)
+visible = false
+script = ExtResource("7")
+size = Vector3(5.9, 0.3, 2.44)
+color = Color(0, 0, 0, 1)
+walkable_ground = true
+
+[node name="DeckRamp" type="Node3D" parent="Props" unique_id=1156713560]
+transform = Transform3D(1, 0, 0, 0, 0.8944272, -0.4472136, 0, 0.4472136, 0.8944272, 0, 0.06055728, -5.66)
+visible = false
+script = ExtResource("7")
+size = Vector3(5.9, 0.2, 0.6708204)
+color = Color(0, 0, 0, 1)
+walkable_ground = true
+
+[node name="StandW0" type="Node3D" parent="Props" unique_id=1454426187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.15, 0, -2.45)
+script = ExtResource("6")
+base = "res://assets/models/cerulean_gym_kit/"
+model = "stand_section"
+rot = 90.0
+model_scale = 5.0
+collide = false
+
+[node name="StandW1" type="Node3D" parent="Props" unique_id=214734410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.15, 0, 2.45)
+script = ExtResource("6")
+base = "res://assets/models/cerulean_gym_kit/"
+model = "stand_section"
+rot = 90.0
+model_scale = 5.0
+collide = false
+
+[node name="StandColW" type="Node3D" parent="Props" unique_id=1789685425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.15, 0, 0)
+visible = false
+script = ExtResource("7")
+size = Vector3(3.6, 2.6, 9.8)
+color = Color(0, 0, 0, 1)
+
+[node name="StandE0" type="Node3D" parent="Props" unique_id=1131014527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.15, 0, -2.45)
+script = ExtResource("6")
+base = "res://assets/models/cerulean_gym_kit/"
+model = "stand_section"
+rot = -90.0
+model_scale = 5.0
+collide = false
+
+[node name="StandE1" type="Node3D" parent="Props" unique_id=1813196291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.15, 0, 2.45)
+script = ExtResource("6")
+base = "res://assets/models/cerulean_gym_kit/"
+model = "stand_section"
+rot = -90.0
+model_scale = 5.0
+collide = false
+
+[node name="StandColE" type="Node3D" parent="Props" unique_id=702845251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.15, 0, 0)
+visible = false
+script = ExtResource("7")
+size = Vector3(3.6, 2.6, 9.8)
+color = Color(0, 0, 0, 1)
+
+[node name="BannerW" type="Node3D" parent="Props" unique_id=104876277]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 1.6, -8.3)
+script = ExtResource("6")
+base = "res://assets/models/cerulean_gym_kit/"
+model = "banner"
+model_scale = 2.4
+collide = false
+
+[node name="PlanterWN" type="Node3D" parent="Props" unique_id=2024917708]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.4, 0, -7.3)
+script = ExtResource("6")
+base = "res://assets/models/cerulean_gym_kit/"
+model = "planter"
+model_scale = 1.1
+
+[node name="PlanterWS" type="Node3D" parent="Props" unique_id=1590298745]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.4, 0, 7.3)
+script = ExtResource("6")
+base = "res://assets/models/cerulean_gym_kit/"
+model = "planter"
+model_scale = 1.1
+
+[node name="BannerE" type="Node3D" parent="Props" unique_id=2103446328]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 1.6, -8.3)
+script = ExtResource("6")
+base = "res://assets/models/cerulean_gym_kit/"
+model = "banner"
+model_scale = 2.4
+collide = false
+
+[node name="PlanterEN" type="Node3D" parent="Props" unique_id=1554914762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.4, 0, -7.3)
+script = ExtResource("6")
+base = "res://assets/models/cerulean_gym_kit/"
+model = "planter"
+model_scale = 1.1
+
+[node name="PlanterES" type="Node3D" parent="Props" unique_id=1726339051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.4, 0, 7.3)
+script = ExtResource("6")
+base = "res://assets/models/cerulean_gym_kit/"
+model = "planter"
+model_scale = 1.1
+
+[node name="Ladder0" type="Node3D" parent="Props" unique_id=1100932116]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.55, -0.75, -3.4)
+script = ExtResource("6")
+base = "res://assets/models/cerulean_gym_kit/"
+model = "pool_ladder"
+model_scale = 1.5
+collide = false
+
+[node name="Ladder1" type="Node3D" parent="Props" unique_id=295884110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.55, -0.75, -3.4)
+script = ExtResource("6")
+base = "res://assets/models/cerulean_gym_kit/"
+model = "pool_ladder"
+model_scale = 1.5
+collide = false
+
+[node name="Ladder2" type="Node3D" parent="Props" unique_id=419850042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.55, -0.75, 3.4)
+script = ExtResource("6")
+base = "res://assets/models/cerulean_gym_kit/"
+model = "pool_ladder"
+rot = 180.0
+model_scale = 1.5
+collide = false
+
+[node name="Ladder3" type="Node3D" parent="Props" unique_id=2050771031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.55, -0.75, 3.4)
+script = ExtResource("6")
+base = "res://assets/models/cerulean_gym_kit/"
+model = "pool_ladder"
+rot = 180.0
+model_scale = 1.5
+collide = false
+
+[node name="SkyN0" type="Node3D" parent="Props" unique_id=612954186]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.8, -3.3, -12.5)
+script = ExtResource("7")
+size = Vector3(18.8, 14, 0.05)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("8")
+uv_fit = true
+unshaded = true
+collide = false
+
+[node name="SkyN1" type="Node3D" parent="Props" unique_id=598726220]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -3.3, -12.5)
+script = ExtResource("7")
+size = Vector3(18.8, 14, 0.05)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("8")
+uv_fit = true
+unshaded = true
+collide = false
+
+[node name="SkyN2" type="Node3D" parent="Props" unique_id=2014176064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.8, -3.3, -12.5)
+script = ExtResource("7")
+size = Vector3(18.8, 14, 0.05)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("8")
+uv_fit = true
+unshaded = true
+collide = false
+
+[node name="SkyW0" type="Node3D" parent="Props" unique_id=1367961483]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -16, -3.3, -11.4)
+script = ExtResource("7")
+size = Vector3(18.8, 14, 0.05)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("8")
+uv_fit = true
+unshaded = true
+collide = false
+
+[node name="SkyW1" type="Node3D" parent="Props" unique_id=301885051]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -16, -3.3, 7.4)
+script = ExtResource("7")
+size = Vector3(18.8, 14, 0.05)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("8")
+uv_fit = true
+unshaded = true
+collide = false
+
+[node name="SkyE0" type="Node3D" parent="Props" unique_id=1505577087]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 16, -3.3, -11.4)
+script = ExtResource("7")
+size = Vector3(18.8, 14, 0.05)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("8")
+uv_fit = true
+unshaded = true
+collide = false
+
+[node name="SkyE1" type="Node3D" parent="Props" unique_id=1386997214]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 16, -3.3, 7.4)
+script = ExtResource("7")
+size = Vector3(18.8, 14, 0.05)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("8")
+uv_fit = true
+unshaded = true
+collide = false
+
+[node name="SillN" type="Node3D" parent="Props" unique_id=786432286]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.07, -8.5)
+script = ExtResource("7")
+size = Vector3(24.2, 0.16, 0.18)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="HeadN" type="Node3D" parent="Props" unique_id=565526869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.88, -8.5)
+script = ExtResource("7")
+size = Vector3(24.2, 0.24, 0.2)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionN1" type="Node3D" parent="Props" unique_id=25977318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, 1.15, -8.5)
+script = ExtResource("7")
+size = Vector3(0.12, 3.85, 0.14)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionN2" type="Node3D" parent="Props" unique_id=1096065684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 1.15, -8.5)
+script = ExtResource("7")
+size = Vector3(0.12, 3.85, 0.14)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionN3" type="Node3D" parent="Props" unique_id=1833678407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 1.15, -8.5)
+script = ExtResource("7")
+size = Vector3(0.12, 3.85, 0.14)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionN4" type="Node3D" parent="Props" unique_id=1543085350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, -8.5)
+script = ExtResource("7")
+size = Vector3(0.12, 3.85, 0.14)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionN5" type="Node3D" parent="Props" unique_id=1591604729]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.15, -8.5)
+script = ExtResource("7")
+size = Vector3(0.12, 3.85, 0.14)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionN6" type="Node3D" parent="Props" unique_id=1977360867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 1.15, -8.5)
+script = ExtResource("7")
+size = Vector3(0.12, 3.85, 0.14)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionN7" type="Node3D" parent="Props" unique_id=1269366312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 1.15, -8.5)
+script = ExtResource("7")
+size = Vector3(0.12, 3.85, 0.14)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="SillW" type="Node3D" parent="Props" unique_id=124485204]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 1.07, 0)
+script = ExtResource("7")
+size = Vector3(0.18, 0.16, 17)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="HeadW" type="Node3D" parent="Props" unique_id=569718239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 4.88, 0)
+script = ExtResource("7")
+size = Vector3(0.2, 0.24, 17)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionW0" type="Node3D" parent="Props" unique_id=1565949898]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 1.15, -8.5)
+script = ExtResource("7")
+size = Vector3(0.14, 3.85, 0.12)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionW1" type="Node3D" parent="Props" unique_id=1312604786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 1.15, -5.6666665)
+script = ExtResource("7")
+size = Vector3(0.14, 3.85, 0.12)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionW2" type="Node3D" parent="Props" unique_id=2001302944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 1.15, -2.8333333)
+script = ExtResource("7")
+size = Vector3(0.14, 3.85, 0.12)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionW3" type="Node3D" parent="Props" unique_id=1485725492]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 1.15, 0)
+script = ExtResource("7")
+size = Vector3(0.14, 3.85, 0.12)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionW4" type="Node3D" parent="Props" unique_id=1069542454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 1.15, 2.8333333)
+script = ExtResource("7")
+size = Vector3(0.14, 3.85, 0.12)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionW5" type="Node3D" parent="Props" unique_id=761234297]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 1.15, 5.6666665)
+script = ExtResource("7")
+size = Vector3(0.14, 3.85, 0.12)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionW6" type="Node3D" parent="Props" unique_id=907041882]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 1.15, 8.5)
+script = ExtResource("7")
+size = Vector3(0.14, 3.85, 0.12)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="SillE" type="Node3D" parent="Props" unique_id=349468314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1.07, 0)
+script = ExtResource("7")
+size = Vector3(0.18, 0.16, 17)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="HeadE" type="Node3D" parent="Props" unique_id=1196514426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 4.88, 0)
+script = ExtResource("7")
+size = Vector3(0.2, 0.24, 17)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionE0" type="Node3D" parent="Props" unique_id=149011142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1.15, -8.5)
+script = ExtResource("7")
+size = Vector3(0.14, 3.85, 0.12)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionE1" type="Node3D" parent="Props" unique_id=481248553]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1.15, -5.6666665)
+script = ExtResource("7")
+size = Vector3(0.14, 3.85, 0.12)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionE2" type="Node3D" parent="Props" unique_id=1790742951]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1.15, -2.8333333)
+script = ExtResource("7")
+size = Vector3(0.14, 3.85, 0.12)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionE3" type="Node3D" parent="Props" unique_id=273788432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1.15, 0)
+script = ExtResource("7")
+size = Vector3(0.14, 3.85, 0.12)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionE4" type="Node3D" parent="Props" unique_id=352850258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1.15, 2.8333333)
+script = ExtResource("7")
+size = Vector3(0.14, 3.85, 0.12)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionE5" type="Node3D" parent="Props" unique_id=180283806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1.15, 5.6666665)
+script = ExtResource("7")
+size = Vector3(0.14, 3.85, 0.12)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="MullionE6" type="Node3D" parent="Props" unique_id=563155474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1.15, 8.5)
+script = ExtResource("7")
+size = Vector3(0.14, 3.85, 0.12)
+color = Color(0.62, 0.69, 0.76, 1)
+collide = false
+
+[node name="Coral0_0" type="Node3D" parent="Props" unique_id=759297200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0.6, -7.5)
+script = ExtResource("9")
+texture = "res://assets/sprites/foliage/cerulean_gym/coral_red_branch.png"
+height = 0.75
+shadow = false
+
+[node name="Coral0_1" type="Node3D" parent="Props" unique_id=1822630583]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.15, 0.6, -7.45)
+script = ExtResource("9")
+texture = "res://assets/sprites/foliage/cerulean_gym/coral_peach_fan.png"
+height = 0.6
+shadow = false
+
+[node name="Coral0_2" type="Node3D" parent="Props" unique_id=1376425626]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.4, 0.6, -7.05)
+script = ExtResource("9")
+texture = "res://assets/sprites/foliage/cerulean_gym/coral_orange_tubes.png"
+height = 0.5
+shadow = false
+
+[node name="Coral1_0" type="Node3D" parent="Props" unique_id=807907888]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.15, 0.6, -7.5)
+script = ExtResource("9")
+texture = "res://assets/sprites/foliage/cerulean_gym/coral_pink_anemone.png"
+height = 0.75
+shadow = false
+
+[node name="Coral1_1" type="Node3D" parent="Props" unique_id=1242685175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0.6, -7.45)
+script = ExtResource("9")
+texture = "res://assets/sprites/foliage/cerulean_gym/coral_lavender_branch.png"
+height = 0.6
+shadow = false
+
+[node name="Coral1_2" type="Node3D" parent="Props" unique_id=2137327633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.4, 0.6, -7.05)
+script = ExtResource("9")
+texture = "res://assets/sprites/foliage/cerulean_gym/coral_brain_dome.png"
+height = 0.5
+shadow = false
+
+[node name="Coral2_0" type="Node3D" parent="Props" unique_id=766615433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0.6, 7.1)
+script = ExtResource("9")
+texture = "res://assets/sprites/foliage/cerulean_gym/coral_teal_staghorn.png"
+height = 0.75
+shadow = false
+
+[node name="Coral2_1" type="Node3D" parent="Props" unique_id=754532300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.15, 0.6, 7.15)
+script = ExtResource("9")
+texture = "res://assets/sprites/foliage/cerulean_gym/coral_red_peach_clump.png"
+height = 0.6
+shadow = false
+
+[node name="Coral2_2" type="Node3D" parent="Props" unique_id=450999640]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.4, 0.6, 7.55)
+script = ExtResource("9")
+texture = "res://assets/sprites/foliage/cerulean_gym/coral_red_branch.png"
+height = 0.5
+shadow = false
+
+[node name="Coral3_0" type="Node3D" parent="Props" unique_id=1804094157]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.15, 0.6, 7.1)
+script = ExtResource("9")
+texture = "res://assets/sprites/foliage/cerulean_gym/coral_peach_fan.png"
+height = 0.75
+shadow = false
+
+[node name="Coral3_1" type="Node3D" parent="Props" unique_id=293725592]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0.6, 7.15)
+script = ExtResource("9")
+texture = "res://assets/sprites/foliage/cerulean_gym/coral_orange_tubes.png"
+height = 0.6
+shadow = false
+
+[node name="Coral3_2" type="Node3D" parent="Props" unique_id=166859497]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.4, 0.6, 7.55)
+script = ExtResource("9")
+texture = "res://assets/sprites/foliage/cerulean_gym/coral_pink_anemone.png"
+height = 0.5
+shadow = false
+
+[node name="Lamp0" type="OmniLight3D" parent="." unique_id=653072286]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 4.6, 0)
+light_color = Color(1, 0.98, 0.94, 1)
+light_energy = 1.4
+light_size = 0.5
+omni_range = 13.0
+
+[node name="Lamp1" type="OmniLight3D" parent="." unique_id=394869247]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 4.6, 0)
+light_color = Color(1, 0.98, 0.94, 1)
+light_energy = 1.4
+light_size = 0.5
+omni_range = 13.0
+
+[node name="Lamp2" type="OmniLight3D" parent="." unique_id=1218136149]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.4, -6.88)
+light_color = Color(1, 0.95, 0.85, 1)
+light_energy = 1.1
+light_size = 0.5
+omni_range = 7.0
+
+[node name="NPC_GymGuide" parent="." unique_id=969358334 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6, 0, 6.6)
+npc_name = "Gym Guide"
+sprite_sheet = ExtResource("11")
+lines = PackedStringArray("Hiya! This whole hall is one big\npool, and every fight is on it.", "See the two BUOYS? LUIS and DIANA\nfight you on those. Hop pad to pad:\na real JUMP clears the gap.", "MISTY raises five of her own for\nher battle.", "Watch the low blue rim - land on it\nand it bounces you high!", "WATER POKéMON have it easy.\nThey swim and dive straight\nacross.", "One rule here: you may use as many\nPOKéMON as your opponent has.", "SWIMMER LUIS has 2, PICNICKER DIANA\nhas 1, and MISTY has 2.", "Beat LUIS and DIANA on the side\nwalks, then MISTY waits on her deck.")
+
+[node name="NPC_LuisAway" parent="." unique_id=872561910 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6, 0, 0.4)
+npc_name = "Swimmer Luis"
+sprite_sheet = ExtResource("12")
+lines = PackedStringArray("MISTY isn\'t here. She rushed off to\nthe cape at the end of ROUTE 25.", "A wild GYARADOS went berserk out\nthere, and she took it on herself.", "Those ROCKET creeps picked the day\nshe was gone to rob a house in town.")
+start_facing = 2
+hidden_by_flag = "gyarados_done"
+
+[node name="NPC_DianaAway" parent="." unique_id=1619535680 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6, 0, -0.4)
+npc_name = "Picnicker Diana"
+sprite_sheet = ExtResource("13")
+lines = PackedStringArray("Our leader went out to the cape,\nnorth along ROUTE 24 and 25.", "Cross the NUGGET BRIDGE and keep\ngoing east. You can\'t miss it.", "Come back after, and we\'ll battle\nyou properly!")
+start_facing = 1
+hidden_by_flag = "gyarados_done"
+
+[node name="Trainer_Luis" parent="." unique_id=1562620223 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6, 0, 0.4)
+script = ExtResource("14")
+trainer_id = "swimmer_luis"
+sight = 3.0
+sprite_sheet = ExtResource("12")
+start_facing = 2
+requires_flag = "gyarados_done"
+
+[node name="Trainer_Diana" parent="." unique_id=343706024 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6, 0, -0.4)
+script = ExtResource("14")
+trainer_id = "picnicker_diana"
+sight = 3.0
+sprite_sheet = ExtResource("13")
+start_facing = 1
+requires_flag = "gyarados_done"
+
+[node name="Trainer_Misty" parent="." unique_id=373109062 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, -7)
+script = ExtResource("14")
+trainer_id = "misty"
+sight = 0.0
+sprite_sheet = ExtResource("15")
+requires_flag = "gyarados_done"
+
+[node name="PoolSequence" type="Node3D" parent="." unique_id=313212478]
+script = ExtResource("16")
+
+[node name="CamBounds" type="Node3D" parent="." unique_id=1768888305]
+script = ExtResource("17")
+area = Rect2(-12, -8.5, 24, 17)
+clamp_rect = Rect2(-3.5, -3, 7, 7)
+
+[node name="GlassN" type="Node3D" parent="." unique_id=858614291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, -8.5)
+script = ExtResource("18")
+size = Vector2(24, 3.85)
+
+[node name="GlassW" type="Node3D" parent="." unique_id=787961494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 1.15, 0)
+script = ExtResource("18")
+size = Vector2(17, 3.85)
+yaw = 90.0
+
+[node name="GlassE" type="Node3D" parent="." unique_id=1010078352]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 1.15, 0)
+script = ExtResource("18")
+size = Vector2(17, 3.85)
+yaw = -90.0
+
+[node name="pw_gym_in" type="Marker3D" parent="." unique_id=823891575]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7.1)
+script = ExtResource("19")
+facing = 3
+
+[node name="GymArenaCenter" type="Marker3D" parent="." unique_id=1667656618]
+
+[node name="LuisSpot" type="Marker3D" parent="." unique_id=27850346]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6, 0, 0.4)
+
+[node name="DianaSpot" type="Marker3D" parent="." unique_id=1393482745]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6, 0, -0.4)
+
+[node name="MistySpot" type="Marker3D" parent="." unique_id=2064294595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7)
+
+[node name="ExitDoor" parent="." unique_id=820530806 instance=ExtResource("20")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8.4)
+target_scene = "res://scenes/world/overworld.tscn"
+target_spawn = "ce_gym_door"

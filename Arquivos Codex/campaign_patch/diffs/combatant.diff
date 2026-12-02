@@ -1,0 +1,11 @@
+--- original/combatant.gd
++++ v9/combatant.gd
+@@ -1655,7 +1655,7 @@
+ 	var g: Node = body._battle()
+ 	if g == null or not g.in_battle or g.arena_rect.size.x <= 0.0:
+ 		return Rect2()
+-	if not g.allies.has(body) and body != g.wild:
++	if not g.allies.has(body) and body != g.wild and not (g.get_node_or_null("/root/LanCampaign") != null and g.extra_foes.has(body)):
+ 		return Rect2()
+ 	return g.arena_rect
+ 

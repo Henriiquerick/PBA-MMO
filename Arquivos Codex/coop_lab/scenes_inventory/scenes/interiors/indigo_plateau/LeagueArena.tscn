@@ -1,0 +1,419 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://m7wldfr8fec3" path="res://scripts/room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://c8qrtney1heo0" path="res://assets/textures/interior/floor_garden.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cljtape4sbnaj" path="res://assets/textures/interior/wallpaper_cream.png" id="3"]
+[ext_resource type="Script" uid="uid://d1l5p7hown3so" path="res://scripts/interiors/prop_model.gd" id="4"]
+[ext_resource type="Script" uid="uid://bb4cnwqjekehv" path="res://scripts/prop.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://bbosh167uf40" path="res://assets/textures/interior/league_sand_field.png" id="6"]
+[ext_resource type="Script" uid="uid://cuwsrgjfx5jp0" path="res://scripts/interiors/crowd.gd" id="7"]
+[ext_resource type="Script" uid="uid://c2emrqjhvd58b" path="res://scripts/world/story_trigger.gd" id="8"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="10"]
+
+[node name="LeagueArena" type="Node3D" unique_id=764585088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 504, 0, 0)
+metadata/music = ""
+metadata/env = "res://resources/look/league_arena_env.tres"
+metadata/ambience = ""
+metadata/location_name = "POKEMON LEAGUE"
+metadata/sun_scale = 1.0
+
+[node name="Room" type="Node3D" parent="." unique_id=539970050]
+script = ExtResource("1")
+size = Vector2(56, 48)
+wall_height = 0.6
+floor_texture = ExtResource("2")
+wall_texture = ExtResource("3")
+wall_tint = Color(0.88, 0.82, 0.7, 1)
+exit_width = 2.6
+wainscot_color = Color(0.5, 0.5, 0.5, 1)
+
+[node name="Props" type="Node3D" parent="." unique_id=1839459089]
+
+[node name="Arena" type="Node3D" parent="Props" unique_id=1247148620]
+script = ExtResource("4")
+base = "res://assets/models/indigo_arena_kit/"
+model = "coliseum_arena"
+model_scale = 25.0
+collide = false
+
+[node name="PlayFloor" type="Node3D" parent="Props" unique_id=88426425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.75)
+visible = false
+script = ExtResource("5")
+size = Vector3(16, 1.25, 12)
+color = Color(0, 0, 0, 1)
+
+[node name="SandField" type="Node3D" parent="Props" unique_id=910343520]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.33, 0.75)
+script = ExtResource("5")
+size = Vector3(14, 0.02, 10)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("6")
+uv_fit = true
+collide = false
+walkable_ground = true
+
+[node name="PlatformW" type="Node3D" parent="Props" unique_id=267120776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 1.335, 0.75)
+script = ExtResource("4")
+base = "res://assets/models/indigo_arena_kit/"
+model = "platform"
+model_scale = 7.0
+model_stretch = Vector3(1, 0.1, 1)
+collide = false
+
+[node name="PlatformE" type="Node3D" parent="Props" unique_id=1619879755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 1.335, 0.75)
+script = ExtResource("4")
+base = "res://assets/models/indigo_arena_kit/"
+model = "platform"
+model_scale = 7.0
+model_stretch = Vector3(1, 0.1, 1)
+collide = false
+
+[node name="Ring02" type="Node3D" parent="Props" unique_id=904166404]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.98, 1.25, 6.11)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring03" type="Node3D" parent="Props" unique_id=36406446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.08, 1.25, 5.7)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring04" type="Node3D" parent="Props" unique_id=199050577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.07, 1.25, 5.16)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring05" type="Node3D" parent="Props" unique_id=270166662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.93, 1.25, 4.52)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring06" type="Node3D" parent="Props" unique_id=2109387665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.65, 1.25, 3.78)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring07" type="Node3D" parent="Props" unique_id=533321890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.21, 1.25, 2.97)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring08" type="Node3D" parent="Props" unique_id=335291275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.58, 1.25, 2.1)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring09" type="Node3D" parent="Props" unique_id=1817868369]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.78, 1.25, 1.21)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring10" type="Node3D" parent="Props" unique_id=1766453717]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.78, 1.25, 0.29)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring11" type="Node3D" parent="Props" unique_id=317318821]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.58, 1.25, -0.6)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring12" type="Node3D" parent="Props" unique_id=2018663596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.21, 1.25, -1.47)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring13" type="Node3D" parent="Props" unique_id=1837808783]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.65, 1.25, -2.28)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring14" type="Node3D" parent="Props" unique_id=1043571201]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.93, 1.25, -3.02)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring15" type="Node3D" parent="Props" unique_id=480021479]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.07, 1.25, -3.66)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring16" type="Node3D" parent="Props" unique_id=357548723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.08, 1.25, -4.2)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring17" type="Node3D" parent="Props" unique_id=645894616]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.98, 1.25, -4.61)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring18" type="Node3D" parent="Props" unique_id=1213028692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.82, 1.25, -4.89)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring19" type="Node3D" parent="Props" unique_id=1627662328]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.61, 1.25, -5.03)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring20" type="Node3D" parent="Props" unique_id=928751786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.61, 1.25, -5.03)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring21" type="Node3D" parent="Props" unique_id=2103064792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.82, 1.25, -4.89)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring22" type="Node3D" parent="Props" unique_id=192708122]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.98, 1.25, -4.61)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring23" type="Node3D" parent="Props" unique_id=1264358351]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.08, 1.25, -4.2)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring24" type="Node3D" parent="Props" unique_id=1961640029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.07, 1.25, -3.66)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring25" type="Node3D" parent="Props" unique_id=1108141903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.93, 1.25, -3.02)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring26" type="Node3D" parent="Props" unique_id=211306667]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.65, 1.25, -2.28)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring27" type="Node3D" parent="Props" unique_id=1065554375]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.21, 1.25, -1.47)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring28" type="Node3D" parent="Props" unique_id=1801020690]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.58, 1.25, -0.6)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring29" type="Node3D" parent="Props" unique_id=2084520854]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.78, 1.25, 0.29)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring30" type="Node3D" parent="Props" unique_id=1234780655]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.78, 1.25, 1.21)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring31" type="Node3D" parent="Props" unique_id=1294104693]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.58, 1.25, 2.1)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring32" type="Node3D" parent="Props" unique_id=390142221]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.21, 1.25, 2.97)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring33" type="Node3D" parent="Props" unique_id=857614243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.65, 1.25, 3.78)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring34" type="Node3D" parent="Props" unique_id=174055271]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.93, 1.25, 4.52)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring35" type="Node3D" parent="Props" unique_id=943943808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.07, 1.25, 5.16)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring36" type="Node3D" parent="Props" unique_id=2070372146]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.08, 1.25, 5.7)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Ring37" type="Node3D" parent="Props" unique_id=994844380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.98, 1.25, 6.11)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.6, 2.5, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="ArchBack" type="Node3D" parent="Props" unique_id=1643367648]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 7)
+visible = false
+script = ExtResource("5")
+size = Vector3(3, 3, 0.5)
+color = Color(0, 0, 0, 1)
+
+[node name="Lamp0" type="OmniLight3D" parent="." unique_id=437930341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10, 2)
+light_color = Color(1, 0.9, 0.76, 1)
+light_energy = 0.4
+light_size = 0.5
+omni_range = 26.0
+
+[node name="Lamp1" type="OmniLight3D" parent="." unique_id=1574595573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 7.05, 7.12)
+light_color = Color(1, 0.62, 0.28, 1)
+light_energy = 2.6
+light_size = 0.5
+omni_range = 9.0
+
+[node name="Lamp2" type="OmniLight3D" parent="." unique_id=417729693]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 7.05, 7.12)
+light_color = Color(1, 0.62, 0.28, 1)
+light_energy = 2.6
+light_size = 0.5
+omni_range = 9.0
+
+[node name="Lamp3" type="OmniLight3D" parent="." unique_id=1244585407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.25, 10.8, -5.55)
+light_color = Color(1, 0.62, 0.28, 1)
+light_energy = 1.8
+light_size = 0.5
+omni_range = 7.0
+
+[node name="Lamp4" type="OmniLight3D" parent="." unique_id=1118798621]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.25, 10.8, -5.55)
+light_color = Color(1, 0.62, 0.28, 1)
+light_energy = 1.8
+light_size = 0.5
+omni_range = 7.0
+
+[node name="Lamp5" type="OmniLight3D" parent="." unique_id=1087725334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.38, 10.8, -8.12)
+light_color = Color(1, 0.62, 0.28, 1)
+light_energy = 1.8
+light_size = 0.5
+omni_range = 7.0
+
+[node name="Lamp6" type="OmniLight3D" parent="." unique_id=510507326]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.38, 10.8, -8.12)
+light_color = Color(1, 0.62, 0.28, 1)
+light_energy = 1.8
+light_size = 0.5
+omni_range = 7.0
+
+[node name="Crowd" type="Node3D" parent="." unique_id=881255639]
+script = ExtResource("7")
+seed = 116
+seats = PackedVector3Array(-10.56, 4.96, -0.9, -10.56, 4.77, -0.35, -10.56, 4.11, 0.2, -10.56, 3.97, 0.75, -10.01, 5.38, -2.55, -10.01, 5.25, -2, -10.01, 4.43, -1.45, -10.01, 4.3, -0.9, -10.01, 4.2, -0.35, -10.01, 4.01, 0.2, -10.01, 3.4, 0.75, -10.01, 3.28, 1.3, -10.01, 3.17, 1.85, -10.01, 3.66, 2.4, -10.01, 3.68, 2.95, -9.46, 5.48, -3.1, -9.46, 4.65, -2.55, -9.46, 4.52, -2, -9.46, 3.87, -1.45, -9.46, 3.76, -0.9, -9.46, 3.65, -0.35, -9.46, 3.16, 0.2, -9.46, 3.04, 0.75, -9.46, 2.97, 1.3, -9.46, 2.96, 1.85, -9.46, 3.03, 2.4, -9.46, 2.98, 2.95, -9.46, 2.89, 3.5, -8.91, 5.54, -3.65, -8.91, 4.77, -3.1, -8.91, 4.1, -2.55, -8.91, 3.97, -2, -8.91, 3.43, -1.45, -8.91, 3.28, -0.9, -8.91, 3.19, -0.35, -8.91, 2.55, 0.2, -8.91, 2.52, 0.75, -8.91, 2.44, 1.3, -8.91, 2.37, 1.85, -8.91, 2.31, 2.4, -8.91, 2.26, 2.95, -8.91, 2.65, 4.05, -8.91, 2.69, 4.6, -8.36, 5.63, -4.2, -8.36, 4.87, -3.65, -8.36, 4.19, -3.1, -8.36, 4.02, -2.55, -8.36, 3.46, -2, -8.36, 3.33, -1.45, -8.36, 2.75, -0.9, -8.36, 2.68, -0.35, -8.36, 2.52, 5.15, -7.81, 4.96, -4.2, -7.81, 4.3, -3.65, -7.81, 3.65, -3.1, -7.81, 3.55, -2.55, -7.81, 2.92, -2, -7.81, 2.85, -1.45, -7.26, 3.73, -3.65, -7.26, 3.62, -3.1, -7.26, 3.01, -2.55, -6.71, 5.73, -5.85, -6.71, 5.08, -5.3, -6.71, 3.07, -3.1, -6.16, 4.49, -5.3, -6.16, 4.47, -4.75, -5.61, 5.15, -5.85, -5.61, 4.53, -5.3, -5.61, 3.87, -4.75, -5.61, 3.42, -4.2, -5.06, 6.83, -6.4, -5.06, 5.12, -5.85, -5.06, 4.55, -5.3, -5.06, 3.92, -4.75, -5.06, 3.25, -4.2, -4.51, 5.21, -6.4, -4.51, 4.61, -5.85, -4.51, 3.97, -5.3, -4.51, 3.35, -4.75, -4.51, 3.08, -4.2, -3.96, 5.72, -6.95, -3.96, 5.23, -6.4, -3.96, 4.64, -5.85, -3.96, 3.98, -5.3, -3.96, 3.36, -4.75, -3.41, 5.62, -6.95, -3.41, 5.2, -6.4, -3.41, 4.68, -5.85, -3.41, 4, -5.3, -3.41, 3.36, -4.75, -2.86, 5.25, -6.95, -2.86, 4.68, -6.4, -2.86, 4.12, -5.85, -2.86, 3.96, -5.3, -2.86, 3.36, -4.75, -2.31, 4.08, -5.85, -2.31, 3.45, -5.3, -2.31, 2.77, -4.75, 2.64, 5.78, -7.5, 2.64, 5.25, -6.95, 2.64, 4.69, -6.4, 2.64, 4.1, -5.85, 2.64, 3.48, -5.3, 2.64, 3.24, -4.75, 3.19, 5.29, -6.95, 3.19, 4.69, -6.4, 3.19, 4.64, -5.85, 3.19, 4.01, -5.3, 3.19, 3.37, -4.75, 3.74, 5.69, -6.95, 3.74, 5.24, -6.4, 3.74, 4.66, -5.85, 3.74, 4.01, -5.3, 3.74, 3.36, -4.75, 4.29, 5.21, -6.4, 4.29, 4.62, -5.85, 4.29, 3.99, -5.3, 4.29, 3.35, -4.75, 4.29, 2.66, -4.2, 4.84, 5.21, -6.4, 4.84, 4.59, -5.85, 4.84, 4.5, -5.3, 4.84, 3.89, -4.75, 4.84, 3.25, -4.2, 5.39, 5.17, -5.85, 5.39, 4.53, -5.3, 5.39, 3.89, -4.75, 5.39, 3.2, -4.2, 5.94, 5.12, -5.85, 5.94, 4.49, -5.3, 5.94, 3.92, -4.75, 6.49, 5.67, -5.85, 6.49, 5.07, -5.3, 6.49, 3.07, -3.1, 7.04, 3.72, -3.65, 7.04, 3.11, -3.1, 7.04, 3.01, -2.55, 7.59, 4.9, -4.2, 7.59, 4.3, -3.65, 7.59, 3.65, -3.1, 7.59, 2.93, -2, 8.14, 4.96, -4.2, 8.14, 4.8, -3.65, 8.14, 4.17, -3.1, 8.14, 3.55, -2.55, 8.14, 3.46, -2, 8.14, 2.83, -1.45, 8.14, 2.76, -0.9, 8.69, 5.67, -4.2, 8.69, 4.88, -3.65, 8.69, 4.76, -3.1, 8.69, 4.09, -2.55, 8.69, 3.92, -2, 8.69, 3.36, -1.45, 8.69, 3.28, -0.9, 8.69, 2.66, -0.35, 8.69, 2.58, 0.2, 8.69, 2.52, 0.75, 8.69, 2.45, 1.3, 8.69, 2.35, 1.85, 8.69, 2.29, 2.4, 8.69, 2.26, 2.95, 9.24, 5.43, -3.1, 9.24, 4.64, -2.55, 9.24, 4, -2, 9.24, 3.88, -1.45, 9.24, 3.77, -0.9, 9.24, 3.18, -0.35, 9.24, 3.12, 0.2, 9.24, 3.05, 0.75, 9.24, 2.93, 1.3, 9.24, 2.86, 1.85, 9.24, 2.86, 2.4, 9.24, 2.89, 2.95, 9.24, 2.88, 3.5, 9.24, 2.79, 4.05, 9.79, 5.38, -2.55, 9.79, 4.53, -2, 9.79, 4.41, -1.45, 9.79, 4.25, -0.9, 9.79, 3.64, -0.35, 9.79, 3.54, 0.2, 9.79, 3.4, 0.75, 9.79, 3.28, 1.3, 9.79, 3.17, 1.85, 9.79, 3.08, 2.4, 9.79, 2.99, 2.95, 10.34, 4.4, -0.9, 10.34, 4.2, -0.35, 10.34, 4.09, 0.2, 10.34, 3.98, 0.75, 10.34, 3.85, 1.3, 10.34, 3.79, 1.85)
+seat_rows = PackedInt32Array(2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 2, 2, 0, 2, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1)
+fill = 0.35
+
+[node name="LeagueWalkIn" type="Area3D" parent="." unique_id=1874767605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 4.95)
+script = ExtResource("8")
+event = "league_walk_in"
+requires_flags = PackedStringArray()
+blocks_flags = PackedStringArray()
+size = Vector3(3, 2, 1.2)
+
+[node name="ip_arena_in" type="Marker3D" parent="." unique_id=1356309932]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 4.95)
+script = ExtResource("9")
+facing = 3
+
+[node name="LeagueArenaCenter" type="Marker3D" parent="." unique_id=1007787404]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 0.75)
+
+[node name="LeagueWalkStart" type="Marker3D" parent="." unique_id=821634214]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 5.45)
+
+[node name="LeagueSpotPlayer" type="Marker3D" parent="." unique_id=1857769152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 1.25, 0.75)
+
+[node name="LeagueSpotFoe" type="Marker3D" parent="." unique_id=1730283018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 1.25, 0.75)
+
+[node name="ExitDoor" parent="." unique_id=57633531 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 6.35)
+target_scene = "res://scenes/interiors/indigo_plateau_interiors.tscn"
+target_spawn = "ip_league_gate"

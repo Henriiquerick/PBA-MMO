@@ -1,0 +1,77 @@
+{
+ "town": "safari",
+ "scene": "res://scenes/interiors/safari_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "SafariRestCenter",
+   "scene": "res://scenes/interiors/safari/SafariRestCenter.tscn",
+   "rect": [
+    -6.5,
+    -4.0,
+    13,
+    8
+   ],
+   "spawns": [
+    "sz_rest_center_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "SafariRestEast",
+   "scene": "res://scenes/interiors/safari/SafariRestEast.tscn",
+   "rect": [
+    49.5,
+    -4.0,
+    13,
+    8
+   ],
+   "spawns": [
+    "sz_rest_east_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "SafariRestNorth",
+   "scene": "res://scenes/interiors/safari/SafariRestNorth.tscn",
+   "rect": [
+    105.5,
+    -4.0,
+    13,
+    8
+   ],
+   "spawns": [
+    "sz_rest_north_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "SafariRestWest",
+   "scene": "res://scenes/interiors/safari/SafariRestWest.tscn",
+   "rect": [
+    161.5,
+    -4.0,
+    13,
+    8
+   ],
+   "spawns": [
+    "sz_rest_west_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "SafariSecretHouse",
+   "scene": "res://scenes/interiors/safari/SafariSecretHouse.tscn",
+   "rect": [
+    217.5,
+    -4.0,
+    13,
+    8
+   ],
+   "spawns": [
+    "sz_secret_in"
+   ],
+   "next": []
+  }
+ ]
+}

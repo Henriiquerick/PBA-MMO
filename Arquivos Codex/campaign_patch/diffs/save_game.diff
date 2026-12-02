@@ -1,0 +1,10 @@
+--- original/save_game.gd
++++ v9/save_game.gd
+@@ -225,6 +225,7 @@
+ 
+ 
+ static func write(d: Dictionary) -> bool:
++	if Game.get_node_or_null("/root/LanCampaign") != null: return false
+ 	_ensure_platform()
+ 	var sp: = slot_path(slot)
+ 	d["game_version"] = Compat.game_version()

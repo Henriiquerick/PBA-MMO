@@ -1,0 +1,161 @@
+{
+ "town": "vermilion",
+ "scene": "res://scenes/interiors/vermilion_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "PokemonCenter",
+   "scene": "res://scenes/interiors/vermilion/PokemonCenter.tscn",
+   "rect": [
+    -7.5,
+    -3.5,
+    15,
+    7
+   ],
+   "spawns": [
+    "vm_center_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PokeMart",
+   "scene": "res://scenes/interiors/vermilion/PokeMart.tscn",
+   "rect": [
+    50.5,
+    -3.0,
+    11,
+    6
+   ],
+   "spawns": [
+    "vm_mart_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "VermilionGym",
+   "scene": "res://scenes/interiors/vermilion/VermilionGym.tscn",
+   "rect": [
+    98.0,
+    -12.0,
+    28.0,
+    24.0
+   ],
+   "spawns": [
+    "vm_gym_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "VmHouse1",
+   "scene": "res://scenes/interiors/vermilion/VmHouse1.tscn",
+   "rect": [
+    162.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "vm_house1_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "VmHouse2",
+   "scene": "res://scenes/interiors/vermilion/VmHouse2.tscn",
+   "rect": [
+    218.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "vm_house2_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "VmHouse3",
+   "scene": "res://scenes/interiors/vermilion/VmHouse3.tscn",
+   "rect": [
+    274.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "vm_house3_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "VmHouse4",
+   "scene": "res://scenes/interiors/vermilion/VmHouse4.tscn",
+   "rect": [
+    330.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "vm_house4_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "VmHouse5",
+   "scene": "res://scenes/interiors/vermilion/VmHouse5.tscn",
+   "rect": [
+    386.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "vm_house5_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "VmFanClub",
+   "scene": "res://scenes/interiors/vermilion/VmFanClub.tscn",
+   "rect": [
+    442.0,
+    -4.5,
+    12,
+    9
+   ],
+   "spawns": [
+    "vm_club_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "VermilionBattleTower",
+   "scene": "res://scenes/interiors/vermilion/VermilionBattleTower.tscn",
+   "rect": [
+    490.0,
+    -12.0,
+    28.0,
+    24.0
+   ],
+   "spawns": [
+    "vm_tower_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "VermilionDailyTower",
+   "scene": "res://scenes/interiors/vermilion/VermilionDailyTower.tscn",
+   "rect": [
+    546.0,
+    -12.0,
+    28.0,
+    24.0
+   ],
+   "spawns": [
+    "vm_daily_in"
+   ],
+   "next": []
+  }
+ ]
+}

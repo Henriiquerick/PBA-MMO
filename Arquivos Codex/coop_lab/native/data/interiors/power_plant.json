@@ -1,0 +1,22 @@
+{
+ "town": "power_plant",
+ "scene": "res://scenes/interiors/power_plant_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "PowerPlant",
+   "scene": "res://scenes/interiors/power_plant/PowerPlant.tscn",
+   "rect": [
+    -22.05,
+    -18.0,
+    44.1,
+    36.0
+   ],
+   "spawns": [
+    "pp_in",
+    "pp_north_in"
+   ],
+   "next": []
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "town": "celadon_dept",
+ "scene": "res://scenes/interiors/celadon_dept_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "CeladonDept1F",
+   "scene": "res://scenes/interiors/celadon_dept/CeladonDept1F.tscn",
+   "rect": [
+    -6.5,
+    -6.5,
+    13,
+    13
+   ],
+   "spawns": [
+    "cd_1f_in",
+    "cd_1f_lift",
+    "cd_1f_from_above"
+   ],
+   "next": [
+    "CeladonDept2F",
+    "CeladonDeptElevator"
+   ]
+  },
+  {
+   "node": "CeladonDept2F",
+   "scene": "res://scenes/interiors/celadon_dept/CeladonDept2F.tscn",
+   "rect": [
+    49.5,
+    -6.5,
+    13,
+    13
+   ],
+   "spawns": [
+    "cd_2f_lift",
+    "cd_2f_from_below",
+    "cd_2f_from_above"
+   ],
+   "next": [
+    "CeladonDept1F",
+    "CeladonDept3F",
+    "CeladonDeptElevator"
+   ]
+  },
+  {
+   "node": "CeladonDept3F",
+   "scene": "res://scenes/interiors/celadon_dept/CeladonDept3F.tscn",
+   "rect": [
+    105.5,
+    -6.5,
+    13,
+    13
+   ],
+   "spawns": [
+    "cd_3f_lift",
+    "cd_3f_from_below",
+    "cd_3f_from_above"
+   ],
+   "next": [
+    "CeladonDept2F",
+    "CeladonDept4F",
+    "CeladonDeptElevator"
+   ]
+  },
+  {
+   "node": "CeladonDept4F",
+   "scene": "res://scenes/interiors/celadon_dept/CeladonDept4F.tscn",
+   "rect": [
+    161.5,
+    -6.5,
+    13,
+    13
+   ],
+   "spawns": [
+    "cd_4f_lift",
+    "cd_4f_from_below",
+    "cd_4f_from_above"
+   ],
+   "next": [
+    "CeladonDept3F",
+    "CeladonDept5F",
+    "CeladonDeptElevator"
+   ]
+  },
+  {
+   "node": "CeladonDept5F",
+   "scene": "res://scenes/interiors/celadon_dept/CeladonDept5F.tscn",
+   "rect": [
+    217.5,
+    -6.5,
+    13,
+    13
+   ],
+   "spawns": [
+    "cd_5f_lift",
+    "cd_5f_from_below",
+    "cd_5f_from_above"
+   ],
+   "next": [
+    "CeladonDept4F",
+    "CeladonDeptRoof",
+    "CeladonDeptElevator"
+   ]
+  },
+  {
+   "node": "CeladonDeptRoof",
+   "scene": "res://scenes/interiors/celadon_dept/CeladonDeptRoof.tscn",
+   "rect": [
+    272.5,
+    -3.0,
+    15,
+    6
+   ],
+   "spawns": [
+    "cd_roof_from_below"
+   ],
+   "next": [
+    "CeladonDept5F"
+   ]
+  },
+  {
+   "node": "CeladonDeptElevator",
+   "scene": "res://scenes/interiors/celadon_dept/CeladonDeptElevator.tscn",
+   "rect": [
+    333.5,
+    -1.5,
+    5,
+    3
+   ],
+   "spawns": [
+    "cd_elev_in"
+   ],
+   "next": [
+    "CeladonDept1F",
+    "CeladonDept2F",
+    "CeladonDept3F",
+    "CeladonDept4F",
+    "CeladonDept5F"
+   ]
+  }
+ ]
+}

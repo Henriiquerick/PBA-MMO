@@ -1,0 +1,111 @@
+--- original/battle.gd
++++ v9/battle.gd
+@@ -400,6 +400,8 @@
+ 
+ 
+ func request_loadout_swap(c: Node) -> bool:
++	var lan = get_node_or_null("/root/LanCampaign")
++	if lan != null and lan.coop_battle_active(): return false
+ 	var why: = loadout_swap_blocked(c)
+ 	if why != "":
+ 		if why != "busy":
+@@ -428,6 +430,8 @@
+ 
+ 
+ func commit_loadout_swap(c: Node) -> bool:
++	var lan = get_node_or_null("/root/LanCampaign")
++	if lan != null and lan.coop_battle_active(): return false
+ 	if not is_instance_valid(c) or c.mon == null or c.combat == null:
+ 		return false
+ 	var mon = c.mon
+@@ -1070,6 +1074,7 @@
+ 
+ 
+ func _fighter_mode(c: CreatureDef) -> int:
++	if c.has_meta("lan_remote"): return CreatureDef.Mode.REMOTE
+ 	return CreatureDef.Mode.PLAYER if c == partner and not autopilot else CreatureDef.Mode.BATTLE_AI
+ 
+ 
+@@ -1095,6 +1100,8 @@
+ 
+ 
+ func swap_control() -> void :
++	var lan = get_node_or_null("/root/LanCampaign")
++	if lan != null and lan.coop_battle_active(): return
+ 	if online_guest:
+ 		return
+ 	if not in_battle or _intro or _ending or _switching or Progression._capturing:
+@@ -1161,6 +1168,8 @@
+ 
+ 
+ func start_battle(w: CreatureDef, training: = false) -> void :
++	var lan = get_node_or_null("/root/LanCampaign")
++	if lan != null and not lan.allow_solo_wild() and not launching_lan(): return
+ 
+ 	if not in_battle and not training and trainer_battle.is_empty() and SafariFightScript.applies(w):
+ 		await _safari_fight(w)
+@@ -1508,6 +1517,9 @@
+ 			gf.y = 0.0
+ 			if gf.length() > 0.01:
+ 				g.facing = gf.normalized()
++			if get_node_or_null("/root/LanCampaign") != null:
++				g.show()
++				Vfx.send_out_reveal(g)
+ 
+ 	for fighter in allies + [wild] + extra_foes:
+ 		if is_instance_valid(fighter) and fighter.has_meta("battle_deploy_at"):
+@@ -1527,7 +1539,7 @@
+ 
+ 
+ 	var extra: Array = []
+-	if allies.size() > 1:
++	if allies.size() > 1 and get_node_or_null("/root/LanCampaign") == null:
+ 		extra = [["control_other", "control other fighter"], ["party_ring", "hold: 2nd fighter"]]
+ 	if foes().size() > 1 and not Controls.is_touch():
+ 		extra.append(["target_next", "next target"])
+@@ -1737,6 +1749,9 @@
+ 	w.combat.trainer_item = String(opts.get("item", ""))
+ 	Audio.cry(w.species, at)
+ 	trainer_callout(trainer, "GO! %s!" % String(mons[0].species).to_upper(), String(mons[0].ball))
++	var lan_duo = get_node_or_null("/root/LanCampaign")
++	if lan_duo != null and lan_duo.allow_campaign_battle() and mons.size() > 1:
++		await lan_duo.deploy_second_foe(trainer, mons[1], at)
+ 	start_battle(w)
+ 	var result: String = await Game.battle_ended
+ 	if is_instance_valid(w):
+@@ -2020,6 +2035,7 @@
+ 
+ 
+ func _foe_mode() -> int:
++	if get_node_or_null("/root/LanCampaign") != null and launching_lan(): return CreatureDef.Mode.BATTLE_AI
+ 	return CreatureDef.Mode.REMOTE if online else CreatureDef.Mode.BATTLE_AI
+ 
+ 
+@@ -2992,6 +3008,8 @@
+ 
+ 
+ func _switch_fighter(i: int, forced: = false) -> void :
++	var lan = get_node_or_null("/root/LanCampaign")
++	if lan != null and lan.coop_battle_active(): return
+ 	if not forced and escape_blocked(partner):
+ 		return
+ 	if is_spar():
+@@ -3070,6 +3088,10 @@
+ 
+ 
+ func _on_fainted(c: CreatureDef) -> void :
++	var lan = get_node_or_null("/root/LanCampaign")
++	if lan != null and launching_lan():
++		lan.fainted(c)
++		return
+ 	if not in_battle or _ending or Progression._capturing:
+ 		return
+ 	if challenge and not get_node("/root/BattleTower").is_rental(get_node("/root/BattleTower").current):
+@@ -3792,3 +3814,7 @@
+ 	for child in get_children():
+ 		if String(child.name).begins_with("Field"):
+ 			child.queue_free()
++
++func launching_lan() -> bool:
++	var lan = get_node_or_null("/root/LanCampaign")
++	return lan != null and lan.allow_campaign_battle()

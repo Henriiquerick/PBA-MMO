@@ -1,0 +1,1910 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cqrhwq541w4b0" path="res://scripts/world/zone.gd" id="1"]
+[ext_resource type="Script" uid="uid://dsrisntadms64" path="res://scripts/world/world_builder.gd" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="3"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="4"]
+[ext_resource type="Script" uid="uid://clw8juc1sypgx" path="res://scripts/tall_grass.gd" id="5"]
+[ext_resource type="Script" uid="uid://b3thag1pwxb7w" path="res://scripts/spawn_zone.gd" id="6"]
+[ext_resource type="Script" uid="uid://cfra8s1cw4euk" path="res://scripts/world/sign_post.gd" id="7"]
+[ext_resource type="Script" uid="uid://duiuago7coixe" path="res://scripts/world/item_pickup.gd" id="8"]
+
+[node name="Zone_safari_zone" type="Node3D" unique_id=374724246]
+script = ExtResource("1")
+zone_id = "safari_zone"
+display_name = "SAFARI ZONE"
+
+[node name="World" type="Node3D" parent="." unique_id=1065324555]
+script = ExtResource("2")
+map_file = "res://data/maps/safari_zone.json"
+
+[node name="Doors" type="Node3D" parent="." unique_id=279532903]
+
+[node name="Door_sz_rest_center" parent="Doors" unique_id=1114361671 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 365.5, 0, 46.001)
+target_scene = "res://scenes/interiors/safari_interiors.tscn"
+target_spawn = "sz_rest_center_in"
+
+[node name="sz_rest_center_door" type="Marker3D" parent="Doors" unique_id=1994670575]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 365.5, 0, 47.45)
+script = ExtResource("4")
+
+[node name="Door_sz_rest_east" parent="Doors" unique_id=1310589588 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 457.5, 0, 2)
+target_scene = "res://scenes/interiors/safari_interiors.tscn"
+target_spawn = "sz_rest_east_in"
+
+[node name="sz_rest_east_door" type="Marker3D" parent="Doors" unique_id=360391593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 457.5, 0, 3.45)
+script = ExtResource("4")
+
+[node name="Door_sz_rest_north" parent="Doors" unique_id=1737494187 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 383.5, 0, -45.999)
+target_scene = "res://scenes/interiors/safari_interiors.tscn"
+target_spawn = "sz_rest_north_in"
+
+[node name="sz_rest_north_door" type="Marker3D" parent="Doors" unique_id=367388544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 383.5, 0, -44.55)
+script = ExtResource("4")
+
+[node name="Door_sz_rest_west" parent="Doors" unique_id=1142404957 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 257.5, 0, 14)
+target_scene = "res://scenes/interiors/safari_interiors.tscn"
+target_spawn = "sz_rest_west_in"
+
+[node name="sz_rest_west_door" type="Marker3D" parent="Doors" unique_id=1013413343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 257.5, 0, 15.45)
+script = ExtResource("4")
+
+[node name="Door_sz_secret" parent="Doors" unique_id=2138314430 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243.5, 0, -8)
+target_scene = "res://scenes/interiors/safari_interiors.tscn"
+target_spawn = "sz_secret_in"
+
+[node name="sz_secret_door" type="Marker3D" parent="Doors" unique_id=411358432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243.5, 0, -6.55)
+script = ExtResource("4")
+
+[node name="sz_west" type="Marker3D" parent="Doors" unique_id=2007674260]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 267.5, 0, 31)
+script = ExtResource("4")
+
+[node name="sz_north" type="Marker3D" parent="Doors" unique_id=1972728546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 347.5, 0, -5)
+script = ExtResource("4")
+
+[node name="sz_east" type="Marker3D" parent="Doors" unique_id=2051680263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 427.5, 0, 11)
+script = ExtResource("4")
+
+[node name="TallGrass" type="Node3D" parent="." unique_id=1189231544]
+
+[node name="Grass1" type="Area3D" parent="TallGrass" unique_id=1556181119]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 375.5, 0, -52)
+script = ExtResource("5")
+size = Vector2(10, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass2" type="Area3D" parent="TallGrass" unique_id=844338573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 320.5, 0, -45)
+script = ExtResource("5")
+size = Vector2(4, 14)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass3" type="Area3D" parent="TallGrass" unique_id=188114528]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 328.5, 0, -44)
+script = ExtResource("5")
+size = Vector2(4, 16)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass4" type="Area3D" parent="TallGrass" unique_id=1033826996]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 369.5, 0, -45)
+script = ExtResource("5")
+size = Vector2(2, 14)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass5" type="Area3D" parent="TallGrass" unique_id=460743717]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 317.5, 0, -48)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass6" type="Area3D" parent="TallGrass" unique_id=1474341234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 324.5, 0, -44)
+script = ExtResource("5")
+size = Vector2(4, 12)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass7" type="Area3D" parent="TallGrass" unique_id=2117877348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 331.5, 0, -48)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass8" type="Area3D" parent="TallGrass" unique_id=1972560848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 366.5, 0, -47)
+script = ExtResource("5")
+size = Vector2(4, 6)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass9" type="Area3D" parent="TallGrass" unique_id=2069058430]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 374.5, 0, -49)
+script = ExtResource("5")
+size = Vector2(8, 2)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass10" type="Area3D" parent="TallGrass" unique_id=1376394101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 373.5, 0, -42)
+script = ExtResource("5")
+size = Vector2(6, 12)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass11" type="Area3D" parent="TallGrass" unique_id=748625304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 367.5, 0, -42)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass12" type="Area3D" parent="TallGrass" unique_id=255582307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 317.5, 0, -40)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass13" type="Area3D" parent="TallGrass" unique_id=935012809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 377.5, 0, -38)
+script = ExtResource("5")
+size = Vector2(2, 8)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass14" type="Area3D" parent="TallGrass" unique_id=669203395]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 341.5, 0, -33)
+script = ExtResource("5")
+size = Vector2(6, 14)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass15" type="Area3D" parent="TallGrass" unique_id=1522851968]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 379.5, 0, -37)
+script = ExtResource("5")
+size = Vector2(2, 6)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass16" type="Area3D" parent="TallGrass" unique_id=1999794431]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 321.5, 0, -37)
+script = ExtResource("5")
+size = Vector2(2, 2)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass17" type="Area3D" parent="TallGrass" unique_id=643057864]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 381.5, 0, -36)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass18" type="Area3D" parent="TallGrass" unique_id=1607117116]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 345.5, 0, -34)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass19" type="Area3D" parent="TallGrass" unique_id=396341316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 336.5, 0, -27)
+script = ExtResource("5")
+size = Vector2(4, 6)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass20" type="Area3D" parent="TallGrass" unique_id=1260120769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 345.5, 0, -29)
+script = ExtResource("5")
+size = Vector2(2, 2)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass21" type="Area3D" parent="TallGrass" unique_id=1556968199]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 332.5, 0, -26)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass22" type="Area3D" parent="TallGrass" unique_id=281064095]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 340.5, 0, -25)
+script = ExtResource("5")
+size = Vector2(4, 2)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass23" type="Area3D" parent="TallGrass" unique_id=1743754681]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 334.5, 0, -23)
+script = ExtResource("5")
+size = Vector2(4, 2)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass24" type="Area3D" parent="TallGrass" unique_id=204820302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 336.5, 0, -15)
+script = ExtResource("5")
+size = Vector2(8, 6)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass25" type="Area3D" parent="TallGrass" unique_id=1020420147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 330.5, 0, -14)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass26" type="Area3D" parent="TallGrass" unique_id=846700553]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 341.5, 0, -12)
+script = ExtResource("5")
+size = Vector2(2, 8)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass27" type="Area3D" parent="TallGrass" unique_id=541769498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 432.5, 0, -15)
+script = ExtResource("5")
+size = Vector2(32, 2)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass28" type="Area3D" parent="TallGrass" unique_id=1569593210]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 459.5, 0, -11)
+script = ExtResource("5")
+size = Vector2(10, 10)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass29" type="Area3D" parent="TallGrass" unique_id=604833065]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 327.5, 0, -10)
+script = ExtResource("5")
+size = Vector2(2, 8)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass30" type="Area3D" parent="TallGrass" unique_id=624282718]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 359.5, 0, -8)
+script = ExtResource("5")
+size = Vector2(10, 12)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass31" type="Area3D" parent="TallGrass" unique_id=1482672743]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 430.5, 0, -13)
+script = ExtResource("5")
+size = Vector2(28, 2)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass32" type="Area3D" parent="TallGrass" unique_id=490387197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 453.5, 0, -8)
+script = ExtResource("5")
+size = Vector2(2, 12)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass33" type="Area3D" parent="TallGrass" unique_id=67198571]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 465.5, 0, -8)
+script = ExtResource("5")
+size = Vector2(2, 12)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass34" type="Area3D" parent="TallGrass" unique_id=188736726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329.5, 0, -7)
+script = ExtResource("5")
+size = Vector2(2, 10)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass35" type="Area3D" parent="TallGrass" unique_id=1607382296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 339.5, 0, -9)
+script = ExtResource("5")
+size = Vector2(2, 6)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass36" type="Area3D" parent="TallGrass" unique_id=1970315773]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 429.5, 0, -11)
+script = ExtResource("5")
+size = Vector2(18, 2)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass37" type="Area3D" parent="TallGrass" unique_id=355304766]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 451.5, 0, -6)
+script = ExtResource("5")
+size = Vector2(2, 12)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass38" type="Area3D" parent="TallGrass" unique_id=1013087699]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 448.5, 0, -8)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass39" type="Area3D" parent="TallGrass" unique_id=968536927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 352.5, 0, -7)
+script = ExtResource("5")
+size = Vector2(4, 2)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass40" type="Area3D" parent="TallGrass" unique_id=2044237372]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.5, 0, -4)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass41" type="Area3D" parent="TallGrass" unique_id=300279973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 449.5, 0, -3)
+script = ExtResource("5")
+size = Vector2(2, 6)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass42" type="Area3D" parent="TallGrass" unique_id=1602337660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 366.5, 0, -1)
+script = ExtResource("5")
+size = Vector2(4, 6)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass43" type="Area3D" parent="TallGrass" unique_id=304153389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 447.5, 0, -3)
+script = ExtResource("5")
+size = Vector2(2, 2)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass44" type="Area3D" parent="TallGrass" unique_id=1778725918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 360.5, 0, 0)
+script = ExtResource("5")
+size = Vector2(8, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass45" type="Area3D" parent="TallGrass" unique_id=1323095550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 369.5, 0, 0)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass46" type="Area3D" parent="TallGrass" unique_id=1927215378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 407.5, 0, 1)
+script = ExtResource("5")
+size = Vector2(2, 6)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass47" type="Area3D" parent="TallGrass" unique_id=2082034871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 417.5, 0, 1)
+script = ExtResource("5")
+size = Vector2(2, 6)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass48" type="Area3D" parent="TallGrass" unique_id=1948261778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 405.5, 0, 2)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass49" type="Area3D" parent="TallGrass" unique_id=1395123721]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 419.5, 0, 2)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass50" type="Area3D" parent="TallGrass" unique_id=576218853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 363.5, 0, 3)
+script = ExtResource("5")
+size = Vector2(6, 2)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass51" type="Area3D" parent="TallGrass" unique_id=969994318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 403.5, 0, 3)
+script = ExtResource("5")
+size = Vector2(2, 2)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass52" type="Area3D" parent="TallGrass" unique_id=484633035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 412.5, 0, 8)
+script = ExtResource("5")
+size = Vector2(4, 12)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass53" type="Area3D" parent="TallGrass" unique_id=1140853411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 421.5, 0, 3)
+script = ExtResource("5")
+size = Vector2(2, 2)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass54" type="Area3D" parent="TallGrass" unique_id=508358074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 401.5, 0, 8)
+script = ExtResource("5")
+size = Vector2(2, 8)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass55" type="Area3D" parent="TallGrass" unique_id=47002945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 409.5, 0, 8)
+script = ExtResource("5")
+size = Vector2(2, 8)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass56" type="Area3D" parent="TallGrass" unique_id=2040860788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 415.5, 0, 8)
+script = ExtResource("5")
+size = Vector2(2, 8)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass57" type="Area3D" parent="TallGrass" unique_id=1082659753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 407.5, 0, 8)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass58" type="Area3D" parent="TallGrass" unique_id=1173839545]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 417.5, 0, 8)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass59" type="Area3D" parent="TallGrass" unique_id=1820871192]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 338.5, 0, 13)
+script = ExtResource("5")
+size = Vector2(8, 10)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass60" type="Area3D" parent="TallGrass" unique_id=575120333]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 373.5, 0, 13)
+script = ExtResource("5")
+size = Vector2(10, 10)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass61" type="Area3D" parent="TallGrass" unique_id=186246679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 433.5, 0, 10)
+script = ExtResource("5")
+size = Vector2(14, 4)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass62" type="Area3D" parent="TallGrass" unique_id=1444538242]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 332.5, 0, 16)
+script = ExtResource("5")
+size = Vector2(4, 12)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass63" type="Area3D" parent="TallGrass" unique_id=2105068156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 344.5, 0, 13)
+script = ExtResource("5")
+size = Vector2(4, 6)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass64" type="Area3D" parent="TallGrass" unique_id=1323583110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 365.5, 0, 15)
+script = ExtResource("5")
+size = Vector2(6, 10)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass65" type="Area3D" parent="TallGrass" unique_id=1618335678]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 380.5, 0, 14)
+script = ExtResource("5")
+size = Vector2(4, 8)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass66" type="Area3D" parent="TallGrass" unique_id=1292078291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329.5, 0, 15)
+script = ExtResource("5")
+size = Vector2(2, 6)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass67" type="Area3D" parent="TallGrass" unique_id=1585763223]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 361.5, 0, 16)
+script = ExtResource("5")
+size = Vector2(2, 8)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass68" type="Area3D" parent="TallGrass" unique_id=807591021]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 383.5, 0, 14)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass69" type="Area3D" parent="TallGrass" unique_id=1648697916]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 405.5, 0, 13)
+script = ExtResource("5")
+size = Vector2(6, 2)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass70" type="Area3D" parent="TallGrass" unique_id=464774945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 419.5, 0, 13)
+script = ExtResource("5")
+size = Vector2(6, 2)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass71" type="Area3D" parent="TallGrass" unique_id=125977867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 359.5, 0, 16)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass72" type="Area3D" parent="TallGrass" unique_id=357916873]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 406.5, 0, 15)
+script = ExtResource("5")
+size = Vector2(4, 2)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass73" type="Area3D" parent="TallGrass" unique_id=1568466914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 418.5, 0, 15)
+script = ExtResource("5")
+size = Vector2(4, 2)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass74" type="Area3D" parent="TallGrass" unique_id=2000238966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 343.5, 0, 17)
+script = ExtResource("5")
+size = Vector2(2, 2)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass75" type="Area3D" parent="TallGrass" unique_id=1483573530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 417.5, 0, 17)
+script = ExtResource("5")
+size = Vector2(2, 2)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass76" type="Area3D" parent="TallGrass" unique_id=1913908849]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 337.5, 0, 19)
+script = ExtResource("5")
+size = Vector2(6, 2)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass77" type="Area3D" parent="TallGrass" unique_id=688206255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 377.5, 0, 19)
+script = ExtResource("5")
+size = Vector2(6, 2)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass78" type="Area3D" parent="TallGrass" unique_id=458606932]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 335.5, 0, 21)
+script = ExtResource("5")
+size = Vector2(2, 2)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass79" type="Area3D" parent="TallGrass" unique_id=853830253]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 341.5, 0, 26)
+script = ExtResource("5")
+size = Vector2(2, 12)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass80" type="Area3D" parent="TallGrass" unique_id=1781625329]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 459.5, 0, 24)
+script = ExtResource("5")
+size = Vector2(6, 8)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass81" type="Area3D" parent="TallGrass" unique_id=1662005292]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333.5, 0, 23)
+script = ExtResource("5")
+size = Vector2(2, 2)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass82" type="Area3D" parent="TallGrass" unique_id=2119210867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 339.5, 0, 27)
+script = ExtResource("5")
+size = Vector2(2, 10)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass83" type="Area3D" parent="TallGrass" unique_id=313832653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 463.5, 0, 25)
+script = ExtResource("5")
+size = Vector2(2, 6)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass84" type="Area3D" parent="TallGrass" unique_id=167155270]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 238.5, 0, 28)
+script = ExtResource("5")
+size = Vector2(4, 8)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass85" type="Area3D" parent="TallGrass" unique_id=512238219]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 449.5, 0, 28)
+script = ExtResource("5")
+size = Vector2(14, 8)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass86" type="Area3D" parent="TallGrass" unique_id=1956218693]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 235.5, 0, 29)
+script = ExtResource("5")
+size = Vector2(2, 6)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass87" type="Area3D" parent="TallGrass" unique_id=1435452522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 337.5, 0, 28)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass88" type="Area3D" parent="TallGrass" unique_id=1400937636]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 376.5, 0, 30)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass89" type="Area3D" parent="TallGrass" unique_id=1078693504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 438.5, 0, 29)
+script = ExtResource("5")
+size = Vector2(8, 2)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass90" type="Area3D" parent="TallGrass" unique_id=921281079]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 458.5, 0, 29)
+script = ExtResource("5")
+size = Vector2(4, 2)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass91" type="Area3D" parent="TallGrass" unique_id=967639772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 257.5, 0, 32)
+script = ExtResource("5")
+size = Vector2(34, 4)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass92" type="Area3D" parent="TallGrass" unique_id=667359767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 380.5, 0, 39)
+script = ExtResource("5")
+size = Vector2(4, 18)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass93" type="Area3D" parent="TallGrass" unique_id=1424325234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 439.5, 0, 31)
+script = ExtResource("5")
+size = Vector2(6, 2)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass94" type="Area3D" parent="TallGrass" unique_id=1179685016]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 457.5, 0, 31)
+script = ExtResource("5")
+size = Vector2(2, 2)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass95" type="Area3D" parent="TallGrass" unique_id=2048126876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 239.5, 0, 33)
+script = ExtResource("5")
+size = Vector2(2, 2)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass96" type="Area3D" parent="TallGrass" unique_id=246169601]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 377.5, 0, 35)
+script = ExtResource("5")
+size = Vector2(2, 6)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass97" type="Area3D" parent="TallGrass" unique_id=2016429021]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 384.5, 0, 38)
+script = ExtResource("5")
+size = Vector2(4, 12)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass98" type="Area3D" parent="TallGrass" unique_id=2028134421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 255.5, 0, 35)
+script = ExtResource("5")
+size = Vector2(30, 2)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass99" type="Area3D" parent="TallGrass" unique_id=209959919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 388.5, 0, 36)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass100" type="Area3D" parent="TallGrass" unique_id=1250607249]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 249.5, 0, 37)
+script = ExtResource("5")
+size = Vector2(10, 2)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass101" type="Area3D" parent="TallGrass" unique_id=363267658]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 265.5, 0, 37)
+script = ExtResource("5")
+size = Vector2(6, 2)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass102" type="Area3D" parent="TallGrass" unique_id=1003232591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 342.5, 0, 45)
+script = ExtResource("5")
+size = Vector2(16, 10)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass103" type="Area3D" parent="TallGrass" unique_id=738877747]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 377.5, 0, 46)
+script = ExtResource("5")
+size = Vector2(2, 12)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass104" type="Area3D" parent="TallGrass" unique_id=1081811399]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 388.5, 0, 41)
+script = ExtResource("5")
+size = Vector2(4, 2)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass105" type="Area3D" parent="TallGrass" unique_id=171316451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333.5, 0, 44)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass106" type="Area3D" parent="TallGrass" unique_id=1561731148]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 351.5, 0, 44)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass107" type="Area3D" parent="TallGrass" unique_id=1479181393]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 387.5, 0, 43)
+script = ExtResource("5")
+size = Vector2(2, 2)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass108" type="Area3D" parent="TallGrass" unique_id=2131698002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 375.5, 0, 48)
+script = ExtResource("5")
+size = Vector2(2, 8)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass109" type="Area3D" parent="TallGrass" unique_id=741050967]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 383.5, 0, 45)
+script = ExtResource("5")
+size = Vector2(2, 2)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass110" type="Area3D" parent="TallGrass" unique_id=380070544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.5, 0, 49)
+script = ExtResource("5")
+size = Vector2(6, 2)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass111" type="Area3D" parent="TallGrass" unique_id=1267677876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 373.5, 0, 50)
+script = ExtResource("5")
+size = Vector2(2, 4)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass112" type="Area3D" parent="TallGrass" unique_id=1757466504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 379.5, 0, 49)
+script = ExtResource("5")
+size = Vector2(2, 2)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass113" type="Area3D" parent="TallGrass" unique_id=1176376305]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 345.5, 0, 51)
+script = ExtResource("5")
+size = Vector2(14, 2)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass114" type="Area3D" parent="TallGrass" unique_id=1456977682]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 371.5, 0, 51)
+script = ExtResource("5")
+size = Vector2(2, 2)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass115" type="Area3D" parent="TallGrass" unique_id=250732883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 348.5, 0, -50)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass116" type="Area3D" parent="TallGrass" unique_id=728370287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 252.5, 0, 24)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass117" type="Area3D" parent="TallGrass" unique_id=348492358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 441.5, 0, -10)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass118" type="Area3D" parent="TallGrass" unique_id=399017089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 287.5, 0, 36)
+script = ExtResource("5")
+size = Vector2(10, 4)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass119" type="Area3D" parent="TallGrass" unique_id=1531812192]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 238.5, 0, 20)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass120" type="Area3D" parent="TallGrass" unique_id=87065970]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 279.5, 0, 12)
+script = ExtResource("5")
+size = Vector2(10, 8)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass121" type="Area3D" parent="TallGrass" unique_id=1199092919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 294.5, 0, 9)
+script = ExtResource("5")
+size = Vector2(8, 6)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass122" type="Area3D" parent="TallGrass" unique_id=2099504563]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 380.5, 0, 26)
+script = ExtResource("5")
+size = Vector2(8, 4)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass123" type="Area3D" parent="TallGrass" unique_id=1604220400]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 352.5, 0, -40)
+script = ExtResource("5")
+size = Vector2(8, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass124" type="Area3D" parent="TallGrass" unique_id=1455102992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 339.5, 0, -51)
+script = ExtResource("5")
+size = Vector2(10, 6)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass125" type="Area3D" parent="TallGrass" unique_id=400566504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 317.5, 0, -30)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass126" type="Area3D" parent="TallGrass" unique_id=1029242177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 317.5, 0, -14)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass127" type="Area3D" parent="TallGrass" unique_id=561824915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 327.5, 0, 49)
+script = ExtResource("5")
+size = Vector2(6, 6)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass128" type="Area3D" parent="TallGrass" unique_id=1779381187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 263.5, 0, -6)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass129" type="Area3D" parent="TallGrass" unique_id=185991401]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 461.5, 0, 16)
+script = ExtResource("5")
+size = Vector2(10, 4)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass130" type="Area3D" parent="TallGrass" unique_id=46976241]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 342.5, 0, -44)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass131" type="Area3D" parent="TallGrass" unique_id=2107804313]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 380.5, 0, -12)
+script = ExtResource("5")
+size = Vector2(8, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass132" type="Area3D" parent="TallGrass" unique_id=1307551912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 327.5, 0, 40)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass133" type="Area3D" parent="TallGrass" unique_id=872937732]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 354.5, 0, 41)
+script = ExtResource("5")
+size = Vector2(4, 6)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass134" type="Area3D" parent="TallGrass" unique_id=2010959175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.5, 0, -29)
+script = ExtResource("5")
+size = Vector2(4, 6)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass135" type="Area3D" parent="TallGrass" unique_id=1799866803]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.5, 0, 8)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass136" type="Area3D" parent="TallGrass" unique_id=138263941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 360.5, 0, -38)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass137" type="Area3D" parent="TallGrass" unique_id=531559089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 278.5, 0, -4)
+script = ExtResource("5")
+size = Vector2(4, 8)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass138" type="Area3D" parent="TallGrass" unique_id=669807438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 244.5, 0, 22)
+script = ExtResource("5")
+size = Vector2(4, 8)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass139" type="Area3D" parent="TallGrass" unique_id=1773430867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 355.5, 0, 14)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass140" type="Area3D" parent="TallGrass" unique_id=192971992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 291.5, 0, 23)
+script = ExtResource("5")
+size = Vector2(6, 6)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass141" type="Area3D" parent="TallGrass" unique_id=1457037175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 317.5, 0, -6)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass142" type="Area3D" parent="TallGrass" unique_id=1729896874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 388.5, 0, 15)
+script = ExtResource("5")
+size = Vector2(8, 6)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass143" type="Area3D" parent="TallGrass" unique_id=1975035474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 284.5, 0, 26)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass144" type="Area3D" parent="TallGrass" unique_id=499951593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 419.5, 0, 21)
+script = ExtResource("5")
+size = Vector2(6, 6)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass145" type="Area3D" parent="TallGrass" unique_id=1356059709]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 390.5, 0, 50)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass146" type="Area3D" parent="TallGrass" unique_id=1548002440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 234.5, 0, 1)
+script = ExtResource("5")
+size = Vector2(4, 6)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass147" type="Area3D" parent="TallGrass" unique_id=1417871949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 318.5, 0, -24)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass148" type="Area3D" parent="TallGrass" unique_id=1812478240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 404.5, 0, -14)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass149" type="Area3D" parent="TallGrass" unique_id=709680846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 240.5, 0, 4)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass150" type="Area3D" parent="TallGrass" unique_id=1636246010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 420.5, 0, 6)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass151" type="Area3D" parent="TallGrass" unique_id=146168572]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 388.5, 0, -24)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass152" type="Area3D" parent="TallGrass" unique_id=681104046]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 390.5, 0, -38)
+script = ExtResource("5")
+size = Vector2(4, 8)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass153" type="Area3D" parent="TallGrass" unique_id=486535243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 337.5, 0, -20)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass154" type="Area3D" parent="TallGrass" unique_id=206392064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 345.5, 0, 38)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass155" type="Area3D" parent="TallGrass" unique_id=1459112503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 336.5, 0, 52)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass156" type="Area3D" parent="TallGrass" unique_id=261269126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 356.5, 0, -50)
+script = ExtResource("5")
+size = Vector2(8, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass157" type="Area3D" parent="TallGrass" unique_id=1108775435]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333.5, 0, 27)
+script = ExtResource("5")
+size = Vector2(6, 6)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass158" type="Area3D" parent="TallGrass" unique_id=944280800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 348.5, 0, 10)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass159" type="Area3D" parent="TallGrass" unique_id=833782944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 237.5, 0, 36)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass160" type="Area3D" parent="TallGrass" unique_id=1118263473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 413.5, 0, -1)
+script = ExtResource("5")
+size = Vector2(6, 6)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass161" type="Area3D" parent="TallGrass" unique_id=1678660242]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 388.5, 0, -14)
+script = ExtResource("5")
+size = Vector2(4, 8)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass162" type="Area3D" parent="TallGrass" unique_id=21561008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 381.5, 0, -18)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass163" type="Area3D" parent="TallGrass" unique_id=287745671]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296.5, 0, 2)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass164" type="Area3D" parent="TallGrass" unique_id=2088920970]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 350.5, 0, -13)
+script = ExtResource("5")
+size = Vector2(4, 6)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass165" type="Area3D" parent="TallGrass" unique_id=1593146005]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 333.5, 0, 34)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass166" type="Area3D" parent="TallGrass" unique_id=2086585855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 357.5, 0, -18)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass167" type="Area3D" parent="TallGrass" unique_id=949802821]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 293.5, 0, 16)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass168" type="Area3D" parent="TallGrass" unique_id=1621240466]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 368.5, 0, -32)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass169" type="Area3D" parent="TallGrass" unique_id=1083988153]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 382.5, 0, 8)
+script = ExtResource("5")
+size = Vector2(8, 4)
+encounter_table = "res://data/encounters/safari_center.json"
+
+[node name="Grass170" type="Area3D" parent="TallGrass" unique_id=571235792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 278.5, 0, 36)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass171" type="Area3D" parent="TallGrass" unique_id=1550766559]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 350.5, 0, -29)
+script = ExtResource("5")
+size = Vector2(4, 6)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass172" type="Area3D" parent="TallGrass" unique_id=263518516]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 464.5, 0, 30)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass173" type="Area3D" parent="TallGrass" unique_id=1280102494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 324.5, 0, -35)
+script = ExtResource("5")
+size = Vector2(4, 6)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass174" type="Area3D" parent="TallGrass" unique_id=1089084951]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296.5, 0, -6)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass175" type="Area3D" parent="TallGrass" unique_id=1944026824]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 328.5, 0, 2)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass176" type="Area3D" parent="TallGrass" unique_id=815760493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 247.5, 0, 4)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/safari_west.json"
+
+[node name="Grass177" type="Area3D" parent="TallGrass" unique_id=1252697978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 448.5, 0, -12)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass178" type="Area3D" parent="TallGrass" unique_id=281876310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 366.5, 0, -38)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass179" type="Area3D" parent="TallGrass" unique_id=524793389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 396.5, 0, -14)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_east.json"
+
+[node name="Grass180" type="Area3D" parent="TallGrass" unique_id=2043454600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.5, 0, -44)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="Grass181" type="Area3D" parent="TallGrass" unique_id=76333385]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 324.5, 0, -52)
+script = ExtResource("5")
+size = Vector2(4, 4)
+encounter_table = "res://data/encounters/safari_north.json"
+
+[node name="SpawnZones" type="Node3D" parent="." unique_id=698096929]
+
+[node name="SzCenter1" type="Node3D" parent="SpawnZones" unique_id=503051914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 340.5, 0, 10)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzCenter2" type="Node3D" parent="SpawnZones" unique_id=269113464]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 352.5, 1.6, 10)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzCenter3" type="Node3D" parent="SpawnZones" unique_id=1464705380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 364.5, 0, 10)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzCenter4" type="Node3D" parent="SpawnZones" unique_id=2035319089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 376.5, 0, 10)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzCenter5" type="Node3D" parent="SpawnZones" unique_id=2100578498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 328.5, 0, 22)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzCenter6" type="Node3D" parent="SpawnZones" unique_id=586297659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 340.5, 0, 22)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzCenter7" type="Node3D" parent="SpawnZones" unique_id=1826612950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 388.5, 1.6, 22)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzCenter8" type="Node3D" parent="SpawnZones" unique_id=1985567029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 328.5, 0, 34)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzCenter9" type="Node3D" parent="SpawnZones" unique_id=1925010133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 340.5, 0, 34)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzCenter10" type="Node3D" parent="SpawnZones" unique_id=1888745455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 376.5, 0, 34)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzCenter11" type="Node3D" parent="SpawnZones" unique_id=976800712]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 388.5, 0, 34)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzCenter12" type="Node3D" parent="SpawnZones" unique_id=1076545737]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 328.5, 0, 46)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzCenter13" type="Node3D" parent="SpawnZones" unique_id=1118662128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 340.5, 0, 46)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzCenter14" type="Node3D" parent="SpawnZones" unique_id=1247379627]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 352.5, 0, 46)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzCenter15" type="Node3D" parent="SpawnZones" unique_id=391339130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 376.5, 0, 46)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzCenter16" type="Node3D" parent="SpawnZones" unique_id=2095841787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 388.5, 0, 46)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth17" type="Node3D" parent="SpawnZones" unique_id=2011619578]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 320.5, 0, -48)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth18" type="Node3D" parent="SpawnZones" unique_id=1689349381]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 332.5, 0, -48)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth19" type="Node3D" parent="SpawnZones" unique_id=752792067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 344.5, 1.6, -48)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth20" type="Node3D" parent="SpawnZones" unique_id=397234908]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 368.5, 0, -48)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth21" type="Node3D" parent="SpawnZones" unique_id=605311864]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 380.5, 0, -48)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth22" type="Node3D" parent="SpawnZones" unique_id=136919819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 320.5, 1.6, -36)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth23" type="Node3D" parent="SpawnZones" unique_id=543651087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 344.5, 0, -36)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth24" type="Node3D" parent="SpawnZones" unique_id=138344152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 356.5, 1.6, -36)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth25" type="Node3D" parent="SpawnZones" unique_id=61081057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 368.5, 1.6, -36)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth26" type="Node3D" parent="SpawnZones" unique_id=1251075762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 380.5, 0, -36)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth27" type="Node3D" parent="SpawnZones" unique_id=1722601525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 344.5, 0, -24)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth28" type="Node3D" parent="SpawnZones" unique_id=1645637884]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 356.5, 0, -24)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth29" type="Node3D" parent="SpawnZones" unique_id=499490850]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 368.5, 0, -24)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth30" type="Node3D" parent="SpawnZones" unique_id=231073200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 380.5, 0, -24)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth31" type="Node3D" parent="SpawnZones" unique_id=1977396482]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 320.5, 0, -12)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth32" type="Node3D" parent="SpawnZones" unique_id=327627219]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 344.5, 1.6, -12)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth33" type="Node3D" parent="SpawnZones" unique_id=170170841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 356.5, 0, -12)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth34" type="Node3D" parent="SpawnZones" unique_id=1259398202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 368.5, 0, -12)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth35" type="Node3D" parent="SpawnZones" unique_id=501695117]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 380.5, 0, -12)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth36" type="Node3D" parent="SpawnZones" unique_id=217393674]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 320.5, 0, 0)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth37" type="Node3D" parent="SpawnZones" unique_id=531561756]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 356.5, 0, 0)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth38" type="Node3D" parent="SpawnZones" unique_id=903048869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 368.5, 0, 0)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzNorth39" type="Node3D" parent="SpawnZones" unique_id=683953733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 380.5, 0, 0)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzEast40" type="Node3D" parent="SpawnZones" unique_id=1112988848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 410.5, 1.6, -10)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzEast41" type="Node3D" parent="SpawnZones" unique_id=1290879276]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 422.5, 1.6, -10)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzEast42" type="Node3D" parent="SpawnZones" unique_id=2049744759]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 434.5, 0, -10)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzEast43" type="Node3D" parent="SpawnZones" unique_id=1954794058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 446.5, 1.6, -10)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzEast44" type="Node3D" parent="SpawnZones" unique_id=1862865881]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 458.5, 0, -10)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzEast45" type="Node3D" parent="SpawnZones" unique_id=1622287557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 410.5, 0, 2)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzEast46" type="Node3D" parent="SpawnZones" unique_id=738060888]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 422.5, 0, 2)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzEast47" type="Node3D" parent="SpawnZones" unique_id=364306813]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 410.5, 0, 14)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzEast48" type="Node3D" parent="SpawnZones" unique_id=1537423215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 422.5, 0, 14)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzEast49" type="Node3D" parent="SpawnZones" unique_id=1624350319]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 458.5, 0, 14)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzEast50" type="Node3D" parent="SpawnZones" unique_id=1743332293]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 422.5, 1.6, 26)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzEast51" type="Node3D" parent="SpawnZones" unique_id=1993882829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 434.5, 1.6, 26)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzEast52" type="Node3D" parent="SpawnZones" unique_id=90702934]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 446.5, 0, 26)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzEast53" type="Node3D" parent="SpawnZones" unique_id=960459845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 458.5, 0, 26)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzWest54" type="Node3D" parent="SpawnZones" unique_id=580120531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 274.5, 0, -8)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_west.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzWest55" type="Node3D" parent="SpawnZones" unique_id=1299682779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 238.5, 0, 4)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_west.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzWest56" type="Node3D" parent="SpawnZones" unique_id=1065194758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 250.5, 0, 4)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_west.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzWest57" type="Node3D" parent="SpawnZones" unique_id=1155816218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 262.5, 0, 4)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_west.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzWest58" type="Node3D" parent="SpawnZones" unique_id=716599079]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 274.5, 0, 4)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_west.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzWest59" type="Node3D" parent="SpawnZones" unique_id=1442799588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 274.5, 0, 16)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_west.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzWest60" type="Node3D" parent="SpawnZones" unique_id=4623763]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 238.5, 0, 28)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_west.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzWest61" type="Node3D" parent="SpawnZones" unique_id=1107373630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 250.5, 1.6, 28)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_west.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzWest62" type="Node3D" parent="SpawnZones" unique_id=1810799808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 262.5, 1.6, 28)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_west.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzWest63" type="Node3D" parent="SpawnZones" unique_id=781415779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 274.5, 1.6, 28)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_west.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzWest64" type="Node3D" parent="SpawnZones" unique_id=1822371860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 286.5, 0, 28)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_west.json"
+size = Vector2(9, 9)
+max_alive = 2
+
+[node name="SzPond1" type="Node3D" parent="SpawnZones" unique_id=1621105482]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 334.5, 0, -36)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(6, 10)
+max_alive = 2
+mode = "swim"
+
+[node name="SzPond2" type="Node3D" parent="SpawnZones" unique_id=288298806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 326.5, 0, -24)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(6, 10)
+max_alive = 2
+mode = "swim"
+
+[node name="SzPond3" type="Node3D" parent="SpawnZones" unique_id=1969521843]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 334.5, 0, -7)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_north.json"
+size = Vector2(6, 8)
+max_alive = 2
+mode = "swim"
+
+[node name="SzPond4" type="Node3D" parent="SpawnZones" unique_id=722039060]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 438.5, 0, 4)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(18, 4)
+max_alive = 2
+mode = "swim"
+
+[node name="SzPond5" type="Node3D" parent="SpawnZones" unique_id=958474672]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 436.5, 0, 7)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(14, 4)
+max_alive = 1
+mode = "swim"
+
+[node name="SzPond6" type="Node3D" parent="SpawnZones" unique_id=1971068872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 243.5, 0, 12)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_west.json"
+size = Vector2(20, 6)
+max_alive = 2
+mode = "swim"
+
+[node name="SzPond7" type="Node3D" parent="SpawnZones" unique_id=1471025827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 442.5, 0, 12)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(4, 6)
+max_alive = 1
+mode = "swim"
+
+[node name="SzPond8" type="Node3D" parent="SpawnZones" unique_id=1677807749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 434.5, 0, 14)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(10, 4)
+max_alive = 2
+mode = "swim"
+
+[node name="SzPond9" type="Node3D" parent="SpawnZones" unique_id=101745917]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 446.5, 0, 14)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_east.json"
+size = Vector2(4, 4)
+max_alive = 1
+mode = "swim"
+
+[node name="SzPond10" type="Node3D" parent="SpawnZones" unique_id=1481361639]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 358.5, 0, 22)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(30, 4)
+max_alive = 2
+mode = "swim"
+
+[node name="SzPond11" type="Node3D" parent="SpawnZones" unique_id=2058809632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 346.5, 0, 28)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(6, 6)
+max_alive = 2
+mode = "swim"
+
+[node name="SzPond12" type="Node3D" parent="SpawnZones" unique_id=308895421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 370.5, 0, 28)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(6, 6)
+max_alive = 2
+mode = "swim"
+
+[node name="SzPond13" type="Node3D" parent="SpawnZones" unique_id=1749295425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 358.5, 0, 30)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/safari_center.json"
+size = Vector2(14, 4)
+max_alive = 2
+mode = "swim"
+
+[node name="NPCs" type="Node3D" parent="." unique_id=1915097008]
+
+[node name="Signs" type="Node3D" parent="." unique_id=1744832625]
+
+[node name="SzCenterRest" type="Node3D" parent="Signs" unique_id=1013836565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 367.5, 0, 47)
+script = ExtResource("7")
+lines = PackedStringArray("REST HOUSE")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="SzCenterTips" type="Node3D" parent="Signs" unique_id=1763407390]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 357.5, 0, 49)
+script = ExtResource("7")
+lines = PackedStringArray("TRAINER TIPS", "Press START to check remaining time.")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="SzCenterArea" type="Node3D" parent="Signs" unique_id=508356444]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 373.5, 0, 35)
+script = ExtResource("7")
+lines = PackedStringArray("CENTER AREA")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="SzEastArea" type="Node3D" parent="Signs" unique_id=499822233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 413.5, 0, 27)
+script = ExtResource("7")
+lines = PackedStringArray("AREA 1", "WEST: CENTER AREA")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="SzEastRest" type="Node3D" parent="Signs" unique_id=202774697]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 463.5, 0, 3)
+script = ExtResource("7")
+lines = PackedStringArray("REST HOUSE")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="SzEastTips" type="Node3D" parent="Signs" unique_id=81151273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 411.5, 0, -11)
+script = ExtResource("7")
+lines = PackedStringArray("TRAINER TIPS", "The remaining time declines only while you walk.")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="SzNorthTips1" type="Node3D" parent="Signs" unique_id=2072893404]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 323.5, 0, -9)
+script = ExtResource("7")
+lines = PackedStringArray("TRAINER TIPS", "The SECRET HOUSE is still ahead.")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="SzNorthArea" type="Node3D" parent="Signs" unique_id=833712829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 343.5, 0, -1)
+script = ExtResource("7")
+lines = PackedStringArray("AREA 2")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="SzNorthTips2" type="Node3D" parent="Signs" unique_id=716816994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 355.5, 0, 1)
+script = ExtResource("7")
+lines = PackedStringArray("TRAINER TIPS", "POKéMON hide in tall grass.", "Zigzag through grassy areas to flush them out.")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="SzNorthTips3" type="Node3D" parent="Signs" unique_id=657717617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 365.5, 0, -7)
+script = ExtResource("7")
+lines = PackedStringArray("TRAINER TIPS", "Win a free prize for finding the SECRET HOUSE.")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="SzNorthRest" type="Node3D" parent="Signs" unique_id=422379126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 385.5, 0, -45)
+script = ExtResource("7")
+lines = PackedStringArray("REST HOUSE")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="SzWestNotice" type="Node3D" parent="Signs" unique_id=1772797140]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 273.5, 0, -5)
+script = ExtResource("7")
+lines = PackedStringArray("REQUEST NOTICE", "Please find the SAFARI WARDEN\'s lost GOLD TEETH.", "They\'re around here somewhere.", "Reward offered!\nContact: WARDEN")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="SzWestTips" type="Node3D" parent="Signs" unique_id=765274426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 291.5, 0, -3)
+script = ExtResource("7")
+lines = PackedStringArray("TRAINER TIPS", "Zone Exploration Campaign!\nThe Search for the SECRET HOUSE!")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="SzWestArea" type="Node3D" parent="Signs" unique_id=133451776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 289.5, 0, 29)
+script = ExtResource("7")
+lines = PackedStringArray("AREA 3", "EAST: CENTER AREA")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="SzWestRest" type="Node3D" parent="Signs" unique_id=705457612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 263.5, 0, 15)
+script = ExtResource("7")
+lines = PackedStringArray("REST HOUSE")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="Items" type="Node3D" parent="." unique_id=2024196088]
+
+[node name="Item_sz_item_0_nugget" type="Node3D" parent="Items" unique_id=428318760]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 355.5, 0, 25)
+script = ExtResource("8")
+uid = "sz_item_0_nugget"
+item_id = "nugget"
+
+[node name="Item_sz_item_1_leaf_stone" type="Node3D" parent="Items" unique_id=247005987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 361.5, 0, 25)
+script = ExtResource("8")
+uid = "sz_item_1_leaf_stone"
+item_id = "leaf_stone"
+hidden = true
+
+[node name="Item_sz_item_2_max_potion" type="Node3D" parent="Items" unique_id=821306798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 403.5, 0, -3)
+script = ExtResource("8")
+uid = "sz_item_2_max_potion"
+item_id = "max_potion"
+
+[node name="Item_sz_item_3_full_restore" type="Node3D" parent="Items" unique_id=1593600940]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 451.5, 0, 3)
+script = ExtResource("8")
+uid = "sz_item_3_full_restore"
+item_id = "full_restore"
+
+[node name="Item_sz_item_4_tm11" type="Node3D" parent="Items" unique_id=2128004133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 439.5, 0, 9)
+script = ExtResource("8")
+uid = "sz_item_4_tm11"
+item_id = "tm11"
+
+[node name="Item_sz_item_5_leaf_stone" type="Node3D" parent="Items" unique_id=842871000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 449.5, 0, 7)
+script = ExtResource("8")
+uid = "sz_item_5_leaf_stone"
+item_id = "leaf_stone"
+
+[node name="Item_sz_item_6_protein" type="Node3D" parent="Items" unique_id=576715934]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 363.5, 0, -53)
+script = ExtResource("8")
+uid = "sz_item_6_protein"
+item_id = "protein"
+
+[node name="Item_sz_item_7_tm47" type="Node3D" parent="Items" unique_id=2143963423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.5, 0, -45)
+script = ExtResource("8")
+uid = "sz_item_7_tm47"
+item_id = "tm47"
+
+[node name="Item_sz_item_8_quick_claw" type="Node3D" parent="Items" unique_id=287537203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 355.5, 0, -29)
+script = ExtResource("8")
+uid = "sz_item_8_quick_claw"
+item_id = "quick_claw"
+
+[node name="Item_sz_item_9_nugget" type="Node3D" parent="Items" unique_id=2022436565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 275.5, 0, 5)
+script = ExtResource("8")
+uid = "sz_item_9_nugget"
+item_id = "nugget"
+
+[node name="Item_sz_item_10_tm32" type="Node3D" parent="Items" unique_id=520945975]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 253.5, 0, 3)
+script = ExtResource("8")
+uid = "sz_item_10_tm32"
+item_id = "tm32"
+
+[node name="Item_sz_item_11_max_potion" type="Node3D" parent="Items" unique_id=1171093711]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 251.5, 0, 31)
+script = ExtResource("8")
+uid = "sz_item_11_max_potion"
+item_id = "max_potion"
+
+[node name="Item_sz_item_12_max_revive" type="Node3D" parent="Items" unique_id=1327314956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 273.5, 0, 25)
+script = ExtResource("8")
+uid = "sz_item_12_max_revive"
+item_id = "max_revive"
+
+[node name="Item_sz_item_13_revive" type="Node3D" parent="Items" unique_id=99316578]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 245.5, 0, -1)
+script = ExtResource("8")
+uid = "sz_item_13_revive"
+item_id = "revive"
+hidden = true
+
+[node name="CutTrees" type="Node3D" parent="." unique_id=206098162]
+
+[node name="Statics" type="Node3D" parent="." unique_id=244583768]
+
+[node name="FlagWalls" type="Node3D" parent="." unique_id=1084360068]
+
+[node name="Triggers" type="Node3D" parent="." unique_id=1434595376]

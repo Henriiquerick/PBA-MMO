@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "launcher_version": "0.1.0",
+  "mod_version": "2.5.0-alpha.1",
+  "protocol": "pba-consolidation-2.4",
+  "min_client": "2.5.0",
+  "channel": "alpha",
+  "compatible_bases": [
+    {
+      "version": "0.6.2a",
+      "exe_sha256": "3942b4c9d26655d0184ebe739d5d063f1893b5dd668ab4a0fa01166a2b852254",
+      "pck_sha256": "ad34adbe2e8ea337517d012eb7f8158ce9bc70f74ae38819ae4045273ffbbcb0"
+    }
+  ],
+  "packages": [
+    {
+      "kind": "mod",
+      "url": "",
+      "size": 3551563,
+      "sha256": "022773ad756d46abc49af67b7d578982a528ffe21bf1050c89ba43c4157e6ef6"
+    }
+  ],
+  "installed_packs": {
+    "coop": "6b569399ec88c771df3970a5119a3675e7ba6a2c13d5f8c818db4df0acfe584f",
+    "translation": "ee342b43550b724f74b3ac629af1989a70f304cdce4d5be53f554d62e8964e9b"
+  },
+  "dependencies": [],
+  "notes": "PT-BR 2.5 sobre co-op 2.4. Alpha: relay TLS opcional, autoridade no cliente host. Preserva saves e solo. Espectador desativado; triangulacao e encerramento nativo ainda pendentes. / Optional TLS relay, client-host authority."
+}

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "source_unchanged": true,
+  "exact_snapshot_preserved": true,
+  "existing_solo_untouched": true,
+  "empty_slot_mapping": true,
+  "backup_and_undo": true,
+  "new_progress_undo_refused": true,
+  "corruption_pending_and_locks_refused": true,
+  "slot2_source": true,
+  "native_solo_tested": true,
+  "native_exit_code": 0
+}

@@ -1,0 +1,18 @@
+# Checkpoint MMO01 — 29/11/2026
+
+Pedido14ba26ad. Base2.4 confirmada: archive SHA0e9b14f69d1030794176bdae544f8a674ffc4bdd89a4f9e8a3889d348d0a0907,26 casos locais prévios, pendências preservadas. Usamos deltas/tradução2.5, mantendo gameplay e protocolo2.4 byte a byte. Nenhuma modificação de código Godot nesta sprint.
+
+Trabalho separado mmo_sprint01. C# WinForms/.NET Framework4.8, csc Windows (SDK.NET ausente). Common/Updates/Installation/Launcher/Relay independentes. Build.ps1 compila EXEs próprios sem depender do jogo. Instalador e Jogar.ps1 anteriores reaproveitados sem reconstrução. Instalador em versão nova+ponteiro ativo, profiles explícitos, locks, journal, hashes, espaço livre e rollback. Não excluir falhas/staging/saves automaticamente.
+
+Publicadora RSA3072 com DPAPI no perfil Windows, privada em C:\Users\Rickson\AppData\Local\PBA-Publisher\signing.dpapi, fora do workspace/repo/ZIP. Somente pública confiável embutida. Sandbox não suportava DPAPI: autorização automática permitiu geração/testes no perfil Windows. Certificado TLS exclusivo PBA-MMO01-LocalTest em CurrentUser para laboratório; não distribuído. Não renovar/rotacionar chave publicadora silenciosamente.
+
+Git remoto inexistente, inclusive Github-Version/.git/config sem origin. Config central repository vazio; bundle local assinado funciona, downloadreal exige repositório público real. Nenhuma publicação/serviço pago/firewall/roteador alterado. Workflow manual só build/artefatos, sem segredo/contentswrite/uploadrelease.
+
+Relay: TCP TLS44330 externo; pontes UDP loopback24620 no cliente. Host do jogo ainda autoritativo. Convites individuais aleatórios256bits com hash no operador; cliente DPAPI/pinning. Limites de sala/conexão/frame/rate/timeout. Sem persistência central, sem EXE/DLL/PCK do jogo no servidor. Não chamar isso de servidor autoritativo MMO.
+
+PASS:23 core/update testes injetados (core3), installer integration install1 (tradução/completo/duas versões simuladas/falha não ativa/rollback/perfis intactos), native solo/offline Launch-Test com fixtures/Dummy, relay1/2 vitória, relay3 derrota, relay4 drop_guest, convites/versões/sala/frame inválidos/reconexão/reinício. install2 falhou com callback descartando detalhe, causa não determinada: preservado como falha, nunca convertido em PASS. Diagnostic3 sequencial instalou; RecoveryTest na mesma raiz passou com novo candidato/migração/rollback. RunPS agora inclui stderr no erro. Última mudança apenas rótulo Disponível da UI após verificações.
+
+Medição loopback:~33,6MiB RAM/0,219s CPU acumulada,~2,51MB payload,RTT sintético mediano0,132ms (não internet/notebook). Capturas GUI WinForms e ZIP extraído inspecionadas. Verificar hashes/assinatura/extração final novamente após empacotar; recibos externos em lab/package-final, evitando checksum circular.
+
+Entregas PBA-Community-Launcher.zip e PBA-MiniMMO-Server.zip, fontes próprias/scripts/manuais/provas incluídos. Remoto real, internetsemVPN/CGNAT, UI física2PC,Windows10/gamepad e autoatualização do launcher pendentes. Preservar pendências2.4: triangulação, encerramento nativo e espectador desativado. Usar manuais de homologação; não abrir perfil pessoal em testes.
+Fechamento final: hashes e recibos em PROJECT_STATE.md, lab/package-final2. Corrigida auto-inclusão de CONTENTS.sha256 no empacotamento repetido; ZIPs finais extraídos e todos os hashes validados. GUI extraída carregou manifesto assinado e foi inspecionada. Servidor extraído iniciou/diagnosticou/parou e recusou pin inválido, usando os comandos dos BATs. Bypass apenas no processo PS, sem mudar política global. Finalsha launcher9b9009e7... / server78ec74f6...; não reempacotar sem reverificação. Internet/GitHubreal/autoatualização launcher continuam pendentes.

@@ -1,0 +1,51 @@
+{
+ "town": "route_16",
+ "scene": "res://scenes/interiors/route_16_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "Route16NorthGate",
+   "scene": "res://scenes/interiors/route_16/Route16NorthGate.tscn",
+   "rect": [
+    -6.0,
+    -4.5,
+    12.0,
+    9.0
+   ],
+   "spawns": [
+    "r16_gate_in",
+    "r16_gate_w_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "Route16House",
+   "scene": "res://scenes/interiors/route_16/Route16House.tscn",
+   "rect": [
+    51.5,
+    -3.0,
+    9,
+    6
+   ],
+   "spawns": [
+    "r16_house_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "Route16CyclingGate",
+   "scene": "res://scenes/interiors/route_16/Route16CyclingGate.tscn",
+   "rect": [
+    106.0,
+    -4.5,
+    12.0,
+    9.0
+   ],
+   "spawns": [
+    "r16_cycling_in",
+    "r16_cycling_w_in"
+   ],
+   "next": []
+  }
+ ]
+}

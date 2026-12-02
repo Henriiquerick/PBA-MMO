@@ -1,0 +1,92 @@
+{
+ "town": "celadon",
+ "scene": "res://scenes/interiors/celadon_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "PokemonCenter",
+   "scene": "res://scenes/interiors/celadon/PokemonCenter.tscn",
+   "rect": [
+    -7.5,
+    -3.5,
+    15,
+    7
+   ],
+   "spawns": [
+    "cl_center_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "CeladonPrizeRoom",
+   "scene": "res://scenes/interiors/celadon/CeladonPrizeRoom.tscn",
+   "rect": [
+    51.5,
+    -3.5,
+    9,
+    7
+   ],
+   "spawns": [
+    "cl_prize_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "CeladonRestaurant",
+   "scene": "res://scenes/interiors/celadon/CeladonRestaurant.tscn",
+   "rect": [
+    104.5,
+    -4.0,
+    15,
+    8
+   ],
+   "spawns": [
+    "cl_restaurant_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "CeladonHotel",
+   "scene": "res://scenes/interiors/celadon/CeladonHotel.tscn",
+   "rect": [
+    159.5,
+    -4.0,
+    17,
+    8
+   ],
+   "spawns": [
+    "cl_hotel_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "CeladonRocketHouse",
+   "scene": "res://scenes/interiors/celadon/CeladonRocketHouse.tscn",
+   "rect": [
+    218.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "cl_house_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "CeladonGameCorner",
+   "scene": "res://scenes/interiors/celadon/CeladonGameCorner.tscn",
+   "rect": [
+    271.0,
+    -8.5,
+    18,
+    17
+   ],
+   "spawns": [
+    "cl_gamecorner_in",
+    "cl_gamecorner_from_hideout"
+   ],
+   "next": []
+  }
+ ]
+}

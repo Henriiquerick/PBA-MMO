@@ -1,0 +1,22 @@
+{
+ "town": "route_15",
+ "scene": "res://scenes/interiors/route_15_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "Route15WestGate",
+   "scene": "res://scenes/interiors/route_15/Route15WestGate.tscn",
+   "rect": [
+    -6.0,
+    -4.5,
+    12.0,
+    9.0
+   ],
+   "spawns": [
+    "r15_gate_w_in",
+    "r15_gate_w_north_in"
+   ],
+   "next": []
+  }
+ ]
+}

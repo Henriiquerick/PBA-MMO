@@ -1,0 +1,449 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cqrhwq541w4b0" path="res://scripts/world/zone.gd" id="1"]
+[ext_resource type="Script" uid="uid://dsrisntadms64" path="res://scripts/world/world_builder.gd" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="3"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://de0q6t7b1eh4t" path="res://assets/sprites/npc_policeman.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://dxd2mw0js4nud" path="res://assets/sprites/npc_worker.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://dnugcwqfl5a5o" path="res://assets/sprites/npc_gentleman.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://b7n6omo444yle" path="res://assets/sprites/npc_lass.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://ccsf6wddmu3t3" path="res://assets/sprites/npc_oldman.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://cerermfgsa1w8" path="res://assets/sprites/npc_scientist.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://bc254ht080h63" path="res://assets/sprites/npc_camper.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://jxj5jjvp4qtt" path="res://assets/sprites/npc_cooltrainer_m.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://b0yiibnxu7grd" path="res://assets/sprites/npc_cooltrainer_f.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://c8rg6c7e56aet" path="res://assets/sprites/npc_super_nerd.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://cvutpj3cghw63" path="res://assets/sprites/npc_rocker.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://8vy80ugtrobf" path="res://assets/sprites/npc_woman.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://cnqf781ybynr0" path="res://assets/sprites/npc_kid.png" id="18"]
+[ext_resource type="Script" uid="uid://dxmrumj5sjjha" path="res://scripts/world/town_visitor.gd" id="19"]
+[ext_resource type="Texture2D" uid="uid://dup4crndo4a0y" path="res://assets/sprites/npc_youngster.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://dklmxkwudo7bk" path="res://assets/sprites/npc_black_belt.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://iilgucjgkc36" path="res://assets/sprites/npc_little_girl.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://cbovfrjs1oaqm" path="res://assets/sprites/npc_hiker.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://b1ho88i8aak2p" path="res://assets/sprites/npc_black_belt_alt.png" id="24"]
+[ext_resource type="Script" uid="uid://cfra8s1cw4euk" path="res://scripts/world/sign_post.gd" id="25"]
+[ext_resource type="Script" uid="uid://c2emrqjhvd58b" path="res://scripts/world/story_trigger.gd" id="26"]
+
+[node name="Zone_indigo_plateau" type="Node3D" unique_id=875113960]
+script = ExtResource("1")
+zone_id = "indigo_plateau"
+display_name = "INDIGO PLATEAU"
+
+[node name="World" type="Node3D" parent="." unique_id=2121351002]
+script = ExtResource("2")
+map_file = "res://data/maps/indigo_plateau.json"
+
+[node name="Doors" type="Node3D" parent="." unique_id=1038382044]
+
+[node name="Door_pokemart" parent="Doors" unique_id=2121584933 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -159, 0, -421.2)
+target_scene = "res://scenes/interiors/indigo_plateau_interiors.tscn"
+target_spawn = "ip_mart_in"
+
+[node name="ip_mart_door" type="Marker3D" parent="Doors" unique_id=649617044]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -159, 0, -419.75)
+script = ExtResource("4")
+
+[node name="Door_pokecenter" parent="Doors" unique_id=1562888076 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -152, 0, -421.2)
+target_scene = "res://scenes/interiors/indigo_plateau_interiors.tscn"
+target_spawn = "ip_center_in"
+
+[node name="ip_center_door" type="Marker3D" parent="Doors" unique_id=319992900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -152, 0, -419.75)
+script = ExtResource("4")
+
+[node name="Door_battle_gear" parent="Doors" unique_id=1923976564 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -159, 0, -431.262)
+target_scene = "res://scenes/interiors/indigo_plateau_interiors.tscn"
+target_spawn = "ip_battle_gear_in"
+
+[node name="ip_battle_gear_door" type="Marker3D" parent="Doors" unique_id=1835918468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -159, 0, -429.812)
+script = ExtResource("4")
+
+[node name="Door_tm_house" parent="Doors" unique_id=2115668611 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -152, 0, -431.262)
+target_scene = "res://scenes/interiors/indigo_plateau_interiors.tscn"
+target_spawn = "ip_tm_house_in"
+
+[node name="ip_tm_house_door" type="Marker3D" parent="Doors" unique_id=1800556798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -152, 0, -429.812)
+script = ExtResource("4")
+
+[node name="Door_balls" parent="Doors" unique_id=1904153932 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -120, 0, -420.262)
+target_scene = "res://scenes/interiors/indigo_plateau_interiors.tscn"
+target_spawn = "ip_balls_in"
+
+[node name="ip_balls_door" type="Marker3D" parent="Doors" unique_id=1898177679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -120, 0, -418.812)
+script = ExtResource("4")
+
+[node name="Door_berries" parent="Doors" unique_id=1375911343 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -113, 0, -420.262)
+target_scene = "res://scenes/interiors/indigo_plateau_interiors.tscn"
+target_spawn = "ip_berries_in"
+
+[node name="ip_berries_door" type="Marker3D" parent="Doors" unique_id=1417157147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -113, 0, -418.812)
+script = ExtResource("4")
+
+[node name="Door_stones" parent="Doors" unique_id=1141408558 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -120, 0, -431.262)
+target_scene = "res://scenes/interiors/indigo_plateau_interiors.tscn"
+target_spawn = "ip_stones_in"
+
+[node name="ip_stones_door" type="Marker3D" parent="Doors" unique_id=783609308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -120, 0, -429.812)
+script = ExtResource("4")
+
+[node name="Door_ingredients" parent="Doors" unique_id=1711265655 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -113, 0, -431.262)
+target_scene = "res://scenes/interiors/indigo_plateau_interiors.tscn"
+target_spawn = "ip_ingredients_in"
+
+[node name="ip_ingredients_door" type="Marker3D" parent="Doors" unique_id=2002235547]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -113, 0, -429.812)
+script = ExtResource("4")
+
+[node name="ip_vr_exit" type="Marker3D" parent="Doors" unique_id=950135169]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, -403.2)
+script = ExtResource("4")
+
+[node name="ip_arch" type="Marker3D" parent="Doors" unique_id=1519634341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, -411.8)
+script = ExtResource("4")
+
+[node name="ip_plaza" type="Marker3D" parent="Doors" unique_id=877468882]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, -416)
+script = ExtResource("4")
+
+[node name="ip_west" type="Marker3D" parent="Doors" unique_id=1642730077]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -155, 0, -418)
+script = ExtResource("4")
+
+[node name="ip_east" type="Marker3D" parent="Doors" unique_id=622030279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -117, 0, -418)
+script = ExtResource("4")
+
+[node name="ip_colosseum" type="Marker3D" parent="Doors" unique_id=212279388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, -435.5)
+script = ExtResource("4")
+
+[node name="ip_platform" type="Marker3D" parent="Doors" unique_id=537158824]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -114, 0, -411.5)
+script = ExtResource("4")
+
+[node name="Door_league_hall" parent="Doors" unique_id=1833163602 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, -437.2)
+target_scene = "res://scenes/interiors/indigo_plateau_interiors.tscn"
+target_spawn = "ip_league_in"
+
+[node name="ip_league_door" type="Marker3D" parent="Doors" unique_id=1037481832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, -435.6)
+script = ExtResource("4")
+
+[node name="Door_victory_road_2f" parent="Doors" unique_id=217015929 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, -400.5)
+target_scene = "res://scenes/interiors/victory_road_interiors.tscn"
+target_spawn = "vr_2f_exit_in"
+
+[node name="ip_vr_door" type="Marker3D" parent="Doors" unique_id=1675350430]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, -398.9)
+script = ExtResource("4")
+
+[node name="TallGrass" type="Node3D" parent="." unique_id=243572718]
+
+[node name="SpawnZones" type="Node3D" parent="." unique_id=1870128465]
+
+[node name="NPCs" type="Node3D" parent="." unique_id=679408897]
+
+[node name="NPC_StationGuard" parent="NPCs" unique_id=1596154416 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -111.6, 0, -417.6)
+npc_name = "Station Guard"
+sprite_sheet = ExtResource("6")
+lines = PackedStringArray("The express runs between INDIGO PLATEAU and VIRIDIAN CITY.", "Have your INDIGO TICKET ready at the turnstile.")
+start_facing = 1
+
+[node name="NPC_IP_Conductor" parent="NPCs" unique_id=1027130575 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -110.6, 0.3, -409.4)
+npc_name = "Conductor"
+sprite_sheet = ExtResource("7")
+lines = PackedStringArray("All aboard for VIRIDIAN CITY! The express leaves as soon as you\'re seated.")
+start_facing = 1
+
+[node name="NPC_IP_Traveller1" parent="NPCs" unique_id=1249169686 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -126.5, 0.3, -410.9)
+npc_name = "Gentleman"
+sprite_sheet = ExtResource("8")
+lines = PackedStringArray("I ride down to VIRIDIAN every evening.\nThe view from the window is worth the ticket alone.")
+
+[node name="NPC_IP_Traveller2" parent="NPCs" unique_id=8691631 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -121.4, 0.3, -409.6)
+npc_name = "Lass"
+sprite_sheet = ExtResource("9")
+lines = PackedStringArray("I\'m going home to train some more.\nI\'ll be back when my team is ready for the LEAGUE!")
+
+[node name="NPC_IP_Traveller3" parent="NPCs" unique_id=745624404 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -129.6, 0.3, -410.2)
+npc_name = "Old Man"
+sprite_sheet = ExtResource("10")
+lines = PackedStringArray("In my day we had to walk VICTORY ROAD both ways.\nYoung trainers have it easy now!")
+start_facing = 2
+
+[node name="NPC_IP_Traveller4" parent="NPCs" unique_id=84597939 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -123.1, 0.3, -411.3)
+npc_name = "Scientist"
+sprite_sheet = ExtResource("11")
+lines = PackedStringArray("The express climbs the whole mountain in minutes.\nA marvel of engineering!")
+
+[node name="NPC_IndigoGuide" parent="NPCs" unique_id=371578202 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -134.25, 0, -406.2)
+npc_name = "League Guide"
+sprite_sheet = ExtResource("6")
+lines = PackedStringArray("Welcome to INDIGO PLATEAU!", "Here, take this INDIGO TICKET for the express to VIRIDIAN CITY.")
+action = 4
+gift = "indigo_ticket"
+gift_label = "the INDIGO TICKET"
+done_flag = "indigo_welcome_done"
+done_lines = PackedStringArray("The STADIUM is up ahead. Shop, train, and get your team ready!", "The express to VIRIDIAN CITY leaves from the east lane. Show the guard your INDIGO TICKET.")
+
+[node name="NPC_IP_FireTeam" parent="NPCs" unique_id=1644805290 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -145.4, 0, -434.6)
+npc_name = "Camper"
+sprite_sheet = ExtResource("12")
+lines = PackedStringArray("My team has three FIRE types... the ELITE FOUR will freeze me solid.")
+start_facing = 2
+
+[node name="NPC_IP_IceAdvice" parent="NPCs" unique_id=741000254 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -143.9, 0, -434.6)
+npc_name = "Lass"
+sprite_sheet = ExtResource("9")
+lines = PackedStringArray("I heard the first of the ELITE FOUR uses ICE types. I\'m stocking up on ICE HEALs.")
+start_facing = 1
+
+[node name="NPC_IP_Rematch" parent="NPCs" unique_id=1456559686 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -128.1, 0, -434.6)
+npc_name = "Cooltrainer"
+sprite_sheet = ExtResource("13")
+lines = PackedStringArray("I lost to the LEAGUE last year. This time I\'ve got a plan!")
+start_facing = 2
+
+[node name="NPC_IP_SixTypes" parent="NPCs" unique_id=1781002261 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -126.6, 0, -434.6)
+npc_name = "Cooltrainer"
+sprite_sheet = ExtResource("14")
+lines = PackedStringArray("Six POKéMON, six types. That\'s my rule.")
+start_facing = 1
+
+[node name="NPC_IP_ItemChoice" parent="NPCs" unique_id=2015880585 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -141.8, 0, -425.6)
+npc_name = "Gentleman"
+sprite_sheet = ExtResource("8")
+lines = PackedStringArray("I\'m choosing what item to give my POKéMON. LEFTOVERS or a FOCUS BAND?")
+
+[node name="NPC_IP_BeamOrBlizzard" parent="NPCs" unique_id=1343822792 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -130.2, 0, -425.6)
+npc_name = "Super Nerd"
+sprite_sheet = ExtResource("15")
+lines = PackedStringArray("Do you think ICE BEAM or BLIZZARD? Power or accuracy... I can never decide.")
+
+[node name="NPC_IP_TMFan" parent="NPCs" unique_id=1754181300 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -149.9, 0, -429)
+npc_name = "Rocker"
+sprite_sheet = ExtResource("16")
+lines = PackedStringArray("I came all this way just for the TM HOUSE. HYPER BEAM, here I come!")
+start_facing = 1
+
+[node name="NPC_IP_Restores" parent="NPCs" unique_id=1111141714 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -161.3, 0, -418)
+npc_name = "Woman"
+sprite_sheet = ExtResource("17")
+lines = PackedStringArray("FULL RESTOREs are expensive, but losing is more expensive.")
+start_facing = 2
+
+[node name="NPC_IP_LuckyBall" parent="NPCs" unique_id=1626883967 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -122.7, 0, -418)
+npc_name = "Kid"
+sprite_sheet = ExtResource("18")
+lines = PackedStringArray("I just bought an ULTRA BALL. For luck. I already have a full team.")
+start_facing = 2
+
+[node name="NPC_IP_LumBerry" parent="NPCs" unique_id=1991652607 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -111, 0, -418)
+npc_name = "Lass"
+sprite_sheet = ExtResource("9")
+lines = PackedStringArray("Berries! A LUM BERRY on every POKéMON, and no status can stop me.")
+start_facing = 1
+
+[node name="NPC_IP_Growlithe" parent="NPCs" unique_id=2054725486 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -130, 0, -428.6)
+script = ExtResource("19")
+routine_stops = [{
+"facing": 3,
+"pos": [-130.0, -428.6],
+"wait": 5
+}, {
+"facing": 0,
+"pos": [-130.0, -416.4],
+"wait": 4
+}]
+start_delay = 1
+follower_species = "Growlithe"
+follower_level = 40
+npc_name = "Youngster"
+sprite_sheet = ExtResource("20")
+lines = PackedStringArray("Should I evolve my GROWLITHE now, or keep it to learn one more move?")
+
+[node name="NPC_IP_Machoke" parent="NPCs" unique_id=1411076503 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -146, 0, -417)
+script = ExtResource("19")
+routine_stops = [{
+"facing": 2,
+"pos": [-146.0, -417.0],
+"wait": 4
+}, {
+"facing": 1,
+"pos": [-126.0, -417.0],
+"wait": 4
+}]
+start_delay = 2
+follower_species = "Machoke"
+follower_level = 40
+npc_name = "Black Belt"
+sprite_sheet = ExtResource("21")
+lines = PackedStringArray("I\'ve been training on VICTORY ROAD for a week. My MACHOKE can push boulders in its sleep.")
+
+[node name="NPC_IP_Eevee" parent="NPCs" unique_id=996051453 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -122, 0, -429)
+script = ExtResource("19")
+routine_stops = [{
+"facing": 2,
+"pos": [-122.0, -429.0],
+"wait": 4
+}, {
+"facing": 1,
+"pos": [-112.5, -429.0],
+"wait": 5
+}]
+start_delay = 3
+follower_species = "Eevee"
+follower_level = 40
+npc_name = "Girl"
+sprite_sheet = ExtResource("22")
+lines = PackedStringArray("My EEVEE still hasn\'t evolved. I\'m waiting to see what the team needs.")
+
+[node name="NPC_IP_Thunderbolt" parent="NPCs" unique_id=2134921019 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -160.5, 0, -429)
+script = ExtResource("19")
+routine_stops = [{
+"facing": 2,
+"pos": [-160.5, -429.0],
+"wait": 5
+}, {
+"facing": 1,
+"pos": [-153.6, -429.0],
+"wait": 3
+}]
+start_delay = 0.0
+follower_species = "Pikachu"
+follower_level = 40
+npc_name = "Super Nerd"
+sprite_sheet = ExtResource("15")
+lines = PackedStringArray("Teach THUNDERBOLT to everything that can learn it. That\'s my whole strategy.")
+
+[node name="NPC_IP_Nervous" parent="NPCs" unique_id=1973312333 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -145, 0, -428)
+script = ExtResource("19")
+routine_stops = [{
+"facing": 2,
+"pos": [-145.0, -428.0],
+"wait": 4
+}, {
+"facing": 0,
+"pos": [-145.0, -420.0],
+"wait": 5
+}]
+start_delay = 1
+follower_species = ""
+follower_level = 4
+npc_name = "Hiker"
+sprite_sheet = ExtResource("23")
+lines = PackedStringArray("Everyone here is so strong... I\'m nervous just walking down the street.")
+
+[node name="NPC_IP_Vitamins" parent="NPCs" unique_id=2138663324 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -146, 0, -431.8)
+script = ExtResource("19")
+routine_stops = [{
+"facing": 3,
+"pos": [-146.0, -431.8],
+"wait": 5
+}, {
+"facing": 3,
+"pos": [-138.6, -431.8],
+"wait": 4
+}]
+start_delay = 2
+follower_species = ""
+follower_level = 4
+npc_name = "Black Belt"
+sprite_sheet = ExtResource("24")
+lines = PackedStringArray("I\'m spending everything on vitamins. PROTEIN, PROTEIN, PROTEIN!")
+
+[node name="Signs" type="Node3D" parent="." unique_id=773504146]
+
+[node name="QuestBoard" type="Node3D" parent="Signs" unique_id=360452712]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -125.6, 0, -425.4)
+script = ExtResource("25")
+title = "Quest board"
+lines = PackedStringArray("INDIGO PLATEAU - QUEST BOARD", "No requests posted yet.")
+model = "viridian_kit/notice_board"
+model_scale = 1.9
+model_rot = 0
+town_colour = "indigo"
+
+[node name="Items" type="Node3D" parent="." unique_id=931985053]
+
+[node name="CutTrees" type="Node3D" parent="." unique_id=944226741]
+
+[node name="Statics" type="Node3D" parent="." unique_id=1722213413]
+
+[node name="FlagWalls" type="Node3D" parent="." unique_id=1035448470]
+
+[node name="Triggers" type="Node3D" parent="." unique_id=1848696854]
+
+[node name="IndigoWelcome" type="Area3D" parent="Triggers" unique_id=23302507]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -136, 0, -404.6)
+script = ExtResource("26")
+event = "indigo_welcome"
+requires_flags = PackedStringArray()
+blocks_flags = PackedStringArray("indigo_welcome_done")
+size = Vector3(3.4, 3, 0.8)
+
+[node name="IndigoTurnstileIn" type="Area3D" parent="Triggers" unique_id=1460390488]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -114, 0, -417)
+script = ExtResource("26")
+event = "indigo_turnstile"
+requires_flags = PackedStringArray()
+blocks_flags = PackedStringArray("indigo_on_platform")
+size = Vector3(2.2, 3, 1)
+
+[node name="IndigoTurnstileOut" type="Area3D" parent="Triggers" unique_id=472735783]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -114, 0, -415.4)
+script = ExtResource("26")
+event = "indigo_turnstile_out"
+requires_flags = PackedStringArray("indigo_on_platform")
+blocks_flags = PackedStringArray()
+size = Vector3(2.2, 3, 1)
+
+[node name="IndigoTrainDoor" type="Area3D" parent="Triggers" unique_id=2024157064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -116.4, 0, -408.6)
+script = ExtResource("26")
+event = "indigo_train_board"
+requires_flags = PackedStringArray("indigo_on_platform")
+blocks_flags = PackedStringArray()
+size = Vector3(2.4, 3, 1)

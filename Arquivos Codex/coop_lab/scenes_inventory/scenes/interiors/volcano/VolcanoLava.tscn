@@ -1,0 +1,1365 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://m7wldfr8fec3" path="res://scripts/room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://jv3psr1gmo8" path="res://assets/textures/interior/cave_floor_basalt.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dqdxy6r5c3vrc" path="res://assets/textures/interior/cave_band_vc_lava.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bdnkcm8popto" path="res://assets/textures/interior/cave_wall.png" id="4"]
+[ext_resource type="Script" uid="uid://bb4cnwqjekehv" path="res://scripts/prop.gd" id="5"]
+[ext_resource type="Script" uid="uid://d1l5p7hown3so" path="res://scripts/interiors/prop_model.gd" id="6"]
+[ext_resource type="Script" uid="uid://b3thag1pwxb7w" path="res://scripts/spawn_zone.gd" id="7"]
+[ext_resource type="Script" uid="uid://vhpp42eo8pwj" path="res://scripts/interiors/lava_plane.gd" id="8"]
+[ext_resource type="Script" uid="uid://cq5o0taun2ekv" path="res://scripts/world/static_mon.gd" id="9"]
+[ext_resource type="Script" uid="uid://duiuago7coixe" path="res://scripts/world/item_pickup.gd" id="10"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="11"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="12"]
+
+[node name="VolcanoLava" type="Node3D" unique_id=1245980804]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 168, 0, 0)
+metadata/music = "music/cave"
+metadata/env = "res://resources/look/volcano_env.tres"
+metadata/sun_scale = 0.0
+metadata/field = "rock"
+
+[node name="Room" type="Node3D" parent="." unique_id=1278439639]
+script = ExtResource("1")
+floor_holes = [Rect2(-13.5, -6.3, 11.7, 14.4), Rect2(1.8, -6.3, 11.7, 14.4)]
+size = Vector2(36, 30.6)
+floor_texture = ExtResource("2")
+floor_band_texture = ExtResource("3")
+wall_texture = ExtResource("4")
+wall_tint = Color(0, 0, 0, 1)
+exit_width = 0.0
+
+[node name="Props" type="Node3D" parent="." unique_id=42151320]
+
+[node name="Skirt0S" type="Node3D" parent="Props" unique_id=1961170058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, -1.2, 8.2)
+script = ExtResource("5")
+size = Vector3(12.1, 1.2, 0.4)
+color = Color(0.45, 0.32, 0.3, 1)
+texture = ExtResource("4")
+tex_scale = 0.5
+collide = false
+
+[node name="Skirt0N" type="Node3D" parent="Props" unique_id=1287986016]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, -1.2, -6.4)
+script = ExtResource("5")
+size = Vector3(12.1, 1.2, 0.4)
+color = Color(0.45, 0.32, 0.3, 1)
+texture = ExtResource("4")
+tex_scale = 0.5
+collide = false
+
+[node name="Skirt0W" type="Node3D" parent="Props" unique_id=423168766]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.6, -1.2, 0.9)
+script = ExtResource("5")
+size = Vector3(0.4, 1.2, 14.8)
+color = Color(0.45, 0.32, 0.3, 1)
+texture = ExtResource("4")
+tex_scale = 0.5
+collide = false
+
+[node name="Skirt0E" type="Node3D" parent="Props" unique_id=1454329446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7, -1.2, 0.9)
+script = ExtResource("5")
+size = Vector3(0.4, 1.2, 14.8)
+color = Color(0.45, 0.32, 0.3, 1)
+texture = ExtResource("4")
+tex_scale = 0.5
+collide = false
+
+[node name="LavaRail0" type="Node3D" parent="Props" unique_id=1696122089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, 0.9)
+visible = false
+script = ExtResource("5")
+size = Vector3(11.7, 3, 14.4)
+color = Color(0, 0, 0, 1)
+
+[node name="Skirt1S" type="Node3D" parent="Props" unique_id=880451304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, -1.2, 8.2)
+script = ExtResource("5")
+size = Vector3(12.1, 1.2, 0.4)
+color = Color(0.45, 0.32, 0.3, 1)
+texture = ExtResource("4")
+tex_scale = 0.5
+collide = false
+
+[node name="Skirt1N" type="Node3D" parent="Props" unique_id=610169242]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, -1.2, -6.4)
+script = ExtResource("5")
+size = Vector3(12.1, 1.2, 0.4)
+color = Color(0.45, 0.32, 0.3, 1)
+texture = ExtResource("4")
+tex_scale = 0.5
+collide = false
+
+[node name="Skirt1W" type="Node3D" parent="Props" unique_id=616008588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7, -1.2, 0.9)
+script = ExtResource("5")
+size = Vector3(0.4, 1.2, 14.8)
+color = Color(0.45, 0.32, 0.3, 1)
+texture = ExtResource("4")
+tex_scale = 0.5
+collide = false
+
+[node name="Skirt1E" type="Node3D" parent="Props" unique_id=879089766]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.6, -1.2, 0.9)
+script = ExtResource("5")
+size = Vector3(0.4, 1.2, 14.8)
+color = Color(0.45, 0.32, 0.3, 1)
+texture = ExtResource("4")
+tex_scale = 0.5
+collide = false
+
+[node name="LavaRail1" type="Node3D" parent="Props" unique_id=1279883881]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 0.9)
+visible = false
+script = ExtResource("5")
+size = Vector3(11.7, 3, 14.4)
+color = Color(0, 0, 0, 1)
+
+[node name="VcLavaExitMouth" type="Node3D" parent="Props" unique_id=1137701065]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/exit_mouth"
+model_scale = 0.9
+collide = false
+
+[node name="VcLavaExitGlow" type="Node3D" parent="Props" unique_id=838006765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/exit_glow"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerlava_9_0" type="Node3D" parent="Props" unique_id=373705858]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_envd_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_10_0" type="Node3D" parent="Props" unique_id=810972067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_11_0" type="Node3D" parent="Props" unique_id=351823054]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_12_0" type="Node3D" parent="Props" unique_id=1910016311]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_13_0" type="Node3D" parent="Props" unique_id=257649079]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.85, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_14_0" type="Node3D" parent="Props" unique_id=1798472259]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.95, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_15_0" type="Node3D" parent="Props" unique_id=1619998404]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_16_0" type="Node3D" parent="Props" unique_id=1719698770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.15, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_17_0" type="Node3D" parent="Props" unique_id=430797537]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.25, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_18_0" type="Node3D" parent="Props" unique_id=161290703]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.35, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_19_0" type="Node3D" parent="Props" unique_id=1229389227]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_20_0" type="Node3D" parent="Props" unique_id=1664058783]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_21_0" type="Node3D" parent="Props" unique_id=1523837317]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.35, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_22_0" type="Node3D" parent="Props" unique_id=1461281047]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.25, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_23_0" type="Node3D" parent="Props" unique_id=183606841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_24_0" type="Node3D" parent="Props" unique_id=1946127558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.05, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_25_0" type="Node3D" parent="Props" unique_id=578089010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_26_0" type="Node3D" parent="Props" unique_id=1483090732]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_27_0" type="Node3D" parent="Props" unique_id=951724311]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_28_0" type="Node3D" parent="Props" unique_id=1118665471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_s"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_29_0" type="Node3D" parent="Props" unique_id=1574873084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerlava_30_0" type="Node3D" parent="Props" unique_id=1908148389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_envd_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerlava_8_1" type="Node3D" parent="Props" unique_id=137582103]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, -13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_envd_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_9_1" type="Node3D" parent="Props" unique_id=531347489]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, -13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_se_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_10_1" type="Node3D" parent="Props" unique_id=959516746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, -13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_se"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_29_1" type="Node3D" parent="Props" unique_id=1233695253]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, -13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_sw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_30_1" type="Node3D" parent="Props" unique_id=707681036]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, -13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerlava_31_1" type="Node3D" parent="Props" unique_id=310616043]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, -13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_envd_sw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_8_2" type="Node3D" parent="Props" unique_id=1880783065]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, -13.05)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_9_2" type="Node3D" parent="Props" unique_id=1753045431]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, -13.05)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_30_2" type="Node3D" parent="Props" unique_id=1161095187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, -13.05)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_31_2" type="Node3D" parent="Props" unique_id=95116325]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, -13.05)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_8_3" type="Node3D" parent="Props" unique_id=310009415]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, -12.15)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_9_3" type="Node3D" parent="Props" unique_id=492137598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, -12.15)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_30_3" type="Node3D" parent="Props" unique_id=1625951961]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, -12.15)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_31_3" type="Node3D" parent="Props" unique_id=182824432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, -12.15)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_8_4" type="Node3D" parent="Props" unique_id=768783801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, -11.25)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_9_4" type="Node3D" parent="Props" unique_id=617200746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, -11.25)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_30_4" type="Node3D" parent="Props" unique_id=852264163]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, -11.25)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_31_4" type="Node3D" parent="Props" unique_id=543184791]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, -11.25)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_8_5" type="Node3D" parent="Props" unique_id=435561071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, -10.35)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_9_5" type="Node3D" parent="Props" unique_id=1317473632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, -10.35)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_30_5" type="Node3D" parent="Props" unique_id=606434365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, -10.35)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_31_5" type="Node3D" parent="Props" unique_id=1094124919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, -10.35)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_8_6" type="Node3D" parent="Props" unique_id=1887497248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, -9.45)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_9_6" type="Node3D" parent="Props" unique_id=1518271552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, -9.45)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_30_6" type="Node3D" parent="Props" unique_id=1518703498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, -9.45)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_31_6" type="Node3D" parent="Props" unique_id=2019612539]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, -9.45)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_8_7" type="Node3D" parent="Props" unique_id=1767133114]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, -8.55)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_9_7" type="Node3D" parent="Props" unique_id=197349697]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, -8.55)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_30_7" type="Node3D" parent="Props" unique_id=2129182610]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, -8.55)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_31_7" type="Node3D" parent="Props" unique_id=2100852978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, -8.55)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_8_8" type="Node3D" parent="Props" unique_id=889184995]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, -7.65)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_9_8" type="Node3D" parent="Props" unique_id=1999287235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, -7.65)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_30_8" type="Node3D" parent="Props" unique_id=272138135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, -7.65)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_31_8" type="Node3D" parent="Props" unique_id=117559464]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, -7.65)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerlava_8_9" type="Node3D" parent="Props" unique_id=1938814320]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, -6.75)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_envd_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_9_9" type="Node3D" parent="Props" unique_id=665387111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.45, 0, -6.75)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_10_9" type="Node3D" parent="Props" unique_id=1504692068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, -6.75)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_29_9" type="Node3D" parent="Props" unique_id=1373312915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, -6.75)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_nw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_30_9" type="Node3D" parent="Props" unique_id=1303989304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.45, 0, -6.75)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerlava_31_9" type="Node3D" parent="Props" unique_id=83114476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, -6.75)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_envd_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_10_26" type="Node3D" parent="Props" unique_id=670854770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, 8.55)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_11_26" type="Node3D" parent="Props" unique_id=1659109331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, 8.55)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_28_26" type="Node3D" parent="Props" unique_id=1941532908]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 8.55)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_29_26" type="Node3D" parent="Props" unique_id=1348158484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, 8.55)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_10_27" type="Node3D" parent="Props" unique_id=360308971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, 9.45)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_11_27" type="Node3D" parent="Props" unique_id=858060860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, 9.45)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_28_27" type="Node3D" parent="Props" unique_id=995558649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 9.45)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_29_27" type="Node3D" parent="Props" unique_id=425684763]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, 9.45)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_10_28" type="Node3D" parent="Props" unique_id=1096182476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, 10.35)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_11_28" type="Node3D" parent="Props" unique_id=1852005620]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, 10.35)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_28_28" type="Node3D" parent="Props" unique_id=1700652301]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 10.35)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_29_28" type="Node3D" parent="Props" unique_id=817748956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, 10.35)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_10_29" type="Node3D" parent="Props" unique_id=1612497708]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, 11.25)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_11_29" type="Node3D" parent="Props" unique_id=587213653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, 11.25)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_28_29" type="Node3D" parent="Props" unique_id=1234724914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 11.25)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_29_29" type="Node3D" parent="Props" unique_id=236631942]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, 11.25)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_10_30" type="Node3D" parent="Props" unique_id=620877179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, 12.15)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_11_30" type="Node3D" parent="Props" unique_id=1900896918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, 12.15)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_28_30" type="Node3D" parent="Props" unique_id=1481234577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 12.15)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_29_30" type="Node3D" parent="Props" unique_id=1893153989]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, 12.15)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerlava_10_31" type="Node3D" parent="Props" unique_id=1911223355]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, 13.05)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_envd_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_11_31" type="Node3D" parent="Props" unique_id=458678621]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, 13.05)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_12_31" type="Node3D" parent="Props" unique_id=1535684545]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0, 13.05)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_27_31" type="Node3D" parent="Props" unique_id=223372111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, 13.05)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_nw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_28_31" type="Node3D" parent="Props" unique_id=1157290272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 13.05)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerlava_29_31" type="Node3D" parent="Props" unique_id=1370381069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, 13.05)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_envd_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_11_32" type="Node3D" parent="Props" unique_id=877400181]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_e_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerlava_12_32" type="Node3D" parent="Props" unique_id=1123836738]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_envd_ne"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_13_32" type="Node3D" parent="Props" unique_id=19165188]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.85, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_14_32" type="Node3D" parent="Props" unique_id=34991436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.95, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_15_32" type="Node3D" parent="Props" unique_id=1780770448]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_16_32" type="Node3D" parent="Props" unique_id=666682701]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.15, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_17_32" type="Node3D" parent="Props" unique_id=1734484794]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.25, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_18_32" type="Node3D" parent="Props" unique_id=1338782494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.35, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_19_32" type="Node3D" parent="Props" unique_id=516908327]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_20_32" type="Node3D" parent="Props" unique_id=616819416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_21_32" type="Node3D" parent="Props" unique_id=1832462338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.35, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_22_32" type="Node3D" parent="Props" unique_id=1788026813]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.25, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_23_32" type="Node3D" parent="Props" unique_id=255450070]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.15, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_24_32" type="Node3D" parent="Props" unique_id=1829302441]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.05, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_25_32" type="Node3D" parent="Props" unique_id=1625452505]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_26_32" type="Node3D" parent="Props" unique_id=1843119999]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_n"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerlava_27_32" type="Node3D" parent="Props" unique_id=336319872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_envd_nw"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_28_32" type="Node3D" parent="Props" unique_id=885699933]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 13.95)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_w_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerlava_11_33" type="Node3D" parent="Props" unique_id=633812416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, 0, 14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_envd_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_12_33" type="Node3D" parent="Props" unique_id=989421982]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0, 14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_ne_hi"
+model_scale = 0.9
+collide = false
+
+[node name="TierEnvlava_27_33" type="Node3D" parent="Props" unique_id=1371064509]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, 14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_env_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="Cornerlava_28_33" type="Node3D" parent="Props" unique_id=444999941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, 0, 14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/wall_envd_nw_hi"
+model_scale = 0.9
+collide = false
+
+[node name="RockToplava1_0" type="Node3D" parent="Props" unique_id=1932621710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.912, 14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/rock_fill"
+model_scale = 0.9
+model_stretch = Vector3(14, 1, 1)
+model_uv_scale = Vector2(14, 1)
+collide = false
+
+[node name="Voidlava2_0" type="Node3D" parent="Props" unique_id=1679732773]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.95, 1.812, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/void"
+model_stretch = Vector3(2.025, 1, 0.1125)
+collide = false
+
+[node name="Voidlava2_1" type="Node3D" parent="Props" unique_id=416646891]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.4, 1.812, -10.35)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/void"
+model_stretch = Vector3(1.8, 1, 1.0125)
+collide = false
+
+[node name="Voidlava2_2" type="Node3D" parent="Props" unique_id=1459247446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.75, 1.812, 4.5)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/void"
+model_stretch = Vector3(1.125, 1, 2.7)
+collide = false
+
+[node name="Voidlava2_3" type="Node3D" parent="Props" unique_id=462207041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.25, 1.812, 11.7)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/void"
+model_stretch = Vector3(1.125, 1, 0.9)
+collide = false
+
+[node name="Voidlava2_4" type="Node3D" parent="Props" unique_id=132053051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 1.812, 14.4)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/void"
+model_stretch = Vector3(0.225, 1, 0.225)
+collide = false
+
+[node name="Voidlava2_5" type="Node3D" parent="Props" unique_id=346751852]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.05, 1.812, 14.4)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/void"
+model_stretch = Vector3(2.475, 1, 0.225)
+collide = false
+
+[node name="Voidlava2_6" type="Node3D" parent="Props" unique_id=586234074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.5, 1.812, 10.8)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/void"
+model_stretch = Vector3(2.25, 1, 0.675)
+collide = false
+
+[node name="Voidlava2_7" type="Node3D" parent="Props" unique_id=1248435579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.95, 1.812, -14.85)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/void"
+model_stretch = Vector3(2.025, 1, 0.1125)
+collide = false
+
+[node name="Voidlava2_8" type="Node3D" parent="Props" unique_id=880036944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.4, 1.812, -10.35)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/void"
+model_stretch = Vector3(1.8, 1, 1.0125)
+collide = false
+
+[node name="Voidlava2_9" type="Node3D" parent="Props" unique_id=1718460236]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.75, 1.812, 0.9)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/void"
+model_stretch = Vector3(1.125, 1, 1.8)
+collide = false
+
+[node name="WalllavaBlock0" type="Node3D" parent="Props" unique_id=1159113409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -14.85)
+visible = false
+script = ExtResource("5")
+size = Vector3(35.8, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="WalllavaBlock1" type="Node3D" parent="Props" unique_id=815012797]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.05, 0, -13.95)
+visible = false
+script = ExtResource("5")
+size = Vector3(9.7, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="WalllavaBlock2" type="Node3D" parent="Props" unique_id=4460506]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.05, 0, -13.95)
+visible = false
+script = ExtResource("5")
+size = Vector3(9.7, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="WalllavaBlock3" type="Node3D" parent="Props" unique_id=339712119]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.5, 0, -9.9)
+visible = false
+script = ExtResource("5")
+size = Vector3(8.8, 1.8, 7)
+color = Color(0, 0, 0, 1)
+
+[node name="WalllavaBlock4" type="Node3D" parent="Props" unique_id=1554060075]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.5, 0, -9.9)
+visible = false
+script = ExtResource("5")
+size = Vector3(8.8, 1.8, 7)
+color = Color(0, 0, 0, 1)
+
+[node name="WalllavaBlock5" type="Node3D" parent="Props" unique_id=1229863753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, -6.75)
+visible = false
+script = ExtResource("5")
+size = Vector3(0.7, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="WalllavaBlock6" type="Node3D" parent="Props" unique_id=1976191955]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.55, 0, -6.75)
+visible = false
+script = ExtResource("5")
+size = Vector3(0.7, 1.8, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="WalllavaBlock7" type="Node3D" parent="Props" unique_id=161650940]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.75, 0, 4.5)
+visible = false
+script = ExtResource("5")
+size = Vector3(4.3, 1.8, 21.4)
+color = Color(0, 0, 0, 1)
+
+[node name="WalllavaBlock8" type="Node3D" parent="Props" unique_id=633281894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.75, 0, 4.5)
+visible = false
+script = ExtResource("5")
+size = Vector3(4.3, 1.8, 21.4)
+color = Color(0, 0, 0, 1)
+
+[node name="WalllavaBlock9" type="Node3D" parent="Props" unique_id=1837934998]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.35, 0, 11.7)
+visible = false
+script = ExtResource("5")
+size = Vector3(6.1, 1.8, 7)
+color = Color(0, 0, 0, 1)
+
+[node name="WalllavaBlock10" type="Node3D" parent="Props" unique_id=1243704720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.35, 0, 11.7)
+visible = false
+script = ExtResource("5")
+size = Vector3(6.1, 1.8, 7)
+color = Color(0, 0, 0, 1)
+
+[node name="WalllavaBlock11" type="Node3D" parent="Props" unique_id=38911666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0, 13.95)
+visible = false
+script = ExtResource("5")
+size = Vector3(0.7, 1.8, 2.5)
+color = Color(0, 0, 0, 1)
+
+[node name="WalllavaBlock12" type="Node3D" parent="Props" unique_id=134275749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, 13.95)
+visible = false
+script = ExtResource("5")
+size = Vector3(0.7, 1.8, 2.5)
+color = Color(0, 0, 0, 1)
+
+[node name="WalllavaBlock13" type="Node3D" parent="Props" unique_id=1998377486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 14.4)
+visible = false
+script = ExtResource("5")
+size = Vector3(12.4, 1.8, 1.6)
+color = Color(0, 0, 0, 1)
+
+[node name="RockCardlava_12_30" type="Node3D" parent="Props" unique_id=1412207372]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0, 12.15)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/rock_card"
+model_scale = 0.9
+collide = false
+billboard = true
+
+[node name="RockCardlava_10_8" type="Node3D" parent="Props" unique_id=1998741944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, -7.65)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/rock_card"
+model_scale = 0.9
+collide = false
+billboard = true
+
+[node name="RockCardlava_10_2" type="Node3D" parent="Props" unique_id=81357962]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.55, 0, -13.05)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/rock_card"
+model_scale = 0.9
+collide = false
+billboard = true
+
+[node name="RockCardlava_12_26" type="Node3D" parent="Props" unique_id=1820372394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0, 8.55)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/rock_card"
+model_scale = 0.9
+collide = false
+billboard = true
+
+[node name="RockCardlava_27_30" type="Node3D" parent="Props" unique_id=247858872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, 12.15)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/rock_card_small"
+model_scale = 0.9
+collide = false
+billboard = true
+
+[node name="RockCardlava_27_26" type="Node3D" parent="Props" unique_id=2147188552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0, 8.55)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/rock_card_small"
+model_scale = 0.9
+collide = false
+billboard = true
+
+[node name="FloorPatchlava_13_28" type="Node3D" parent="Props" unique_id=827243843]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.85, 0.01, 10.35)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/floor_patch_big"
+model_scale = 0.9
+collide = false
+
+[node name="FloorPatchlava_13_29" type="Node3D" parent="Props" unique_id=695851590]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.85, 0.01, 11.25)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/floor_patch_big"
+model_scale = 0.9
+collide = false
+
+[node name="FloorPatchlava_14_30" type="Node3D" parent="Props" unique_id=1834729738]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.95, 0.01, 12.15)
+script = ExtResource("6")
+base = "res://assets/models/"
+model = "hgss/volcano/floor_patch_big"
+model_scale = 0.9
+collide = false
+
+[node name="Lamp0" type="OmniLight3D" parent="." unique_id=1257912630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.1, 1.4, 0.45)
+light_color = Color(1, 0.42, 0.18, 1)
+light_energy = 3.2
+light_size = 0.5
+omni_range = 15.0
+
+[node name="Lamp1" type="OmniLight3D" parent="." unique_id=1832789195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.2, 1.4, 0.45)
+light_color = Color(1, 0.42, 0.18, 1)
+light_energy = 3.2
+light_size = 0.5
+omni_range = 15.0
+
+[node name="Lamp2" type="OmniLight3D" parent="." unique_id=566495978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, -9.8)
+light_color = Color(1, 0.5, 0.25, 1)
+light_energy = 1.8
+light_size = 0.5
+omni_range = 10.0
+
+[node name="VcPlatform1" type="Node3D" parent="." unique_id=1019958609]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.85, 0, -8.55)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/volcano_lava.json"
+size = Vector2(4.5, 4.5)
+max_alive = 1
+roam_radius = 4.0
+
+[node name="VcPlatform2" type="Node3D" parent="." unique_id=39257368]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.75, 0, -11.25)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/volcano_lava.json"
+size = Vector2(4.5, 4.5)
+max_alive = 1
+roam_radius = 4.0
+
+[node name="VcYard1" type="Node3D" parent="." unique_id=214030491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.95, 0, 10.35)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/volcano_lava.json"
+size = Vector2(3.5, 3.5)
+max_alive = 1
+roam_radius = 3.0
+
+[node name="Lava0" type="Node3D" parent="." unique_id=1939236051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.65, -1.1, 0.9)
+script = ExtResource("8")
+size = Vector2(11.7, 14.4)
+
+[node name="Lava1" type="Node3D" parent="." unique_id=1441014985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.65, -1.1, 0.9)
+script = ExtResource("8")
+size = Vector2(11.7, 14.4)
+
+[node name="Static_Magmar" type="Node3D" parent="." unique_id=1111563806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -10.8)
+script = ExtResource("9")
+uid = "vc_magmar"
+species = "Magmar"
+level = 46
+arena_center = Vector3(0, 0, -10.8)
+arena_size = Vector2(8, 8)
+touch = true
+
+[node name="Item_FireStone" type="Node3D" parent="." unique_id=213266059]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -13.59)
+script = ExtResource("10")
+uid = "vc_fire_stone"
+item_id = "fire_stone"
+
+[node name="vc_lava_in" type="Marker3D" parent="." unique_id=1508353106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0, 11.34)
+script = ExtResource("11")
+facing = 3
+
+[node name="MagmarArena" type="Marker3D" parent="." unique_id=1286567929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -10.8)
+
+[node name="ExitDoor" parent="." unique_id=1232502841 instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0, 12.87)
+target_scene = "res://scenes/interiors/volcano_interiors.tscn"
+target_spawn = "vc_gallery_from_lava"

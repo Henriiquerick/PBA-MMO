@@ -1,0 +1,51 @@
+{
+ "town": "route_5",
+ "scene": "res://scenes/interiors/route_5_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "Route5DayCare",
+   "scene": "res://scenes/interiors/route_5/Route5DayCare.tscn",
+   "rect": [
+    -7.5,
+    -3.75,
+    15.0,
+    7.5
+   ],
+   "spawns": [
+    "r5_daycare_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "Route5UndergroundPath",
+   "scene": "res://scenes/interiors/route_5/Route5UndergroundPath.tscn",
+   "rect": [
+    49.5,
+    -5.0,
+    13,
+    10
+   ],
+   "spawns": [
+    "r5_ug_in",
+    "r5_ug_stair"
+   ],
+   "next": []
+  },
+  {
+   "node": "Route5SaffronGate",
+   "scene": "res://scenes/interiors/route_5/Route5SaffronGate.tscn",
+   "rect": [
+    103.875,
+    -6.25,
+    16.25,
+    12.5
+   ],
+   "spawns": [
+    "r5_gate_in",
+    "r5_gate_city_in"
+   ],
+   "next": []
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "town": "celadon_gym",
+ "scene": "res://scenes/interiors/celadon_gym_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "CeladonGym",
+   "scene": "res://scenes/interiors/celadon_gym/CeladonGym.tscn",
+   "rect": [
+    -15.0,
+    -13.0,
+    30.0,
+    26.0
+   ],
+   "spawns": [
+    "cg_gym_in"
+   ],
+   "next": []
+  }
+ ]
+}

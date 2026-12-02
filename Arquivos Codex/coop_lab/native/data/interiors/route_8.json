@@ -1,0 +1,37 @@
+{
+ "town": "route_8",
+ "scene": "res://scenes/interiors/route_8_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "Route8SaffronGate",
+   "scene": "res://scenes/interiors/route_8/Route8SaffronGate.tscn",
+   "rect": [
+    -6.25,
+    -8.125,
+    12.5,
+    16.25
+   ],
+   "spawns": [
+    "r8_gate_in",
+    "r8_gate_city_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "Route8UndergroundPath",
+   "scene": "res://scenes/interiors/route_8/Route8UndergroundPath.tscn",
+   "rect": [
+    49.5,
+    -5.0,
+    13,
+    10
+   ],
+   "spawns": [
+    "r8_ug_in",
+    "r8_ug_stair"
+   ],
+   "next": []
+  }
+ ]
+}

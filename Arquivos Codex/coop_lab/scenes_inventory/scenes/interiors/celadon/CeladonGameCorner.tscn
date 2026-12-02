@@ -1,0 +1,945 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://m7wldfr8fec3" path="res://scripts/room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://by2cdcnpwdjry" path="res://assets/textures/interior/floor_casino.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bnkoxknfvw6py" path="res://assets/textures/interior/wall_plum.png" id="3"]
+[ext_resource type="Script" uid="uid://d1l5p7hown3so" path="res://scripts/interiors/prop_model.gd" id="4"]
+[ext_resource type="Script" uid="uid://bb4cnwqjekehv" path="res://scripts/prop.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://dfsmse0pitaix" path="res://assets/textures/interior/poster_rocket.png" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="7"]
+[ext_resource type="Texture2D" uid="uid://dxd2mw0js4nud" path="res://assets/sprites/npc_worker.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://fjd1f2xk3goa" path="res://assets/sprites/npc_balding_man.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://8vy80ugtrobf" path="res://assets/sprites/npc_woman.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://cbovfrjs1oaqm" path="res://assets/sprites/npc_hiker.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://cvwah7p3yxbu1" path="res://assets/sprites/npc_gym_guide.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://b7n6omo444yle" path="res://assets/sprites/npc_lass.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://ccsf6wddmu3t3" path="res://assets/sprites/npc_oldman.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://cerermfgsa1w8" path="res://assets/sprites/npc_scientist.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://dnugcwqfl5a5o" path="res://assets/sprites/npc_gentleman.png" id="16"]
+[ext_resource type="Script" uid="uid://cg51640j4full" path="res://scripts/trainer.gd" id="17"]
+[ext_resource type="Texture2D" uid="uid://voyoq2xgwg3k" path="res://assets/sprites/npc_rocket_m.png" id="18"]
+[ext_resource type="Script" uid="uid://cfra8s1cw4euk" path="res://scripts/world/sign_post.gd" id="19"]
+[ext_resource type="Script" uid="uid://duiuago7coixe" path="res://scripts/world/item_pickup.gd" id="20"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="21"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="22"]
+
+[node name="CeladonGameCorner" type="Node3D" unique_id=1699034933]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 280, 0, 0)
+metadata/music = "music/indoors"
+
+[node name="Room" type="Node3D" parent="." unique_id=15495845]
+script = ExtResource("1")
+size = Vector2(18, 17)
+floor_texture = ExtResource("2")
+wall_texture = ExtResource("3")
+exit_x = 1.5
+exit_width = 3.0
+wainscot_height = 0.9
+wainscot_color = Color(0.2, 0.09, 0.14, 1)
+
+[node name="Props" type="Node3D" parent="." unique_id=699325644]
+
+[node name="Bar1" type="Node3D" parent="Props" unique_id=429233804]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5, 0, -2)
+script = ExtResource("4")
+model = "furniture/kitchenBar"
+model_scale = 2.2
+
+[node name="Bar2" type="Node3D" parent="Props" unique_id=2107458338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5, 0, -2)
+script = ExtResource("4")
+model = "furniture/kitchenBar"
+model_scale = 2.2
+
+[node name="Bar3" type="Node3D" parent="Props" unique_id=1191063871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 0, -2)
+script = ExtResource("4")
+model = "furniture/kitchenBar"
+model_scale = 2.2
+
+[node name="Bar4" type="Node3D" parent="Props" unique_id=432253745]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, -2)
+script = ExtResource("4")
+model = "furniture/kitchenBar"
+model_scale = 2.2
+
+[node name="Bar5" type="Node3D" parent="Props" unique_id=491540859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5, 0, -2)
+script = ExtResource("4")
+model = "furniture/kitchenBar"
+model_scale = 2.2
+
+[node name="Bar6" type="Node3D" parent="Props" unique_id=1922363949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, -2)
+script = ExtResource("4")
+model = "furniture/kitchenBar"
+model_scale = 2.2
+
+[node name="Bar7" type="Node3D" parent="Props" unique_id=921787692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, -2)
+script = ExtResource("4")
+model = "furniture/kitchenBar"
+model_scale = 2.2
+
+[node name="Bar8" type="Node3D" parent="Props" unique_id=2056833910]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, -2)
+script = ExtResource("4")
+model = "furniture/kitchenBar"
+model_scale = 2.2
+
+[node name="CashRegister" type="Node3D" parent="Props" unique_id=2077014720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0.9, -2)
+script = ExtResource("4")
+model = "arcade/cash-register"
+model_scale = 0.5
+collide = false
+
+[node name="PrizesW" type="Node3D" parent="Props" unique_id=388647166]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5, 0, -3.1)
+script = ExtResource("4")
+model = "arcade/prizes"
+model_scale = 1.1
+collide = false
+
+[node name="PrizesE" type="Node3D" parent="Props" unique_id=2016869080]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2, 0, -3.1)
+script = ExtResource("4")
+model = "arcade/prizes"
+model_scale = 1.1
+collide = false
+
+[node name="Cabinet" type="Node3D" parent="Props" unique_id=1535617281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, -3)
+script = ExtResource("4")
+model = "furniture/bookcaseClosedWide"
+model_scale = 2.2
+
+[node name="Pillar" type="Node3D" parent="Props" unique_id=768046310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, -2.5)
+script = ExtResource("5")
+size = Vector3(1, 2.7, 2)
+color = Color(0.34, 0.17, 0.38, 1)
+texture = ExtResource("3")
+
+[node name="NorthBlock" type="Node3D" parent="Props" unique_id=74494243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -6)
+script = ExtResource("5")
+size = Vector3(10, 2.7, 5)
+color = Color(0.34, 0.17, 0.38, 1)
+texture = ExtResource("3")
+
+[node name="NorthBlockCap" type="Node3D" parent="Props" unique_id=504776711]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 2.7, -6)
+script = ExtResource("5")
+size = Vector3(10.1, 0.12, 5.1)
+color = Color(0.22, 0.1, 0.26, 1)
+collide = false
+
+[node name="HatchOpening" type="Node3D" parent="Props" unique_id=1362455922]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.4, 0, -8.46)
+script = ExtResource("5")
+size = Vector3(1, 2.1, 0.06)
+color = Color(0.03, 0.02, 0.06, 1)
+collide = false
+
+[node name="HatchStep1" type="Node3D" parent="Props" unique_id=949296108]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.4, 0, -8.2)
+script = ExtResource("5")
+size = Vector3(0.9, 0.05, 0.3)
+color = Color(0.35, 0.28, 0.42, 1)
+collide = false
+
+[node name="HatchStep2" type="Node3D" parent="Props" unique_id=341483896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.4, 0, -7.85)
+script = ExtResource("5")
+size = Vector3(0.9, 0.05, 0.3)
+color = Color(0.28, 0.22, 0.34, 1)
+collide = false
+
+[node name="HatchDoor" type="Node3D" parent="Props" unique_id=2080271207]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.4, 0, -8.41)
+script = ExtResource("5")
+size = Vector3(1.1, 2.15, 0.08)
+color = Color(0.52, 0.3, 0.62, 1)
+collide = false
+hidden_by_flag = "opened_rocket_hideout"
+
+[node name="HatchDoorKnob" type="Node3D" parent="Props" unique_id=1315119468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.75, 1.05, -8.34)
+script = ExtResource("5")
+shape = 2
+size = Vector3(0.12, 0.12, 0.08)
+color = Color(0.95, 0.76, 0.26, 1)
+collide = false
+hidden_by_flag = "opened_rocket_hideout"
+
+[node name="PosterArt" type="Node3D" parent="Props" unique_id=201704844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 1.05, -8.45)
+script = ExtResource("5")
+size = Vector3(4.5, 1.8, 0.04)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("6")
+uv_fit = true
+collide = false
+
+[node name="SconceN0" type="Node3D" parent="Props" unique_id=629168058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 1.7, -3.42)
+script = ExtResource("4")
+model = "furniture/lampWall"
+model_scale = 3.0
+collide = false
+
+[node name="SconceN1" type="Node3D" parent="Props" unique_id=57267818]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 1.7, -3.42)
+script = ExtResource("4")
+model = "furniture/lampWall"
+model_scale = 3.0
+collide = false
+
+[node name="SconceN2" type="Node3D" parent="Props" unique_id=1191887298]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1.7, -3.42)
+script = ExtResource("4")
+model = "furniture/lampWall"
+model_scale = 3.0
+collide = false
+
+[node name="SconceR0" type="Node3D" parent="Props" unique_id=1527351026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, 1.7, -8.42)
+script = ExtResource("4")
+model = "furniture/lampWall"
+model_scale = 3.0
+collide = false
+
+[node name="SconceR1" type="Node3D" parent="Props" unique_id=640361425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.45, 1.7, -8.42)
+script = ExtResource("4")
+model = "furniture/lampWall"
+model_scale = 3.0
+collide = false
+
+[node name="SconceR2" type="Node3D" parent="Props" unique_id=310986302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 1.7, -8.42)
+script = ExtResource("4")
+model = "furniture/lampWall"
+model_scale = 3.0
+collide = false
+
+[node name="SconceW0" type="Node3D" parent="Props" unique_id=913175604]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.92, 1.7, -0.5)
+script = ExtResource("4")
+model = "furniture/lampWall"
+rot = 90.0
+model_scale = 3.0
+collide = false
+
+[node name="SconceE0" type="Node3D" parent="Props" unique_id=1776976083]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.92, 1.7, -0.5)
+script = ExtResource("4")
+model = "furniture/lampWall"
+rot = -90.0
+model_scale = 3.0
+collide = false
+
+[node name="SconceW1" type="Node3D" parent="Props" unique_id=1375434075]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.92, 1.7, 2.5)
+script = ExtResource("4")
+model = "furniture/lampWall"
+rot = 90.0
+model_scale = 3.0
+collide = false
+
+[node name="SconceE1" type="Node3D" parent="Props" unique_id=2009074818]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.92, 1.7, 2.5)
+script = ExtResource("4")
+model = "furniture/lampWall"
+rot = -90.0
+model_scale = 3.0
+collide = false
+
+[node name="SconceW2" type="Node3D" parent="Props" unique_id=2092078805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.92, 1.7, 5.5)
+script = ExtResource("4")
+model = "furniture/lampWall"
+rot = 90.0
+model_scale = 3.0
+collide = false
+
+[node name="SconceE2" type="Node3D" parent="Props" unique_id=1907344369]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.92, 1.7, 5.5)
+script = ExtResource("4")
+model = "furniture/lampWall"
+rot = -90.0
+model_scale = 3.0
+collide = false
+
+[node name="SlotA4" type="Node3D" parent="Props" unique_id=680312053]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 0, 1)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = 90.0
+model_scale = 1.9
+
+[node name="SlotB4" type="Node3D" parent="Props" unique_id=1013903826]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5, 0, 1)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = -90.0
+model_scale = 1.9
+
+[node name="SlotB4Stool" type="Node3D" parent="Props" unique_id=300095798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, 1)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotC4" type="Node3D" parent="Props" unique_id=801021127]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, 1)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = 90.0
+model_scale = 1.9
+
+[node name="SlotC4Stool" type="Node3D" parent="Props" unique_id=5033074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, 1)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotD4" type="Node3D" parent="Props" unique_id=1400553336]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 1)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = -90.0
+model_scale = 1.9
+
+[node name="SlotD4Stool" type="Node3D" parent="Props" unique_id=215971846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 1)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotE4" type="Node3D" parent="Props" unique_id=1010957269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0, 1)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = 90.0
+model_scale = 1.9
+
+[node name="SlotE4Stool" type="Node3D" parent="Props" unique_id=723989931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0, 1)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotF4" type="Node3D" parent="Props" unique_id=1190219179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 0, 1)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = -90.0
+model_scale = 1.9
+
+[node name="SlotF4Stool" type="Node3D" parent="Props" unique_id=1423641612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0, 1)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotA5" type="Node3D" parent="Props" unique_id=1100618122]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 0, 2)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = 90.0
+model_scale = 1.9
+
+[node name="SlotA5Stool" type="Node3D" parent="Props" unique_id=1855253746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5, 0, 2)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotB5" type="Node3D" parent="Props" unique_id=360086998]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5, 0, 2)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = -90.0
+model_scale = 1.9
+
+[node name="SlotC5" type="Node3D" parent="Props" unique_id=1991985739]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, 2)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = 90.0
+model_scale = 1.9
+
+[node name="SlotC5Stool" type="Node3D" parent="Props" unique_id=1789006738]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, 2)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotD5" type="Node3D" parent="Props" unique_id=1418162414]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 2)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = -90.0
+model_scale = 1.9
+
+[node name="SlotD5Stool" type="Node3D" parent="Props" unique_id=365480983]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 2)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotE5" type="Node3D" parent="Props" unique_id=813755548]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0, 2)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = 90.0
+model_scale = 1.9
+
+[node name="SlotF5" type="Node3D" parent="Props" unique_id=1587688285]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 0, 2)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = -90.0
+model_scale = 1.9
+
+[node name="SlotF5Stool" type="Node3D" parent="Props" unique_id=840349251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0, 2)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotA6" type="Node3D" parent="Props" unique_id=330096457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 0, 3)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = 90.0
+model_scale = 1.9
+
+[node name="SlotB6" type="Node3D" parent="Props" unique_id=690477271]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5, 0, 3)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = -90.0
+model_scale = 1.9
+
+[node name="SlotB6Stool" type="Node3D" parent="Props" unique_id=1341824888]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, 3)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotC6" type="Node3D" parent="Props" unique_id=571728465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, 3)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = 90.0
+model_scale = 1.9
+
+[node name="SlotD6" type="Node3D" parent="Props" unique_id=1015009335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 3)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = -90.0
+model_scale = 1.9
+
+[node name="SlotD6Stool" type="Node3D" parent="Props" unique_id=427200026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 3)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotE6" type="Node3D" parent="Props" unique_id=947767276]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0, 3)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = 90.0
+model_scale = 1.9
+
+[node name="SlotE6Stool" type="Node3D" parent="Props" unique_id=1420367634]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0, 3)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotF6" type="Node3D" parent="Props" unique_id=827936892]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 0, 3)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = -90.0
+model_scale = 1.9
+
+[node name="SlotF6Stool" type="Node3D" parent="Props" unique_id=1241613817]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0, 3)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotA7" type="Node3D" parent="Props" unique_id=792623419]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 0, 4)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = 90.0
+model_scale = 1.9
+
+[node name="SlotA7Stool" type="Node3D" parent="Props" unique_id=603927977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5, 0, 4)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotB7" type="Node3D" parent="Props" unique_id=621128809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5, 0, 4)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = -90.0
+model_scale = 1.9
+
+[node name="SlotB7Stool" type="Node3D" parent="Props" unique_id=2851014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, 4)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotC7" type="Node3D" parent="Props" unique_id=453237362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, 4)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = 90.0
+model_scale = 1.9
+
+[node name="SlotC7Stool" type="Node3D" parent="Props" unique_id=277415794]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, 4)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotD7" type="Node3D" parent="Props" unique_id=520802213]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 4)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = -90.0
+model_scale = 1.9
+
+[node name="SlotE7" type="Node3D" parent="Props" unique_id=1963270046]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0, 4)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = 90.0
+model_scale = 1.9
+
+[node name="SlotE7Stool" type="Node3D" parent="Props" unique_id=1828036175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0, 4)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotF7" type="Node3D" parent="Props" unique_id=1869544184]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 0, 4)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = -90.0
+model_scale = 1.9
+
+[node name="SlotF7Stool" type="Node3D" parent="Props" unique_id=1071236665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0, 4)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotA8" type="Node3D" parent="Props" unique_id=1787907364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 0, 5)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = 90.0
+model_scale = 1.9
+
+[node name="SlotA8Stool" type="Node3D" parent="Props" unique_id=170277365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5, 0, 5)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotB8" type="Node3D" parent="Props" unique_id=1520514839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5, 0, 5)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = -90.0
+model_scale = 1.9
+
+[node name="SlotB8Stool" type="Node3D" parent="Props" unique_id=771112904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, 5)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotC8" type="Node3D" parent="Props" unique_id=943791460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, 5)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = 90.0
+model_scale = 1.9
+
+[node name="SlotD8" type="Node3D" parent="Props" unique_id=1297593481]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 5)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = -90.0
+model_scale = 1.9
+
+[node name="SlotD8Stool" type="Node3D" parent="Props" unique_id=820607552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 5)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotE8" type="Node3D" parent="Props" unique_id=768691268]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0, 5)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = 90.0
+model_scale = 1.9
+
+[node name="SlotE8Stool" type="Node3D" parent="Props" unique_id=2019019312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0, 5)
+script = ExtResource("4")
+model = "furniture/stoolBar"
+model_scale = 1.7
+collide = false
+carpet_color = Color(0.8, 0.1, 0.14, 1)
+
+[node name="SlotF8" type="Node3D" parent="Props" unique_id=1867162224]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 0, 5)
+script = ExtResource("4")
+model = "arcade/gambling-machine"
+rot = -90.0
+model_scale = 1.9
+
+[node name="PairWLamp" type="Node3D" parent="Props" unique_id=1119018614]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 5.85)
+script = ExtResource("4")
+model = "furniture/lampRoundFloor"
+model_scale = 2.4
+
+[node name="PairELamp" type="Node3D" parent="Props" unique_id=418000022]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 5.85)
+script = ExtResource("4")
+model = "furniture/lampRoundFloor"
+model_scale = 2.4
+
+[node name="RugArena" type="Node3D" parent="Props" unique_id=329426354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -4)
+script = ExtResource("4")
+model = "furniture/rugRectangle"
+model_scale = 6.6
+collide = false
+carpet_color = Color(0.52, 0.1, 0.18, 1)
+
+[node name="RugDoor" type="Node3D" parent="Props" unique_id=1978722884]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 7.5)
+script = ExtResource("4")
+model = "furniture/rugRectangle"
+model_scale = 2.2
+collide = false
+carpet_color = Color(0.62, 0.14, 0.22, 1)
+
+[node name="PlantA" type="Node3D" parent="Props" unique_id=1766338104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4, 0, -2.9)
+script = ExtResource("4")
+model = "furniture/pottedPlant"
+model_scale = 2.2
+
+[node name="PlantB" type="Node3D" parent="Props" unique_id=171473845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.5)
+script = ExtResource("4")
+model = "furniture/pottedPlant"
+model_scale = 2.2
+
+[node name="PlantDoorW" type="Node3D" parent="Props" unique_id=499375925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, 7.5)
+script = ExtResource("4")
+model = "furniture/pottedPlant"
+model_scale = 2.6
+
+[node name="PlantDoorE" type="Node3D" parent="Props" unique_id=1378874183]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0, 7.5)
+script = ExtResource("4")
+model = "furniture/pottedPlant"
+model_scale = 2.6
+
+[node name="Lamp0" type="OmniLight3D" parent="." unique_id=1161073426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 2.6, 0)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 0.9
+omni_range = 11.0
+
+[node name="Lamp1" type="OmniLight3D" parent="." unique_id=354521483]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 2.6, 0)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 0.9
+omni_range = 11.0
+
+[node name="Lamp2" type="OmniLight3D" parent="." unique_id=1237073659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6, -3)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 0.5
+omni_range = 9.0
+
+[node name="Lamp3" type="OmniLight3D" parent="." unique_id=1155088360]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 2.4, -3.5)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 0.8
+omni_range = 7.0
+
+[node name="NPC_InfoClerk" parent="." unique_id=1302368063 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0.5, -3)
+npc_name = "Clerk"
+sprite_sheet = ExtResource("8")
+lines = PackedStringArray("Welcome!", "You can exchange your COINS for\nfabulous prizes next door.")
+
+[node name="NPC_CoinClerk" parent="." unique_id=1187296659 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0.5, -3)
+npc_name = "Clerk"
+sprite_sheet = ExtResource("8")
+lines = PackedStringArray("Welcome to ROCKET GAME CORNER!")
+story_event = "coin_clerk"
+
+[node name="NPC_BaldingMan" parent="." unique_id=1850538369 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5, 0.5, 1)
+npc_name = "Balding Man"
+sprite_sheet = ExtResource("9")
+lines = PackedStringArray("Keep this quiet.", "It\'s rumored that this place is run\nby TEAM ROCKET.")
+start_facing = 1
+
+[node name="NPC_Woman2" parent="." unique_id=966959476 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5, 0.5, 3)
+npc_name = "Woman"
+sprite_sheet = ExtResource("10")
+lines = PackedStringArray("I think these machines have\ndifferent odds.")
+start_facing = 1
+
+[node name="NPC_Fisher" parent="." unique_id=865195590 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0.5, 2)
+npc_name = "Gambler"
+sprite_sheet = ExtResource("11")
+lines = PackedStringArray("Kid, do you want to play?")
+start_facing = 2
+done_flag = "got_10_coins_gambler"
+done_lines = PackedStringArray("Wins seem to come and go.\nNothing\'s a sure thing.")
+story_event = "coin_gift_fisher"
+
+[node name="NPC_GymGuy" parent="." unique_id=1105911769 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0.5, 5)
+npc_name = "Gym Guy"
+sprite_sheet = ExtResource("12")
+lines = PackedStringArray("Hey!", "You have better things to do,\nchamp in the making!", "CELADON GYM\'s LEADER is ERIKA.", "She is a user of GRASS-type\nPOKéMON, and at one with nature.", "She might appear docile because of\nher flower arranging…", "But she\'s not one to be taken\nlightly!")
+start_facing = 1
+done_flag = "trainer_erika"
+done_lines = PackedStringArray("They offer rare POKéMON that can\nbe exchanged for your COINS.", "But, I just can\'t seem to win!")
+
+[node name="NPC_Woman1" parent="." unique_id=838488184 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0.5, 3)
+npc_name = "Woman"
+sprite_sheet = ExtResource("13")
+lines = PackedStringArray("These slot games…\nWin or lose, it\'s only by luck.")
+start_facing = 1
+
+[node name="NPC_OldMan2" parent="." unique_id=1268762493 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0.5, 4)
+npc_name = "Old Man"
+sprite_sheet = ExtResource("14")
+lines = PackedStringArray("Games are scary!\nIt\'s so easy to get hooked!")
+start_facing = 2
+
+[node name="NPC_Scientist" parent="." unique_id=728563209 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0.5, 2)
+npc_name = "Scientist"
+sprite_sheet = ExtResource("15")
+lines = PackedStringArray("What\'s up?\nWant some COINS?")
+start_facing = 1
+done_flag = "got_20_coins_gambler"
+done_lines = PackedStringArray("Darn! I need more COINS for the\nPOKéMON I want!")
+story_event = "coin_gift_scientist"
+
+[node name="NPC_Gentleman" parent="." unique_id=1589657223 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0.5, 5)
+npc_name = "Gentleman"
+sprite_sheet = ExtResource("16")
+lines = PackedStringArray("Hey, what? You\'re throwing me off!\nHere are some COINS, so shoo!")
+start_facing = 2
+done_flag = "got_20_coins_gambler_2"
+done_lines = PackedStringArray("The trick is to watch the reels\nclosely.")
+story_event = "coin_gift_gentleman"
+
+[node name="Trainer_PosterGrunt" parent="." unique_id=456359581 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0.5, -7)
+script = ExtResource("17")
+trainer_id = "cgc_grunt"
+sight = 0.0
+sprite_sheet = ExtResource("18")
+start_facing = 3
+hidden_by_flag = "cgc_grunt_beaten"
+
+[node name="SignOutOfOrder" type="Node3D" parent="." unique_id=289874386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.45, 0, 3)
+script = ExtResource("19")
+title = "Slot machine"
+lines = PackedStringArray("OUT OF ORDER", "This is broken.")
+model = ""
+model_scale = 0.8
+
+[node name="SignOutToLunch" type="Node3D" parent="." unique_id=296632021]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.45, 0, 3)
+script = ExtResource("19")
+title = "Slot machine"
+lines = PackedStringArray("OUT TO LUNCH", "This is reserved.")
+model = ""
+model_scale = 0.8
+
+[node name="SignKeys" type="Node3D" parent="." unique_id=1404655907]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.55, 0, 1)
+script = ExtResource("19")
+title = "Slot machine"
+lines = PackedStringArray("Someone\'s keys!", "They\'ll be back.")
+model = ""
+model_scale = 0.8
+
+[node name="SignPoster" type="Node3D" parent="." unique_id=427068777]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2, 0, -8)
+script = ExtResource("19")
+title = "Poster"
+lines = PackedStringArray("Hey!", "A switch behind the poster!?\nLet\'s push it!")
+model = ""
+model_scale = 0.8
+sets_flag = "opened_rocket_hideout"
+
+[node name="Coins0" type="Node3D" parent="." unique_id=1637358099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5, 0, -1)
+script = ExtResource("20")
+uid = "cl_gc_coins_1"
+item_id = "coins"
+count = 10
+hidden = true
+
+[node name="Coins1" type="Node3D" parent="." unique_id=1503473982]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 0, 3)
+script = ExtResource("20")
+uid = "cl_gc_coins_2"
+item_id = "coins"
+count = 10
+hidden = true
+
+[node name="Coins2" type="Node3D" parent="." unique_id=1554183121]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5, 0, 6)
+script = ExtResource("20")
+uid = "cl_gc_coins_3"
+item_id = "coins"
+count = 10
+hidden = true
+
+[node name="Coins3" type="Node3D" parent="." unique_id=1714399160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, 7)
+script = ExtResource("20")
+uid = "cl_gc_coins_4"
+item_id = "coins"
+count = 10
+hidden = true
+
+[node name="Coins4" type="Node3D" parent="." unique_id=1320608633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 4)
+script = ExtResource("20")
+uid = "cl_gc_coins_5"
+item_id = "coins"
+count = 10
+hidden = true
+
+[node name="Coins5" type="Node3D" parent="." unique_id=1469948550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, 0)
+script = ExtResource("20")
+uid = "cl_gc_coins_6"
+item_id = "coins"
+count = 10
+hidden = true
+
+[node name="Coins6" type="Node3D" parent="." unique_id=1291169925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, -1)
+script = ExtResource("20")
+uid = "cl_gc_coins_7"
+item_id = "coins"
+count = 10
+hidden = true
+
+[node name="Coins7" type="Node3D" parent="." unique_id=1827799728]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0, -2)
+script = ExtResource("20")
+uid = "cl_gc_coins_8"
+item_id = "coins"
+count = 10
+hidden = true
+
+[node name="HideoutDoor" parent="." unique_id=947498416 instance=ExtResource("21")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.4, 0, -8.2)
+target_scene = "res://scenes/interiors/rocket_hideout_interiors.tscn"
+target_spawn = "rh_b1f_from_gc"
+requires_flag = "opened_rocket_hideout"
+locked_lines = PackedStringArray("The door won\'t open.")
+
+[node name="cl_gamecorner_in" type="Marker3D" parent="." unique_id=280113870]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 6.7)
+script = ExtResource("22")
+facing = 3
+
+[node name="PosterArenaCenter" type="Marker3D" parent="." unique_id=736208848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -4)
+
+[node name="cl_gamecorner_from_hideout" type="Marker3D" parent="." unique_id=1988841208]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.4, 0, -6.9)
+script = ExtResource("22")
+
+[node name="ExitDoor" parent="." unique_id=1003221368 instance=ExtResource("21")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 9)
+target_scene = "res://scenes/world/overworld.tscn"
+target_spawn = "cl_gamecorner_door"

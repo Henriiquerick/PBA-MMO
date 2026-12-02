@@ -1,0 +1,4932 @@
+{
+ "id": "saffron_city",
+ "name": "SAFFRON CITY",
+ "rect": [
+  432,
+  -306,
+  136,
+  110
+ ],
+ "neighbors": [],
+ "paths": [
+  [
+   478.0,
+   -306.0,
+   3.0,
+   28.5
+  ],
+  [
+   462.0,
+   -280.5,
+   74.0,
+   3.0
+  ],
+  [
+   432.0,
+   -266.0,
+   136.0,
+   3.0
+  ],
+  [
+   462.0,
+   -243.0,
+   74.0,
+   3.0
+  ],
+  [
+   462.0,
+   -227.0,
+   74.0,
+   3.0
+  ],
+  [
+   462.5,
+   -280.5,
+   3.0,
+   56.5
+  ],
+  [
+   532.5,
+   -280.5,
+   3.0,
+   56.5
+  ],
+  [
+   478.5,
+   -227.0,
+   3.0,
+   31.0
+  ]
+ ],
+ "courts": [],
+ "water": [],
+ "buildings": [
+  {
+   "id": "copycat_house",
+   "model": "hgss/saffron_city/copycat",
+   "pos": [
+    471.0,
+    -284.548
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "sf_copycat1f_in",
+    "spawn": "sf_copycat1f_door",
+    "target_scene": "res://scenes/interiors/saffron_interiors.tscn"
+   }
+  },
+  {
+   "id": "fighting_dojo",
+   "model": "hgss/saffron_city/dojo",
+   "pos": [
+    512.0,
+    -285.52
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "FIGHTING\nDOJO",
+    "color": "#b0502c",
+    "ball": false,
+    "side": 1
+   },
+   "door": {
+    "target_spawn": "sf_dojo_in",
+    "spawn": "sf_dojo_door",
+    "target_scene": "res://scenes/interiors/saffron_interiors.tscn"
+   }
+  },
+  {
+   "id": "saffron_gym",
+   "model": "hgss/saffron_city/gym",
+   "pos": [
+    524.0,
+    -285.268
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "SAFFRON CITY\nPOKéMON GYM\nLEADER: SABRINA",
+    "color": "#8a4fb0",
+    "ball": false,
+    "side": 1
+   },
+   "door": {
+    "target_spawn": "sf_gym_in",
+    "spawn": "sf_gym_door",
+    "target_scene": "res://scenes/interiors/saffron_interiors.tscn"
+   }
+  },
+  {
+   "id": "house",
+   "model": "hgss/celadon_city/house_b",
+   "pos": [
+    486.0,
+    -270.336
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "sf_house_in",
+    "spawn": "sf_house_door",
+    "target_scene": "res://scenes/interiors/saffron_interiors.tscn"
+   }
+  },
+  {
+   "id": "pokemart",
+   "model": "hgss/vermilion_city/pokemart",
+   "pos": [
+    512.0,
+    -270.139
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "POKé\nMART",
+    "color": "#2f6cc9",
+    "ball": false,
+    "side": 1
+   },
+   "door": {
+    "target_spawn": "sf_mart_in",
+    "spawn": "sf_mart_door",
+    "target_scene": "res://scenes/interiors/saffron_interiors.tscn"
+   }
+  },
+  {
+   "id": "fan_club",
+   "model": "hgss/vermilion_city/fan_club",
+   "pos": [
+    526.0,
+    -270.603
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "TRAINER\nFAN CLUB",
+    "color": "#3f76b5",
+    "ball": false,
+    "side": 1
+   },
+   "door": {
+    "target_spawn": "sf_fan_club_in",
+    "spawn": "sf_fan_club_door",
+    "target_scene": "res://scenes/interiors/saffron_interiors.tscn"
+   }
+  },
+  {
+   "id": "silph_co",
+   "model": "hgss/saffron_city/silph",
+   "pos": [
+    498.0,
+    -248.932
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "SILPH CO.",
+    "color": "#3f6fa0",
+    "ball": false,
+    "side": 1
+   },
+   "door": {
+    "target_spawn": "silph_1f_in",
+    "spawn": "sf_silph",
+    "target_scene": "res://scenes/interiors/silph_co_interiors.tscn",
+    "requires_flag": "marsh_badge,volcano_badge",
+    "locked_lines": [
+     "SILPH CO.",
+     "The doors are locked for now."
+    ]
+   }
+  },
+  {
+   "id": "pokecenter",
+   "model": "hgss/vermilion_city/pokecenter",
+   "pos": [
+    480.0,
+    -231.725
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "POKéMON\nCENTER",
+    "color": "#d8423a",
+    "ball": true,
+    "side": 1
+   },
+   "door": {
+    "target_spawn": "sf_center_in",
+    "spawn": "sf_center_door",
+    "target_scene": "res://scenes/interiors/saffron_interiors.tscn"
+   }
+  },
+  {
+   "id": "mr_psychic_house",
+   "model": "hgss/saffron_city/mr_psychic",
+   "pos": [
+    518.0,
+    -231.048
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "sf_mr_psychic_in",
+    "spawn": "sf_mr_psychic_door",
+    "target_scene": "res://scenes/interiors/saffron_interiors.tscn"
+   }
+  },
+  {
+   "id": "shop_1_flowers",
+   "model": "hgss/saffron_city/block_b",
+   "pos": [
+    488.513,
+    -284.916
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "FLOWERS",
+    "color": "#d86a9a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "FLOWERS",
+    "lines": [
+     "Roses, tulips and lilies fill the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_2_bakery",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    492.155,
+    -284.674
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "BAKERY",
+    "color": "#c9843c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "BAKERY",
+    "lines": [
+     "Warm bread smell drifts out. Sold out for today.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_3_office",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    495.469,
+    -284.548
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "OFFICE",
+    "color": "#6a7a9a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "OFFICE",
+    "lines": [
+     "A nameplate: 'Back after the lockdown.'",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_4_café",
+   "model": "hgss/cerulean_city/house_a",
+   "pos": [
+    498.926,
+    -284.8
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "CAFÉ",
+    "color": "#8a5a3c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "CAFÉ",
+    "lines": [
+     "A card on the door: 'Back in five minutes.'",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_5_books",
+   "model": "hgss/saffron_city/block_b",
+   "pos": [
+    502.711,
+    -284.916
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "BOOKS",
+    "color": "#4a7a9a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "BOOKS",
+    "lines": [
+     "A shelf of trainer guides in the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_6_shoes",
+   "model": "hgss/pewter_city/house",
+   "pos": [
+    506.515,
+    -284.676
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "SHOES",
+    "color": "#c84a3c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "SHOES",
+    "lines": [
+     "Running shoes! Sale on every size.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_7_teas",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    517.924,
+    -284.548
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "TEAS",
+    "color": "#5a9a5a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "TEAS",
+    "lines": [
+     "Herbal tea brewed fresh. Come back later.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_8_bank",
+   "model": "hgss/viridian_city/house",
+   "pos": [
+    470.37,
+    -270.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "BANK",
+    "color": "#6a6a80",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "BANK",
+    "lines": [
+     "The vault door is closed.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_9_candy",
+   "model": "hgss/celadon_city/restaurant",
+   "pos": [
+    474.13,
+    -270.34
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "CANDY",
+    "color": "#e07aa0",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "CANDY",
+    "lines": [
+     "Jars of sweets line the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_10_salon",
+   "model": "hgss/saffron_city/block_b",
+   "pos": [
+    478.026,
+    -270.416
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "SALON",
+    "color": "#6a6ac0",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "SALON",
+    "lines": [
+     "Please ring for an appointment.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_11_photo",
+   "model": "hgss/lavender_town/house_a",
+   "pos": [
+    481.706,
+    -270.068
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "PHOTO",
+    "color": "#4a4a54",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "PHOTO",
+    "lines": [
+     "Photo prints while you wait... usually.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_12_deli",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    489.765,
+    -270.048
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "DELI",
+    "color": "#b55a3c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "DELI",
+    "lines": [
+     "Cheese, ham and fresh rolls. Closed right now.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_13_gems",
+   "model": "hgss/cerulean_city/house_b",
+   "pos": [
+    493.221,
+    -270.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "GEMS",
+    "color": "#b0a040",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "GEMS",
+    "lines": [
+     "A single ring glitters behind the glass.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_14_law",
+   "model": "hgss/viridian_city/house2",
+   "pos": [
+    496.82,
+    -270.1
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "LAW",
+    "color": "#7a6a5a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "LAW",
+    "lines": [
+     "A brass plate: 'Appointments only.'",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_15_noodles",
+   "model": "hgss/saffron_city/block_b",
+   "pos": [
+    500.606,
+    -270.416
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "NOODLES",
+    "color": "#c0503c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "NOODLES",
+    "lines": [
+     "The lunch rush is over. Back this evening.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_16_clothes",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    504.248,
+    -270.174
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "CLOTHES",
+    "color": "#5a7ac0",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "CLOTHES",
+    "lines": [
+     "Jackets and scarves on mannequins.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_17_pizza",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    507.562,
+    -270.048
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "PIZZA",
+    "color": "#d0603c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "PIZZA",
+    "lines": [
+     "The oven is cold. Back at six.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_18_sushi",
+   "model": "hgss/cerulean_city/house_a",
+   "pos": [
+    517.339,
+    -270.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "SUSHI",
+    "color": "#3c8aa8",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "SUSHI",
+    "lines": [
+     "Plastic sushi in the window looks real.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_19_hats",
+   "model": "hgss/saffron_city/block_b",
+   "pos": [
+    521.124,
+    -270.416
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "HATS",
+    "color": "#9a4a8a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "HATS",
+    "lines": [
+     "A hat for every head.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_20_music",
+   "model": "hgss/pewter_city/house",
+   "pos": [
+    469.994,
+    -247.176
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "MUSIC",
+    "color": "#4a5aa8",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "MUSIC",
+    "lines": [
+     "A guitar hangs in the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_21_games",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    473.47,
+    -247.048
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "GAMES",
+    "color": "#6a9a3c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "GAMES",
+    "lines": [
+     "Board games stacked to the ceiling.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_22_tailor",
+   "model": "hgss/viridian_city/house",
+   "pos": [
+    476.978,
+    -247.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "TAILOR",
+    "color": "#7a6a5a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "TAILOR",
+    "lines": [
+     "Suits pinned and waiting for pickup.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_23_gifts",
+   "model": "hgss/celadon_city/restaurant",
+   "pos": [
+    480.738,
+    -247.34
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "GIFTS",
+    "color": "#c04a7a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "GIFTS",
+    "lines": [
+     "Gift boxes tied with ribbon.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_24_watches",
+   "model": "hgss/saffron_city/block_b",
+   "pos": [
+    484.634,
+    -247.416
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "WATCHES",
+    "color": "#8a8a9a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "WATCHES",
+    "lines": [
+     "Every clock shows a different time.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_25_pasta",
+   "model": "hgss/lavender_town/house_a",
+   "pos": [
+    488.314,
+    -247.068
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "PASTA",
+    "color": "#c8a040",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "PASTA",
+    "lines": [
+     "Fresh pasta, made every morning.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_26_sports",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    491.666,
+    -247.048
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "SPORTS",
+    "color": "#4a9a6a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "SPORTS",
+    "lines": [
+     "Rackets and balls in the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_27_travel",
+   "model": "hgss/cerulean_city/house_b",
+   "pos": [
+    505.365,
+    -247.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "TRAVEL",
+    "color": "#5a8a7a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "TRAVEL",
+    "lines": [
+     "Maps of KANTO fill the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_28_coffee",
+   "model": "hgss/viridian_city/house2",
+   "pos": [
+    508.964,
+    -247.1
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "COFFEE",
+    "color": "#6a4a3a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "COFFEE",
+    "lines": [
+     "The espresso machine hums inside.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_29_toys",
+   "model": "hgss/saffron_city/block_b",
+   "pos": [
+    512.75,
+    -247.416
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "TOYS",
+    "color": "#e0b030",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "TOYS",
+    "lines": [
+     "Plush POKéMON fill the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_30_optics",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    516.392,
+    -247.174
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "OPTICS",
+    "color": "#7a8ac0",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "OPTICS",
+    "lines": [
+     "Glasses on a velvet tray.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_31_flowers",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    519.706,
+    -247.048
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "FLOWERS",
+    "color": "#d86a9a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "FLOWERS",
+    "lines": [
+     "Roses, tulips and lilies fill the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_32_bakery",
+   "model": "hgss/cerulean_city/house_a",
+   "pos": [
+    523.163,
+    -247.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "BAKERY",
+    "color": "#c9843c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "BAKERY",
+    "lines": [
+     "Warm bread smell drifts out. Sold out for today.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_33_office",
+   "model": "hgss/saffron_city/block_b",
+   "pos": [
+    526.948,
+    -247.416
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "OFFICE",
+    "color": "#6a7a9a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "OFFICE",
+    "lines": [
+     "A nameplate: 'Back after the lockdown.'",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_34_café",
+   "model": "hgss/pewter_city/house",
+   "pos": [
+    471.042,
+    -231.176
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "CAFÉ",
+    "color": "#8a5a3c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "CAFÉ",
+    "lines": [
+     "A card on the door: 'Back in five minutes.'",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_35_books",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    474.518,
+    -231.048
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "BOOKS",
+    "color": "#4a7a9a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "BOOKS",
+    "lines": [
+     "A shelf of trainer guides in the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_36_shoes",
+   "model": "hgss/viridian_city/house",
+   "pos": [
+    484.807,
+    -231.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "SHOES",
+    "color": "#c84a3c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "SHOES",
+    "lines": [
+     "Running shoes! Sale on every size.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_37_teas",
+   "model": "hgss/celadon_city/restaurant",
+   "pos": [
+    488.567,
+    -231.34
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "TEAS",
+    "color": "#5a9a5a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "TEAS",
+    "lines": [
+     "Herbal tea brewed fresh. Come back later.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_38_bank",
+   "model": "hgss/saffron_city/block_b",
+   "pos": [
+    492.463,
+    -231.416
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "BANK",
+    "color": "#6a6a80",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "BANK",
+    "lines": [
+     "The vault door is closed.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_39_candy",
+   "model": "hgss/lavender_town/house_a",
+   "pos": [
+    496.143,
+    -231.068
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "CANDY",
+    "color": "#e07aa0",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "CANDY",
+    "lines": [
+     "Jars of sweets line the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_40_salon",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    499.495,
+    -231.048
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "SALON",
+    "color": "#6a6ac0",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "SALON",
+    "lines": [
+     "Please ring for an appointment.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_41_photo",
+   "model": "hgss/cerulean_city/house_b",
+   "pos": [
+    502.952,
+    -231.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "PHOTO",
+    "color": "#4a4a54",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "PHOTO",
+    "lines": [
+     "Photo prints while you wait... usually.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_42_deli",
+   "model": "hgss/viridian_city/house2",
+   "pos": [
+    506.551,
+    -231.1
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "DELI",
+    "color": "#b55a3c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "DELI",
+    "lines": [
+     "Cheese, ham and fresh rolls. Closed right now.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_43_gems",
+   "model": "hgss/saffron_city/block_b",
+   "pos": [
+    510.337,
+    -231.416
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "GEMS",
+    "color": "#b0a040",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "GEMS",
+    "lines": [
+     "A single ring glitters behind the glass.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_44_law",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    513.979,
+    -231.174
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "LAW",
+    "color": "#7a6a5a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "LAW",
+    "lines": [
+     "A brass plate: 'Appointments only.'",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_45_noodles",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    523.205,
+    -231.048
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "NOODLES",
+    "color": "#c0503c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "NOODLES",
+    "lines": [
+     "The lunch rush is over. Back this evening.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_46_clothes",
+   "model": "hgss/cerulean_city/house_a",
+   "pos": [
+    526.662,
+    -231.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "CLOTHES",
+    "color": "#5a7ac0",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "CLOTHES",
+    "lines": [
+     "Jackets and scarves on mannequins.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_47_pizza",
+   "model": "hgss/viridian_city/house2",
+   "pos": [
+    469.885,
+    -273.8
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "PIZZA",
+    "lines": [
+     "The oven is cold. Back at six.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_48_sushi",
+   "model": "hgss/cerulean_city/house_a",
+   "pos": [
+    473.484,
+    -273.6
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "SUSHI",
+    "lines": [
+     "Plastic sushi in the window looks real.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_49_hats",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    476.94,
+    -273.852
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "HATS",
+    "lines": [
+     "A hat for every head.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_50_music",
+   "model": "hgss/cerulean_city/house_b",
+   "pos": [
+    480.397,
+    -273.6
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "MUSIC",
+    "lines": [
+     "A guitar hangs in the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_51_games",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    483.852,
+    -273.726
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "GAMES",
+    "lines": [
+     "Board games stacked to the ceiling.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_52_tailor",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    487.166,
+    -273.852
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "TAILOR",
+    "lines": [
+     "Suits pinned and waiting for pickup.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_53_gifts",
+   "model": "hgss/lavender_town/house_a",
+   "pos": [
+    490.518,
+    -273.832
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "GIFTS",
+    "lines": [
+     "Gift boxes tied with ribbon.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_54_watches",
+   "model": "hgss/vermilion_city/house_b",
+   "pos": [
+    493.868,
+    -273.681
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "WATCHES",
+    "lines": [
+     "Every clock shows a different time.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_55_pasta",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    497.182,
+    -273.852
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "PASTA",
+    "lines": [
+     "Fresh pasta, made every morning.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_56_sports",
+   "model": "hgss/pewter_city/house",
+   "pos": [
+    500.658,
+    -273.724
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "SPORTS",
+    "lines": [
+     "Rackets and balls in the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_57_travel",
+   "model": "hgss/viridian_city/house2",
+   "pos": [
+    504.276,
+    -273.8
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "TRAVEL",
+    "lines": [
+     "Maps of KANTO fill the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_58_coffee",
+   "model": "hgss/cerulean_city/house_a",
+   "pos": [
+    507.875,
+    -273.6
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "COFFEE",
+    "lines": [
+     "The espresso machine hums inside.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_59_toys",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    511.332,
+    -273.852
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "TOYS",
+    "lines": [
+     "Plush POKéMON fill the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_60_optics",
+   "model": "hgss/cerulean_city/house_b",
+   "pos": [
+    514.788,
+    -273.6
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "OPTICS",
+    "lines": [
+     "Glasses on a velvet tray.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_61_flowers",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    518.243,
+    -273.726
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "FLOWERS",
+    "lines": [
+     "Roses, tulips and lilies fill the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_62_bakery",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    521.557,
+    -273.852
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "BAKERY",
+    "lines": [
+     "Warm bread smell drifts out. Sold out for today.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_63_office",
+   "model": "hgss/lavender_town/house_a",
+   "pos": [
+    524.909,
+    -273.832
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "OFFICE",
+    "lines": [
+     "A nameplate: 'Back after the lockdown.'",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_64_café",
+   "model": "hgss/vermilion_city/house_b",
+   "pos": [
+    528.259,
+    -273.681
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "CAFÉ",
+    "lines": [
+     "A card on the door: 'Back in five minutes.'",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_65_books",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    470.483,
+    -259.352
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "BOOKS",
+    "lines": [
+     "A shelf of trainer guides in the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_66_shoes",
+   "model": "hgss/pewter_city/house",
+   "pos": [
+    473.959,
+    -259.224
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "SHOES",
+    "lines": [
+     "Running shoes! Sale on every size.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_67_teas",
+   "model": "hgss/viridian_city/house2",
+   "pos": [
+    477.577,
+    -259.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "TEAS",
+    "lines": [
+     "Herbal tea brewed fresh. Come back later.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_68_bank",
+   "model": "hgss/cerulean_city/house_a",
+   "pos": [
+    481.176,
+    -259.1
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "BANK",
+    "lines": [
+     "The vault door is closed.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_69_candy",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    514.293,
+    -259.352
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "CANDY",
+    "lines": [
+     "Jars of sweets line the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_70_salon",
+   "model": "hgss/cerulean_city/house_b",
+   "pos": [
+    517.75,
+    -259.1
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "SALON",
+    "lines": [
+     "Please ring for an appointment.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_71_photo",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    521.205,
+    -259.226
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "PHOTO",
+    "lines": [
+     "Photo prints while you wait... usually.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_72_deli",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    524.519,
+    -259.352
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "DELI",
+    "lines": [
+     "Cheese, ham and fresh rolls. Closed right now.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_73_gems",
+   "model": "hgss/lavender_town/house_a",
+   "pos": [
+    527.871,
+    -259.332
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "GEMS",
+    "lines": [
+     "A single ring glitters behind the glass.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_74_law",
+   "model": "hgss/vermilion_city/house_b",
+   "pos": [
+    469.617,
+    -236.181
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "LAW",
+    "lines": [
+     "A brass plate: 'Appointments only.'",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_75_noodles",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    472.931,
+    -236.352
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "NOODLES",
+    "lines": [
+     "The lunch rush is over. Back this evening.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_76_clothes",
+   "model": "hgss/pewter_city/house",
+   "pos": [
+    476.407,
+    -236.224
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "CLOTHES",
+    "lines": [
+     "Jackets and scarves on mannequins.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_77_pizza",
+   "model": "hgss/viridian_city/house2",
+   "pos": [
+    480.025,
+    -236.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "PIZZA",
+    "lines": [
+     "The oven is cold. Back at six.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_78_sushi",
+   "model": "hgss/cerulean_city/house_a",
+   "pos": [
+    483.624,
+    -236.1
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "SUSHI",
+    "lines": [
+     "Plastic sushi in the window looks real.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_79_hats",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    487.08,
+    -236.352
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "HATS",
+    "lines": [
+     "A hat for every head.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_80_music",
+   "model": "hgss/cerulean_city/house_b",
+   "pos": [
+    490.537,
+    -236.1
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "MUSIC",
+    "lines": [
+     "A guitar hangs in the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_81_games",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    493.992,
+    -236.226
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "GAMES",
+    "lines": [
+     "Board games stacked to the ceiling.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_82_tailor",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    497.306,
+    -236.352
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "TAILOR",
+    "lines": [
+     "Suits pinned and waiting for pickup.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_83_gifts",
+   "model": "hgss/lavender_town/house_a",
+   "pos": [
+    500.658,
+    -236.332
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "GIFTS",
+    "lines": [
+     "Gift boxes tied with ribbon.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_84_watches",
+   "model": "hgss/vermilion_city/house_b",
+   "pos": [
+    504.008,
+    -236.181
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "WATCHES",
+    "lines": [
+     "Every clock shows a different time.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_85_pasta",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    507.322,
+    -236.352
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "PASTA",
+    "lines": [
+     "Fresh pasta, made every morning.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_86_sports",
+   "model": "hgss/pewter_city/house",
+   "pos": [
+    510.798,
+    -236.224
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "SPORTS",
+    "lines": [
+     "Rackets and balls in the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_87_travel",
+   "model": "hgss/viridian_city/house2",
+   "pos": [
+    514.416,
+    -236.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "TRAVEL",
+    "lines": [
+     "Maps of KANTO fill the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_88_coffee",
+   "model": "hgss/cerulean_city/house_a",
+   "pos": [
+    518.015,
+    -236.1
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "COFFEE",
+    "lines": [
+     "The espresso machine hums inside.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_89_toys",
+   "model": "hgss/saffron_city/block_a",
+   "pos": [
+    521.472,
+    -236.352
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "TOYS",
+    "lines": [
+     "Plush POKéMON fill the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_90_optics",
+   "model": "hgss/cerulean_city/house_b",
+   "pos": [
+    524.928,
+    -236.1
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "OPTICS",
+    "lines": [
+     "Glasses on a velvet tray.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_91_flowers",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    528.383,
+    -236.226
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "rot": 180,
+   "message": {
+    "title": "FLOWERS",
+    "lines": [
+     "Roses, tulips and lilies fill the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "sf_north_gate",
+   "model": "hgss/route_2/gatehouse",
+   "pos": [
+    479.5,
+    -296.7
+   ],
+   "scale": 0.8,
+   "rot": 0.0,
+   "door": {
+    "spawn": "sf_north",
+    "target_scene": "res://scenes/interiors/route_5_interiors.tscn",
+    "target_spawn": "r5_gate_city_in"
+   }
+  },
+  {
+   "id": "sf_south_gate",
+   "model": "hgss/route_2/gatehouse",
+   "pos": [
+    480.0,
+    -205.3
+   ],
+   "scale": 0.8,
+   "rot": 180.0,
+   "door": {
+    "spawn": "sf_south",
+    "target_scene": "res://scenes/interiors/route_6_interiors.tscn",
+    "target_spawn": "r6_gate_city_in"
+   }
+  },
+  {
+   "id": "sf_west_gate",
+   "model": "hgss/route_2/gatehouse",
+   "pos": [
+    441.3,
+    -264.5
+   ],
+   "scale": 0.8,
+   "rot": 90.0,
+   "door": {
+    "spawn": "sf_west",
+    "target_scene": "res://scenes/interiors/route_7_interiors.tscn",
+    "target_spawn": "r7_gate_city_in"
+   }
+  },
+  {
+   "id": "sf_east_gate",
+   "model": "hgss/route_2/gatehouse",
+   "pos": [
+    558.7,
+    -264.5
+   ],
+   "scale": 0.8,
+   "rot": -90.0,
+   "door": {
+    "spawn": "sf_east",
+    "target_scene": "res://scenes/interiors/route_8_interiors.tscn",
+    "target_spawn": "r8_gate_city_in"
+   }
+  }
+ ],
+ "tree_lines": [
+  {
+   "from": [
+    433.5,
+    -303.5
+   ],
+   "to": [
+    474.0,
+    -303.5
+   ],
+   "rows": 3,
+   "out": [
+    0,
+    -1
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    486.0,
+    -303.5
+   ],
+   "to": [
+    566.5,
+    -303.5
+   ],
+   "rows": 3,
+   "out": [
+    0,
+    -1
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    433.5,
+    -198.5
+   ],
+   "to": [
+    474.0,
+    -198.5
+   ],
+   "rows": 3,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    486.0,
+    -198.5
+   ],
+   "to": [
+    566.5,
+    -198.5
+   ],
+   "rows": 3,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    434.5,
+    -302.0
+   ],
+   "to": [
+    434.5,
+    -269.0
+   ],
+   "rows": 3,
+   "out": [
+    -1,
+    0
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    434.5,
+    -260.0
+   ],
+   "to": [
+    434.5,
+    -200.0
+   ],
+   "rows": 3,
+   "out": [
+    -1,
+    0
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    565.5,
+    -302.0
+   ],
+   "to": [
+    565.5,
+    -269.0
+   ],
+   "rows": 3,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    565.5,
+    -260.0
+   ],
+   "to": [
+    565.5,
+    -200.0
+   ],
+   "rows": 3,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    474.0,
+    -303.5
+   ],
+   "to": [
+    474.0,
+    -293.6
+   ],
+   "rows": 2,
+   "out": [
+    -1,
+    0
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    486.0,
+    -303.5
+   ],
+   "to": [
+    486.0,
+    -293.6
+   ],
+   "rows": 2,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    474.0,
+    -208.4
+   ],
+   "to": [
+    474.0,
+    -198.5
+   ],
+   "rows": 2,
+   "out": [
+    -1,
+    0
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    486.0,
+    -208.4
+   ],
+   "to": [
+    486.0,
+    -198.5
+   ],
+   "rows": 2,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    434.5,
+    -269.0
+   ],
+   "to": [
+    444.4,
+    -269.0
+   ],
+   "rows": 2,
+   "out": [
+    0,
+    -1
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    434.5,
+    -260.0
+   ],
+   "to": [
+    444.4,
+    -260.0
+   ],
+   "rows": 2,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    555.6,
+    -269.0
+   ],
+   "to": [
+    565.5,
+    -269.0
+   ],
+   "rows": 2,
+   "out": [
+    0,
+    -1
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    555.6,
+    -260.0
+   ],
+   "to": [
+    565.5,
+    -260.0
+   ],
+   "rows": 2,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    448.0,
+    -289.0
+   ],
+   "to": [
+    473.0,
+    -289.0
+   ],
+   "rows": 2,
+   "out": [
+    0,
+    -1
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    487.0,
+    -289.0
+   ],
+   "to": [
+    552.0,
+    -289.0
+   ],
+   "rows": 2,
+   "out": [
+    0,
+    -1
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    447.0,
+    -283.0
+   ],
+   "to": [
+    447.0,
+    -269.0
+   ],
+   "rows": 2,
+   "out": [
+    -1,
+    0
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    447.0,
+    -260.0
+   ],
+   "to": [
+    447.0,
+    -215.0
+   ],
+   "rows": 2,
+   "out": [
+    -1,
+    0
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    553.0,
+    -283.0
+   ],
+   "to": [
+    553.0,
+    -269.0
+   ],
+   "rows": 2,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    553.0,
+    -260.0
+   ],
+   "to": [
+    553.0,
+    -215.0
+   ],
+   "rows": 2,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    448.0,
+    -214.0
+   ],
+   "to": [
+    473.0,
+    -214.0
+   ],
+   "rows": 2,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  },
+  {
+   "from": [
+    487.0,
+    -214.0
+   ],
+   "to": [
+    552.0,
+    -214.0
+   ],
+   "rows": 2,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/bush_tall"
+   ]
+  }
+ ],
+ "trees": [],
+ "props": [
+  {
+   "model": "hgss/celadon_city/fountain",
+   "pos": [
+    498.0,
+    -254.0
+   ],
+   "scale": 0.8,
+   "collide": "box",
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    492.5,
+    -254.0
+   ],
+   "scale": 0.8,
+   "rot": 90,
+   "collide": "box",
+   "dy": 0.0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    503.5,
+    -254.0
+   ],
+   "scale": 0.8,
+   "rot": -90,
+   "collide": "box",
+   "dy": 0.0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    498.0,
+    -258.6
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "collide": "box",
+   "dy": 0.0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    498.0,
+    -249.6
+   ],
+   "scale": 0.8,
+   "rot": 180,
+   "collide": "box",
+   "dy": 0.0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    487.1950284604073,
+    -258.0
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    487.135737219027,
+    -256.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    487.10215333365653,
+    -255.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    487.1944399007184,
+    -253.8
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    487.2428341910782,
+    -252.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    487.1358197617925,
+    -251.0
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    508.7544709872881,
+    -258.0
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    508.7691479065116,
+    -256.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    508.83946231446686,
+    -255.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    508.804084589333,
+    -253.8
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    508.8228895336342,
+    -252.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    508.8512413712728,
+    -251.0
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_stall",
+   "pos": [
+    489.3,
+    -257.4
+   ],
+   "scale": 1.0,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_sign_berries",
+   "pos": [
+    488.0,
+    -255.6
+   ],
+   "scale": 1.0,
+   "rot": 180,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_stall",
+   "pos": [
+    492.5,
+    -257.4
+   ],
+   "scale": 1.0,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_sign_ingredients",
+   "pos": [
+    493.8,
+    -255.6
+   ],
+   "scale": 1.0,
+   "rot": 180,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    470.0,
+    -280.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    470.0,
+    -266.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    470.0,
+    -243.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    470.0,
+    -227.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    490.0,
+    -280.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    490.0,
+    -266.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    490.0,
+    -243.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    490.0,
+    -227.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    500.0,
+    -280.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    500.0,
+    -266.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    500.0,
+    -243.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    500.0,
+    -227.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    510.0,
+    -280.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    510.0,
+    -266.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    510.0,
+    -243.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    510.0,
+    -227.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    520.0,
+    -280.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    520.0,
+    -266.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    520.0,
+    -243.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    520.0,
+    -227.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  }
+ ],
+ "fences": [],
+ "flower_beds": [
+  {
+   "center": [
+    498.0,
+    -254.0
+   ],
+   "radius": 3.4,
+   "tile": true
+  }
+ ],
+ "ledges": [],
+ "ledge_lines": [],
+ "walls": [
+  [
+   432,
+   -307.5,
+   136,
+   1.5
+  ],
+  [
+   432,
+   -196,
+   136,
+   1.5
+  ],
+  [
+   430.5,
+   -306,
+   1.5,
+   110
+  ],
+  [
+   568,
+   -306,
+   1.5,
+   110
+  ]
+ ],
+ "tall_grass": [],
+ "plateaus": [],
+ "spawn_zones": [
+  {
+   "name": "SfNorthWest",
+   "pos": [
+    468,
+    -285.0
+   ],
+   "size": [
+    14,
+    5
+   ],
+   "max": 2,
+   "table": "saffron_city",
+   "y": 0.0
+  },
+  {
+   "name": "SfNorthEast",
+   "pos": [
+    506,
+    -285.0
+   ],
+   "size": [
+    40,
+    5
+   ],
+   "max": 2,
+   "table": "saffron_city",
+   "y": 0.0
+  },
+  {
+   "name": "SfPlaza",
+   "pos": [
+    498,
+    -254.0
+   ],
+   "size": [
+    26,
+    8
+   ],
+   "max": 2,
+   "table": "saffron_city",
+   "y": 0.0
+  },
+  {
+   "name": "SfWestAve",
+   "pos": [
+    464,
+    -255.0
+   ],
+   "size": [
+    4,
+    40
+   ],
+   "max": 2,
+   "table": "saffron_city",
+   "y": 0.0
+  },
+  {
+   "name": "SfEastAve",
+   "pos": [
+    534,
+    -255.0
+   ],
+   "size": [
+    4,
+    40
+   ],
+   "max": 2,
+   "table": "saffron_city",
+   "y": 0.0
+  },
+  {
+   "name": "SfMiddleWest",
+   "pos": [
+    452,
+    -264.5
+   ],
+   "size": [
+    14,
+    3
+   ],
+   "max": 2,
+   "table": "saffron_city",
+   "y": 0.0
+  },
+  {
+   "name": "SfMiddleEast",
+   "pos": [
+    548,
+    -264.5
+   ],
+   "size": [
+    14,
+    3
+   ],
+   "max": 2,
+   "table": "saffron_city",
+   "y": 0.0
+  },
+  {
+   "name": "SfSouthStreet",
+   "pos": [
+    500,
+    -241.5
+   ],
+   "size": [
+    60,
+    3
+   ],
+   "max": 2,
+   "table": "saffron_city",
+   "y": 0.0
+  },
+  {
+   "name": "SfFarStreet",
+   "pos": [
+    500,
+    -225.5
+   ],
+   "size": [
+    60,
+    3
+   ],
+   "max": 2,
+   "table": "saffron_city",
+   "y": 0.0
+  },
+  {
+   "name": "SfSouthAve",
+   "pos": [
+    480,
+    -210.0
+   ],
+   "size": [
+    3,
+    24
+   ],
+   "max": 2,
+   "table": "saffron_city",
+   "y": 0.0
+  }
+ ],
+ "npcs": [
+  {
+   "name": "Berry Merchant",
+   "node": "NPC_MarketBerries",
+   "pos": [
+    489.3,
+    -256.2
+   ],
+   "sprite": "npc_woman.png",
+   "facing": 0,
+   "action": 2,
+   "shop": "saffron_berries",
+   "lines": [
+    "Hi there! May I help you?"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Ingredient Merchant",
+   "node": "NPC_MarketIngredients",
+   "pos": [
+    492.5,
+    -256.2
+   ],
+   "sprite": "npc_balding_man.png",
+   "facing": 0,
+   "action": 2,
+   "shop": "saffron_ingredients",
+   "lines": [
+    "Hi there! May I help you?"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfRocket1",
+   "pos": [
+    476.0,
+    -276.5
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "What do you want? Get lost!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfRocket2",
+   "pos": [
+    488.0,
+    -276.5
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "BOSS said he'll take this town in the name of TEAM ROCKET!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfRocket3",
+   "pos": [
+    524.0,
+    -276.5
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "Don't get defiant! Or I'll have to hurt you!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfRocket4",
+   "pos": [
+    486.0,
+    -261.8
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "SAFFRON belongs to TEAM ROCKET!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfRocket5",
+   "pos": [
+    482.0,
+    -238.8
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "My life as a criminal makes me feel so alive!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfSilphDoorGuard",
+   "pos": [
+    498.0,
+    -243.5
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "hidden_by_flag": "marsh_badge",
+   "lines": [
+    "Halt! SILPH CO. is TEAM ROCKET property now.",
+    "Nobody goes in. Nobody goes out.\nBOSS's orders. Now scram!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket Guard",
+   "node": "NPC_SfRocketGuard",
+   "pos": [
+    501.0,
+    -244.0
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "hidden_by_flag": "marsh_badge",
+   "lines": [
+    "I'm a security guard.",
+    "Suspicious kids I don't allow in!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfRocket7",
+   "pos": [
+    492.0,
+    -228.0
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "With SILPH under control, we can exploit POKéMON around the world!",
+    "We'll get stinking rich, yeahah!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfRocket8",
+   "pos": [
+    528.0,
+    -261.8
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "Ow! Watch where you're walking!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt0",
+   "pos": [
+    494.0,
+    -244.0
+   ],
+   "sprite": "npc_rocket_f.png",
+   "facing": 0,
+   "lines": [
+    "Move along, kid. This is TEAM ROCKET business."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt1",
+   "pos": [
+    502.0,
+    -244.0
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "SAFFRON is ours now. Don't make trouble."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt2",
+   "pos": [
+    520.0,
+    -281.5
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "The BOSS wants this whole city quiet. Understand?"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt3",
+   "pos": [
+    528.0,
+    -281.5
+   ],
+   "sprite": "npc_rocket_f.png",
+   "facing": 0,
+   "lines": [
+    "Nobody goes near SILPH without permission."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt4",
+   "pos": [
+    476.0,
+    -228.0
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "Heh, even the GYM LEADER knows better than to argue with us."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt5",
+   "pos": [
+    484.0,
+    -228.0
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "Keep walking. I haven't had my break yet."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt6",
+   "pos": [
+    508.0,
+    -267.0
+   ],
+   "sprite": "npc_rocket_f.png",
+   "facing": 0,
+   "lines": [
+    "I'm bored. Want to battle? ...No? Then scram."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt7",
+   "pos": [
+    516.0,
+    -267.0
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "We shut every shop on this street. Orders."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt8",
+   "pos": [
+    508.0,
+    -281.5
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "Seen any kids with a SILPH SCOPE? Boss wants to know."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt9",
+   "pos": [
+    449.5,
+    -262.0
+   ],
+   "sprite": "npc_rocket_f.png",
+   "facing": 0,
+   "lines": [
+    "Stay out of the FIGHTING DOJO. Those karate guys are trouble."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt10",
+   "pos": [
+    449.5,
+    -267.0
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "Move along, kid. This is TEAM ROCKET business."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt11",
+   "pos": [
+    550.5,
+    -262.0
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "SAFFRON is ours now. Don't make trouble."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt12",
+   "pos": [
+    550.5,
+    -267.0
+   ],
+   "sprite": "npc_rocket_f.png",
+   "facing": 0,
+   "lines": [
+    "The BOSS wants this whole city quiet. Understand?"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt13",
+   "pos": [
+    477.0,
+    -291.5
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "Nobody goes near SILPH without permission."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt14",
+   "pos": [
+    482.0,
+    -291.5
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "Heh, even the GYM LEADER knows better than to argue with us."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt15",
+   "pos": [
+    477.5,
+    -213.0
+   ],
+   "sprite": "npc_rocket_f.png",
+   "facing": 0,
+   "lines": [
+    "Keep walking. I haven't had my break yet."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt16",
+   "pos": [
+    482.5,
+    -213.0
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "I'm bored. Want to battle? ...No? Then scram."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt17",
+   "pos": [
+    470.0,
+    -264.5
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "We shut every shop on this street. Orders."
+   ],
+   "wander": 3.0,
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt18",
+   "pos": [
+    530.0,
+    -264.5
+   ],
+   "sprite": "npc_rocket_f.png",
+   "facing": 0,
+   "lines": [
+    "Seen any kids with a SILPH SCOPE? Boss wants to know."
+   ],
+   "wander": 3.0,
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt19",
+   "pos": [
+    498.0,
+    -279.0
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "Stay out of the FIGHTING DOJO. Those karate guys are trouble."
+   ],
+   "wander": 3.0,
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt20",
+   "pos": [
+    498.0,
+    -225.5
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "Move along, kid. This is TEAM ROCKET business."
+   ],
+   "wander": 3.0,
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt21",
+   "pos": [
+    488.0,
+    -252.0
+   ],
+   "sprite": "npc_rocket_f.png",
+   "facing": 0,
+   "lines": [
+    "SAFFRON is ours now. Don't make trouble."
+   ],
+   "wander": 2.0,
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt22",
+   "pos": [
+    508.0,
+    -252.0
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "The BOSS wants this whole city quiet. Understand?"
+   ],
+   "wander": 2.0,
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_SfGrunt23",
+   "pos": [
+    498.0,
+    -241.5
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "Nobody goes near SILPH without permission."
+   ],
+   "wander": 3.0,
+   "y": 0.0
+  },
+  {
+   "name": "Worker",
+   "node": "NPC_SfResident0",
+   "pos": [
+    470.0,
+    -281.5
+   ],
+   "sprite": "npc_worker.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "They closed the whole street. How am I supposed to work?"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Scientist",
+   "node": "NPC_SfResident1",
+   "pos": [
+    490.0,
+    -243.5
+   ],
+   "sprite": "npc_scientist.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "I work at SILPH. They locked us out of our own offices!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Scientist",
+   "node": "NPC_SfResident2",
+   "pos": [
+    506.0,
+    -243.5
+   ],
+   "sprite": "npc_scientist.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "My research is inside that building. Please, somebody help."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Woman",
+   "node": "NPC_SfResident3",
+   "pos": [
+    472.0,
+    -276.5
+   ],
+   "sprite": "npc_woman.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "My husband is stuck in the SILPH building. I haven't heard from him."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Old Man",
+   "node": "NPC_SfResident4",
+   "pos": [
+    538.0,
+    -276.5
+   ],
+   "sprite": "npc_oldman.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "I've lived here sixty years. Never seen the like."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Youngster",
+   "node": "NPC_SfResident5",
+   "pos": [
+    466.5,
+    -250.0
+   ],
+   "sprite": "npc_youngster.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "I tried to battle a ROCKET. He didn't think it was funny."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Girl",
+   "node": "NPC_SfResident6",
+   "pos": [
+    531.5,
+    -250.0
+   ],
+   "sprite": "npc_girl.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "Everyone's afraid to leave home. The shops stay shut."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Lass",
+   "node": "NPC_SfResident7",
+   "pos": [
+    478.0,
+    -239.0
+   ],
+   "sprite": "npc_lass.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "The GYM LEADER can read minds. Can she read these thugs'?"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Gentleman",
+   "node": "NPC_SfResident8",
+   "pos": [
+    516.0,
+    -239.0
+   ],
+   "sprite": "npc_gentleman.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "A city like SAFFRON, held hostage. Disgraceful."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Kid",
+   "node": "NPC_SfResident9",
+   "pos": [
+    486.0,
+    -223.0
+   ],
+   "sprite": "npc_kid.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "Mom says stay away from the guys in black."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Little Girl",
+   "node": "NPC_SfResident10",
+   "pos": [
+    524.0,
+    -223.0
+   ],
+   "sprite": "npc_little_girl.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "Are the black people scary? They look scary."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Balding Man",
+   "node": "NPC_SfResident11",
+   "pos": [
+    502.0,
+    -223.0
+   ],
+   "sprite": "npc_balding_man.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "I own a shop on this street. Closed for a week now."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Super Nerd",
+   "node": "NPC_SfResident12",
+   "pos": [
+    470.0,
+    -267.0
+   ],
+   "sprite": "npc_super_nerd.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "I heard SILPH is building something big. Too big."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Cooltrainer",
+   "node": "NPC_SfResident13",
+   "pos": [
+    540.0,
+    -262.0
+   ],
+   "sprite": "npc_cooltrainer_f.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "I'd battle them all if I weren't so outnumbered."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Worker",
+   "node": "NPC_SfResident14",
+   "pos": [
+    484.0,
+    -262.0
+   ],
+   "sprite": "npc_worker.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "The train doesn't run, the shops are shut... what a mess."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Woman",
+   "node": "NPC_SfResident15",
+   "pos": [
+    514.0,
+    -262.0
+   ],
+   "sprite": "npc_woman.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "They say the FIGHTING DOJO is the only place that stood up to them."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Old Man",
+   "node": "NPC_SfResident16",
+   "pos": [
+    461.5,
+    -240.0
+   ],
+   "sprite": "npc_oldman.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "Back in my day, SAFFRON was the golden land of commerce."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Youngster",
+   "node": "NPC_SfResident17",
+   "pos": [
+    537.0,
+    -240.0
+   ],
+   "sprite": "npc_youngster.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "Is it true COPYCAT's house has a MIMIC? I'd love to see it."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Girl",
+   "node": "NPC_SfResident18",
+   "pos": [
+    477.0,
+    -286.0
+   ],
+   "sprite": "npc_girl.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "The road north is shut. I can't even get home."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Scientist",
+   "node": "NPC_SfResident19",
+   "pos": [
+    498.0,
+    -239.0
+   ],
+   "sprite": "npc_scientist.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "I escaped through a window. I'm never going back."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Policeman",
+   "node": "NPC_SfResident20",
+   "pos": [
+    482.0,
+    -290.0
+   ],
+   "sprite": "npc_policeman.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "The police can't do anything. They're on the BOSS's payroll."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Lass",
+   "node": "NPC_SfResident21",
+   "pos": [
+    492.0,
+    -281.5
+   ],
+   "sprite": "npc_lass.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "Please... don't tell them you saw me."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Gentleman",
+   "node": "NPC_SfResident22",
+   "pos": [
+    503.0,
+    -281.5
+   ],
+   "sprite": "npc_gentleman.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "I'm waiting for the all clear. Could be a while."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Kid",
+   "node": "NPC_SfResident23",
+   "pos": [
+    521.0,
+    -262.0
+   ],
+   "sprite": "npc_kid.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "I'm playing hide and seek. Don't tell the grown-ups."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Woman",
+   "node": "NPC_SfResident24",
+   "pos": [
+    476.0,
+    -262.0
+   ],
+   "sprite": "npc_woman.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "My cafe is closed. All my customers fled."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Worker",
+   "node": "NPC_SfResident25",
+   "pos": [
+    536.5,
+    -272.0
+   ],
+   "sprite": "npc_worker.png",
+   "facing": 0,
+   "wander": 2.0,
+   "lines": [
+    "I fix lamps. Nobody wants lamps fixed right now."
+   ],
+   "y": 0.0
+  }
+ ],
+ "signs": [
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "SfSignNorth",
+   "pos": [
+    482.4,
+    -300.0
+   ],
+   "lines": [
+    "ROUTE 5",
+    "CERULEAN CITY - NORTH"
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "SfSignSouth",
+   "pos": [
+    483.6,
+    -211.0
+   ],
+   "lines": [
+    "ROUTE 6",
+    "VERMILION CITY - SOUTH"
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "SfSignEast",
+   "pos": [
+    561.0,
+    -267.8
+   ],
+   "lines": [
+    "ROUTE 8",
+    "LAVENDER TOWN - EAST"
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "SfSignWest",
+   "pos": [
+    439.0,
+    -267.8
+   ],
+   "lines": [
+    "ROUTE 7",
+    "CELADON CITY - WEST"
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "SfSignCity",
+   "pos": [
+    482.8,
+    -292.0
+   ],
+   "lines": [
+    "SAFFRON CITY",
+    "Shining, Golden Land of Commerce"
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "SfSignDojo",
+   "pos": [
+    516.4,
+    -281.6
+   ],
+   "lines": [
+    "FIGHTING DOJO"
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "SfSignGym",
+   "pos": [
+    528.4,
+    -281.6
+   ],
+   "lines": [
+    "SAFFRON CITY POKéMON GYM",
+    "LEADER: SABRINA",
+    "The Master of PSYCHIC POKéMON!"
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "SfSignSilphProduct",
+   "pos": [
+    470.4,
+    -247.2
+   ],
+   "lines": [
+    "SILPH's latest product!",
+    "Release to be determined..."
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "SfSignGreatBall",
+   "pos": [
+    470.4,
+    -243.2
+   ],
+   "lines": [
+    "TRAINER TIPS",
+    "The new GREAT BALL offers improved catching rates.",
+    "Try it on those hard-to-catch POKéMON."
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "SfSignSilph",
+   "pos": [
+    491.4,
+    -243.2
+   ],
+   "lines": [
+    "SILPH CO. OFFICE BUILDING"
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "SfSignFullHeal",
+   "pos": [
+    531.0,
+    -261.2
+   ],
+   "lines": [
+    "TRAINER TIPS",
+    "FULL HEAL cures all ailments like burns, paralysis, poisoning, freezing, and sleep.",
+    "It costs a bit more, but it's more convenient than buying other items."
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "SfSignPsychic",
+   "pos": [
+    513.4,
+    -227.6
+   ],
+   "lines": [
+    "MR. PSYCHIC'S HOUSE"
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "SfSignFanClub",
+   "pos": [
+    521.4,
+    -261.2
+   ],
+   "lines": [
+    "POKéMON TRAINER FAN CLUB",
+    "Many TRAINERS have scribbled their names on this sign."
+   ],
+   "y": 0.0
+  }
+ ],
+ "arrivals": [
+  {
+   "name": "sf_silph",
+   "pos": [
+    507.0,
+    -241.5
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "sf_gym",
+   "pos": [
+    524.0,
+    -278.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "sf_center",
+   "pos": [
+    480.0,
+    -226.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "sf_plaza",
+   "pos": [
+    495.0,
+    -257.0
+   ],
+   "y": 0.0
+  }
+ ],
+ "items": [],
+ "triggers": [],
+ "cut_trees": [],
+ "trainers": [],
+ "flag_walls": [],
+ "statics": [],
+ "sun_shafts": [],
+ "doors": [],
+ "markers": [],
+ "look": {
+  "env": "res://resources/look/overworld_env.tres",
+  "sun_energy": 1.5,
+  "path_tint": "#c9bfa6",
+  "path_mix": 0.8,
+  "paving_tint": "#d9d2c0",
+  "ground": {
+   "tint_a": "#a9b894",
+   "tint_b": "#8fa383",
+   "tint_c": "#c3c9a6",
+   "desaturate": 0.06
+  },
+  "rock_palette": {
+   "dirt": "#8d8a80",
+   "grass": "#8a9279"
+  },
+  "tree_palette": {
+   "leafsGreen": "#5d8f55",
+   "leafsDark": "#3d6a3f"
+  }
+ },
+ "floor": [
+  {
+   "rect": [
+    460.0,
+    -290.0,
+    80.0,
+    71.0
+   ],
+   "tex": "herringbone"
+  }
+ ],
+ "paving": [
+  {
+   "rect": [
+    478.0,
+    -306.0,
+    3.0,
+    28.5
+   ],
+   "tex": "asphalt"
+  },
+  {
+   "rect": [
+    462.0,
+    -280.5,
+    74.0,
+    3.0
+   ],
+   "tex": "asphalt"
+  },
+  {
+   "rect": [
+    432.0,
+    -266.0,
+    136.0,
+    3.0
+   ],
+   "tex": "asphalt"
+  },
+  {
+   "rect": [
+    462.0,
+    -243.0,
+    74.0,
+    3.0
+   ],
+   "tex": "asphalt"
+  },
+  {
+   "rect": [
+    462.0,
+    -227.0,
+    74.0,
+    3.0
+   ],
+   "tex": "asphalt"
+  },
+  {
+   "rect": [
+    462.5,
+    -280.5,
+    3.0,
+    56.5
+   ],
+   "tex": "asphalt"
+  },
+  {
+   "rect": [
+    532.5,
+    -280.5,
+    3.0,
+    56.5
+   ],
+   "tex": "asphalt"
+  },
+  {
+   "rect": [
+    478.5,
+    -227.0,
+    3.0,
+    31.0
+   ],
+   "tex": "asphalt"
+  }
+ ],
+ "raised": [
+  {
+   "id": "sidewalk",
+   "rects": [
+    [
+     476.0,
+     -306.0,
+     2.0,
+     23.5
+    ],
+    [
+     481.0,
+     -306.0,
+     2.0,
+     23.5
+    ],
+    [
+     460.0,
+     -282.5,
+     18.0,
+     2.0
+    ],
+    [
+     481.0,
+     -282.5,
+     57.0,
+     2.0
+    ],
+    [
+     460.0,
+     -280.5,
+     2.0,
+     3.0
+    ],
+    [
+     536.0,
+     -280.5,
+     2.0,
+     3.0
+    ],
+    [
+     460.0,
+     -277.5,
+     2.5,
+     2.0
+    ],
+    [
+     465.5,
+     -277.5,
+     67.0,
+     2.0
+    ],
+    [
+     535.5,
+     -277.5,
+     2.5,
+     2.0
+    ],
+    [
+     460.5,
+     -275.5,
+     2.0,
+     7.5
+    ],
+    [
+     465.5,
+     -275.5,
+     2.0,
+     7.5
+    ],
+    [
+     530.5,
+     -275.5,
+     2.0,
+     7.5
+    ],
+    [
+     535.5,
+     -275.5,
+     2.0,
+     7.5
+    ],
+    [
+     432.0,
+     -268.0,
+     30.5,
+     2.0
+    ],
+    [
+     465.5,
+     -268.0,
+     67.0,
+     2.0
+    ],
+    [
+     535.5,
+     -268.0,
+     32.5,
+     2.0
+    ],
+    [
+     432.0,
+     -263.0,
+     30.5,
+     2.0
+    ],
+    [
+     465.5,
+     -263.0,
+     67.0,
+     2.0
+    ],
+    [
+     535.5,
+     -263.0,
+     32.5,
+     2.0
+    ],
+    [
+     460.5,
+     -261.0,
+     2.0,
+     16.0
+    ],
+    [
+     465.5,
+     -261.0,
+     2.0,
+     16.0
+    ],
+    [
+     530.5,
+     -261.0,
+     2.0,
+     16.0
+    ],
+    [
+     535.5,
+     -261.0,
+     2.0,
+     16.0
+    ],
+    [
+     460.0,
+     -245.0,
+     2.5,
+     2.0
+    ],
+    [
+     465.5,
+     -245.0,
+     67.0,
+     2.0
+    ],
+    [
+     535.5,
+     -245.0,
+     2.5,
+     2.0
+    ],
+    [
+     460.0,
+     -243.0,
+     2.0,
+     3.0
+    ],
+    [
+     536.0,
+     -243.0,
+     2.0,
+     3.0
+    ],
+    [
+     460.0,
+     -240.0,
+     2.5,
+     2.0
+    ],
+    [
+     465.5,
+     -240.0,
+     67.0,
+     2.0
+    ],
+    [
+     535.5,
+     -240.0,
+     2.5,
+     2.0
+    ],
+    [
+     460.5,
+     -238.0,
+     2.0,
+     9.0
+    ],
+    [
+     465.5,
+     -238.0,
+     2.0,
+     9.0
+    ],
+    [
+     530.5,
+     -238.0,
+     2.0,
+     9.0
+    ],
+    [
+     535.5,
+     -238.0,
+     2.0,
+     9.0
+    ],
+    [
+     460.0,
+     -229.0,
+     2.5,
+     2.0
+    ],
+    [
+     465.5,
+     -229.0,
+     67.0,
+     2.0
+    ],
+    [
+     535.5,
+     -229.0,
+     2.5,
+     2.0
+    ],
+    [
+     460.0,
+     -227.0,
+     2.0,
+     3.0
+    ],
+    [
+     536.0,
+     -227.0,
+     2.0,
+     3.0
+    ],
+    [
+     460.0,
+     -224.0,
+     18.5,
+     2.0
+    ],
+    [
+     481.5,
+     -224.0,
+     56.5,
+     2.0
+    ],
+    [
+     476.5,
+     -222.0,
+     2.0,
+     26.0
+    ],
+    [
+     481.5,
+     -222.0,
+     2.0,
+     26.0
+    ]
+   ],
+   "h": 0.15,
+   "bevel": 0.25,
+   "tex": "slabs",
+   "edge": "#5f5b54"
+  },
+  {
+   "id": "plinth",
+   "rects": [
+    [
+     468.692,
+     -286.196,
+     4.616,
+     3.696
+    ],
+    [
+     485.877,
+     -288.14,
+     29.563,
+     5.64
+    ],
+    [
+     515.616,
+     -286.196,
+     4.616,
+     3.696
+    ],
+    [
+     520.408,
+     -287.636,
+     7.184,
+     5.136
+    ],
+    [
+     467.87,
+     -272.806,
+     60.533,
+     4.806
+    ],
+    [
+     467.526,
+     -252.464,
+     35.274,
+     7.464
+    ],
+    [
+     502.916,
+     -249.432,
+     26.668,
+     4.432
+    ],
+    [
+     468.574,
+     -232.952,
+     8.252,
+     3.952
+    ],
+    [
+     477.1,
+     -234.05,
+     43.208,
+     5.05
+    ],
+    [
+     520.897,
+     -233.2,
+     8.214,
+     4.2
+    ],
+    [
+     467.435,
+     -275.5,
+     63.13,
+     3.8
+    ],
+    [
+     468.175,
+     -261.0,
+     15.45,
+     3.8
+    ],
+    [
+     511.985,
+     -261.0,
+     18.23,
+     3.8
+    ],
+    [
+     467.311,
+     -238.0,
+     63.378,
+     3.8
+    ]
+   ],
+   "h": 0.3,
+   "bevel": 0.5,
+   "tex": "flagstone",
+   "edge": "#8f8a80"
+  }
+ ]
+}

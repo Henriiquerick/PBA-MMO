@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "launcher_version": "0.1.1",
+  "mod_version": "2.5.1-alpha.1",
+  "protocol": "pba-consolidation-2.4",
+  "min_client": "2.5.0",
+  "channel": "alpha",
+  "compatible_bases": [
+    {
+      "version": "0.6.2a",
+      "exe_sha256": "3942b4c9d26655d0184ebe739d5d063f1893b5dd668ab4a0fa01166a2b852254",
+      "pck_sha256": "ad34adbe2e8ea337517d012eb7f8158ce9bc70f74ae38819ae4045273ffbbcb0"
+    }
+  ],
+  "packages": [
+    {
+      "kind": "mod",
+      "url": "https://github.com/Henriiquerick/pokemon-PBA-Coop/releases/download/mmo011-alpha1/pba-mod-2.5.1.zip",
+      "size": 3552229,
+      "sha256": "3adf2711ac3944871f81b56235e32924c617d338de60f7ff7698ec1ed8c532ec"
+    },
+    {
+      "kind": "launcher",
+      "url": "https://github.com/Henriiquerick/pokemon-PBA-Coop/releases/download/mmo011-alpha1/pba-launcher-0.1.1.zip",
+      "size": 165697,
+      "sha256": "d3d233fdb7a0488a0bb90691eb6ee99bb8d8e7e47752398c55e6147fc6aa4ab3"
+    }
+  ],
+  "installed_packs": {
+    "coop": "5650f16d1aac45facb972d0c01381c502139adf573b1e65cc0e88877b637dafe",
+    "translation": "ee342b43550b724f74b3ac629af1989a70f304cdce4d5be53f554d62e8964e9b"
+  },
+  "dependencies": [],
+  "notes": "Alpha01.1: nome/codigo, credencial persistente, host/guest automaticos, seletor nativo online, painel local e bootstrap. Gameplay2.4/PTBR2.5 preservados."
+}

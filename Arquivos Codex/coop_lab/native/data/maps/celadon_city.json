@@ -1,0 +1,4480 @@
+{
+ "id": "celadon_city",
+ "name": "CELADON CITY",
+ "rect": [
+  264,
+  -306,
+  120,
+  80
+ ],
+ "neighbors": [
+  "route_7",
+  "route_16"
+ ],
+ "paths": [
+  [
+   280,
+   -281,
+   104,
+   4
+  ],
+  [
+   305.5,
+   -281,
+   3.0,
+   38.5
+  ],
+  [
+   346.5,
+   -281,
+   3.0,
+   25.5
+  ],
+  [
+   305.5,
+   -258.5,
+   70.0,
+   3.0
+  ],
+  [
+   372.5,
+   -258.5,
+   3.0,
+   16.0
+  ],
+  [
+   305.5,
+   -245.5,
+   70.0,
+   3.0
+  ],
+  [
+   264,
+   -261.5,
+   39.5,
+   3.0
+  ],
+  [
+   311,
+   -237.0,
+   68,
+   2.0
+  ]
+ ],
+ "courts": [],
+ "water": [
+  {
+   "rect": [
+    286,
+    -237,
+    16,
+    6
+   ],
+   "level": -0.4,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    313.8,
+    -269,
+    6.0,
+    6
+   ],
+   "level": -0.4,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  }
+ ],
+ "buildings": [
+  {
+   "id": "dept_store",
+   "model": "hgss/celadon_city/depart",
+   "pos": [
+    289.85,
+    -285.956
+   ],
+   "scale": 0.8,
+   "door_dx": 0.15,
+   "door": {
+    "target_spawn": "cd_1f_in",
+    "spawn": "cd_1f_door",
+    "target_scene": "res://scenes/interiors/celadon_dept_interiors.tscn"
+   }
+  },
+  {
+   "id": "mansion",
+   "model": "hgss/celadon_city/mansion",
+   "pos": [
+    323.85,
+    -285.736
+   ],
+   "scale": 0.8,
+   "door_dx": 1.15,
+   "door": {
+    "target_spawn": "cm_1f_in",
+    "spawn": "cm_1f_door",
+    "target_scene": "res://scenes/interiors/celadon_mansion_interiors.tscn"
+   }
+  },
+  {
+   "id": "pokecenter",
+   "model": "hgss/vermilion_city/pokecenter",
+   "pos": [
+    359.0,
+    -285.725
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "POKéMON\nCENTER",
+    "color": "#d8423a",
+    "ball": true,
+    "side": 1
+   },
+   "door": {
+    "target_spawn": "cl_center_in",
+    "spawn": "cl_center_door",
+    "target_scene": "res://scenes/interiors/celadon_interiors.tscn"
+   }
+  },
+  {
+   "id": "game_corner",
+   "model": "hgss/celadon_city/game_corner",
+   "pos": [
+    332.5,
+    -263.004
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "ROCKET\nGAME CORNER",
+    "color": "#c9382e",
+    "ball": false,
+    "side": 1
+   },
+   "door": {
+    "target_spawn": "cl_gamecorner_in",
+    "spawn": "cl_gamecorner_door",
+    "target_scene": "res://scenes/interiors/celadon_interiors.tscn"
+   }
+  },
+  {
+   "id": "prize_room",
+   "model": "hgss/celadon_city/prize",
+   "pos": [
+    344.0,
+    -262.784
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "PRIZE\nEXCHANGE",
+    "color": "#c9a03a",
+    "ball": false,
+    "side": 1
+   },
+   "door": {
+    "target_spawn": "cl_prize_in",
+    "spawn": "cl_prize_door",
+    "target_scene": "res://scenes/interiors/celadon_interiors.tscn"
+   }
+  },
+  {
+   "id": "restaurant",
+   "model": "hgss/celadon_city/restaurant",
+   "pos": [
+    338.5,
+    -249.84
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "RESTAURANT",
+    "color": "#b5683c",
+    "ball": false,
+    "side": 1
+   },
+   "door": {
+    "target_spawn": "cl_restaurant_in",
+    "spawn": "cl_restaurant_door",
+    "target_scene": "res://scenes/interiors/celadon_interiors.tscn"
+   }
+  },
+  {
+   "id": "house",
+   "model": "hgss/celadon_city/house_a",
+   "pos": [
+    347.5,
+    -250.132
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "cl_house_in",
+    "spawn": "cl_house_door",
+    "target_scene": "res://scenes/interiors/celadon_interiors.tscn"
+   }
+  },
+  {
+   "id": "hotel",
+   "model": "hgss/celadon_city/hotel",
+   "pos": [
+    362.5,
+    -250.156
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "CELADON\nHOTEL",
+    "color": "#3f76b5",
+    "ball": false,
+    "side": 1
+   },
+   "door": {
+    "target_spawn": "cl_hotel_in",
+    "spawn": "cl_hotel_door",
+    "target_scene": "res://scenes/interiors/celadon_interiors.tscn"
+   }
+  },
+  {
+   "id": "gym",
+   "model": "hgss/celadon_city/gym",
+   "pos": [
+    281.0,
+    -264.268
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "CELADON CITY\nPOKéMON GYM\nLEADER: ERIKA",
+    "color": "#4f9a5a",
+    "ball": false,
+    "side": 1
+   },
+   "door": {
+    "target_spawn": "cg_gym_in",
+    "spawn": "cg_gym_door",
+    "target_scene": "res://scenes/interiors/celadon_gym_interiors.tscn"
+   }
+  },
+  {
+   "id": "shop_1_flowers",
+   "model": "hgss/celadon_city/house_b",
+   "pos": [
+    284.027,
+    -285.336
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "FLOWERS",
+    "color": "#d86a9a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "FLOWERS",
+    "lines": [
+     "Roses, tulips and lilies fill the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_2_bakery",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    296.167,
+    -285.174
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "BAKERY",
+    "color": "#c9843c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "BAKERY",
+    "lines": [
+     "Warm bread smell drifts out. Sold out for today.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_3_boutique",
+   "model": "hgss/viridian_city/house",
+   "pos": [
+    299.673,
+    -285.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "BOUTIQUE",
+    "color": "#7a5ca8",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "BOUTIQUE",
+    "lines": [
+     "Spring fashions in the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_4_café",
+   "model": "hgss/celadon_city/restaurant",
+   "pos": [
+    303.433,
+    -285.34
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "CAFÉ",
+    "color": "#8a5a3c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "CAFÉ",
+    "lines": [
+     "A card on the door: 'Back in five minutes.'",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_5_toys",
+   "model": "hgss/cerulean_city/house_a",
+   "pos": [
+    307.142,
+    -285.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "TOYS",
+    "color": "#e0b030",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "TOYS",
+    "lines": [
+     "Plush POKéMON fill the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_6_books",
+   "model": "hgss/pewter_city/house",
+   "pos": [
+    310.759,
+    -285.176
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "BOOKS",
+    "color": "#4a7a9a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "BOOKS",
+    "lines": [
+     "A shelf of trainer guides in the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_7_shoes",
+   "model": "hgss/lavender_town/house_a",
+   "pos": [
+    314.271,
+    -285.068
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "SHOES",
+    "color": "#c84a3c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "SHOES",
+    "lines": [
+     "Running shoes! Sale on every size.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_8_teas",
+   "model": "hgss/celadon_city/house_a",
+   "pos": [
+    317.875,
+    -285.632
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "TEAS",
+    "color": "#5a9a5a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "TEAS",
+    "lines": [
+     "Herbal tea brewed fresh. Come back later.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_9_candy",
+   "model": "hgss/viridian_city/house2",
+   "pos": [
+    329.175,
+    -285.1
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "CANDY",
+    "color": "#e07aa0",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "CANDY",
+    "lines": [
+     "Jars of sweets line the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_10_salon",
+   "model": "hgss/vermilion_city/house_b",
+   "pos": [
+    332.631,
+    -285.219
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "SALON",
+    "color": "#6a6ac0",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "SALON",
+    "lines": [
+     "Please ring for an appointment.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_11_photo",
+   "model": "hgss/cerulean_city/house_b",
+   "pos": [
+    336.086,
+    -285.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "PHOTO",
+    "color": "#4a4a54",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "PHOTO",
+    "lines": [
+     "Photo prints while you wait... usually.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_12_deli",
+   "model": "hgss/celadon_city/house_b",
+   "pos": [
+    339.615,
+    -285.336
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "DELI",
+    "color": "#b55a3c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "DELI",
+    "lines": [
+     "Cheese, ham and fresh rolls. Closed right now.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_13_gems",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    343.001,
+    -285.174
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "GEMS",
+    "color": "#b0a040",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "GEMS",
+    "lines": [
+     "A single ring glitters behind the glass.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_14_fruit",
+   "model": "hgss/viridian_city/house",
+   "pos": [
+    346.507,
+    -285.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "FRUIT",
+    "color": "#5aa04a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "FRUIT",
+    "lines": [
+     "Crates of fruit stand out front.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_15_noodles",
+   "model": "hgss/celadon_city/restaurant",
+   "pos": [
+    350.267,
+    -285.34
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "NOODLES",
+    "color": "#c0503c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "NOODLES",
+    "lines": [
+     "The lunch rush is over. Back this evening.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_16_clothes",
+   "model": "hgss/cerulean_city/house_a",
+   "pos": [
+    353.976,
+    -285.3
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "CLOTHES",
+    "color": "#5a7ac0",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "CLOTHES",
+    "lines": [
+     "Jackets and scarves on mannequins.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_17_pizza",
+   "model": "hgss/pewter_city/house",
+   "pos": [
+    364.14,
+    -285.176
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "PIZZA",
+    "color": "#d0603c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "PIZZA",
+    "lines": [
+     "The oven is cold. Back at six.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_18_sushi",
+   "model": "hgss/lavender_town/house_a",
+   "pos": [
+    367.652,
+    -285.068
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "SUSHI",
+    "color": "#3c8aa8",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "SUSHI",
+    "lines": [
+     "Plastic sushi in the window looks real.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_19_hats",
+   "model": "hgss/celadon_city/house_a",
+   "pos": [
+    371.256,
+    -285.632
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "HATS",
+    "color": "#9a4a8a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "HATS",
+    "lines": [
+     "A hat for every head.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_20_music",
+   "model": "hgss/viridian_city/house2",
+   "pos": [
+    374.966,
+    -285.1
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "MUSIC",
+    "color": "#4a5aa8",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "MUSIC",
+    "lines": [
+     "A guitar hangs in the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_21_games",
+   "model": "hgss/vermilion_city/house_b",
+   "pos": [
+    378.422,
+    -285.219
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "GAMES",
+    "color": "#6a9a3c",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "GAMES",
+    "lines": [
+     "Board games stacked to the ceiling.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_22_sweets",
+   "model": "hgss/cerulean_city/house_b",
+   "pos": [
+    324.08,
+    -262.8
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "SWEETS",
+    "color": "#e08a9a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "SWEETS",
+    "lines": [
+     "Cakes under glass. Sold out.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_23_tailor",
+   "model": "hgss/celadon_city/house_b",
+   "pos": [
+    327.609,
+    -262.836
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "TAILOR",
+    "color": "#7a6a5a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "TAILOR",
+    "lines": [
+     "Suits pinned and waiting for pickup.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_24_cheese",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    338.826,
+    -262.674
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "CHEESE",
+    "color": "#e0c040",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "CHEESE",
+    "lines": [
+     "A wheel of cheese as big as a table.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_25_fish",
+   "model": "hgss/viridian_city/house",
+   "pos": [
+    371.491,
+    -262.8
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "FISH",
+    "color": "#4a8ab0",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "FISH",
+    "lines": [
+     "The fish counter is empty.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_26_gifts",
+   "model": "hgss/celadon_city/restaurant",
+   "pos": [
+    375.251,
+    -262.84
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "GIFTS",
+    "color": "#c04a7a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "GIFTS",
+    "lines": [
+     "Gift boxes tied with ribbon.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_27_watches",
+   "model": "hgss/cerulean_city/house_a",
+   "pos": [
+    378.96,
+    -262.8
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "WATCHES",
+    "color": "#8a8a9a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "WATCHES",
+    "lines": [
+     "Every clock shows a different time.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_28_soda",
+   "model": "hgss/pewter_city/house",
+   "pos": [
+    343.0,
+    -249.676
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "SODA",
+    "color": "#3ca0c0",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "SODA",
+    "lines": [
+     "A fizzy drinks poster in the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_29_pasta",
+   "model": "hgss/lavender_town/house_a",
+   "pos": [
+    351.208,
+    -249.568
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "PASTA",
+    "color": "#c8a040",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "PASTA",
+    "lines": [
+     "Fresh pasta, made every morning.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_30_kites",
+   "model": "hgss/celadon_city/house_a",
+   "pos": [
+    354.812,
+    -250.132
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "KITES",
+    "color": "#e05a4a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "KITES",
+    "lines": [
+     "Kites of every colour hang inside.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_31_sports",
+   "model": "hgss/viridian_city/house2",
+   "pos": [
+    358.522,
+    -249.6
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "SPORTS",
+    "color": "#4a9a6a",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "SPORTS",
+    "lines": [
+     "Rackets and balls in the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_32_party",
+   "model": "hgss/vermilion_city/house_b",
+   "pos": [
+    367.862,
+    -249.719
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "board": {
+    "text": "PARTY",
+    "color": "#b04ac0",
+    "ball": false,
+    "side": 1,
+    "letter": 0.34
+   },
+   "message": {
+    "title": "PARTY",
+    "lines": [
+     "Balloons and streamers inside.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_33_tools",
+   "model": "hgss/vermilion_city/house_a",
+   "pos": [
+    324.433,
+    -272.826
+   ],
+   "scale": 0.8,
+   "door_dx": -0.0,
+   "rot": 180,
+   "message": {
+    "title": "TOOLS",
+    "lines": [
+     "Hammers and saws on the wall.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_34_linen",
+   "model": "hgss/lavender_town/house_a",
+   "pos": [
+    327.783,
+    -272.932
+   ],
+   "scale": 0.8,
+   "door_dx": -0.0,
+   "rot": 180,
+   "message": {
+    "title": "LINEN",
+    "lines": [
+     "Neatly folded sheets and towels.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_35_grill",
+   "model": "hgss/vermilion_city/house_b",
+   "pos": [
+    331.133,
+    -272.781
+   ],
+   "scale": 0.8,
+   "door_dx": -0.0,
+   "rot": 180,
+   "message": {
+    "title": "GRILL",
+    "lines": [
+     "The smell of barbecue lingers.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_36_diner",
+   "model": "hgss/pewter_city/house",
+   "pos": [
+    334.607,
+    -272.824
+   ],
+   "scale": 0.8,
+   "door_dx": -0.0,
+   "rot": 180,
+   "message": {
+    "title": "DINER",
+    "lines": [
+     "A neon 'open' sign, switched off.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_37_maps",
+   "model": "hgss/viridian_city/house2",
+   "pos": [
+    338.225,
+    -272.9
+   ],
+   "scale": 0.8,
+   "door_dx": -0.0,
+   "rot": 180,
+   "message": {
+    "title": "MAPS",
+    "lines": [
+     "Maps of KANTO fill the window.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_38_crafts",
+   "model": "hgss/cerulean_city/house_a",
+   "pos": [
+    341.824,
+    -272.7
+   ],
+   "scale": 0.8,
+   "door_dx": -0.0,
+   "rot": 180,
+   "message": {
+    "title": "CRAFTS",
+    "lines": [
+     "Yarn, beads and paint pots.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_39_coffee",
+   "model": "hgss/cerulean_city/house_b",
+   "pos": [
+    374.05,
+    -272.7
+   ],
+   "scale": 0.8,
+   "door_dx": -0.0,
+   "rot": 180,
+   "message": {
+    "title": "COFFEE",
+    "lines": [
+     "The espresso machine hums inside.",
+     "The shop is closed for now."
+    ]
+   }
+  },
+  {
+   "id": "shop_40_meats",
+   "model": "hgss/viridian_city/house",
+   "pos": [
+    377.699,
+    -272.7
+   ],
+   "scale": 0.8,
+   "door_dx": -0.0,
+   "rot": 180,
+   "message": {
+    "title": "MEATS",
+    "lines": [
+     "Sausages hang in the window.",
+     "The shop is closed for now."
+    ]
+   }
+  }
+ ],
+ "tree_lines": [
+  {
+   "from": [
+    265.5,
+    -303.5
+   ],
+   "to": [
+    382.5,
+    -303.5
+   ],
+   "rows": 3,
+   "out": [
+    0,
+    -1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    265.5,
+    -228.5
+   ],
+   "to": [
+    382.5,
+    -228.5
+   ],
+   "rows": 3,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    269.0,
+    -273.0
+   ],
+   "to": [
+    269.0,
+    -264.0
+   ],
+   "rows": 1,
+   "out": [
+    -1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    269.0,
+    -256.0
+   ],
+   "to": [
+    269.0,
+    -231.0
+   ],
+   "rows": 1,
+   "out": [
+    -1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    271.0,
+    -229.5
+   ],
+   "to": [
+    303.0,
+    -229.5
+   ],
+   "rows": 1,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    311.6,
+    -270.0
+   ],
+   "to": [
+    311.6,
+    -261.0
+   ],
+   "rows": 1,
+   "out": [
+    -1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    321.6,
+    -270.0
+   ],
+   "to": [
+    321.6,
+    -261.0
+   ],
+   "rows": 1,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    352.6,
+    -270.0
+   ],
+   "to": [
+    352.6,
+    -261.0
+   ],
+   "rows": 1,
+   "out": [
+    -1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    369.4,
+    -270.0
+   ],
+   "to": [
+    369.4,
+    -261.0
+   ],
+   "rows": 1,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    312.0,
+    -232.0
+   ],
+   "to": [
+    378.0,
+    -232.0
+   ],
+   "rows": 1,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    310.6,
+    -253.2
+   ],
+   "to": [
+    310.6,
+    -248.4
+   ],
+   "rows": 1,
+   "out": [
+    0,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    332.6,
+    -253.2
+   ],
+   "to": [
+    332.6,
+    -248.4
+   ],
+   "rows": 1,
+   "out": [
+    0,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    270.0,
+    -294.0
+   ],
+   "to": [
+    378.0,
+    -294.0
+   ],
+   "rows": 1,
+   "out": [
+    0,
+    -1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    382.0,
+    -301.0
+   ],
+   "to": [
+    382.0,
+    -283.0
+   ],
+   "rows": 1,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    382.0,
+    -275.0
+   ],
+   "to": [
+    382.0,
+    -229.0
+   ],
+   "rows": 1,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    266.0,
+    -301.0
+   ],
+   "to": [
+    266.0,
+    -274.0
+   ],
+   "rows": 1,
+   "out": [
+    -1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  }
+ ],
+ "trees": [],
+ "props": [
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    286.0,
+    -281.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    296.0,
+    -281.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    306.0,
+    -281.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    316.0,
+    -281.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    326.0,
+    -281.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    336.0,
+    -281.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    346.0,
+    -281.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    356.0,
+    -281.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    366.0,
+    -281.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    376.0,
+    -281.3
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    313.0,
+    -258.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    313.0,
+    -245.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    323.0,
+    -258.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    323.0,
+    -245.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    333.0,
+    -258.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    333.0,
+    -245.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    343.0,
+    -258.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    343.0,
+    -245.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    353.0,
+    -258.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    353.0,
+    -245.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    363.0,
+    -258.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    363.0,
+    -245.8
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    310.2,
+    -271.0
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    310.2,
+    -265.0
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    310.2,
+    -249.0
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    351.2,
+    -271.0
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/lamp",
+   "pos": [
+    351.2,
+    -265.0
+   ],
+   "scale": 0.8,
+   "collide": "trunk",
+   "light": true,
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/fountain",
+   "pos": [
+    296.0,
+    -267.5
+   ],
+   "scale": 0.8,
+   "collide": "box",
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.2594043023688,
+    -273.0
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.13553562563965,
+    -271.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.21185902832207,
+    -270.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.1894849755002,
+    -268.8
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.13813688305805,
+    -267.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.24637884314285,
+    -266.0
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.1261934167433,
+    -264.6
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.22874302474224,
+    -263.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.1233015975279,
+    -257.5
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.1841511234493,
+    -256.1
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.14257313460183,
+    -254.7
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.15395899543813,
+    -253.3
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.2941858112437,
+    -251.9
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.2606823006164,
+    -250.5
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.1608290299742,
+    -249.1
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.2769730225498,
+    -247.7
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.14214204428686,
+    -246.3
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.1788549274144,
+    -244.9
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.2708753803402,
+    -243.5
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    303.22836713131807,
+    -242.1
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    315.0,
+    -271.8
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    318.5,
+    -271.8
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/fountain",
+   "pos": [
+    361.0,
+    -267.0
+   ],
+   "scale": 0.8,
+   "collide": "box",
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    356.0,
+    -262.0
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    366.0,
+    -262.0
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    322.0,
+    -238.2
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    340.0,
+    -238.2
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    358.0,
+    -238.2
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    314.0,
+    -251.0
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    322.0,
+    -251.0
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    330.0,
+    -251.0
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    297.0,
+    -282.0
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "dy": 0.15,
+   "on_path": false,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    301.0,
+    -282.0
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "dy": 0.15,
+   "on_path": false,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/barrel",
+   "pos": [
+    307.6,
+    -282.0
+   ],
+   "scale": 0.44000000000000006,
+   "rot": 0,
+   "collide": "box",
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    316.0,
+    -282.0
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "collide": "box",
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    319.0,
+    -282.0
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "collide": "box",
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/crate",
+   "pos": [
+    334.8,
+    -282.0
+   ],
+   "scale": 0.44000000000000006,
+   "rot": 0,
+   "collide": "box",
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    353.0,
+    -282.0
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "collide": "box",
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/crate",
+   "pos": [
+    375.0,
+    -259.5
+   ],
+   "scale": 0.44000000000000006,
+   "rot": 0,
+   "collide": "box",
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/crate",
+   "pos": [
+    376.2,
+    -259.5
+   ],
+   "scale": 0.44000000000000006,
+   "rot": 0,
+   "collide": "box",
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/barrel",
+   "pos": [
+    380.0,
+    -259.5
+   ],
+   "scale": 0.44000000000000006,
+   "rot": 0,
+   "collide": "box",
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/barrel",
+   "pos": [
+    351.8,
+    -246.5
+   ],
+   "scale": 0.44000000000000006,
+   "rot": 0,
+   "collide": "box",
+   "dy": 0.15,
+   "on_path": false,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    315.2,
+    -261.5
+   ],
+   "scale": 0.8,
+   "rot": 180,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    318.6,
+    -261.5
+   ],
+   "scale": 0.8,
+   "rot": 180,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    355.8,
+    -267.0
+   ],
+   "scale": 0.8,
+   "rot": 90,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    366.2,
+    -267.0
+   ],
+   "scale": 0.8,
+   "rot": -90,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    322.0,
+    -233.6
+   ],
+   "scale": 0.8,
+   "rot": 180,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    340.0,
+    -233.6
+   ],
+   "scale": 0.8,
+   "rot": 180,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    358.0,
+    -233.6
+   ],
+   "scale": 0.8,
+   "rot": 180,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    372.0,
+    -233.6
+   ],
+   "scale": 0.8,
+   "rot": 180,
+   "collide": "box",
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_stall",
+   "pos": [
+    355.0,
+    -272.6
+   ],
+   "scale": 1.0,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_sign_berries",
+   "pos": [
+    356.6,
+    -270.9
+   ],
+   "scale": 1.0,
+   "rot": 180,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_stall",
+   "pos": [
+    367.0,
+    -272.6
+   ],
+   "scale": 1.0,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_sign_ingredients",
+   "pos": [
+    365.4,
+    -270.9
+   ],
+   "scale": 1.0,
+   "rot": 180,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  }
+ ],
+ "fences": [
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    310.9,
+    -274.2
+   ],
+   "to": [
+    315.0,
+    -274.2
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    318.0,
+    -274.2
+   ],
+   "to": [
+    322.2,
+    -274.2
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    310.9,
+    -260.3
+   ],
+   "to": [
+    315.0,
+    -260.3
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    318.0,
+    -260.3
+   ],
+   "to": [
+    322.2,
+    -260.3
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    310.9,
+    -274.2
+   ],
+   "to": [
+    310.9,
+    -268.5
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    310.9,
+    -265.5
+   ],
+   "to": [
+    310.9,
+    -260.3
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    322.2,
+    -274.2
+   ],
+   "to": [
+    322.2,
+    -268.5
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    322.2,
+    -265.5
+   ],
+   "to": [
+    322.2,
+    -260.3
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    351.8,
+    -274.2
+   ],
+   "to": [
+    359.5,
+    -274.2
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    362.5,
+    -274.2
+   ],
+   "to": [
+    370.3,
+    -274.2
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    351.8,
+    -260.3
+   ],
+   "to": [
+    359.5,
+    -260.3
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    362.5,
+    -260.3
+   ],
+   "to": [
+    370.3,
+    -260.3
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    351.8,
+    -274.2
+   ],
+   "to": [
+    351.8,
+    -268.5
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    351.8,
+    -265.5
+   ],
+   "to": [
+    351.8,
+    -260.3
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    370.3,
+    -274.2
+   ],
+   "to": [
+    370.3,
+    -268.5
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    370.3,
+    -265.5
+   ],
+   "to": [
+    370.3,
+    -260.3
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    311.0,
+    -240.25
+   ],
+   "to": [
+    323.5,
+    -240.25
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    326.5,
+    -240.25
+   ],
+   "to": [
+    343.5,
+    -240.25
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    346.5,
+    -240.25
+   ],
+   "to": [
+    363.5,
+    -240.25
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    366.5,
+    -240.25
+   ],
+   "to": [
+    379.6,
+    -240.25
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    311.0,
+    -230.0
+   ],
+   "to": [
+    379.6,
+    -230.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    311.0,
+    -240.25
+   ],
+   "to": [
+    311.0,
+    -230.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    379.6,
+    -240.25
+   ],
+   "to": [
+    379.6,
+    -230.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    309.5,
+    -253.3
+   ],
+   "to": [
+    320.0,
+    -253.3
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    323.0,
+    -253.3
+   ],
+   "to": [
+    334.4,
+    -253.3
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    309.5,
+    -247.7
+   ],
+   "to": [
+    320.0,
+    -247.7
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    323.0,
+    -247.7
+   ],
+   "to": [
+    334.4,
+    -247.7
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    309.5,
+    -253.3
+   ],
+   "to": [
+    309.5,
+    -247.7
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    334.4,
+    -253.3
+   ],
+   "to": [
+    334.4,
+    -247.7
+   ]
+  }
+ ],
+ "flower_beds": [
+  {
+   "center": [
+    296.0,
+    -267.5
+   ],
+   "radius": 3.6,
+   "tile": true
+  },
+  {
+   "center": [
+    292.0,
+    -272.0
+   ],
+   "radius": 1.2,
+   "tile": true
+  },
+  {
+   "center": [
+    300.0,
+    -272.0
+   ],
+   "radius": 1.2,
+   "tile": true
+  },
+  {
+   "center": [
+    271.0,
+    -256.8
+   ],
+   "radius": 1.1,
+   "tile": true
+  },
+  {
+   "center": [
+    274.0,
+    -256.8
+   ],
+   "radius": 1.1,
+   "tile": true
+  },
+  {
+   "center": [
+    289.0,
+    -256.8
+   ],
+   "radius": 1.1,
+   "tile": true
+  },
+  {
+   "center": [
+    292.0,
+    -256.8
+   ],
+   "radius": 1.1,
+   "tile": true
+  },
+  {
+   "center": [
+    295.0,
+    -256.8
+   ],
+   "radius": 1.1,
+   "tile": true
+  },
+  {
+   "center": [
+    298.0,
+    -256.8
+   ],
+   "radius": 1.1,
+   "tile": true
+  },
+  {
+   "center": [
+    288.0,
+    -240.6
+   ],
+   "radius": 1.1,
+   "tile": true
+  },
+  {
+   "center": [
+    291.0,
+    -240.6
+   ],
+   "radius": 1.1,
+   "tile": true
+  },
+  {
+   "center": [
+    294.0,
+    -240.6
+   ],
+   "radius": 1.1,
+   "tile": true
+  },
+  {
+   "center": [
+    297.0,
+    -240.6
+   ],
+   "radius": 1.1,
+   "tile": true
+  },
+  {
+   "center": [
+    300.0,
+    -240.6
+   ],
+   "radius": 1.1,
+   "tile": true
+  },
+  {
+   "center": [
+    361.0,
+    -267.0
+   ],
+   "radius": 3.4,
+   "tile": true
+  },
+  {
+   "center": [
+    315.0,
+    -239.2
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    319.0,
+    -239.2
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    323.0,
+    -239.2
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    327.0,
+    -239.2
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    331.0,
+    -239.2
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    335.0,
+    -239.2
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    339.0,
+    -239.2
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    343.0,
+    -239.2
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    347.0,
+    -239.2
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    351.0,
+    -239.2
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    355.0,
+    -239.2
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    359.0,
+    -239.2
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    363.0,
+    -239.2
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    367.0,
+    -239.2
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    371.0,
+    -239.2
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    375.0,
+    -239.2
+   ],
+   "radius": 1.0,
+   "tile": true
+  },
+  {
+   "center": [
+    311.5,
+    -253.0
+   ],
+   "radius": 0.9,
+   "tile": true
+  },
+  {
+   "center": [
+    314.5,
+    -253.0
+   ],
+   "radius": 0.9,
+   "tile": true
+  },
+  {
+   "center": [
+    317.5,
+    -253.0
+   ],
+   "radius": 0.9,
+   "tile": true
+  },
+  {
+   "center": [
+    320.5,
+    -253.0
+   ],
+   "radius": 0.9,
+   "tile": true
+  },
+  {
+   "center": [
+    323.5,
+    -253.0
+   ],
+   "radius": 0.9,
+   "tile": true
+  },
+  {
+   "center": [
+    326.5,
+    -253.0
+   ],
+   "radius": 0.9,
+   "tile": true
+  },
+  {
+   "center": [
+    329.5,
+    -253.0
+   ],
+   "radius": 0.9,
+   "tile": true
+  },
+  {
+   "center": [
+    332.5,
+    -253.0
+   ],
+   "radius": 0.9,
+   "tile": true
+  }
+ ],
+ "ledges": [],
+ "ledge_lines": [],
+ "walls": [
+  [
+   264,
+   -307.5,
+   120,
+   1.5
+  ],
+  [
+   264,
+   -226,
+   120,
+   1.5
+  ],
+  [
+   262.5,
+   -306,
+   1.5,
+   44.5
+  ],
+  [
+   262.5,
+   -258.5,
+   1.5,
+   32.5
+  ],
+  [
+   384,
+   -306,
+   1.5,
+   24.0
+  ],
+  [
+   384,
+   -276.0,
+   1.5,
+   50.0
+  ]
+ ],
+ "tall_grass": [
+  {
+   "pos": [
+    277.0,
+    -250.5
+   ],
+   "size": [
+    14,
+    9
+   ],
+   "table": "celadon_garden",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    295.0,
+    -250.5
+   ],
+   "size": [
+    14,
+    9
+   ],
+   "table": "celadon_garden",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    276.0,
+    -237.5
+   ],
+   "size": [
+    12,
+    9
+   ],
+   "table": "celadon_garden",
+   "y": 0.0
+  }
+ ],
+ "plateaus": [],
+ "spawn_zones": [
+  {
+   "name": "GardenPondSwim",
+   "pos": [
+    294.0,
+    -234.0
+   ],
+   "size": [
+    14.0,
+    4.0
+   ],
+   "max": 2,
+   "table": "celadon_pond",
+   "mode": "swim",
+   "y": 0.0
+  },
+  {
+   "name": "GardenNorth",
+   "pos": [
+    286.0,
+    -270.0
+   ],
+   "size": [
+    14,
+    7
+   ],
+   "max": 3,
+   "table": "celadon_garden",
+   "y": 0.0
+  },
+  {
+   "name": "GardenWest",
+   "pos": [
+    277.0,
+    -248.0
+   ],
+   "size": [
+    14,
+    8
+   ],
+   "max": 3,
+   "table": "celadon_garden",
+   "y": 0.0
+  },
+  {
+   "name": "GardenEast",
+   "pos": [
+    295.0,
+    -248.0
+   ],
+   "size": [
+    14,
+    8
+   ],
+   "max": 3,
+   "table": "celadon_garden",
+   "y": 0.0
+  },
+  {
+   "name": "GardenSouth",
+   "pos": [
+    276.0,
+    -236.0
+   ],
+   "size": [
+    12,
+    8
+   ],
+   "max": 3,
+   "table": "celadon_garden",
+   "y": 0.0
+  },
+  {
+   "name": "CityPondSwim",
+   "pos": [
+    316.8,
+    -266.0
+   ],
+   "size": [
+    5.0,
+    5.0
+   ],
+   "max": 2,
+   "table": "celadon_pond",
+   "mode": "swim",
+   "y": 0.0
+  },
+  {
+   "name": "CityPondPark",
+   "pos": [
+    316.5,
+    -272.0
+   ],
+   "size": [
+    9,
+    3
+   ],
+   "max": 2,
+   "table": "celadon_city",
+   "y": 0.0
+  },
+  {
+   "name": "CityEastPark",
+   "pos": [
+    361.0,
+    -266.0
+   ],
+   "size": [
+    15,
+    12
+   ],
+   "max": 3,
+   "table": "celadon_city",
+   "y": 0.0
+  },
+  {
+   "name": "CityParkWest",
+   "pos": [
+    322.0,
+    -235.0
+   ],
+   "size": [
+    22,
+    8
+   ],
+   "max": 3,
+   "table": "celadon_city",
+   "y": 0.0
+  },
+  {
+   "name": "CityParkMid",
+   "pos": [
+    346.0,
+    -235.0
+   ],
+   "size": [
+    22,
+    8
+   ],
+   "max": 3,
+   "table": "celadon_city",
+   "y": 0.0
+  },
+  {
+   "name": "CityParkEast",
+   "pos": [
+    368.0,
+    -235.0
+   ],
+   "size": [
+    20,
+    8
+   ],
+   "max": 3,
+   "table": "celadon_city",
+   "y": 0.0
+  },
+  {
+   "name": "CityNorthBand",
+   "pos": [
+    300.0,
+    -292.0
+   ],
+   "size": [
+    30,
+    8
+   ],
+   "max": 3,
+   "table": "celadon_city",
+   "y": 0.0
+  },
+  {
+   "name": "CityNorthEast",
+   "pos": [
+    344.0,
+    -292.0
+   ],
+   "size": [
+    30,
+    8
+   ],
+   "max": 3,
+   "table": "celadon_city",
+   "y": 0.0
+  },
+  {
+   "name": "CitySouthRow",
+   "pos": [
+    366.0,
+    -251.0
+   ],
+   "size": [
+    14,
+    4.5
+   ],
+   "max": 2,
+   "table": "celadon_city",
+   "y": 0.0
+  },
+  {
+   "name": "CityEastPlaza",
+   "pos": [
+    376.0,
+    -268.0
+   ],
+   "size": [
+    7,
+    12
+   ],
+   "max": 2,
+   "table": "celadon_city",
+   "y": 0.0
+  },
+  {
+   "name": "CitySquare",
+   "pos": [
+    321.5,
+    -251.0
+   ],
+   "size": [
+    22,
+    5
+   ],
+   "max": 2,
+   "table": "celadon_city",
+   "y": 0.0
+  }
+ ],
+ "npcs": [
+  {
+   "name": "Rocket",
+   "node": "NPC_CcRocket1",
+   "pos": [
+    360.0,
+    -275.8
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "Keep out of TEAM ROCKET's way!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Fat Man",
+   "node": "NPC_CcFatMan",
+   "pos": [
+    340.0,
+    -275.8
+   ],
+   "sprite": "npc_balding_man.png",
+   "facing": 0,
+   "lines": [
+    "This is my trusted pal, POLIWRATH.",
+    "It evolved from a POLIWHIRL when I used a\nWATER STONE."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Little Girl",
+   "node": "NPC_CcLittleGirl",
+   "pos": [
+    286.0,
+    -272.0
+   ],
+   "sprite": "npc_little_girl.png",
+   "facing": 0,
+   "lines": [
+    "I got my KOFFING in CINNABAR.",
+    "It's usually nice, but it breathes poison\nwhen it's angry."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Woman",
+   "node": "NPC_CcWoman",
+   "pos": [
+    300.0,
+    -262.5
+   ],
+   "sprite": "npc_woman.png",
+   "facing": 0,
+   "lines": [
+    "CELADON takes pride in its efforts to\nkeep the city beautiful.",
+    "That's why the new GAME CORNER is bad\nfor our city's image."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Old Man",
+   "node": "NPC_CcOldMan1",
+   "pos": [
+    322.0,
+    -253.5
+   ],
+   "sprite": "npc_oldman.png",
+   "facing": 0,
+   "lines": [
+    "Moan... I blew it all at the slots!",
+    "I knew I should have cashed in my COINS\nfor prizes!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Old Man",
+   "node": "NPC_CcSoftboiledTutor",
+   "pos": [
+    316.0,
+    -276.0
+   ],
+   "sprite": "npc_oldman.png",
+   "facing": 0,
+   "story_event": "soft_boiled_tutor",
+   "lines": [
+    "Hello, there!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Rocket",
+   "node": "NPC_CcRocket2",
+   "pos": [
+    340.0,
+    -241.5
+   ],
+   "sprite": "npc_rocket_m.png",
+   "facing": 0,
+   "lines": [
+    "What are you staring at? Get lost, or\nI'll punch you."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Old Man",
+   "node": "NPC_CcOldMan3",
+   "pos": [
+    284.0,
+    -259.8
+   ],
+   "sprite": "npc_oldman.png",
+   "facing": 0,
+   "lines": [
+    "Heheh! This GYM is great!",
+    "It's full of women!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Boy",
+   "node": "NPC_CcBoy",
+   "pos": [
+    321.0,
+    -281.8
+   ],
+   "sprite": "npc_kid.png",
+   "facing": 0,
+   "lines": [
+    "Aaaagh, ow... I scalded my tongue!",
+    "This nice old lady in the MANSION gave\nme some TEA.",
+    "But it was boiling hot! Gotta cool it to\ndrink it."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Scientist",
+   "node": "NPC_CcScientist",
+   "pos": [
+    358.0,
+    -254.0
+   ],
+   "sprite": "npc_scientist.png",
+   "facing": 0,
+   "lines": [
+    "Oh, what am I to do...",
+    "Someone stole our SILPH SCOPE.",
+    "The thief came running this way, I'm\nsure of it.",
+    "But I lost sight of him! Where'd he go?"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Shopper",
+   "node": "NPC_CcShopper0",
+   "pos": [
+    302.0,
+    -281.6
+   ],
+   "sprite": "npc_woman.png",
+   "facing": 0,
+   "wander": 2.5,
+   "lines": [
+    "Everything in CELADON is so fashionable!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Shopper",
+   "node": "NPC_CcShopper1",
+   "pos": [
+    312.0,
+    -281.6
+   ],
+   "sprite": "npc_girl.png",
+   "facing": 0,
+   "wander": 2.5,
+   "lines": [
+    "I'm saving up for that jacket in the window."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Lass",
+   "node": "NPC_CcShopper2",
+   "pos": [
+    322.0,
+    -276.0
+   ],
+   "sprite": "npc_lass.png",
+   "facing": 0,
+   "wander": 2.5,
+   "lines": [
+    "The DEPT. STORE has everything. I'd live there if I could."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Office Worker",
+   "node": "NPC_CcShopper3",
+   "pos": [
+    336.0,
+    -281.6
+   ],
+   "sprite": "npc_worker.png",
+   "facing": 0,
+   "wander": 2.5,
+   "lines": [
+    "Lunch break! Where did I park my bag?"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Gentleman",
+   "node": "NPC_CcShopper4",
+   "pos": [
+    346.0,
+    -276.0
+   ],
+   "sprite": "npc_gentleman.png",
+   "facing": 0,
+   "wander": 2.5,
+   "lines": [
+    "This city is a feast for the eyes."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Kid",
+   "node": "NPC_CcShopper5",
+   "pos": [
+    356.0,
+    -276.0
+   ],
+   "sprite": "npc_kid.png",
+   "facing": 0,
+   "wander": 2.5,
+   "lines": [
+    "I want a plush POKéMON from the toy shop!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Shopper",
+   "node": "NPC_CcShopper6",
+   "pos": [
+    368.0,
+    -281.6
+   ],
+   "sprite": "npc_cooltrainer_f.png",
+   "facing": 0,
+   "wander": 2.5,
+   "lines": [
+    "So many shops, so little time."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Old Man",
+   "node": "NPC_CcShopper7",
+   "pos": [
+    378.0,
+    -276.0
+   ],
+   "sprite": "npc_oldman.png",
+   "facing": 0,
+   "wander": 2.5,
+   "lines": [
+    "I've lived here forty years. The city never sleeps."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Youngster",
+   "node": "NPC_CcShopper8",
+   "pos": [
+    318.0,
+    -258.0
+   ],
+   "sprite": "npc_youngster.png",
+   "facing": 0,
+   "wander": 2.5,
+   "lines": [
+    "I like to watch the POKéMON in the park."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Woman",
+   "node": "NPC_CcShopper9",
+   "pos": [
+    352.0,
+    -258.0
+   ],
+   "sprite": "npc_woman.png",
+   "facing": 0,
+   "wander": 2.5,
+   "lines": [
+    "The restaurant smells wonderful, doesn't it?"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Balding Man",
+   "node": "NPC_CcShopper10",
+   "pos": [
+    366.0,
+    -246.0
+   ],
+   "sprite": "npc_balding_man.png",
+   "facing": 0,
+   "wander": 2.5,
+   "lines": [
+    "A quiet stroll after a big lunch."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Little Girl",
+   "node": "NPC_CcShopper11",
+   "pos": [
+    336.0,
+    -246.0
+   ],
+   "sprite": "npc_little_girl.png",
+   "facing": 0,
+   "wander": 2.5,
+   "lines": [
+    "I can't wait to see the flowers in ERIKA's garden!"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Girl",
+   "node": "NPC_CcShopper12",
+   "pos": [
+    326.0,
+    -246.0
+   ],
+   "sprite": "npc_girl.png",
+   "facing": 0,
+   "wander": 2.5,
+   "lines": [
+    "Pidgey are everywhere in the city. They're so tame."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Shopper",
+   "node": "NPC_CcShopper13",
+   "pos": [
+    376.0,
+    -250.0
+   ],
+   "sprite": "npc_lass.png",
+   "facing": 0,
+   "wander": 2.5,
+   "lines": [
+    "Careful, the street's busy this time of day."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Berry Merchant",
+   "node": "NPC_MarketBerries",
+   "pos": [
+    355.0,
+    -271.4
+   ],
+   "sprite": "npc_woman.png",
+   "facing": 0,
+   "action": 2,
+   "shop": "celadon_berries",
+   "lines": [
+    "Hi there! May I help you?"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Ingredient Merchant",
+   "node": "NPC_MarketIngredients",
+   "pos": [
+    367.0,
+    -271.4
+   ],
+   "sprite": "npc_balding_man.png",
+   "facing": 0,
+   "action": 2,
+   "shop": "celadon_ingredients",
+   "lines": [
+    "Hi there! May I help you?"
+   ],
+   "y": 0.0
+  }
+ ],
+ "signs": [
+  {
+   "name": "Route7Sign",
+   "pos": [
+    379.0,
+    -275.8
+   ],
+   "title": "Sign",
+   "lines": [
+    "ROUTE 7",
+    "SAFFRON CITY - EAST"
+   ],
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "name": "Route16Sign",
+   "pos": [
+    270.0,
+    -262.4
+   ],
+   "title": "Sign",
+   "lines": [
+    "ROUTE 16",
+    "FUCHSIA CITY - WEST"
+   ],
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "CcSignDept",
+   "pos": [
+    296.0,
+    -281.8
+   ],
+   "lines": [
+    "Find what you need at the CELADON DEPT. STORE!"
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "CcSignCity",
+   "pos": [
+    310.8,
+    -274.0
+   ],
+   "lines": [
+    "CELADON CITY",
+    "The City of Rainbow Dreams"
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "CcSignMansion",
+   "pos": [
+    329.0,
+    -281.8
+   ],
+   "lines": [
+    "CELADON MANSION"
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "CcSignXAcc",
+   "pos": [
+    336.0,
+    -275.6
+   ],
+   "lines": [
+    "TRAINER TIPS",
+    "X ACCURACY boosts the accuracy of techniques.",
+    "DIRE HIT jacks up the likelihood of critical hits.",
+    "Get your items at the CELADON DEPT. STORE!"
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "CcSignGameCorner",
+   "pos": [
+    330.0,
+    -259.8
+   ],
+   "lines": [
+    "ROCKET GAME CORNER",
+    "The playground for grown-ups!"
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "CcSignPrize",
+   "pos": [
+    341.0,
+    -259.8
+   ],
+   "lines": [
+    "COINS exchanged for prizes!",
+    "PRIZE EXCHANGE"
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "CcSignGuard",
+   "pos": [
+    354.0,
+    -259.8
+   ],
+   "lines": [
+    "TRAINER TIPS",
+    "GUARD SPEC. protects POKéMON from status-reduction moves during battle.",
+    "Get your items at the CELADON DEPT. STORE!"
+   ],
+   "y": 0.0
+  },
+  {
+   "model": "hgss/celadon_city/sign_board",
+   "model_scale": 0.8,
+   "title": "Sign",
+   "name": "CcSignGym",
+   "pos": [
+    286.5,
+    -262.4
+   ],
+   "lines": [
+    "CELADON CITY POKéMON GYM",
+    "LEADER: ERIKA",
+    "The Nature-Loving Princess!"
+   ],
+   "y": 0.0
+  }
+ ],
+ "arrivals": [
+  {
+   "name": "cc_east",
+   "pos": [
+    376.0,
+    -279.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "cc_store",
+   "pos": [
+    290.0,
+    -279.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "cc_mansion",
+   "pos": [
+    325.0,
+    -279.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "cc_center",
+   "pos": [
+    359.0,
+    -279.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "cc_west",
+   "pos": [
+    272.0,
+    -260.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "cc_gym",
+   "pos": [
+    281.0,
+    -260.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "cc_game_corner",
+   "pos": [
+    332.5,
+    -257.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "cc_hotel",
+   "pos": [
+    362.5,
+    -244.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "cc_garden",
+   "pos": [
+    296.0,
+    -262.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "cc_east_park",
+   "pos": [
+    361.0,
+    -262.5
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "cc_park",
+   "pos": [
+    345.0,
+    -236.0
+   ],
+   "y": 0.0
+  }
+ ],
+ "items": [
+  {
+   "uid": "cc_ether",
+   "item": "ether",
+   "count": 1,
+   "pos": [
+    274.0,
+    -298.5
+   ],
+   "hidden": false,
+   "y": 0.0
+  }
+ ],
+ "triggers": [],
+ "cut_trees": [],
+ "trainers": [],
+ "flag_walls": [],
+ "statics": [],
+ "sun_shafts": [],
+ "doors": [],
+ "markers": [],
+ "look": {
+  "env": "res://resources/look/overworld_env.tres",
+  "sun_energy": 1.5,
+  "path_tint": "#c9bfa6",
+  "path_mix": 0.8,
+  "paving_tint": "#d9d2c0",
+  "ground": {
+   "tint_a": "#a9b894",
+   "tint_b": "#8fa383",
+   "tint_c": "#c3c9a6",
+   "desaturate": 0.06
+  },
+  "rock_palette": {
+   "dirt": "#8d8a80",
+   "grass": "#8a9279"
+  },
+  "tree_palette": {
+   "leafsGreen": "#5d8f55",
+   "leafsDark": "#3d6a3f"
+  }
+ },
+ "floor": [
+  {
+   "rect": [
+    277,
+    -292,
+    103,
+    18
+   ],
+   "tex": "herringbone"
+  },
+  {
+   "rect": [
+    305,
+    -274,
+    6,
+    14
+   ],
+   "tex": "herringbone"
+  },
+  {
+   "rect": [
+    322,
+    -274,
+    30,
+    14
+   ],
+   "tex": "herringbone"
+  },
+  {
+   "rect": [
+    370,
+    -274,
+    10,
+    14
+   ],
+   "tex": "herringbone"
+  },
+  {
+   "rect": [
+    305,
+    -260,
+    75,
+    6
+   ],
+   "tex": "herringbone"
+  },
+  {
+   "rect": [
+    305,
+    -254,
+    4,
+    6.5
+   ],
+   "tex": "herringbone"
+  },
+  {
+   "rect": [
+    334,
+    -254,
+    46,
+    6.5
+   ],
+   "tex": "herringbone"
+  },
+  {
+   "rect": [
+    305,
+    -247.5,
+    75,
+    7.5
+   ],
+   "tex": "herringbone"
+  }
+ ],
+ "paving": [
+  {
+   "rect": [
+    280,
+    -281,
+    104,
+    4
+   ],
+   "tex": "asphalt"
+  },
+  {
+   "rect": [
+    305.5,
+    -281,
+    3.0,
+    38.5
+   ],
+   "tex": "asphalt"
+  },
+  {
+   "rect": [
+    346.5,
+    -281,
+    3.0,
+    25.5
+   ],
+   "tex": "asphalt"
+  },
+  {
+   "rect": [
+    305.5,
+    -258.5,
+    70.0,
+    3.0
+   ],
+   "tex": "asphalt"
+  },
+  {
+   "rect": [
+    372.5,
+    -258.5,
+    3.0,
+    16.0
+   ],
+   "tex": "asphalt"
+  },
+  {
+   "rect": [
+    305.5,
+    -245.5,
+    70.0,
+    3.0
+   ],
+   "tex": "asphalt"
+  },
+  {
+   "rect": [
+    311,
+    -237.0,
+    68,
+    2.0
+   ],
+   "tex": "flagstone"
+  }
+ ],
+ "raised": [
+  {
+   "id": "sidewalk",
+   "rects": [
+    [
+     278.0,
+     -283.0,
+     106.0,
+     2.0
+    ],
+    [
+     278.0,
+     -281,
+     2.0,
+     4
+    ],
+    [
+     278.0,
+     -277,
+     27.5,
+     2.0
+    ],
+    [
+     308.5,
+     -277,
+     38.0,
+     2.0
+    ],
+    [
+     349.5,
+     -277,
+     34.5,
+     2.0
+    ],
+    [
+     303.5,
+     -275.0,
+     2.0,
+     14.5
+    ],
+    [
+     308.5,
+     -275.0,
+     2.0,
+     14.5
+    ],
+    [
+     344.5,
+     -275.0,
+     2.0,
+     14.5
+    ],
+    [
+     349.5,
+     -275.0,
+     2.0,
+     14.5
+    ],
+    [
+     303.5,
+     -260.5,
+     2.0,
+     2.0
+    ],
+    [
+     308.5,
+     -260.5,
+     38.0,
+     2.0
+    ],
+    [
+     349.5,
+     -260.5,
+     28.0,
+     2.0
+    ],
+    [
+     303.5,
+     -258.5,
+     2.0,
+     3.0
+    ],
+    [
+     375.5,
+     -258.5,
+     2.0,
+     3.0
+    ],
+    [
+     303.5,
+     -255.5,
+     2.0,
+     2.0
+    ],
+    [
+     308.5,
+     -255.5,
+     64.0,
+     2.0
+    ],
+    [
+     375.5,
+     -255.5,
+     2.0,
+     2.0
+    ],
+    [
+     303.5,
+     -253.5,
+     2.0,
+     6.0
+    ],
+    [
+     308.5,
+     -253.5,
+     2.0,
+     6.0
+    ],
+    [
+     370.5,
+     -253.5,
+     2.0,
+     6.0
+    ],
+    [
+     375.5,
+     -253.5,
+     2.0,
+     6.0
+    ],
+    [
+     303.5,
+     -247.5,
+     2.0,
+     2.0
+    ],
+    [
+     308.5,
+     -247.5,
+     64.0,
+     2.0
+    ],
+    [
+     375.5,
+     -247.5,
+     2.0,
+     2.0
+    ],
+    [
+     303.5,
+     -245.5,
+     2.0,
+     3.0
+    ],
+    [
+     375.5,
+     -245.5,
+     2.0,
+     3.0
+    ],
+    [
+     303.5,
+     -242.5,
+     74.0,
+     2.0
+    ]
+   ],
+   "h": 0.15,
+   "bevel": 0.25,
+   "tex": "slabs",
+   "edge": "#5f5b54"
+  },
+  {
+   "id": "plinth",
+   "rects": [
+    [
+     276.708,
+     -267.536,
+     8.584,
+     6.036
+    ],
+    [
+     281.647,
+     -288.512,
+     11.999,
+     5.512
+    ],
+    [
+     293.861,
+     -287.864,
+     26.574,
+     4.864
+    ],
+    [
+     320.65,
+     -288.072,
+     60.078,
+     5.072
+    ],
+    [
+     321.631,
+     -265.108,
+     14.649,
+     4.608
+    ],
+    [
+     336.52,
+     -264.447,
+     4.612,
+     3.947
+    ],
+    [
+     341.372,
+     -264.668,
+     5.256,
+     4.168
+    ],
+    [
+     368.991,
+     -264.78,
+     12.418,
+     4.28
+    ],
+    [
+     335.94,
+     -252.412,
+     29.284,
+     4.912
+    ],
+    [
+     365.556,
+     -251.538,
+     4.612,
+     4.038
+    ],
+    [
+     322.127,
+     -275.0,
+     22.146,
+     4.2
+    ],
+    [
+     371.601,
+     -275.0,
+     8.598,
+     4.2
+    ]
+   ],
+   "h": 0.3,
+   "bevel": 0.5,
+   "tex": "flagstone",
+   "edge": "#8f8a80"
+  }
+ ]
+}

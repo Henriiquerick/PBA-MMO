@@ -1,0 +1,41 @@
+{
+ "town": "celadon_mansion",
+ "scene": "res://scenes/interiors/celadon_mansion_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "CeladonMansion1F",
+   "scene": "res://scenes/interiors/celadon_mansion/CeladonMansion1F.tscn",
+   "rect": [
+    -7.5,
+    -8.5,
+    15,
+    17
+   ],
+   "spawns": [
+    "cm_1f_in",
+    "cm_1f_from_above"
+   ],
+   "next": [
+    "CeladonMansion2F"
+   ]
+  },
+  {
+   "node": "CeladonMansion2F",
+   "scene": "res://scenes/interiors/celadon_mansion/CeladonMansion2F.tscn",
+   "rect": [
+    48.5,
+    -8.5,
+    15,
+    17
+   ],
+   "spawns": [
+    "cm_2f_in",
+    "cm_2f_from_below"
+   ],
+   "next": [
+    "CeladonMansion1F"
+   ]
+  }
+ ]
+}

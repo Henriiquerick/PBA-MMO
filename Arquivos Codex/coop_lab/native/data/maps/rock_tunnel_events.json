@@ -1,0 +1,373 @@
+{
+ "1f": {
+  "warps": [
+   {
+    "x": 17,
+    "y": 2,
+    "dest_map": "MAP_ROUTE10",
+    "dest_warp_id": "0"
+   },
+   {
+    "x": 45,
+    "y": 2,
+    "dest_map": "MAP_ROCK_TUNNEL_B1F",
+    "dest_warp_id": "0"
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "dest_map": "MAP_ROCK_TUNNEL_B1F",
+    "dest_warp_id": "1"
+   },
+   {
+    "x": 20,
+    "y": 13,
+    "dest_map": "MAP_ROCK_TUNNEL_B1F",
+    "dest_warp_id": "2"
+   },
+   {
+    "x": 45,
+    "y": 21,
+    "dest_map": "MAP_ROCK_TUNNEL_B1F",
+    "dest_warp_id": "3"
+   },
+   {
+    "x": 18,
+    "y": 37,
+    "dest_map": "MAP_ROUTE10",
+    "dest_warp_id": "1"
+   }
+  ],
+  "objects": [
+   {
+    "x": 26,
+    "y": 28,
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "RockTunnel_1F_EventScript_Dana",
+    "flag": "0"
+   },
+   {
+    "x": 39,
+    "y": 27,
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "RockTunnel_1F_EventScript_Ariana",
+    "flag": "0"
+   },
+   {
+    "x": 45,
+    "y": 24,
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "RockTunnel_1F_EventScript_Leah",
+    "flag": "0"
+   },
+   {
+    "x": 20,
+    "y": 17,
+    "graphics_id": "OBJ_EVENT_GFX_HIKER",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "RockTunnel_1F_EventScript_Lucas",
+    "flag": "0"
+   },
+   {
+    "x": 5,
+    "y": 20,
+    "graphics_id": "OBJ_EVENT_GFX_HIKER",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "RockTunnel_1F_EventScript_Oliver",
+    "flag": "0"
+   },
+   {
+    "x": 7,
+    "y": 5,
+    "graphics_id": "OBJ_EVENT_GFX_HIKER",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "RockTunnel_1F_EventScript_Lenny",
+    "flag": "0"
+   },
+   {
+    "x": 27,
+    "y": 10,
+    "graphics_id": "OBJ_EVENT_GFX_POKE_MANIAC",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "RockTunnel_1F_EventScript_Ashton",
+    "flag": "0"
+   },
+   {
+    "x": 37,
+    "y": 5,
+    "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "RockTunnel_1F_EventScript_ItemRepel",
+    "flag": "FLAG_HIDE_ROCK_TUNNEL_1F_REPEL"
+   },
+   {
+    "x": 33,
+    "y": 22,
+    "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "RockTunnel_1F_EventScript_ItemPearl",
+    "flag": "FLAG_HIDE_ROCK_TUNNEL_1F_PEARL"
+   },
+   {
+    "x": 22,
+    "y": 22,
+    "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "RockTunnel_1F_EventScript_ItemEscapeRope",
+    "flag": "FLAG_HIDE_ROCK_TUNNEL_1F_ESCAPE_ROPE"
+   }
+  ],
+  "bg": [
+   {
+    "x": 14,
+    "y": 33,
+    "type": "sign",
+    "script": "RockTunnel_1F_EventScript_RouteSign"
+   }
+  ],
+  "coord": []
+ },
+ "b1f": {
+  "warps": [
+   {
+    "x": 38,
+    "y": 28,
+    "dest_map": "MAP_ROCK_TUNNEL_1F",
+    "dest_warp_id": "1"
+   },
+   {
+    "x": 33,
+    "y": 3,
+    "dest_map": "MAP_ROCK_TUNNEL_1F",
+    "dest_warp_id": "2"
+   },
+   {
+    "x": 27,
+    "y": 12,
+    "dest_map": "MAP_ROCK_TUNNEL_1F",
+    "dest_warp_id": "3"
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "dest_map": "MAP_ROCK_TUNNEL_1F",
+    "dest_warp_id": "4"
+   }
+  ],
+  "objects": [
+   {
+    "x": 2,
+    "y": 6,
+    "graphics_id": "OBJ_EVENT_GFX_POKE_MANIAC",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "RockTunnel_B1F_EventScript_Cooper",
+    "flag": "0"
+   },
+   {
+    "x": 5,
+    "y": 11,
+    "graphics_id": "OBJ_EVENT_GFX_HIKER",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "RockTunnel_B1F_EventScript_Dudley",
+    "flag": "0"
+   },
+   {
+    "x": 11,
+    "y": 15,
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "RockTunnel_B1F_EventScript_Sofia",
+    "flag": "0"
+   },
+   {
+    "x": 36,
+    "y": 11,
+    "graphics_id": "OBJ_EVENT_GFX_HIKER",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "RockTunnel_B1F_EventScript_Allen",
+    "flag": "0"
+   },
+   {
+    "x": 41,
+    "y": 5,
+    "graphics_id": "OBJ_EVENT_GFX_HIKER",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "RockTunnel_B1F_EventScript_Eric",
+    "flag": "0"
+   },
+   {
+    "x": 23,
+    "y": 23,
+    "graphics_id": "OBJ_EVENT_GFX_POKE_MANIAC",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "RockTunnel_B1F_EventScript_Steve",
+    "flag": "0"
+   },
+   {
+    "x": 15,
+    "y": 33,
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "RockTunnel_B1F_EventScript_Martha",
+    "flag": "0"
+   },
+   {
+    "x": 29,
+    "y": 35,
+    "graphics_id": "OBJ_EVENT_GFX_POKE_MANIAC",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "RockTunnel_B1F_EventScript_Winston",
+    "flag": "0"
+   },
+   {
+    "x": 2,
+    "y": 29,
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "RockTunnel_B1F_EventScript_RockSlideTutor",
+    "flag": "0"
+   },
+   {
+    "x": 2,
+    "y": 37,
+    "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "RockTunnel_B1F_EventScript_ItemRevive",
+    "flag": "FLAG_HIDE_ROCK_TUNNEL_B1F_REVIVE"
+   },
+   {
+    "x": 9,
+    "y": 2,
+    "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "RockTunnel_B1F_EventScript_ItemMaxEther",
+    "flag": "FLAG_HIDE_ROCK_TUNNEL_B1F_MAX_ETHER"
+   },
+   {
+    "x": 1,
+    "y": 20,
+    "graphics_id": "OBJ_EVENT_GFX_ROCK_SMASH_ROCK",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_RockSmash",
+    "flag": "FLAG_TEMP_12"
+   },
+   {
+    "x": 1,
+    "y": 22,
+    "graphics_id": "OBJ_EVENT_GFX_ROCK_SMASH_ROCK",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_RockSmash",
+    "flag": "FLAG_TEMP_13"
+   },
+   {
+    "x": 4,
+    "y": 23,
+    "graphics_id": "OBJ_EVENT_GFX_ROCK_SMASH_ROCK",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_RockSmash",
+    "flag": "FLAG_TEMP_14"
+   },
+   {
+    "x": 2,
+    "y": 23,
+    "graphics_id": "OBJ_EVENT_GFX_ROCK_SMASH_ROCK",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_RockSmash",
+    "flag": "FLAG_TEMP_15"
+   },
+   {
+    "x": 39,
+    "y": 26,
+    "graphics_id": "OBJ_EVENT_GFX_ROCK_SMASH_ROCK",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_RockSmash",
+    "flag": "FLAG_TEMP_16"
+   },
+   {
+    "x": 42,
+    "y": 26,
+    "graphics_id": "OBJ_EVENT_GFX_ROCK_SMASH_ROCK",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_RockSmash",
+    "flag": "FLAG_TEMP_17"
+   },
+   {
+    "x": 43,
+    "y": 28,
+    "graphics_id": "OBJ_EVENT_GFX_ROCK_SMASH_ROCK",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_RockSmash",
+    "flag": "FLAG_TEMP_18"
+   },
+   {
+    "x": 45,
+    "y": 30,
+    "graphics_id": "OBJ_EVENT_GFX_ROCK_SMASH_ROCK",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_RockSmash",
+    "flag": "FLAG_TEMP_19"
+   },
+   {
+    "x": 45,
+    "y": 33,
+    "graphics_id": "OBJ_EVENT_GFX_ROCK_SMASH_ROCK",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_RockSmash",
+    "flag": "FLAG_TEMP_1A"
+   },
+   {
+    "x": 25,
+    "y": 1,
+    "graphics_id": "OBJ_EVENT_GFX_ROCK_SMASH_ROCK",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_RockSmash",
+    "flag": "FLAG_TEMP_1B"
+   },
+   {
+    "x": 27,
+    "y": 4,
+    "graphics_id": "OBJ_EVENT_GFX_ROCK_SMASH_ROCK",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_RockSmash",
+    "flag": "FLAG_TEMP_1C"
+   },
+   {
+    "x": 23,
+    "y": 2,
+    "graphics_id": "OBJ_EVENT_GFX_ROCK_SMASH_ROCK",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_RockSmash",
+    "flag": "FLAG_TEMP_1D"
+   },
+   {
+    "x": 26,
+    "y": 2,
+    "graphics_id": "OBJ_EVENT_GFX_ROCK_SMASH_ROCK",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_RockSmash",
+    "flag": "FLAG_TEMP_1E"
+   },
+   {
+    "x": 24,
+    "y": 7,
+    "graphics_id": "OBJ_EVENT_GFX_ROCK_SMASH_ROCK",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_RockSmash",
+    "flag": "FLAG_TEMP_1F"
+   },
+   {
+    "x": 27,
+    "y": 6,
+    "graphics_id": "OBJ_EVENT_GFX_ROCK_SMASH_ROCK",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_RockSmash",
+    "flag": "FLAG_TEMP_11"
+   }
+  ],
+  "bg": [],
+  "coord": []
+ }
+}

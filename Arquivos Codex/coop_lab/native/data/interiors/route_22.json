@@ -1,0 +1,22 @@
+{
+ "town": "route_22",
+ "scene": "res://scenes/interiors/route_22_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "LeagueGate",
+   "scene": "res://scenes/interiors/route_22/LeagueGate.tscn",
+   "rect": [
+    -8.125,
+    -6.25,
+    16.25,
+    12.5
+   ],
+   "spawns": [
+    "r22_gate_in",
+    "r22_gate_north_in"
+   ],
+   "next": []
+  }
+ ]
+}

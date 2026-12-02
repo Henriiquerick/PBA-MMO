@@ -1,0 +1,2313 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://m7wldfr8fec3" path="res://scripts/room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://53aud63kbbr3" path="res://assets/textures/interior/floor_wood.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cljtape4sbnaj" path="res://assets/textures/interior/wallpaper_cream.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://b67vwqwmm27as" path="res://assets/textures/window_mask.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cthkjov7j0sx8" path="res://assets/textures/interior/window_view.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://boeyvd6su0iwh" path="res://assets/textures/interior/window_view_night.png" id="6"]
+[ext_resource type="Script" uid="uid://d1l5p7hown3so" path="res://scripts/interiors/prop_model.gd" id="7"]
+[ext_resource type="Script" uid="uid://bb4cnwqjekehv" path="res://scripts/prop.gd" id="8"]
+[ext_resource type="Script" uid="uid://bgexylkbqb5a4" path="res://scripts/interiors/window_light.gd" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="10"]
+[ext_resource type="Texture2D" uid="uid://dbyn4wyv00e8i" path="res://assets/sprites/npc_clerk.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://8vy80ugtrobf" path="res://assets/sprites/npc_woman.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://dup4crndo4a0y" path="res://assets/sprites/npc_youngster.png" id="13"]
+[ext_resource type="Script" uid="uid://cfra8s1cw4euk" path="res://scripts/world/sign_post.gd" id="14"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="15"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="16"]
+
+[node name="CeruleanBikeShop" type="Node3D" unique_id=1980613916]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 560, 0, 0)
+metadata/music = "music/indoors"
+metadata/sun_scale = 0.0
+
+[node name="Room" type="Node3D" parent="." unique_id=2093742134]
+script = ExtResource("1")
+size = Vector2(13.75, 8.75)
+floor_texture = ExtResource("2")
+wall_texture = ExtResource("3")
+exit_width = 2.5
+window_side = 1
+window_offset = 1.2
+window_size = Vector2(1.8, 1.2)
+window_y = 1.75
+window_mask = ExtResource("4")
+window_view = ExtResource("5")
+window_view_night = ExtResource("6")
+window_curtain = Color(0.46, 0.62, 0.8, 1)
+wainscot_height = 0.8
+wainscot_color = Color(0.46, 0.62, 0.8, 1)
+
+[node name="Props" type="Node3D" parent="." unique_id=524414067]
+
+[node name="PartsShelfW" type="Node3D" parent="Props" unique_id=1115642274]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.375, 0, -3.825)
+script = ExtResource("7")
+base = "res://assets/models/mart_kit/"
+model = "pkmnmart-library"
+model_scale = 1.68
+
+[node name="PartsShelfE" type="Node3D" parent="Props" unique_id=570938373]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.875, 0, -3.825)
+script = ExtResource("7")
+base = "res://assets/models/mart_kit/"
+model = "pkmnmart-library"
+model_scale = 1.68
+
+[node name="Counter" type="Node3D" parent="Props" unique_id=408045600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.66, 0, -2.35)
+script = ExtResource("7")
+base = "res://assets/models/mart_kit/"
+model = "pkmnmart-counter"
+rot = -90.0
+model_stretch = Vector3(3.17, 2.954, 2.557)
+collide = false
+
+[node name="CounterFront" type="Node3D" parent="Props" unique_id=377923254]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.75, 0, -2.35)
+visible = false
+script = ExtResource("8")
+size = Vector3(0.65, 0.65, 3.1)
+color = Color(0, 0, 0, 1)
+
+[node name="CounterSide" type="Node3D" parent="Props" unique_id=1596886389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.66, 0, -1.25)
+visible = false
+script = ExtResource("8")
+size = Vector3(2.5, 0.65, 0.7)
+color = Color(0, 0, 0, 1)
+
+[node name="ShopSign" type="Node3D" parent="Props" unique_id=2001983110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, 1.85, -4.33)
+script = ExtResource("8")
+size = Vector3(1.6, 0.42, 0.05)
+color = Color(0.3, 0.58, 0.88, 1)
+collide = false
+
+[node name="ShopSignText" type="Node3D" parent="Props" unique_id=1226727030]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, 1.85, -4.3)
+script = ExtResource("8")
+size = Vector3(1.3, 0.12, 0.02)
+color = Color(0.96, 0.96, 0.98, 1)
+collide = false
+
+[node name="Bike0TyreF" type="Node3D" parent="Props" unique_id=28140952]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.2, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.7, 0.08, 0.7)
+color = Color(0.09, 0.09, 0.11, 1)
+collide = false
+
+[node name="Bike0TyreR" type="Node3D" parent="Props" unique_id=696936933]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.3, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.7, 0.08, 0.7)
+color = Color(0.09, 0.09, 0.11, 1)
+collide = false
+
+[node name="Bike0RimF" type="Node3D" parent="Props" unique_id=1392389138]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.2, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.5, 0.09, 0.5)
+color = Color(0.52, 0.55, 0.6, 1)
+collide = false
+
+[node name="Bike0RimR" type="Node3D" parent="Props" unique_id=351860806]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.3, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.5, 0.09, 0.5)
+color = Color(0.52, 0.55, 0.6, 1)
+collide = false
+
+[node name="Bike0FSpoke0" type="Node3D" parent="Props" unique_id=705737512]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -3.13, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0FSpoke1" type="Node3D" parent="Props" unique_id=828249531]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -3.165, 0.4106218, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0FSpoke2" type="Node3D" parent="Props" unique_id=2011094554]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -3.235, 0.4106218, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0FSpoke3" type="Node3D" parent="Props" unique_id=1170951581]
+transform = Transform3D(3.2653618e-16, 1, 0, -1, 3.2653618e-16, 0, 0, 0, 1, -3.27, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0FSpoke4" type="Node3D" parent="Props" unique_id=1130427426]
+transform = Transform3D(-0.8660254, 0.5, 0, -0.5, -0.8660254, 0, 0, 0, 1, -3.235, 0.28937823, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0FSpoke5" type="Node3D" parent="Props" unique_id=176103038]
+transform = Transform3D(-0.8660254, -0.5, 0, 0.5, -0.8660254, 0, 0, 0, 1, -3.165, 0.28937823, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0RSpoke0" type="Node3D" parent="Props" unique_id=1297228004]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -4.23, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0RSpoke1" type="Node3D" parent="Props" unique_id=1393787170]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -4.265, 0.4106218, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0RSpoke2" type="Node3D" parent="Props" unique_id=193182511]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -4.335, 0.4106218, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0RSpoke3" type="Node3D" parent="Props" unique_id=2050214326]
+transform = Transform3D(3.2653618e-16, 1, 0, -1, 3.2653618e-16, 0, 0, 0, 1, -4.37, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0RSpoke4" type="Node3D" parent="Props" unique_id=907132024]
+transform = Transform3D(-0.8660254, 0.5, 0, -0.5, -0.8660254, 0, 0, 0, 1, -4.335, 0.28937823, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0RSpoke5" type="Node3D" parent="Props" unique_id=1799265639]
+transform = Transform3D(-0.8660254, -0.5, 0, 0.5, -0.8660254, 0, 0, 0, 1, -4.265, 0.28937823, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0HubF" type="Node3D" parent="Props" unique_id=1126123499]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.2, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.12, 0.15, 0.12)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0HubR" type="Node3D" parent="Props" unique_id=37062828]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.3, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.12, 0.15, 0.12)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0Chainstay" type="Node3D" parent="Props" unique_id=972939090]
+transform = Transform3D(0.018864566, -0.999822, 0, 0.999822, 0.018864566, 0, 0, 0, 1, -4.3, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.5300943, 0.048)
+color = Color(0.3, 0.58, 0.86, 1)
+collide = false
+
+[node name="Bike0SeatStay" type="Node3D" parent="Props" unique_id=1967781216]
+transform = Transform3D(0.8600547, -0.51020193, 0, 0.51020193, 0.8600547, 0, 0, 0, 1, -4.3, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.6860029, 0.048)
+color = Color(0.3, 0.58, 0.86, 1)
+collide = false
+
+[node name="Bike0SeatTube" type="Node3D" parent="Props" unique_id=2059135115]
+transform = Transform3D(0.9550641, 0.2963992, 0, -0.2963992, 0.9550641, 0, 0, 0, 1, -3.77, 0.36, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.06, 0.6072891, 0.06)
+color = Color(0.78, 0.22, 0.2, 1)
+collide = false
+
+[node name="Bike0DownTube" type="Node3D" parent="Props" unique_id=233959679]
+transform = Transform3D(0.70710677, -0.70710677, 0, 0.70710677, 0.70710677, 0, 0, 0, 1, -3.77, 0.36, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.06, 0.5939697, 0.06)
+color = Color(0.3, 0.58, 0.86, 1)
+collide = false
+
+[node name="Bike0TopTube" type="Node3D" parent="Props" unique_id=1468199360]
+transform = Transform3D(0.09334071, -0.9956342, 0, 0.9956342, 0.09334071, 0, 0, 0, 1, -3.95, 0.94, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.054, 0.64280635, 0.054)
+color = Color(0.3, 0.58, 0.86, 1)
+collide = false
+
+[node name="Bike0HeadTube" type="Node3D" parent="Props" unique_id=1506061185]
+transform = Transform3D(0.9838699, -0.17888544, 0, 0.17888544, 0.9838699, 0, 0, 0, 1, -3.35, 0.78, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.066, 0.2236068, 0.066)
+color = Color(0.78, 0.22, 0.2, 1)
+collide = false
+
+[node name="Bike0Fork" type="Node3D" parent="Props" unique_id=1151682659]
+transform = Transform3D(0.94420016, 0.32937217, 0, -0.32937217, 0.94420016, 0, 0, 0, 1, -3.2, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.4554119, 0.048)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0Stem" type="Node3D" parent="Props" unique_id=434578259]
+transform = Transform3D(0.9486833, -0.31622776, 0, 0.31622776, 0.9486833, 0, 0, 0, 1, -3.31, 1, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.06324555, 0.048)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0Handlebar" type="Node3D" parent="Props" unique_id=1950947316]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.29, 1.07, -2.73)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.05, 0.46, 0.05)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike0SeatPost" type="Node3D" parent="Props" unique_id=1505799730]
+transform = Transform3D(0.8320503, 0.5547002, 0, -0.5547002, 0.8320503, 0, 0, 0, 1, -3.95, 0.94, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.036, 0.072111025, 0.036)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0Seat" type="Node3D" parent="Props" unique_id=1298345161]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.99, 1, -2.5)
+script = ExtResource("8")
+size = Vector3(0.34, 0.06, 0.15)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike0Chainring" type="Node3D" parent="Props" unique_id=264032919]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.77, 0.36, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.3, 0.3, 0.02)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike0PedalR" type="Node3D" parent="Props" unique_id=2056454858]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.77, 0.2, -2.4)
+script = ExtResource("8")
+size = Vector3(0.16, 0.04, 0.1)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike0PedalF" type="Node3D" parent="Props" unique_id=127638617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.77, 0.52, -2.62)
+script = ExtResource("8")
+size = Vector3(0.16, 0.04, 0.1)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike0Block" type="Node3D" parent="Props" unique_id=382099754]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.75, 0.6, -2.5)
+visible = false
+script = ExtResource("8")
+size = Vector3(1.3, 1.2, 0.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Bike1TyreF" type="Node3D" parent="Props" unique_id=1808445479]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.7, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.7, 0.08, 0.7)
+color = Color(0.09, 0.09, 0.11, 1)
+collide = false
+
+[node name="Bike1TyreR" type="Node3D" parent="Props" unique_id=1125505117]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.8, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.7, 0.08, 0.7)
+color = Color(0.09, 0.09, 0.11, 1)
+collide = false
+
+[node name="Bike1RimF" type="Node3D" parent="Props" unique_id=1416096756]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.7, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.5, 0.09, 0.5)
+color = Color(0.52, 0.55, 0.6, 1)
+collide = false
+
+[node name="Bike1RimR" type="Node3D" parent="Props" unique_id=479563573]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.8, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.5, 0.09, 0.5)
+color = Color(0.52, 0.55, 0.6, 1)
+collide = false
+
+[node name="Bike1FSpoke0" type="Node3D" parent="Props" unique_id=1687655915]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -0.63, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1FSpoke1" type="Node3D" parent="Props" unique_id=1431219976]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -0.665, 0.4106218, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1FSpoke2" type="Node3D" parent="Props" unique_id=1166321178]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -0.735, 0.4106218, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1FSpoke3" type="Node3D" parent="Props" unique_id=254727315]
+transform = Transform3D(3.2653618e-16, 1, 0, -1, 3.2653618e-16, 0, 0, 0, 1, -0.77, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1FSpoke4" type="Node3D" parent="Props" unique_id=1227296892]
+transform = Transform3D(-0.8660254, 0.5, 0, -0.5, -0.8660254, 0, 0, 0, 1, -0.735, 0.28937823, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1FSpoke5" type="Node3D" parent="Props" unique_id=1666498765]
+transform = Transform3D(-0.8660254, -0.5, 0, 0.5, -0.8660254, 0, 0, 0, 1, -0.665, 0.28937823, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1RSpoke0" type="Node3D" parent="Props" unique_id=1045100952]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -1.73, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1RSpoke1" type="Node3D" parent="Props" unique_id=361625506]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -1.765, 0.4106218, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1RSpoke2" type="Node3D" parent="Props" unique_id=1386782437]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -1.835, 0.4106218, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1RSpoke3" type="Node3D" parent="Props" unique_id=1386653221]
+transform = Transform3D(3.2653618e-16, 1, 0, -1, 3.2653618e-16, 0, 0, 0, 1, -1.87, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1RSpoke4" type="Node3D" parent="Props" unique_id=61614091]
+transform = Transform3D(-0.8660254, 0.5, 0, -0.5, -0.8660254, 0, 0, 0, 1, -1.835, 0.28937823, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1RSpoke5" type="Node3D" parent="Props" unique_id=1779039947]
+transform = Transform3D(-0.8660254, -0.5, 0, 0.5, -0.8660254, 0, 0, 0, 1, -1.765, 0.28937823, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1HubF" type="Node3D" parent="Props" unique_id=2027138572]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.7, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.12, 0.15, 0.12)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1HubR" type="Node3D" parent="Props" unique_id=1244714582]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.8, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.12, 0.15, 0.12)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1Chainstay" type="Node3D" parent="Props" unique_id=1842111097]
+transform = Transform3D(0.018864566, -0.999822, 0, 0.999822, 0.018864566, 0, 0, 0, 1, -1.8, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.5300943, 0.048)
+color = Color(0.24, 0.62, 0.4, 1)
+collide = false
+
+[node name="Bike1SeatStay" type="Node3D" parent="Props" unique_id=1518983360]
+transform = Transform3D(0.8600547, -0.51020193, 0, 0.51020193, 0.8600547, 0, 0, 0, 1, -1.8, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.6860029, 0.048)
+color = Color(0.24, 0.62, 0.4, 1)
+collide = false
+
+[node name="Bike1SeatTube" type="Node3D" parent="Props" unique_id=288794448]
+transform = Transform3D(0.9550641, 0.2963992, 0, -0.2963992, 0.9550641, 0, 0, 0, 1, -1.27, 0.36, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.06, 0.6072891, 0.06)
+color = Color(0.78, 0.22, 0.2, 1)
+collide = false
+
+[node name="Bike1DownTube" type="Node3D" parent="Props" unique_id=1246917612]
+transform = Transform3D(0.70710677, -0.70710677, 0, 0.70710677, 0.70710677, 0, 0, 0, 1, -1.27, 0.36, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.06, 0.5939697, 0.06)
+color = Color(0.24, 0.62, 0.4, 1)
+collide = false
+
+[node name="Bike1TopTube" type="Node3D" parent="Props" unique_id=809485537]
+transform = Transform3D(0.09334071, -0.9956342, 0, 0.9956342, 0.09334071, 0, 0, 0, 1, -1.45, 0.94, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.054, 0.64280635, 0.054)
+color = Color(0.24, 0.62, 0.4, 1)
+collide = false
+
+[node name="Bike1HeadTube" type="Node3D" parent="Props" unique_id=1700744541]
+transform = Transform3D(0.9838699, -0.17888544, 0, 0.17888544, 0.9838699, 0, 0, 0, 1, -0.85, 0.78, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.066, 0.2236068, 0.066)
+color = Color(0.78, 0.22, 0.2, 1)
+collide = false
+
+[node name="Bike1Fork" type="Node3D" parent="Props" unique_id=1546563845]
+transform = Transform3D(0.94420016, 0.32937217, 0, -0.32937217, 0.94420016, 0, 0, 0, 1, -0.7, 0.35, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.4554119, 0.048)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1Stem" type="Node3D" parent="Props" unique_id=1450684658]
+transform = Transform3D(0.9486833, -0.31622776, 0, 0.31622776, 0.9486833, 0, 0, 0, 1, -0.81, 1, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.06324555, 0.048)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1Handlebar" type="Node3D" parent="Props" unique_id=860461083]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.79, 1.07, -2.73)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.05, 0.46, 0.05)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike1SeatPost" type="Node3D" parent="Props" unique_id=1803038374]
+transform = Transform3D(0.8320503, 0.5547002, 0, -0.5547002, 0.8320503, 0, 0, 0, 1, -1.45, 0.94, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.036, 0.072111025, 0.036)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1Seat" type="Node3D" parent="Props" unique_id=192050130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.49, 1, -2.5)
+script = ExtResource("8")
+size = Vector3(0.34, 0.06, 0.15)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike1Chainring" type="Node3D" parent="Props" unique_id=1465440624]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.27, 0.36, -2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.3, 0.3, 0.02)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike1PedalR" type="Node3D" parent="Props" unique_id=609998000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.27, 0.2, -2.4)
+script = ExtResource("8")
+size = Vector3(0.16, 0.04, 0.1)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike1PedalF" type="Node3D" parent="Props" unique_id=350005393]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.27, 0.52, -2.62)
+script = ExtResource("8")
+size = Vector3(0.16, 0.04, 0.1)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike1Block" type="Node3D" parent="Props" unique_id=1784103828]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.25, 0.6, -2.5)
+visible = false
+script = ExtResource("8")
+size = Vector3(1.3, 1.2, 0.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Bike2TyreF" type="Node3D" parent="Props" unique_id=350073664]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.45, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.7, 0.08, 0.7)
+color = Color(0.09, 0.09, 0.11, 1)
+collide = false
+
+[node name="Bike2TyreR" type="Node3D" parent="Props" unique_id=796302188]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -5.55, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.7, 0.08, 0.7)
+color = Color(0.09, 0.09, 0.11, 1)
+collide = false
+
+[node name="Bike2RimF" type="Node3D" parent="Props" unique_id=1955797698]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.45, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.5, 0.09, 0.5)
+color = Color(0.52, 0.55, 0.6, 1)
+collide = false
+
+[node name="Bike2RimR" type="Node3D" parent="Props" unique_id=446207831]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -5.55, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.5, 0.09, 0.5)
+color = Color(0.52, 0.55, 0.6, 1)
+collide = false
+
+[node name="Bike2FSpoke0" type="Node3D" parent="Props" unique_id=986219581]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -4.38, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2FSpoke1" type="Node3D" parent="Props" unique_id=1357553099]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -4.415, 0.4106218, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2FSpoke2" type="Node3D" parent="Props" unique_id=309577]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -4.485, 0.4106218, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2FSpoke3" type="Node3D" parent="Props" unique_id=1786980758]
+transform = Transform3D(3.2653618e-16, 1, 0, -1, 3.2653618e-16, 0, 0, 0, 1, -4.52, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2FSpoke4" type="Node3D" parent="Props" unique_id=94472625]
+transform = Transform3D(-0.8660254, 0.5, 0, -0.5, -0.8660254, 0, 0, 0, 1, -4.485, 0.28937823, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2FSpoke5" type="Node3D" parent="Props" unique_id=1713353905]
+transform = Transform3D(-0.8660254, -0.5, 0, 0.5, -0.8660254, 0, 0, 0, 1, -4.415, 0.28937823, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2RSpoke0" type="Node3D" parent="Props" unique_id=287533140]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -5.48, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2RSpoke1" type="Node3D" parent="Props" unique_id=1865183623]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -5.515, 0.4106218, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2RSpoke2" type="Node3D" parent="Props" unique_id=391141051]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -5.585, 0.4106218, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2RSpoke3" type="Node3D" parent="Props" unique_id=529615992]
+transform = Transform3D(3.2653618e-16, 1, 0, -1, 3.2653618e-16, 0, 0, 0, 1, -5.62, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2RSpoke4" type="Node3D" parent="Props" unique_id=524999209]
+transform = Transform3D(-0.8660254, 0.5, 0, -0.5, -0.8660254, 0, 0, 0, 1, -5.585, 0.28937823, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2RSpoke5" type="Node3D" parent="Props" unique_id=1394468689]
+transform = Transform3D(-0.8660254, -0.5, 0, 0.5, -0.8660254, 0, 0, 0, 1, -5.515, 0.28937823, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2HubF" type="Node3D" parent="Props" unique_id=1811691218]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.45, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.12, 0.15, 0.12)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2HubR" type="Node3D" parent="Props" unique_id=1150205563]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -5.55, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.12, 0.15, 0.12)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2Chainstay" type="Node3D" parent="Props" unique_id=281612638]
+transform = Transform3D(0.018864566, -0.999822, 0, 0.999822, 0.018864566, 0, 0, 0, 1, -5.55, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.5300943, 0.048)
+color = Color(0.86, 0.62, 0.2, 1)
+collide = false
+
+[node name="Bike2SeatStay" type="Node3D" parent="Props" unique_id=1771056243]
+transform = Transform3D(0.8600547, -0.51020193, 0, 0.51020193, 0.8600547, 0, 0, 0, 1, -5.55, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.6860029, 0.048)
+color = Color(0.86, 0.62, 0.2, 1)
+collide = false
+
+[node name="Bike2SeatTube" type="Node3D" parent="Props" unique_id=1627440263]
+transform = Transform3D(0.9550641, 0.2963992, 0, -0.2963992, 0.9550641, 0, 0, 0, 1, -5.02, 0.36, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.06, 0.6072891, 0.06)
+color = Color(0.78, 0.22, 0.2, 1)
+collide = false
+
+[node name="Bike2DownTube" type="Node3D" parent="Props" unique_id=1434800798]
+transform = Transform3D(0.70710677, -0.70710677, 0, 0.70710677, 0.70710677, 0, 0, 0, 1, -5.02, 0.36, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.06, 0.5939697, 0.06)
+color = Color(0.86, 0.62, 0.2, 1)
+collide = false
+
+[node name="Bike2TopTube" type="Node3D" parent="Props" unique_id=244114345]
+transform = Transform3D(0.09334071, -0.9956342, 0, 0.9956342, 0.09334071, 0, 0, 0, 1, -5.2, 0.94, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.054, 0.64280635, 0.054)
+color = Color(0.86, 0.62, 0.2, 1)
+collide = false
+
+[node name="Bike2HeadTube" type="Node3D" parent="Props" unique_id=465509029]
+transform = Transform3D(0.9838699, -0.17888544, 0, 0.17888544, 0.9838699, 0, 0, 0, 1, -4.6, 0.78, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.066, 0.2236068, 0.066)
+color = Color(0.78, 0.22, 0.2, 1)
+collide = false
+
+[node name="Bike2Fork" type="Node3D" parent="Props" unique_id=1699112476]
+transform = Transform3D(0.94420016, 0.32937217, 0, -0.32937217, 0.94420016, 0, 0, 0, 1, -4.45, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.4554119, 0.048)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2Stem" type="Node3D" parent="Props" unique_id=2110538992]
+transform = Transform3D(0.9486833, -0.31622776, 0, 0.31622776, 0.9486833, 0, 0, 0, 1, -4.56, 1, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.06324555, 0.048)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2Handlebar" type="Node3D" parent="Props" unique_id=1684716706]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.54, 1.07, -1.48)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.05, 0.46, 0.05)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike2SeatPost" type="Node3D" parent="Props" unique_id=940130352]
+transform = Transform3D(0.8320503, 0.5547002, 0, -0.5547002, 0.8320503, 0, 0, 0, 1, -5.2, 0.94, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.036, 0.072111025, 0.036)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2Seat" type="Node3D" parent="Props" unique_id=190268746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.24, 1, -1.25)
+script = ExtResource("8")
+size = Vector3(0.34, 0.06, 0.15)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike2Chainring" type="Node3D" parent="Props" unique_id=1860290674]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -5.02, 0.36, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.3, 0.3, 0.02)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike2PedalR" type="Node3D" parent="Props" unique_id=1655122844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.02, 0.2, -1.15)
+script = ExtResource("8")
+size = Vector3(0.16, 0.04, 0.1)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike2PedalF" type="Node3D" parent="Props" unique_id=1177119346]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.02, 0.52, -1.37)
+script = ExtResource("8")
+size = Vector3(0.16, 0.04, 0.1)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike2Block" type="Node3D" parent="Props" unique_id=1291734514]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0.6, -1.25)
+visible = false
+script = ExtResource("8")
+size = Vector3(1.3, 1.2, 0.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Bike3TyreF" type="Node3D" parent="Props" unique_id=1172093635]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.7, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.7, 0.08, 0.7)
+color = Color(0.09, 0.09, 0.11, 1)
+collide = false
+
+[node name="Bike3TyreR" type="Node3D" parent="Props" unique_id=115106823]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.8, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.7, 0.08, 0.7)
+color = Color(0.09, 0.09, 0.11, 1)
+collide = false
+
+[node name="Bike3RimF" type="Node3D" parent="Props" unique_id=1456090940]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.7, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.5, 0.09, 0.5)
+color = Color(0.52, 0.55, 0.6, 1)
+collide = false
+
+[node name="Bike3RimR" type="Node3D" parent="Props" unique_id=1556024210]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.8, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.5, 0.09, 0.5)
+color = Color(0.52, 0.55, 0.6, 1)
+collide = false
+
+[node name="Bike3FSpoke0" type="Node3D" parent="Props" unique_id=440490965]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -0.63, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3FSpoke1" type="Node3D" parent="Props" unique_id=1719842817]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -0.665, 0.4106218, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3FSpoke2" type="Node3D" parent="Props" unique_id=213690695]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -0.735, 0.4106218, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3FSpoke3" type="Node3D" parent="Props" unique_id=1675314244]
+transform = Transform3D(3.2653618e-16, 1, 0, -1, 3.2653618e-16, 0, 0, 0, 1, -0.77, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3FSpoke4" type="Node3D" parent="Props" unique_id=1676787743]
+transform = Transform3D(-0.8660254, 0.5, 0, -0.5, -0.8660254, 0, 0, 0, 1, -0.735, 0.28937823, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3FSpoke5" type="Node3D" parent="Props" unique_id=346544050]
+transform = Transform3D(-0.8660254, -0.5, 0, 0.5, -0.8660254, 0, 0, 0, 1, -0.665, 0.28937823, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3RSpoke0" type="Node3D" parent="Props" unique_id=625110788]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -1.73, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3RSpoke1" type="Node3D" parent="Props" unique_id=1456338658]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -1.765, 0.4106218, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3RSpoke2" type="Node3D" parent="Props" unique_id=38171069]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -1.835, 0.4106218, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3RSpoke3" type="Node3D" parent="Props" unique_id=1776432121]
+transform = Transform3D(3.2653618e-16, 1, 0, -1, 3.2653618e-16, 0, 0, 0, 1, -1.87, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3RSpoke4" type="Node3D" parent="Props" unique_id=867522702]
+transform = Transform3D(-0.8660254, 0.5, 0, -0.5, -0.8660254, 0, 0, 0, 1, -1.835, 0.28937823, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3RSpoke5" type="Node3D" parent="Props" unique_id=614074517]
+transform = Transform3D(-0.8660254, -0.5, 0, 0.5, -0.8660254, 0, 0, 0, 1, -1.765, 0.28937823, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3HubF" type="Node3D" parent="Props" unique_id=1886024036]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.7, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.12, 0.15, 0.12)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3HubR" type="Node3D" parent="Props" unique_id=1342217043]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.8, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.12, 0.15, 0.12)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3Chainstay" type="Node3D" parent="Props" unique_id=1387120576]
+transform = Transform3D(0.018864566, -0.999822, 0, 0.999822, 0.018864566, 0, 0, 0, 1, -1.8, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.5300943, 0.048)
+color = Color(0.3, 0.58, 0.86, 1)
+collide = false
+
+[node name="Bike3SeatStay" type="Node3D" parent="Props" unique_id=352474054]
+transform = Transform3D(0.8600547, -0.51020193, 0, 0.51020193, 0.8600547, 0, 0, 0, 1, -1.8, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.6860029, 0.048)
+color = Color(0.3, 0.58, 0.86, 1)
+collide = false
+
+[node name="Bike3SeatTube" type="Node3D" parent="Props" unique_id=1475166346]
+transform = Transform3D(0.9550641, 0.2963992, 0, -0.2963992, 0.9550641, 0, 0, 0, 1, -1.27, 0.36, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.06, 0.6072891, 0.06)
+color = Color(0.78, 0.22, 0.2, 1)
+collide = false
+
+[node name="Bike3DownTube" type="Node3D" parent="Props" unique_id=1846677926]
+transform = Transform3D(0.70710677, -0.70710677, 0, 0.70710677, 0.70710677, 0, 0, 0, 1, -1.27, 0.36, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.06, 0.5939697, 0.06)
+color = Color(0.3, 0.58, 0.86, 1)
+collide = false
+
+[node name="Bike3TopTube" type="Node3D" parent="Props" unique_id=1045635861]
+transform = Transform3D(0.09334071, -0.9956342, 0, 0.9956342, 0.09334071, 0, 0, 0, 1, -1.45, 0.94, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.054, 0.64280635, 0.054)
+color = Color(0.3, 0.58, 0.86, 1)
+collide = false
+
+[node name="Bike3HeadTube" type="Node3D" parent="Props" unique_id=707990201]
+transform = Transform3D(0.9838699, -0.17888544, 0, 0.17888544, 0.9838699, 0, 0, 0, 1, -0.85, 0.78, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.066, 0.2236068, 0.066)
+color = Color(0.78, 0.22, 0.2, 1)
+collide = false
+
+[node name="Bike3Fork" type="Node3D" parent="Props" unique_id=1479024725]
+transform = Transform3D(0.94420016, 0.32937217, 0, -0.32937217, 0.94420016, 0, 0, 0, 1, -0.7, 0.35, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.4554119, 0.048)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3Stem" type="Node3D" parent="Props" unique_id=1346780141]
+transform = Transform3D(0.9486833, -0.31622776, 0, 0.31622776, 0.9486833, 0, 0, 0, 1, -0.81, 1, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.06324555, 0.048)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3Handlebar" type="Node3D" parent="Props" unique_id=1104415105]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.79, 1.07, -1.48)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.05, 0.46, 0.05)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike3SeatPost" type="Node3D" parent="Props" unique_id=739914884]
+transform = Transform3D(0.8320503, 0.5547002, 0, -0.5547002, 0.8320503, 0, 0, 0, 1, -1.45, 0.94, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.036, 0.072111025, 0.036)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3Seat" type="Node3D" parent="Props" unique_id=1101443495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.49, 1, -1.25)
+script = ExtResource("8")
+size = Vector3(0.34, 0.06, 0.15)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike3Chainring" type="Node3D" parent="Props" unique_id=1969544096]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.27, 0.36, -1.25)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.3, 0.3, 0.02)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike3PedalR" type="Node3D" parent="Props" unique_id=123939665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.27, 0.2, -1.15)
+script = ExtResource("8")
+size = Vector3(0.16, 0.04, 0.1)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike3PedalF" type="Node3D" parent="Props" unique_id=428703526]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.27, 0.52, -1.37)
+script = ExtResource("8")
+size = Vector3(0.16, 0.04, 0.1)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike3Block" type="Node3D" parent="Props" unique_id=766291815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.25, 0.6, -1.25)
+visible = false
+script = ExtResource("8")
+size = Vector3(1.3, 1.2, 0.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Bike4TyreF" type="Node3D" parent="Props" unique_id=1481629916]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.2, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.7, 0.08, 0.7)
+color = Color(0.09, 0.09, 0.11, 1)
+collide = false
+
+[node name="Bike4TyreR" type="Node3D" parent="Props" unique_id=1698281800]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.3, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.7, 0.08, 0.7)
+color = Color(0.09, 0.09, 0.11, 1)
+collide = false
+
+[node name="Bike4RimF" type="Node3D" parent="Props" unique_id=1801092678]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.2, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.5, 0.09, 0.5)
+color = Color(0.52, 0.55, 0.6, 1)
+collide = false
+
+[node name="Bike4RimR" type="Node3D" parent="Props" unique_id=2077281430]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.3, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.5, 0.09, 0.5)
+color = Color(0.52, 0.55, 0.6, 1)
+collide = false
+
+[node name="Bike4FSpoke0" type="Node3D" parent="Props" unique_id=2115601969]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -3.13, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4FSpoke1" type="Node3D" parent="Props" unique_id=1359918809]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -3.165, 0.4106218, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4FSpoke2" type="Node3D" parent="Props" unique_id=220297054]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -3.235, 0.4106218, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4FSpoke3" type="Node3D" parent="Props" unique_id=506060642]
+transform = Transform3D(3.2653618e-16, 1, 0, -1, 3.2653618e-16, 0, 0, 0, 1, -3.27, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4FSpoke4" type="Node3D" parent="Props" unique_id=1064473647]
+transform = Transform3D(-0.8660254, 0.5, 0, -0.5, -0.8660254, 0, 0, 0, 1, -3.235, 0.28937823, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4FSpoke5" type="Node3D" parent="Props" unique_id=1512800704]
+transform = Transform3D(-0.8660254, -0.5, 0, 0.5, -0.8660254, 0, 0, 0, 1, -3.165, 0.28937823, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4RSpoke0" type="Node3D" parent="Props" unique_id=831812664]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -4.23, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4RSpoke1" type="Node3D" parent="Props" unique_id=2048260862]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -4.265, 0.4106218, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4RSpoke2" type="Node3D" parent="Props" unique_id=382563171]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -4.335, 0.4106218, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4RSpoke3" type="Node3D" parent="Props" unique_id=1535183692]
+transform = Transform3D(3.2653618e-16, 1, 0, -1, 3.2653618e-16, 0, 0, 0, 1, -4.37, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4RSpoke4" type="Node3D" parent="Props" unique_id=1853503618]
+transform = Transform3D(-0.8660254, 0.5, 0, -0.5, -0.8660254, 0, 0, 0, 1, -4.335, 0.28937823, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4RSpoke5" type="Node3D" parent="Props" unique_id=725995912]
+transform = Transform3D(-0.8660254, -0.5, 0, 0.5, -0.8660254, 0, 0, 0, 1, -4.265, 0.28937823, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4HubF" type="Node3D" parent="Props" unique_id=1252408158]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.2, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.12, 0.15, 0.12)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4HubR" type="Node3D" parent="Props" unique_id=1767200766]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.3, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.12, 0.15, 0.12)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4Chainstay" type="Node3D" parent="Props" unique_id=1123210432]
+transform = Transform3D(0.018864566, -0.999822, 0, 0.999822, 0.018864566, 0, 0, 0, 1, -4.3, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.5300943, 0.048)
+color = Color(0.62, 0.3, 0.7, 1)
+collide = false
+
+[node name="Bike4SeatStay" type="Node3D" parent="Props" unique_id=2020176508]
+transform = Transform3D(0.8600547, -0.51020193, 0, 0.51020193, 0.8600547, 0, 0, 0, 1, -4.3, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.6860029, 0.048)
+color = Color(0.62, 0.3, 0.7, 1)
+collide = false
+
+[node name="Bike4SeatTube" type="Node3D" parent="Props" unique_id=1406233012]
+transform = Transform3D(0.9550641, 0.2963992, 0, -0.2963992, 0.9550641, 0, 0, 0, 1, -3.77, 0.36, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.06, 0.6072891, 0.06)
+color = Color(0.78, 0.22, 0.2, 1)
+collide = false
+
+[node name="Bike4DownTube" type="Node3D" parent="Props" unique_id=115865415]
+transform = Transform3D(0.70710677, -0.70710677, 0, 0.70710677, 0.70710677, 0, 0, 0, 1, -3.77, 0.36, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.06, 0.5939697, 0.06)
+color = Color(0.62, 0.3, 0.7, 1)
+collide = false
+
+[node name="Bike4TopTube" type="Node3D" parent="Props" unique_id=1312127802]
+transform = Transform3D(0.09334071, -0.9956342, 0, 0.9956342, 0.09334071, 0, 0, 0, 1, -3.95, 0.94, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.054, 0.64280635, 0.054)
+color = Color(0.62, 0.3, 0.7, 1)
+collide = false
+
+[node name="Bike4HeadTube" type="Node3D" parent="Props" unique_id=81968304]
+transform = Transform3D(0.9838699, -0.17888544, 0, 0.17888544, 0.9838699, 0, 0, 0, 1, -3.35, 0.78, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.066, 0.2236068, 0.066)
+color = Color(0.78, 0.22, 0.2, 1)
+collide = false
+
+[node name="Bike4Fork" type="Node3D" parent="Props" unique_id=1865812665]
+transform = Transform3D(0.94420016, 0.32937217, 0, -0.32937217, 0.94420016, 0, 0, 0, 1, -3.2, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.4554119, 0.048)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4Stem" type="Node3D" parent="Props" unique_id=128759171]
+transform = Transform3D(0.9486833, -0.31622776, 0, 0.31622776, 0.9486833, 0, 0, 0, 1, -3.31, 1, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.06324555, 0.048)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4Handlebar" type="Node3D" parent="Props" unique_id=1082411689]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.29, 1.07, -0.23)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.05, 0.46, 0.05)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike4SeatPost" type="Node3D" parent="Props" unique_id=663043574]
+transform = Transform3D(0.8320503, 0.5547002, 0, -0.5547002, 0.8320503, 0, 0, 0, 1, -3.95, 0.94, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.036, 0.072111025, 0.036)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4Seat" type="Node3D" parent="Props" unique_id=1788192246]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.99, 1, 0)
+script = ExtResource("8")
+size = Vector3(0.34, 0.06, 0.15)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike4Chainring" type="Node3D" parent="Props" unique_id=785514956]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.77, 0.36, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.3, 0.3, 0.02)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike4PedalR" type="Node3D" parent="Props" unique_id=2071377858]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.77, 0.2, 0.1)
+script = ExtResource("8")
+size = Vector3(0.16, 0.04, 0.1)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike4PedalF" type="Node3D" parent="Props" unique_id=1705929901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.77, 0.52, -0.12)
+script = ExtResource("8")
+size = Vector3(0.16, 0.04, 0.1)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike4Block" type="Node3D" parent="Props" unique_id=419387105]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.75, 0.6, 0)
+visible = false
+script = ExtResource("8")
+size = Vector3(1.3, 1.2, 0.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Bike5TyreF" type="Node3D" parent="Props" unique_id=1290701786]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.7, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.7, 0.08, 0.7)
+color = Color(0.09, 0.09, 0.11, 1)
+collide = false
+
+[node name="Bike5TyreR" type="Node3D" parent="Props" unique_id=346145099]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.8, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.7, 0.08, 0.7)
+color = Color(0.09, 0.09, 0.11, 1)
+collide = false
+
+[node name="Bike5RimF" type="Node3D" parent="Props" unique_id=1117741623]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.7, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.5, 0.09, 0.5)
+color = Color(0.52, 0.55, 0.6, 1)
+collide = false
+
+[node name="Bike5RimR" type="Node3D" parent="Props" unique_id=390710719]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.8, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.5, 0.09, 0.5)
+color = Color(0.52, 0.55, 0.6, 1)
+collide = false
+
+[node name="Bike5FSpoke0" type="Node3D" parent="Props" unique_id=770936717]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -0.63, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5FSpoke1" type="Node3D" parent="Props" unique_id=194804176]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -0.665, 0.4106218, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5FSpoke2" type="Node3D" parent="Props" unique_id=2138562456]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -0.735, 0.4106218, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5FSpoke3" type="Node3D" parent="Props" unique_id=1806819434]
+transform = Transform3D(3.2653618e-16, 1, 0, -1, 3.2653618e-16, 0, 0, 0, 1, -0.77, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5FSpoke4" type="Node3D" parent="Props" unique_id=585159505]
+transform = Transform3D(-0.8660254, 0.5, 0, -0.5, -0.8660254, 0, 0, 0, 1, -0.735, 0.28937823, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5FSpoke5" type="Node3D" parent="Props" unique_id=1720229563]
+transform = Transform3D(-0.8660254, -0.5, 0, 0.5, -0.8660254, 0, 0, 0, 1, -0.665, 0.28937823, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5RSpoke0" type="Node3D" parent="Props" unique_id=2032021567]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -1.73, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5RSpoke1" type="Node3D" parent="Props" unique_id=1768397034]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -1.765, 0.4106218, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5RSpoke2" type="Node3D" parent="Props" unique_id=1245150546]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -1.835, 0.4106218, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5RSpoke3" type="Node3D" parent="Props" unique_id=310543328]
+transform = Transform3D(3.2653618e-16, 1, 0, -1, 3.2653618e-16, 0, 0, 0, 1, -1.87, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5RSpoke4" type="Node3D" parent="Props" unique_id=446966842]
+transform = Transform3D(-0.8660254, 0.5, 0, -0.5, -0.8660254, 0, 0, 0, 1, -1.835, 0.28937823, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5RSpoke5" type="Node3D" parent="Props" unique_id=738200185]
+transform = Transform3D(-0.8660254, -0.5, 0, 0.5, -0.8660254, 0, 0, 0, 1, -1.765, 0.28937823, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5HubF" type="Node3D" parent="Props" unique_id=1180032736]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.7, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.12, 0.15, 0.12)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5HubR" type="Node3D" parent="Props" unique_id=622661805]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.8, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.12, 0.15, 0.12)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5Chainstay" type="Node3D" parent="Props" unique_id=52334393]
+transform = Transform3D(0.018864566, -0.999822, 0, 0.999822, 0.018864566, 0, 0, 0, 1, -1.8, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.5300943, 0.048)
+color = Color(0.24, 0.62, 0.4, 1)
+collide = false
+
+[node name="Bike5SeatStay" type="Node3D" parent="Props" unique_id=150019430]
+transform = Transform3D(0.8600547, -0.51020193, 0, 0.51020193, 0.8600547, 0, 0, 0, 1, -1.8, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.6860029, 0.048)
+color = Color(0.24, 0.62, 0.4, 1)
+collide = false
+
+[node name="Bike5SeatTube" type="Node3D" parent="Props" unique_id=753727180]
+transform = Transform3D(0.9550641, 0.2963992, 0, -0.2963992, 0.9550641, 0, 0, 0, 1, -1.27, 0.36, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.06, 0.6072891, 0.06)
+color = Color(0.78, 0.22, 0.2, 1)
+collide = false
+
+[node name="Bike5DownTube" type="Node3D" parent="Props" unique_id=1884247827]
+transform = Transform3D(0.70710677, -0.70710677, 0, 0.70710677, 0.70710677, 0, 0, 0, 1, -1.27, 0.36, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.06, 0.5939697, 0.06)
+color = Color(0.24, 0.62, 0.4, 1)
+collide = false
+
+[node name="Bike5TopTube" type="Node3D" parent="Props" unique_id=566723392]
+transform = Transform3D(0.09334071, -0.9956342, 0, 0.9956342, 0.09334071, 0, 0, 0, 1, -1.45, 0.94, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.054, 0.64280635, 0.054)
+color = Color(0.24, 0.62, 0.4, 1)
+collide = false
+
+[node name="Bike5HeadTube" type="Node3D" parent="Props" unique_id=1394739455]
+transform = Transform3D(0.9838699, -0.17888544, 0, 0.17888544, 0.9838699, 0, 0, 0, 1, -0.85, 0.78, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.066, 0.2236068, 0.066)
+color = Color(0.78, 0.22, 0.2, 1)
+collide = false
+
+[node name="Bike5Fork" type="Node3D" parent="Props" unique_id=1890446598]
+transform = Transform3D(0.94420016, 0.32937217, 0, -0.32937217, 0.94420016, 0, 0, 0, 1, -0.7, 0.35, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.4554119, 0.048)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5Stem" type="Node3D" parent="Props" unique_id=285483347]
+transform = Transform3D(0.9486833, -0.31622776, 0, 0.31622776, 0.9486833, 0, 0, 0, 1, -0.81, 1, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.06324555, 0.048)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5Handlebar" type="Node3D" parent="Props" unique_id=1828928458]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -0.79, 1.07, -0.23)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.05, 0.46, 0.05)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike5SeatPost" type="Node3D" parent="Props" unique_id=1382783182]
+transform = Transform3D(0.8320503, 0.5547002, 0, -0.5547002, 0.8320503, 0, 0, 0, 1, -1.45, 0.94, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.036, 0.072111025, 0.036)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5Seat" type="Node3D" parent="Props" unique_id=256640486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.49, 1, 0)
+script = ExtResource("8")
+size = Vector3(0.34, 0.06, 0.15)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike5Chainring" type="Node3D" parent="Props" unique_id=777328067]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -1.27, 0.36, 0)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.3, 0.3, 0.02)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike5PedalR" type="Node3D" parent="Props" unique_id=268629771]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.27, 0.2, 0.1)
+script = ExtResource("8")
+size = Vector3(0.16, 0.04, 0.1)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike5PedalF" type="Node3D" parent="Props" unique_id=581926640]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.27, 0.52, -0.12)
+script = ExtResource("8")
+size = Vector3(0.16, 0.04, 0.1)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike5Block" type="Node3D" parent="Props" unique_id=1793694888]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.25, 0.6, 0)
+visible = false
+script = ExtResource("8")
+size = Vector3(1.3, 1.2, 0.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Bike6TyreF" type="Node3D" parent="Props" unique_id=893887974]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.2, 0.35, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.7, 0.08, 0.7)
+color = Color(0.09, 0.09, 0.11, 1)
+collide = false
+
+[node name="Bike6TyreR" type="Node3D" parent="Props" unique_id=788009982]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.3, 0.35, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.7, 0.08, 0.7)
+color = Color(0.09, 0.09, 0.11, 1)
+collide = false
+
+[node name="Bike6RimF" type="Node3D" parent="Props" unique_id=1748412109]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.2, 0.35, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.5, 0.09, 0.5)
+color = Color(0.52, 0.55, 0.6, 1)
+collide = false
+
+[node name="Bike6RimR" type="Node3D" parent="Props" unique_id=1254494858]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.3, 0.35, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.5, 0.09, 0.5)
+color = Color(0.52, 0.55, 0.6, 1)
+collide = false
+
+[node name="Bike6FSpoke0" type="Node3D" parent="Props" unique_id=174490164]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -3.13, 0.35, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6FSpoke1" type="Node3D" parent="Props" unique_id=769372228]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -3.165, 0.4106218, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6FSpoke2" type="Node3D" parent="Props" unique_id=2023167296]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -3.235, 0.4106218, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6FSpoke3" type="Node3D" parent="Props" unique_id=321361318]
+transform = Transform3D(3.2653618e-16, 1, 0, -1, 3.2653618e-16, 0, 0, 0, 1, -3.27, 0.35, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6FSpoke4" type="Node3D" parent="Props" unique_id=1385455941]
+transform = Transform3D(-0.8660254, 0.5, 0, -0.5, -0.8660254, 0, 0, 0, 1, -3.235, 0.28937823, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6FSpoke5" type="Node3D" parent="Props" unique_id=2022601417]
+transform = Transform3D(-0.8660254, -0.5, 0, 0.5, -0.8660254, 0, 0, 0, 1, -3.165, 0.28937823, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6RSpoke0" type="Node3D" parent="Props" unique_id=849004630]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -4.23, 0.35, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6RSpoke1" type="Node3D" parent="Props" unique_id=1707890982]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -4.265, 0.4106218, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6RSpoke2" type="Node3D" parent="Props" unique_id=1045309841]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -4.335, 0.4106218, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6RSpoke3" type="Node3D" parent="Props" unique_id=2067535482]
+transform = Transform3D(3.2653618e-16, 1, 0, -1, 3.2653618e-16, 0, 0, 0, 1, -4.37, 0.35, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6RSpoke4" type="Node3D" parent="Props" unique_id=1483742775]
+transform = Transform3D(-0.8660254, 0.5, 0, -0.5, -0.8660254, 0, 0, 0, 1, -4.335, 0.28937823, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6RSpoke5" type="Node3D" parent="Props" unique_id=1139714669]
+transform = Transform3D(-0.8660254, -0.5, 0, 0.5, -0.8660254, 0, 0, 0, 1, -4.265, 0.28937823, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6HubF" type="Node3D" parent="Props" unique_id=1661342852]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.2, 0.35, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.12, 0.15, 0.12)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6HubR" type="Node3D" parent="Props" unique_id=335617472]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.3, 0.35, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.12, 0.15, 0.12)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6Chainstay" type="Node3D" parent="Props" unique_id=1853621832]
+transform = Transform3D(0.018864566, -0.999822, 0, 0.999822, 0.018864566, 0, 0, 0, 1, -4.3, 0.35, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.5300943, 0.048)
+color = Color(0.86, 0.62, 0.2, 1)
+collide = false
+
+[node name="Bike6SeatStay" type="Node3D" parent="Props" unique_id=1784921930]
+transform = Transform3D(0.8600547, -0.51020193, 0, 0.51020193, 0.8600547, 0, 0, 0, 1, -4.3, 0.35, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.6860029, 0.048)
+color = Color(0.86, 0.62, 0.2, 1)
+collide = false
+
+[node name="Bike6SeatTube" type="Node3D" parent="Props" unique_id=1956764684]
+transform = Transform3D(0.9550641, 0.2963992, 0, -0.2963992, 0.9550641, 0, 0, 0, 1, -3.77, 0.36, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.06, 0.6072891, 0.06)
+color = Color(0.78, 0.22, 0.2, 1)
+collide = false
+
+[node name="Bike6DownTube" type="Node3D" parent="Props" unique_id=378263242]
+transform = Transform3D(0.70710677, -0.70710677, 0, 0.70710677, 0.70710677, 0, 0, 0, 1, -3.77, 0.36, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.06, 0.5939697, 0.06)
+color = Color(0.86, 0.62, 0.2, 1)
+collide = false
+
+[node name="Bike6TopTube" type="Node3D" parent="Props" unique_id=660666372]
+transform = Transform3D(0.09334071, -0.9956342, 0, 0.9956342, 0.09334071, 0, 0, 0, 1, -3.95, 0.94, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.054, 0.64280635, 0.054)
+color = Color(0.86, 0.62, 0.2, 1)
+collide = false
+
+[node name="Bike6HeadTube" type="Node3D" parent="Props" unique_id=1030566179]
+transform = Transform3D(0.9838699, -0.17888544, 0, 0.17888544, 0.9838699, 0, 0, 0, 1, -3.35, 0.78, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.066, 0.2236068, 0.066)
+color = Color(0.78, 0.22, 0.2, 1)
+collide = false
+
+[node name="Bike6Fork" type="Node3D" parent="Props" unique_id=1117169321]
+transform = Transform3D(0.94420016, 0.32937217, 0, -0.32937217, 0.94420016, 0, 0, 0, 1, -3.2, 0.35, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.4554119, 0.048)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6Stem" type="Node3D" parent="Props" unique_id=480627568]
+transform = Transform3D(0.9486833, -0.31622776, 0, 0.31622776, 0.9486833, 0, 0, 0, 1, -3.31, 1, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.06324555, 0.048)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6Handlebar" type="Node3D" parent="Props" unique_id=196470554]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.29, 1.07, 2.27)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.05, 0.46, 0.05)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike6SeatPost" type="Node3D" parent="Props" unique_id=980598848]
+transform = Transform3D(0.8320503, 0.5547002, 0, -0.5547002, 0.8320503, 0, 0, 0, 1, -3.95, 0.94, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.036, 0.072111025, 0.036)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6Seat" type="Node3D" parent="Props" unique_id=880363107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.99, 1, 2.5)
+script = ExtResource("8")
+size = Vector3(0.34, 0.06, 0.15)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike6Chainring" type="Node3D" parent="Props" unique_id=2018380208]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.77, 0.36, 2.5)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.3, 0.3, 0.02)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike6PedalR" type="Node3D" parent="Props" unique_id=947386694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.77, 0.2, 2.6)
+script = ExtResource("8")
+size = Vector3(0.16, 0.04, 0.1)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike6PedalF" type="Node3D" parent="Props" unique_id=1167149391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.77, 0.52, 2.38)
+script = ExtResource("8")
+size = Vector3(0.16, 0.04, 0.1)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike6Block" type="Node3D" parent="Props" unique_id=1151368619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.75, 0.6, 2.5)
+visible = false
+script = ExtResource("8")
+size = Vector3(1.3, 1.2, 0.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Bike7TyreF" type="Node3D" parent="Props" unique_id=388733178]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.2, 0.35, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.7, 0.08, 0.7)
+color = Color(0.09, 0.09, 0.11, 1)
+collide = false
+
+[node name="Bike7TyreR" type="Node3D" parent="Props" unique_id=1090865384]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.3, 0.35, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.7, 0.08, 0.7)
+color = Color(0.09, 0.09, 0.11, 1)
+collide = false
+
+[node name="Bike7RimF" type="Node3D" parent="Props" unique_id=2054289624]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.2, 0.35, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.5, 0.09, 0.5)
+color = Color(0.52, 0.55, 0.6, 1)
+collide = false
+
+[node name="Bike7RimR" type="Node3D" parent="Props" unique_id=594832902]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.3, 0.35, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.5, 0.09, 0.5)
+color = Color(0.52, 0.55, 0.6, 1)
+collide = false
+
+[node name="Bike7FSpoke0" type="Node3D" parent="Props" unique_id=1443513890]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -3.13, 0.35, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7FSpoke1" type="Node3D" parent="Props" unique_id=1754301816]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -3.165, 0.4106218, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7FSpoke2" type="Node3D" parent="Props" unique_id=569985367]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -3.235, 0.4106218, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7FSpoke3" type="Node3D" parent="Props" unique_id=480258020]
+transform = Transform3D(3.2653618e-16, 1, 0, -1, 3.2653618e-16, 0, 0, 0, 1, -3.27, 0.35, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7FSpoke4" type="Node3D" parent="Props" unique_id=1033195414]
+transform = Transform3D(-0.8660254, 0.5, 0, -0.5, -0.8660254, 0, 0, 0, 1, -3.235, 0.28937823, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7FSpoke5" type="Node3D" parent="Props" unique_id=1256426580]
+transform = Transform3D(-0.8660254, -0.5, 0, 0.5, -0.8660254, 0, 0, 0, 1, -3.165, 0.28937823, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7RSpoke0" type="Node3D" parent="Props" unique_id=1025119965]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -4.23, 0.35, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7RSpoke1" type="Node3D" parent="Props" unique_id=612020915]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, -4.265, 0.4106218, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7RSpoke2" type="Node3D" parent="Props" unique_id=940866820]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -4.335, 0.4106218, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7RSpoke3" type="Node3D" parent="Props" unique_id=1170592625]
+transform = Transform3D(3.2653618e-16, 1, 0, -1, 3.2653618e-16, 0, 0, 0, 1, -4.37, 0.35, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7RSpoke4" type="Node3D" parent="Props" unique_id=35330975]
+transform = Transform3D(-0.8660254, 0.5, 0, -0.5, -0.8660254, 0, 0, 0, 1, -4.335, 0.28937823, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7RSpoke5" type="Node3D" parent="Props" unique_id=33156025]
+transform = Transform3D(-0.8660254, -0.5, 0, 0.5, -0.8660254, 0, 0, 0, 1, -4.265, 0.28937823, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.024, 0.17, 0.024)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7HubF" type="Node3D" parent="Props" unique_id=1501329229]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.2, 0.35, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.12, 0.15, 0.12)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7HubR" type="Node3D" parent="Props" unique_id=1531060206]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -4.3, 0.35, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.12, 0.15, 0.12)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7Chainstay" type="Node3D" parent="Props" unique_id=1642815180]
+transform = Transform3D(0.018864566, -0.999822, 0, 0.999822, 0.018864566, 0, 0, 0, 1, -4.3, 0.35, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.5300943, 0.048)
+color = Color(0.3, 0.58, 0.86, 1)
+collide = false
+
+[node name="Bike7SeatStay" type="Node3D" parent="Props" unique_id=859678920]
+transform = Transform3D(0.8600547, -0.51020193, 0, 0.51020193, 0.8600547, 0, 0, 0, 1, -4.3, 0.35, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.6860029, 0.048)
+color = Color(0.3, 0.58, 0.86, 1)
+collide = false
+
+[node name="Bike7SeatTube" type="Node3D" parent="Props" unique_id=1013827639]
+transform = Transform3D(0.9550641, 0.2963992, 0, -0.2963992, 0.9550641, 0, 0, 0, 1, -3.77, 0.36, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.06, 0.6072891, 0.06)
+color = Color(0.78, 0.22, 0.2, 1)
+collide = false
+
+[node name="Bike7DownTube" type="Node3D" parent="Props" unique_id=1896542952]
+transform = Transform3D(0.70710677, -0.70710677, 0, 0.70710677, 0.70710677, 0, 0, 0, 1, -3.77, 0.36, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.06, 0.5939697, 0.06)
+color = Color(0.3, 0.58, 0.86, 1)
+collide = false
+
+[node name="Bike7TopTube" type="Node3D" parent="Props" unique_id=292035337]
+transform = Transform3D(0.09334071, -0.9956342, 0, 0.9956342, 0.09334071, 0, 0, 0, 1, -3.95, 0.94, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.054, 0.64280635, 0.054)
+color = Color(0.3, 0.58, 0.86, 1)
+collide = false
+
+[node name="Bike7HeadTube" type="Node3D" parent="Props" unique_id=983840342]
+transform = Transform3D(0.9838699, -0.17888544, 0, 0.17888544, 0.9838699, 0, 0, 0, 1, -3.35, 0.78, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.066, 0.2236068, 0.066)
+color = Color(0.78, 0.22, 0.2, 1)
+collide = false
+
+[node name="Bike7Fork" type="Node3D" parent="Props" unique_id=2017189872]
+transform = Transform3D(0.94420016, 0.32937217, 0, -0.32937217, 0.94420016, 0, 0, 0, 1, -3.2, 0.35, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.4554119, 0.048)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7Stem" type="Node3D" parent="Props" unique_id=408584251]
+transform = Transform3D(0.9486833, -0.31622776, 0, 0.31622776, 0.9486833, 0, 0, 0, 1, -3.31, 1, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.048, 0.06324555, 0.048)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7Handlebar" type="Node3D" parent="Props" unique_id=823445884]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.29, 1.07, 3.52)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.05, 0.46, 0.05)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike7SeatPost" type="Node3D" parent="Props" unique_id=1882314701]
+transform = Transform3D(0.8320503, 0.5547002, 0, -0.5547002, 0.8320503, 0, 0, 0, 1, -3.95, 0.94, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.036, 0.072111025, 0.036)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7Seat" type="Node3D" parent="Props" unique_id=715411716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.99, 1, 3.75)
+script = ExtResource("8")
+size = Vector3(0.34, 0.06, 0.15)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike7Chainring" type="Node3D" parent="Props" unique_id=2052766722]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, -3.77, 0.36, 3.75)
+script = ExtResource("8")
+shape = 1
+size = Vector3(0.3, 0.3, 0.02)
+color = Color(0.74, 0.76, 0.8, 1)
+collide = false
+
+[node name="Bike7PedalR" type="Node3D" parent="Props" unique_id=1337201555]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.77, 0.2, 3.85)
+script = ExtResource("8")
+size = Vector3(0.16, 0.04, 0.1)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike7PedalF" type="Node3D" parent="Props" unique_id=1100444524]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.77, 0.52, 3.63)
+script = ExtResource("8")
+size = Vector3(0.16, 0.04, 0.1)
+color = Color(0.16, 0.17, 0.21, 1)
+collide = false
+
+[node name="Bike7Block" type="Node3D" parent="Props" unique_id=2100816284]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.75, 0.6, 3.75)
+visible = false
+script = ExtResource("8")
+size = Vector3(1.3, 1.2, 0.6)
+color = Color(0, 0, 0, 1)
+
+[node name="Crates" type="Node3D" parent="Props" unique_id=1302689683]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.25, 0, 0)
+script = ExtResource("7")
+model = "furniture/cardboardBoxClosed"
+model_scale = 2.6
+
+[node name="Plant" type="Node3D" parent="Props" unique_id=1775482050]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.75, 0, 1.25)
+script = ExtResource("7")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "plant"
+model_scale = 0.65
+
+[node name="CratesS" type="Node3D" parent="Props" unique_id=1799362162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 3.75)
+script = ExtResource("7")
+model = "furniture/cardboardBoxClosed"
+model_scale = 2.6
+
+[node name="WindowLight" type="Node3D" parent="." unique_id=173033152]
+transform = Transform3D(-0.9486833, 0.1911759, -0.25189635, 0, 0.79656625, 0.60455126, 0.31622776, 0.5735277, -0.7556891, 1.2, 1.75, -4.125)
+script = ExtResource("9")
+cookie = ExtResource("4")
+win_size = Vector2(1.8, 1.2)
+length = 12.0
+energy = 9.0
+spot_angle = 38.0
+track_period_energy = true
+
+[node name="Lamp0" type="OmniLight3D" parent="." unique_id=1641675820]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 3, 0)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 0.9
+light_size = 0.5
+shadow_enabled = true
+omni_range = 11.0
+
+[node name="Lamp1" type="OmniLight3D" parent="." unique_id=627939109]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3, -0.5)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 0.8
+light_size = 0.5
+shadow_enabled = true
+omni_range = 10.0
+
+[node name="NPC_BikeClerk" parent="." unique_id=305260872 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.45, 0, -2.5)
+npc_name = "Clerk"
+sprite_sheet = ExtResource("11")
+lines = PackedStringArray("Hi! Welcome to our BIKE SHOP.", "Have we got just the BIKE for\nyou!", "Sorry! You can\'t afford it!")
+action = 2
+start_facing = 1
+metadata/shop = "bike_shop"
+
+[node name="NPC_BikeWoman" parent="." unique_id=477537534 instance=ExtResource("10")]
+npc_name = "Woman"
+sprite_sheet = ExtResource("12")
+lines = PackedStringArray("A plain city bike is good enough\nfor me.", "After all, you can\'t put a shopping\nbasket on a mountain bike.")
+
+[node name="NPC_BikeYoungster" parent="." unique_id=175028184 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 2.5)
+npc_name = "Youngster"
+sprite_sheet = ExtResource("13")
+lines = PackedStringArray("These bikes are cool, but they\'re\nway expensive!")
+start_facing = 1
+
+[node name="BikeSign0" type="Node3D" parent="." unique_id=726224573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.75, 0, -2.025)
+script = ExtResource("14")
+title = "Bicycle"
+lines = PackedStringArray("A shiny new BICYCLE!")
+model = ""
+model_scale = 1.0
+
+[node name="BikeSign1" type="Node3D" parent="." unique_id=434525436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.25, 0, -2.025)
+script = ExtResource("14")
+title = "Bicycle"
+lines = PackedStringArray("A shiny new BICYCLE!")
+model = ""
+model_scale = 1.0
+
+[node name="BikeSign2" type="Node3D" parent="." unique_id=1857424612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -0.775)
+script = ExtResource("14")
+title = "Bicycle"
+lines = PackedStringArray("A shiny new BICYCLE!")
+model = ""
+model_scale = 1.0
+
+[node name="BikeSign3" type="Node3D" parent="." unique_id=1350175566]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.25, 0, -0.775)
+script = ExtResource("14")
+title = "Bicycle"
+lines = PackedStringArray("A shiny new BICYCLE!")
+model = ""
+model_scale = 1.0
+
+[node name="BikeSign4" type="Node3D" parent="." unique_id=743393684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.75, 0, 0.475)
+script = ExtResource("14")
+title = "Bicycle"
+lines = PackedStringArray("A shiny new BICYCLE!")
+model = ""
+model_scale = 1.0
+
+[node name="BikeSign5" type="Node3D" parent="." unique_id=867176747]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.25, 0, 0.475)
+script = ExtResource("14")
+title = "Bicycle"
+lines = PackedStringArray("A shiny new BICYCLE!")
+model = ""
+model_scale = 1.0
+
+[node name="BikeSign6" type="Node3D" parent="." unique_id=936738197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.75, 0, 2.975)
+script = ExtResource("14")
+title = "Bicycle"
+lines = PackedStringArray("A shiny new BICYCLE!")
+model = ""
+model_scale = 1.0
+
+[node name="BikeSign7" type="Node3D" parent="." unique_id=297378457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.75, 0, 4.225)
+script = ExtResource("14")
+title = "Bicycle"
+lines = PackedStringArray("A shiny new BICYCLE!")
+model = ""
+model_scale = 1.0
+
+[node name="ce_bike_in" type="Marker3D" parent="." unique_id=1177620214]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.475)
+script = ExtResource("15")
+facing = 3
+
+[node name="ExitDoor" parent="." unique_id=1041319223 instance=ExtResource("16")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5.775)
+target_scene = "res://scenes/world/overworld.tscn"
+target_spawn = "ce_bike_door"

@@ -1,0 +1,258 @@
+{
+ "1f": [
+  {
+   "id": "1f_north_hall",
+   "kind": "battle",
+   "rect": [
+    4.5,
+    -12.6,
+    13.5,
+    -3.6
+   ],
+   "trainer": "rock_tunnel_ashton",
+   "poi": "crystal"
+  },
+  {
+   "id": "1f_west_hall",
+   "kind": "battle",
+   "rect": [
+    -20.7,
+    -13.5,
+    -11.7,
+    -4.5
+   ],
+   "trainer": "rock_tunnel_lenny",
+   "poi": "stalagmite"
+  },
+  {
+   "id": "1f_west_low",
+   "kind": "battle",
+   "rect": [
+    -20.7,
+    -4.5,
+    -11.7,
+    4.5
+   ],
+   "trainer": "rock_tunnel_oliver",
+   "poi": "mushroom"
+  },
+  {
+   "id": "1f_works",
+   "kind": "battle",
+   "rect": [
+    -11.7,
+    -4.5,
+    -2.7,
+    4.5
+   ],
+   "trainer": "rock_tunnel_lucas",
+   "poi": ""
+  },
+  {
+   "id": "1f_exit_yard",
+   "kind": "battle",
+   "rect": [
+    -11.7,
+    6.3,
+    -2.7,
+    15.3
+   ],
+   "trainer": "",
+   "poi": "stalagmite"
+  },
+  {
+   "id": "1f_south_hall",
+   "kind": "battle",
+   "rect": [
+    -2.7,
+    7.2,
+    6.3,
+    16.2
+   ],
+   "trainer": "rock_tunnel_dana",
+   "poi": "pool"
+  },
+  {
+   "id": "1f_middle",
+   "kind": "battle",
+   "rect": [
+    2.7,
+    -1.8,
+    11.7,
+    7.2
+   ],
+   "trainer": "rock_tunnel_ariana",
+   "poi": "crystal"
+  },
+  {
+   "id": "1f_east",
+   "kind": "battle",
+   "rect": [
+    13.5,
+    1.8,
+    20.7,
+    10.8
+   ],
+   "trainer": "rock_tunnel_leah",
+   "poi": "mushroom"
+  },
+  {
+   "id": "1f_adit",
+   "kind": "pocket",
+   "rect": [
+    -19.8,
+    10.8,
+    -11.7,
+    14.4
+   ],
+   "trainer": "",
+   "poi": ""
+  },
+  {
+   "id": "1f_north_mouth",
+   "kind": "exit",
+   "rect": [
+    16.2,
+    -4.5,
+    18.9,
+    -2.7
+   ],
+   "trainer": "",
+   "poi": ""
+  },
+  {
+   "id": "1f_south_mouth",
+   "kind": "exit",
+   "rect": [
+    -6.3,
+    16.2,
+    -3.6,
+    18.0
+   ],
+   "trainer": "",
+   "poi": ""
+  }
+ ],
+ "b1f": [
+  {
+   "id": "b1f_nw",
+   "kind": "battle",
+   "rect": [
+    -25.2,
+    -17.1,
+    -16.2,
+    -8.1
+   ],
+   "trainer": "rock_tunnel_cooper",
+   "poi": "stalagmite"
+  },
+  {
+   "id": "b1f_west",
+   "kind": "battle",
+   "rect": [
+    -27.0,
+    -8.1,
+    -18.0,
+    0.9
+   ],
+   "trainer": "rock_tunnel_dudley",
+   "poi": "mushroom"
+  },
+  {
+   "id": "b1f_low_hall",
+   "kind": "battle",
+   "rect": [
+    -18.9,
+    -3.6,
+    -9.9,
+    5.4
+   ],
+   "trainer": "rock_tunnel_sofia",
+   "poi": "pool"
+  },
+  {
+   "id": "b1f_north_hall",
+   "kind": "battle",
+   "rect": [
+    -14.4,
+    -16.2,
+    -5.4,
+    -7.2
+   ],
+   "trainer": "",
+   "poi": "crystal"
+  },
+  {
+   "id": "b1f_ring",
+   "kind": "battle",
+   "rect": [
+    3.6,
+    -17.1,
+    12.6,
+    -8.1
+   ],
+   "trainer": "rock_tunnel_eric",
+   "poi": "stalagmite"
+  },
+  {
+   "id": "b1f_gallery_e",
+   "kind": "battle",
+   "rect": [
+    6.3,
+    -8.1,
+    15.3,
+    0.9
+   ],
+   "trainer": "rock_tunnel_allen",
+   "poi": "crystal"
+  },
+  {
+   "id": "b1f_gallery_w",
+   "kind": "battle",
+   "rect": [
+    -8.1,
+    1.8,
+    0.9,
+    10.8
+   ],
+   "trainer": "rock_tunnel_steve",
+   "poi": "mushroom"
+  },
+  {
+   "id": "b1f_south",
+   "kind": "battle",
+   "rect": [
+    -17.1,
+    10.8,
+    -9.0,
+    17.1
+   ],
+   "trainer": "rock_tunnel_martha",
+   "poi": "pool"
+  },
+  {
+   "id": "b1f_cutting",
+   "kind": "battle",
+   "rect": [
+    2.7,
+    8.1,
+    11.7,
+    17.1
+   ],
+   "trainer": "rock_tunnel_winston",
+   "poi": "fossil"
+  },
+  {
+   "id": "b1f_foreman",
+   "kind": "boss",
+   "rect": [
+    18.9,
+    3.6,
+    27.0,
+    14.4
+   ],
+   "trainer": "",
+   "poi": ""
+  }
+ ]
+}

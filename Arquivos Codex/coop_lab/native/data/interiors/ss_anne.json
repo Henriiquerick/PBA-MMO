@@ -1,0 +1,466 @@
+{
+ "town": "ss_anne",
+ "scene": "res://scenes/interiors/ss_anne_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "SSAnne1F",
+   "scene": "res://scenes/interiors/ss_anne/SSAnne1F.tscn",
+   "rect": [
+    -15.5,
+    -10.5,
+    31.0,
+    21.0
+   ],
+   "spawns": [
+    "ssa_1f_in",
+    "ssa_1f_r1_back",
+    "ssa_1f_r2_back",
+    "ssa_1f_r3_back",
+    "ssa_1f_r4_back",
+    "ssa_1f_r5_back",
+    "ssa_1f_r6_back",
+    "ssa_1f_r7_back",
+    "ssa_1f_fromkitchen",
+    "ssa_1f_from2f",
+    "ssa_1f_fromb1f"
+   ],
+   "next": [
+    "SSAnne1FCabin1",
+    "SSAnne1FCabin2",
+    "SSAnne1FCabin3",
+    "SSAnne1FCabin4",
+    "SSAnne1FCabin5",
+    "SSAnne1FCabin6",
+    "SSAnne1FCabin7",
+    "SSAnneKitchen",
+    "SSAnne2F",
+    "SSAnneB1F"
+   ]
+  },
+  {
+   "node": "SSAnne1FCabin1",
+   "scene": "res://scenes/interiors/ss_anne/SSAnne1FCabin1.tscn",
+   "rect": [
+    53.0,
+    -4.0,
+    6,
+    8
+   ],
+   "spawns": [
+    "ssa_1f_r1_in"
+   ],
+   "next": [
+    "SSAnne1F"
+   ]
+  },
+  {
+   "node": "SSAnne1FCabin2",
+   "scene": "res://scenes/interiors/ss_anne/SSAnne1FCabin2.tscn",
+   "rect": [
+    109.0,
+    -4.0,
+    6,
+    8
+   ],
+   "spawns": [
+    "ssa_1f_r2_in"
+   ],
+   "next": [
+    "SSAnne1F"
+   ]
+  },
+  {
+   "node": "SSAnne1FCabin3",
+   "scene": "res://scenes/interiors/ss_anne/SSAnne1FCabin3.tscn",
+   "rect": [
+    165.0,
+    -4.0,
+    6,
+    8
+   ],
+   "spawns": [
+    "ssa_1f_r3_in"
+   ],
+   "next": [
+    "SSAnne1F"
+   ]
+  },
+  {
+   "node": "SSAnne1FCabin4",
+   "scene": "res://scenes/interiors/ss_anne/SSAnne1FCabin4.tscn",
+   "rect": [
+    221.0,
+    -4.0,
+    6,
+    8
+   ],
+   "spawns": [
+    "ssa_1f_r4_in"
+   ],
+   "next": [
+    "SSAnne1F"
+   ]
+  },
+  {
+   "node": "SSAnne1FCabin5",
+   "scene": "res://scenes/interiors/ss_anne/SSAnne1FCabin5.tscn",
+   "rect": [
+    277.0,
+    -4.0,
+    6,
+    8
+   ],
+   "spawns": [
+    "ssa_1f_r5_in"
+   ],
+   "next": [
+    "SSAnne1F"
+   ]
+  },
+  {
+   "node": "SSAnne1FCabin6",
+   "scene": "res://scenes/interiors/ss_anne/SSAnne1FCabin6.tscn",
+   "rect": [
+    333.0,
+    -4.0,
+    6,
+    8
+   ],
+   "spawns": [
+    "ssa_1f_r6_in"
+   ],
+   "next": [
+    "SSAnne1F"
+   ]
+  },
+  {
+   "node": "SSAnne1FCabin7",
+   "scene": "res://scenes/interiors/ss_anne/SSAnne1FCabin7.tscn",
+   "rect": [
+    389.0,
+    -4.0,
+    6,
+    8
+   ],
+   "spawns": [
+    "ssa_1f_r7_in"
+   ],
+   "next": [
+    "SSAnne1F"
+   ]
+  },
+  {
+   "node": "SSAnne2F",
+   "scene": "res://scenes/interiors/ss_anne/SSAnne2F.tscn",
+   "rect": [
+    431.0,
+    -8.0,
+    34.0,
+    16.0
+   ],
+   "spawns": [
+    "ssa_2f_in",
+    "ssa_2f_r1_back",
+    "ssa_2f_r2_back",
+    "ssa_2f_r3_back",
+    "ssa_2f_r4_back",
+    "ssa_2f_r5_back",
+    "ssa_2f_r6_back",
+    "ssa_2f_from3f",
+    "ssa_2f_fromcaptain"
+   ],
+   "next": [
+    "SSAnne2FCabin1",
+    "SSAnne2FCabin2",
+    "SSAnne2FCabin3",
+    "SSAnne2FCabin4",
+    "SSAnne2FCabin5",
+    "SSAnne2FCabin6",
+    "SSAnne3F",
+    "SSAnneCaptain",
+    "SSAnne1F"
+   ]
+  },
+  {
+   "node": "SSAnne2FCabin1",
+   "scene": "res://scenes/interiors/ss_anne/SSAnne2FCabin1.tscn",
+   "rect": [
+    501.0,
+    -4.5,
+    6,
+    9
+   ],
+   "spawns": [
+    "ssa_2f_r1_in"
+   ],
+   "next": [
+    "SSAnne2F"
+   ]
+  },
+  {
+   "node": "SSAnne2FCabin2",
+   "scene": "res://scenes/interiors/ss_anne/SSAnne2FCabin2.tscn",
+   "rect": [
+    557.0,
+    -4.5,
+    6,
+    9
+   ],
+   "spawns": [
+    "ssa_2f_r2_in"
+   ],
+   "next": [
+    "SSAnne2F"
+   ]
+  },
+  {
+   "node": "SSAnne2FCabin3",
+   "scene": "res://scenes/interiors/ss_anne/SSAnne2FCabin3.tscn",
+   "rect": [
+    613.0,
+    -4.5,
+    6,
+    9
+   ],
+   "spawns": [
+    "ssa_2f_r3_in"
+   ],
+   "next": [
+    "SSAnne2F"
+   ]
+  },
+  {
+   "node": "SSAnne2FCabin4",
+   "scene": "res://scenes/interiors/ss_anne/SSAnne2FCabin4.tscn",
+   "rect": [
+    669.0,
+    -4.5,
+    6,
+    9
+   ],
+   "spawns": [
+    "ssa_2f_r4_in"
+   ],
+   "next": [
+    "SSAnne2F"
+   ]
+  },
+  {
+   "node": "SSAnne2FCabin5",
+   "scene": "res://scenes/interiors/ss_anne/SSAnne2FCabin5.tscn",
+   "rect": [
+    725.0,
+    -4.5,
+    6,
+    9
+   ],
+   "spawns": [
+    "ssa_2f_r5_in"
+   ],
+   "next": [
+    "SSAnne2F"
+   ]
+  },
+  {
+   "node": "SSAnne2FCabin6",
+   "scene": "res://scenes/interiors/ss_anne/SSAnne2FCabin6.tscn",
+   "rect": [
+    781.0,
+    -4.5,
+    6,
+    9
+   ],
+   "spawns": [
+    "ssa_2f_r6_in"
+   ],
+   "next": [
+    "SSAnne2F"
+   ]
+  },
+  {
+   "node": "SSAnne3F",
+   "scene": "res://scenes/interiors/ss_anne/SSAnne3F.tscn",
+   "rect": [
+    829.0,
+    -3.5,
+    22.0,
+    7.0
+   ],
+   "spawns": [
+    "ssa_3f_in",
+    "ssa_3f_fromdeck"
+   ],
+   "next": [
+    "SSAnneDeck",
+    "SSAnne2F"
+   ]
+  },
+  {
+   "node": "SSAnneDeck",
+   "scene": "res://scenes/interiors/ss_anne/SSAnneDeck.tscn",
+   "rect": [
+    884.0,
+    -9.5,
+    24.0,
+    19.0
+   ],
+   "spawns": [
+    "ssa_deck_in"
+   ],
+   "next": [
+    "SSAnne3F"
+   ]
+  },
+  {
+   "node": "SSAnneB1F",
+   "scene": "res://scenes/interiors/ss_anne/SSAnneB1F.tscn",
+   "rect": [
+    940.5,
+    -3.5,
+    23.0,
+    7.0
+   ],
+   "spawns": [
+    "ssa_b1f_in",
+    "ssa_b1f_r1_back",
+    "ssa_b1f_r2_back",
+    "ssa_b1f_r3_back",
+    "ssa_b1f_r4_back",
+    "ssa_b1f_r5_back",
+    "ssa_b1f_fromcargo"
+   ],
+   "next": [
+    "SSAnneB1FCabin1",
+    "SSAnneB1FCabin2",
+    "SSAnneB1FCabin3",
+    "SSAnneB1FCabin4",
+    "SSAnneB1FCabin5",
+    "SSAnneCargoHold",
+    "SSAnne1F"
+   ]
+  },
+  {
+   "node": "SSAnneB1FCabin1",
+   "scene": "res://scenes/interiors/ss_anne/SSAnneB1FCabin1.tscn",
+   "rect": [
+    1005.0,
+    -4.5,
+    6,
+    9
+   ],
+   "spawns": [
+    "ssa_b1f_r1_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "SSAnneB1FCabin2",
+   "scene": "res://scenes/interiors/ss_anne/SSAnneB1FCabin2.tscn",
+   "rect": [
+    1061.0,
+    -4.5,
+    6,
+    9
+   ],
+   "spawns": [
+    "ssa_b1f_r2_in"
+   ],
+   "next": [
+    "SSAnneB1F"
+   ]
+  },
+  {
+   "node": "SSAnneB1FCabin3",
+   "scene": "res://scenes/interiors/ss_anne/SSAnneB1FCabin3.tscn",
+   "rect": [
+    1117.0,
+    -4.5,
+    6,
+    9
+   ],
+   "spawns": [
+    "ssa_b1f_r3_in"
+   ],
+   "next": [
+    "SSAnneB1F"
+   ]
+  },
+  {
+   "node": "SSAnneB1FCabin4",
+   "scene": "res://scenes/interiors/ss_anne/SSAnneB1FCabin4.tscn",
+   "rect": [
+    1173.0,
+    -4.5,
+    6,
+    9
+   ],
+   "spawns": [
+    "ssa_b1f_r4_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "SSAnneB1FCabin5",
+   "scene": "res://scenes/interiors/ss_anne/SSAnneB1FCabin5.tscn",
+   "rect": [
+    1229.0,
+    -4.5,
+    6,
+    9
+   ],
+   "spawns": [
+    "ssa_b1f_r5_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "SSAnneKitchen",
+   "scene": "res://scenes/interiors/ss_anne/SSAnneKitchen.tscn",
+   "rect": [
+    1280.0,
+    -7.0,
+    16.0,
+    14.0
+   ],
+   "spawns": [
+    "ssa_kitchen_in"
+   ],
+   "next": [
+    "SSAnne1F"
+   ]
+  },
+  {
+   "node": "SSAnneCaptain",
+   "scene": "res://scenes/interiors/ss_anne/SSAnneCaptain.tscn",
+   "rect": [
+    1339.5,
+    -5.0,
+    9.0,
+    10.0
+   ],
+   "spawns": [
+    "ssa_captain_in"
+   ],
+   "next": [
+    "SSAnne2F"
+   ]
+  },
+  {
+   "node": "SSAnneCargoHold",
+   "scene": "res://scenes/interiors/ss_anne/SSAnneCargoHold.tscn",
+   "rect": [
+    1387.0,
+    -11.5,
+    26.0,
+    23.0
+   ],
+   "spawns": [
+    "ssa_cargo_in"
+   ],
+   "next": [
+    "SSAnneB1F"
+   ]
+  }
+ ]
+}

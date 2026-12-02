@@ -1,0 +1,63 @@
+{
+ "town": "seafoam",
+ "scene": "res://scenes/interiors/seafoam_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "SeafoamEast",
+   "scene": "res://scenes/interiors/seafoam/SeafoamEast.tscn",
+   "rect": [
+    -6.3,
+    -4.05,
+    12.6,
+    8.1
+   ],
+   "spawns": [
+    "sf_east_in",
+    "sf_east_up"
+   ],
+   "next": [
+    "SeafoamLake"
+   ],
+   "field": "rock"
+  },
+  {
+   "node": "SeafoamLake",
+   "scene": "res://scenes/interiors/seafoam/SeafoamLake.tscn",
+   "rect": [
+    32.6,
+    -15.3,
+    46.800000000000004,
+    30.6
+   ],
+   "spawns": [
+    "sf_east_stair",
+    "sf_east_stair",
+    "sf_west_stair"
+   ],
+   "next": [
+    "SeafoamEast",
+    "SeafoamWest"
+   ],
+   "field": "rock"
+  },
+  {
+   "node": "SeafoamWest",
+   "scene": "res://scenes/interiors/seafoam/SeafoamWest.tscn",
+   "rect": [
+    105.7,
+    -4.05,
+    12.6,
+    8.1
+   ],
+   "spawns": [
+    "sf_west_in",
+    "sf_west_up"
+   ],
+   "next": [
+    "SeafoamLake"
+   ],
+   "field": "rock"
+  }
+ ]
+}

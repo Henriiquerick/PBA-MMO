@@ -1,0 +1,165 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://m7wldfr8fec3" path="res://scripts/room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://53aud63kbbr3" path="res://assets/textures/interior/floor_wood.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cljtape4sbnaj" path="res://assets/textures/interior/wallpaper_cream.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://b67vwqwmm27as" path="res://assets/textures/window_mask.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cthkjov7j0sx8" path="res://assets/textures/interior/window_view.png" id="5"]
+[ext_resource type="Script" uid="uid://d1l5p7hown3so" path="res://scripts/interiors/prop_model.gd" id="6"]
+[ext_resource type="Script" uid="uid://bb4cnwqjekehv" path="res://scripts/prop.gd" id="7"]
+[ext_resource type="Script" uid="uid://bgexylkbqb5a4" path="res://scripts/interiors/window_light.gd" id="8"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="9"]
+[ext_resource type="Texture2D" uid="uid://cnqf781ybynr0" path="res://assets/sprites/npc_kid.png" id="10"]
+[ext_resource type="PackedScene" path="res://scenes/creature.tscn" id="11"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="13"]
+
+[node name="SSAnneB1FCabin5" type="Node3D" unique_id=1090322434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1232, 0, 0)
+metadata/music = "music/indoors"
+
+[node name="Room" type="Node3D" parent="." unique_id=1168828861]
+script = ExtResource("1")
+size = Vector2(6, 9)
+floor_texture = ExtResource("2")
+floor_tint = Color(0.95, 0.72, 0.42, 1)
+wall_texture = ExtResource("3")
+exit_width = 0.0
+window_side = 1
+window_offset = 1.0
+window_size = Vector2(0.8, 0.8)
+window_y = 1.7
+window_mask = ExtResource("4")
+window_view = ExtResource("5")
+wainscot_height = 0.95
+wainscot_color = Color(0.45, 0.34, 0.26, 1)
+
+[node name="Props" type="Node3D" parent="." unique_id=1184309349]
+
+[node name="CabinWindow" type="Node3D" parent="Props" unique_id=1173890751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1, -4.41)
+script = ExtResource("6")
+base = "res://assets/models/ship_kit/"
+model = "window03"
+model_scale = 1.2
+collide = false
+
+[node name="CabinArt" type="Node3D" parent="Props" unique_id=1207293383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.93, 1.3, 0.3)
+script = ExtResource("6")
+base = "res://assets/models/ship_kit/"
+model = "royal_art"
+rot = -90.0
+collide = false
+
+[node name="BunkLower" type="Node3D" parent="Props" unique_id=1444434303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.25, 0, -2.95)
+script = ExtResource("6")
+base = "res://assets/models/ship_kit/"
+model = "bed01"
+model_scale = 1.05
+
+[node name="BunkUpper" type="Node3D" parent="Props" unique_id=1013377503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.25, 1.15, -2.95)
+script = ExtResource("6")
+base = "res://assets/models/ship_kit/"
+model = "bed01"
+model_scale = 1.05
+collide = false
+
+[node name="BunkPost0" type="Node3D" parent="Props" unique_id=493198342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.95, 0, -3.93)
+script = ExtResource("7")
+size = Vector3(0.07, 2.05, 0.07)
+color = Color(0.42, 0.3, 0.22, 1)
+collide = false
+
+[node name="BunkPost1" type="Node3D" parent="Props" unique_id=1627184131]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.55, 0, -3.93)
+script = ExtResource("7")
+size = Vector3(0.07, 2.05, 0.07)
+color = Color(0.42, 0.3, 0.22, 1)
+collide = false
+
+[node name="BunkPost2" type="Node3D" parent="Props" unique_id=442776059]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.95, 0, -1.97)
+script = ExtResource("7")
+size = Vector3(0.07, 2.05, 0.07)
+color = Color(0.42, 0.3, 0.22, 1)
+collide = false
+
+[node name="BunkPost3" type="Node3D" parent="Props" unique_id=1264341867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.55, 0, -1.97)
+script = ExtResource("7")
+size = Vector3(0.07, 2.05, 0.07)
+color = Color(0.42, 0.3, 0.22, 1)
+collide = false
+
+[node name="Bed2" type="Node3D" parent="Props" unique_id=837128253]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 0, -2.95)
+script = ExtResource("6")
+base = "res://assets/models/ship_kit/"
+model = "bed01"
+model_scale = 1.15
+
+[node name="Chair" type="Node3D" parent="Props" unique_id=747960460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 0, -0.6)
+script = ExtResource("6")
+base = "res://assets/models/ship_kit/"
+model = "chair02"
+rot = -90.0
+model_scale = 1.1
+
+[node name="Doormat" type="Node3D" parent="Props" unique_id=478631714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 3.6)
+script = ExtResource("7")
+size = Vector3(1, 0.03, 0.7)
+color = Color(0.55, 0.24, 0.2, 1)
+collide = false
+
+[node name="Plant" type="Node3D" parent="Props" unique_id=835672505]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4, 0, -3.5)
+script = ExtResource("6")
+base = "res://assets/models/ship_kit/"
+model = "plant01"
+model_scale = 0.9
+
+[node name="WindowLight" type="Node3D" parent="." unique_id=1642198982]
+transform = Transform3D(-0.9486833, 0.1911759, -0.25189635, 0, 0.79656625, 0.60455126, 0.31622776, 0.5735277, -0.7556891, 1, 1.7, -4.25)
+script = ExtResource("8")
+cookie = ExtResource("4")
+win_size = Vector2(0.8, 0.8)
+length = 12.0
+energy = 7.0
+spot_angle = 38.0
+
+[node name="Lamp0" type="OmniLight3D" parent="." unique_id=548716078]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 0)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 0.6
+omni_range = 9.0
+
+[node name="NPC_MachokeBoy" parent="." unique_id=158064516 instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.6)
+npc_name = "Little Boy"
+sprite_sheet = ExtResource("10")
+lines = PackedStringArray("My buddy MACHOKE is super strong!", "He has enough STRENGTH to move\nbig rocks!")
+
+[node name="Machoke" parent="." unique_id=477228520 instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 0.6)
+species = "Machoke"
+level = 20
+move_speed = 1.2
+trainer_owned = true
+owner_name = "Little Boy"
+talk_lines = PackedStringArray("MACHOKE: Gwoh! Goggoh!")
+
+[node name="ssa_b1f_r5_in" type="Marker3D" parent="." unique_id=1716061642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 3.3)
+script = ExtResource("12")
+facing = 3
+
+[node name="ExitDoor" parent="." unique_id=1365743858 instance=ExtResource("13")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 4.2)
+target_scene = "res://scenes/interiors/ss_anne_interiors.tscn"
+target_spawn = "ssa_b1f_r5_back"

@@ -1,0 +1,80 @@
+{
+ "town": "volcano",
+ "scene": "res://scenes/interiors/volcano_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "VolcanoEntry",
+   "scene": "res://scenes/interiors/volcano/VolcanoEntry.tscn",
+   "rect": [
+    -15.3,
+    -13.5,
+    30.6,
+    27.0
+   ],
+   "spawns": [
+    "vc_in",
+    "vc_entry_from_gallery"
+   ],
+   "next": [
+    "VolcanoGallery"
+   ],
+   "field": "rock"
+  },
+  {
+   "node": "VolcanoGallery",
+   "scene": "res://scenes/interiors/volcano/VolcanoGallery.tscn",
+   "rect": [
+    38.9,
+    -12.6,
+    34.2,
+    25.2
+   ],
+   "spawns": [
+    "vc_gallery_in",
+    "vc_gallery_from_lava",
+    "vc_gallery_from_nook"
+   ],
+   "next": [
+    "VolcanoEntry",
+    "VolcanoLava",
+    "VolcanoNook"
+   ],
+   "field": "rock"
+  },
+  {
+   "node": "VolcanoNook",
+   "scene": "res://scenes/interiors/volcano/VolcanoNook.tscn",
+   "rect": [
+    105.7,
+    -4.5,
+    12.6,
+    9.0
+   ],
+   "spawns": [
+    "vc_nook_in"
+   ],
+   "next": [
+    "VolcanoGallery"
+   ],
+   "field": "rock"
+  },
+  {
+   "node": "VolcanoLava",
+   "scene": "res://scenes/interiors/volcano/VolcanoLava.tscn",
+   "rect": [
+    150.0,
+    -15.3,
+    36.0,
+    30.6
+   ],
+   "spawns": [
+    "vc_lava_in"
+   ],
+   "next": [
+    "VolcanoGallery"
+   ],
+   "field": "rock"
+  }
+ ]
+}

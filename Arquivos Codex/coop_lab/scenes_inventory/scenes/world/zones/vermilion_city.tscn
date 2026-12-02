@@ -1,0 +1,441 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cqrhwq541w4b0" path="res://scripts/world/zone.gd" id="1"]
+[ext_resource type="Script" uid="uid://dsrisntadms64" path="res://scripts/world/world_builder.gd" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="3"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="4"]
+[ext_resource type="Script" uid="uid://b3thag1pwxb7w" path="res://scripts/spawn_zone.gd" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://8vy80ugtrobf" path="res://assets/sprites/npc_woman.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://ccsf6wddmu3t3" path="res://assets/sprites/npc_oldman.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://bjoxmvp3rg336" path="res://assets/sprites/npc_fan_club_chairman.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://cbovfrjs1oaqm" path="res://assets/sprites/npc_hiker.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://cerermfgsa1w8" path="res://assets/sprites/npc_scientist.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://dbyn4wyv00e8i" path="res://assets/sprites/npc_clerk.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://fjd1f2xk3goa" path="res://assets/sprites/npc_balding_man.png" id="13"]
+[ext_resource type="Script" uid="uid://b8pbfuofvgbdq" path="res://scripts/world/pier_crew.gd" id="14"]
+[ext_resource type="Texture2D" uid="uid://dxd2mw0js4nud" path="res://assets/sprites/npc_worker.png" id="15"]
+[ext_resource type="Script" uid="uid://cfra8s1cw4euk" path="res://scripts/world/sign_post.gd" id="16"]
+[ext_resource type="Script" uid="uid://duiuago7coixe" path="res://scripts/world/item_pickup.gd" id="17"]
+[ext_resource type="Script" uid="uid://c2emrqjhvd58b" path="res://scripts/world/story_trigger.gd" id="18"]
+
+[node name="Zone_vermilion_city" type="Node3D" unique_id=1516519505]
+script = ExtResource("1")
+zone_id = "vermilion_city"
+display_name = "VERMILION CITY"
+
+[node name="World" type="Node3D" parent="." unique_id=649177018]
+script = ExtResource("2")
+map_file = "res://data/maps/vermilion_city.json"
+
+[node name="Doors" type="Node3D" parent="." unique_id=1290147823]
+
+[node name="Door_house1" parent="Doors" unique_id=203230040 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 446, 0, -95.848)
+target_scene = "res://scenes/interiors/vermilion_interiors.tscn"
+target_spawn = "vm_house1_in"
+
+[node name="house1_door" type="Marker3D" parent="Doors" unique_id=2016411512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 446, 0, -94.398)
+script = ExtResource("4")
+
+[node name="Door_pokecenter" parent="Doors" unique_id=644405946 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 452.5, 0, -95.849)
+target_scene = "res://scenes/interiors/vermilion_interiors.tscn"
+target_spawn = "vm_center_in"
+
+[node name="pokecenter_door" type="Marker3D" parent="Doors" unique_id=1240185310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 452.5, 0, -94.399)
+script = ExtResource("4")
+
+[node name="Door_house2" parent="Doors" unique_id=1238382859 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 460.5, 0, -95.848)
+target_scene = "res://scenes/interiors/vermilion_interiors.tscn"
+target_spawn = "vm_house2_in"
+
+[node name="house2_door" type="Marker3D" parent="Doors" unique_id=902736695]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 460.5, 0, -94.398)
+script = ExtResource("4")
+
+[node name="Door_house3" parent="Doors" unique_id=2083484875 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 468, 0, -95.848)
+target_scene = "res://scenes/interiors/vermilion_interiors.tscn"
+target_spawn = "vm_house3_in"
+
+[node name="house3_door" type="Marker3D" parent="Doors" unique_id=1501135097]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 468, 0, -94.398)
+script = ExtResource("4")
+
+[node name="Door_fan_club" parent="Doors" unique_id=653602001 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 448, 0, -83.851)
+target_scene = "res://scenes/interiors/vermilion_interiors.tscn"
+target_spawn = "vm_club_in"
+
+[node name="fan_club_door" type="Marker3D" parent="Doors" unique_id=1669995391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 448, 0, -82.401)
+script = ExtResource("4")
+
+[node name="Door_house4" parent="Doors" unique_id=1198242026 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 455, 0, -83.848)
+target_scene = "res://scenes/interiors/vermilion_interiors.tscn"
+target_spawn = "vm_house4_in"
+
+[node name="house4_door" type="Marker3D" parent="Doors" unique_id=571328018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 455, 0, -82.398)
+script = ExtResource("4")
+
+[node name="Door_pokemart" parent="Doors" unique_id=1835790981 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 470, 0, -83.851)
+target_scene = "res://scenes/interiors/vermilion_interiors.tscn"
+target_spawn = "vm_mart_in"
+
+[node name="pokemart_door" type="Marker3D" parent="Doors" unique_id=202296388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 470, 0, -82.401)
+script = ExtResource("4")
+
+[node name="Door_gym" parent="Doors" unique_id=1770941680 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 452, 0, -71.848)
+target_scene = "res://scenes/interiors/vermilion_interiors.tscn"
+target_spawn = "vm_gym_in"
+requires_flag = "vm_pokemon_freed"
+locked_lines = PackedStringArray("The GYM is shut.", "A card on the door: \'Closed while the\nLEADER is away. No challengers today.\'")
+
+[node name="gym_door" type="Marker3D" parent="Doors" unique_id=956374527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 452, 0, -70.398)
+script = ExtResource("4")
+
+[node name="Door_house5" parent="Doors" unique_id=1966254860 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 468, 0, -71.848)
+target_scene = "res://scenes/interiors/vermilion_interiors.tscn"
+target_spawn = "vm_house5_in"
+
+[node name="house5_door" type="Marker3D" parent="Doors" unique_id=368136026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 468, 0, -70.398)
+script = ExtResource("4")
+
+[node name="Door_battle_tower" parent="Doors" unique_id=1585660725 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 498, 0, -91.15)
+target_scene = "res://scenes/interiors/vermilion_interiors.tscn"
+target_spawn = "vm_tower_in"
+requires_flag = "thunder_badge"
+locked_lines = PackedStringArray("Opening soon! Come back after earning the THUNDER BADGE.")
+
+[node name="battle_tower_door" type="Marker3D" parent="Doors" unique_id=1367296602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 498, 0, -89.7)
+script = ExtResource("4")
+
+[node name="vm_north" type="Marker3D" parent="Doors" unique_id=996106071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 479.5, 0, -110)
+script = ExtResource("4")
+
+[node name="vm_east" type="Marker3D" parent="Doors" unique_id=1224218238]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 522, 0, -80.5)
+script = ExtResource("4")
+
+[node name="vm_harbor" type="Marker3D" parent="Doors" unique_id=369492460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 479, 0, -50)
+script = ExtResource("4")
+
+[node name="vm_ss_anne" type="Marker3D" parent="Doors" unique_id=220286235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 479, 0, -48.2)
+script = ExtResource("4")
+
+[node name="vm_gym" type="Marker3D" parent="Doors" unique_id=2130474585]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 452, 0, -69)
+script = ExtResource("4")
+
+[node name="vm_promenade" type="Marker3D" parent="Doors" unique_id=998904878]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 480, 0, -62)
+script = ExtResource("4")
+
+[node name="vm_plaza_n" type="Marker3D" parent="Doors" unique_id=1326272726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 479, 0, -69)
+script = ExtResource("4")
+
+[node name="Door_ss_anne_hatch" parent="Doors" unique_id=12987596 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 479, 0, -46.7)
+target_scene = "res://scenes/interiors/ss_anne_interiors.tscn"
+target_spawn = "ssa_1f_in"
+requires_item = "ss_ticket"
+item_locked_lines = PackedStringArray("SAILOR: Hold it. Nobody boards the\nS.S. ANNE without an S.S. TICKET.", "No ticket? BILL in CERULEAN hands\nthem out. Go ask him.")
+pass_flag = "ss_anne_boarded"
+
+[node name="ssa_gangway" type="Marker3D" parent="Doors" unique_id=1139641892]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 479, 0, -48.2)
+script = ExtResource("4")
+
+[node name="Markers" type="Node3D" parent="." unique_id=1177299238]
+
+[node name="VermilionGreenArena" type="Marker3D" parent="Markers" unique_id=1569972881]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 484.6, 0, -66.6)
+
+[node name="VermilionGreenSpot" type="Marker3D" parent="Markers" unique_id=1909662991]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 479, 0, -52.5)
+
+[node name="VermilionGreenMeet" type="Marker3D" parent="Markers" unique_id=909428293]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 479, 0, -56.4)
+
+[node name="TallGrass" type="Node3D" parent="." unique_id=2044948675]
+
+[node name="SpawnZones" type="Node3D" parent="." unique_id=766532590]
+
+[node name="WestBaySwim" type="Node3D" parent="SpawnZones" unique_id=1557068209]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 437, 0, -86)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/vermilion_bay_water.json"
+size = Vector2(14, 14)
+max_alive = 4
+mode = "swim"
+
+[node name="NorthBaySwim" type="Node3D" parent="SpawnZones" unique_id=1518615300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 456, 0, -112)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/vermilion_bay_water.json"
+size = Vector2(12.5, 12.5)
+max_alive = 2
+mode = "swim"
+
+[node name="HarbourSwim" type="Node3D" parent="SpawnZones" unique_id=831518523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 464, 0, -48)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/vermilion_harbor_water.json"
+size = Vector2(16, 16)
+max_alive = 4
+mode = "swim"
+
+[node name="NorthBeach" type="Node3D" parent="SpawnZones" unique_id=1536169246]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 458, 0, -105.8)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/vermilion_shore.json"
+size = Vector2(24, 3.2)
+max_alive = 2
+
+[node name="Promenade" type="Node3D" parent="SpawnZones" unique_id=125303667]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 488, 0, -62)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/vermilion_shore.json"
+size = Vector2(44, 8)
+max_alive = 4
+
+[node name="Islet" type="Node3D" parent="SpawnZones" unique_id=2002694840]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 519, 0, -62)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/vermilion_shore.json"
+size = Vector2(12, 8)
+max_alive = 2
+
+[node name="EastWood" type="Node3D" parent="SpawnZones" unique_id=940620434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 506, 0, -100)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/vermilion_wood.json"
+size = Vector2(40, 28)
+max_alive = 6
+
+[node name="Substation" type="Node3D" parent="SpawnZones" unique_id=2130696159]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 515, 0, -70)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/vermilion_power.json"
+size = Vector2(16, 6)
+
+[node name="NPCs" type="Node3D" parent="." unique_id=864271230]
+
+[node name="NPC_Woman" parent="NPCs" unique_id=1498667938 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 470, 0, -92)
+npc_name = "Woman"
+sprite_sheet = ExtResource("7")
+lines = PackedStringArray("We\'re careful about pollution here.", "We\'ve heard GRIMER multiplies in\ntoxic sludge.")
+
+[node name="NPC_OldMan1" parent="NPCs" unique_id=675020855 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 466, 0, -95)
+npc_name = "Old Man"
+sprite_sheet = ExtResource("8")
+lines = PackedStringArray("Did you see the S.S. ANNE moored\nin the harbor?")
+
+[node name="NPC_VmPresident" parent="NPCs" unique_id=377903088 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 450.4, 0, -70.4)
+npc_name = "Chairman"
+sprite_sheet = ExtResource("9")
+lines = PackedStringArray("Oh! You there - you\'re a POKéMON\nTRAINER, aren\'t you?", "POKéMON have been disappearing\nfrom this town.", "Come to the FAN CLUB with me.\nI\'ll explain inside.")
+hidden_by_flag = "vm_president_met"
+story_event = "vm_president"
+
+[node name="NPC_Sailor" parent="NPCs" unique_id=260432162 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 492, 0, -60)
+npc_name = "Sailor"
+sprite_sheet = ExtResource("10")
+lines = PackedStringArray("The S.S. ANNE is a famous luxury\ncruise ship.", "It visits VERMILION once a year.")
+
+[node name="NPC_FerrySailor" parent="NPCs" unique_id=2132710434 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 480.4, 0, -50.6)
+npc_name = "Ferry Sailor"
+sprite_sheet = ExtResource("10")
+lines = PackedStringArray("Welcome to the S.S. ANNE!", "Nobody boards without an S.S. TICKET.\nNo ticket? Go ask BILL in CERULEAN.")
+start_facing = 3
+
+[node name="NPC_OaksAide" parent="NPCs" unique_id=1901247946 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 474, 0, -104)
+npc_name = "Oaks Aide"
+sprite_sheet = ExtResource("11")
+lines = PackedStringArray("Oh, hello, {PLAYER}! How are you doing?", "It\'s me, one of PROF. OAK\'s AIDES.", "Did you meet the other AIDE? He had a package from PROF. OAK for you.", "He said he\'d look for you around ROUTE 2.")
+
+[node name="NPC_HarborGuard" parent="NPCs" unique_id=1386153943 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 520, 0, -80.5)
+npc_name = "Harbor Guard"
+sprite_sheet = ExtResource("12")
+lines = PackedStringArray("The road east is ROUTE 11. It is shut while they clear the cave road.")
+start_facing = 1
+
+[node name="NPC_Fisherman" parent="NPCs" unique_id=160203296 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 455.9, 0, -62.3)
+npc_name = "Fisherman"
+sprite_sheet = ExtResource("10")
+lines = PackedStringArray("The harbour bites best at sunset.", "The FISHING GURU in the house by the\nCENTER hands out rods.")
+start_facing = 2
+
+[node name="NPC_MarketBerries" parent="NPCs" unique_id=1260780174 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 448.6, 0, -64.2)
+npc_name = "Berry Merchant"
+sprite_sheet = ExtResource("7")
+lines = PackedStringArray("Hi there! May I help you?")
+action = 2
+shop_id = "vermilion_berries"
+
+[node name="NPC_MarketIngredients" parent="NPCs" unique_id=238173910 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 453.4, 0, -64.2)
+npc_name = "Ingredient Merchant"
+sprite_sheet = ExtResource("13")
+lines = PackedStringArray("Hi there! May I help you?")
+action = 2
+shop_id = "vermilion_ingredients"
+
+[node name="NPC_Crew1" parent="NPCs" unique_id=1539304667 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 469.8, 0, -63.4)
+script = ExtResource("14")
+loop_points = PackedVector3Array(469.8, 0, -63.4, 476.2, 0, -63.7, 478.6, 0, -62.6, 479, 0, -58.6, 479, 0, -47.4, 479, 0, -58.6, 478.6, 0, -62.6, 476.2, 0, -63.7, 469.8, 0, -63.4)
+carry_index = 1
+hatch_index = 4
+inside_time = 1.4
+start_delay = 0.0
+npc_name = "Crew"
+sprite_sheet = ExtResource("15")
+lines = PackedStringArray("Watch the crates, kid. They\'re heavier\nthan they look.")
+start_facing = 2
+hidden_by_flag = "vm_pokemon_freed"
+
+[node name="NPC_Crew2" parent="NPCs" unique_id=676702461 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 468.6, 0, -61.2)
+script = ExtResource("14")
+loop_points = PackedVector3Array(468.6, 0, -61.2, 476.2, 0, -63.7, 478.6, 0, -62.6, 479, 0, -58.6, 479, 0, -47.4, 479, 0, -58.6, 478.6, 0, -62.6, 476.2, 0, -63.7, 468.6, 0, -61.2)
+carry_index = 1
+hatch_index = 4
+inside_time = 3.2
+start_delay = 3.0
+npc_name = "Crew"
+sprite_sheet = ExtResource("15")
+lines = PackedStringArray("Gangway\'s slick after the tide.\nKeep to the middle.")
+start_facing = 2
+hidden_by_flag = "vm_pokemon_freed"
+
+[node name="NPC_Crew3" parent="NPCs" unique_id=566642495 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 471.4, 0, -64.8)
+script = ExtResource("14")
+loop_points = PackedVector3Array(471.4, 0, -64.8, 476.2, 0, -63.7, 478.6, 0, -62.6, 479, 0, -58.6, 479, 0, -47.4, 479, 0, -58.6, 478.6, 0, -62.6, 476.2, 0, -63.7, 471.4, 0, -64.8)
+carry_index = 1
+hatch_index = 4
+inside_time = 5.0
+start_delay = 6.0
+npc_name = "Crew"
+sprite_sheet = ExtResource("15")
+lines = PackedStringArray("Ship sails tonight. Same as every year,\nand no less work for it.")
+start_facing = 2
+hidden_by_flag = "vm_pokemon_freed"
+
+[node name="Signs" type="Node3D" parent="." unique_id=269419089]
+
+[node name="CitySign" type="Node3D" parent="Signs" unique_id=690855956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 474, 0, -112)
+script = ExtResource("16")
+lines = PackedStringArray("VERMILION CITY", "The Port of Exquisite Sunsets")
+model = "hgss/vermilion_city/sign_board"
+model_scale = 0.8
+
+[node name="FanClubSign" type="Node3D" parent="Signs" unique_id=1830010571]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 445, 0, -86.8)
+script = ExtResource("16")
+lines = PackedStringArray("POKéMON FAN CLUB", "All POKéMON fans welcome!")
+model = "hgss/vermilion_city/sign_board"
+model_scale = 0.8
+
+[node name="GymSign" type="Node3D" parent="Signs" unique_id=2226680]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 446.5, 0, -70.5)
+script = ExtResource("16")
+lines = PackedStringArray("VERMILION CITY POKéMON GYM", "LEADER: LT. SURGE The Lightning American!")
+model = "hgss/vermilion_city/sign_board"
+model_scale = 0.8
+
+[node name="HarborSign" type="Node3D" parent="Signs" unique_id=2049221302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 497, 0, -74)
+script = ExtResource("16")
+lines = PackedStringArray("VERMILION HARBOR")
+model = "hgss/vermilion_city/sign_board"
+model_scale = 0.8
+
+[node name="Route11Notice" type="Node3D" parent="Signs" unique_id=168310642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 524.5, 2.4, -83)
+script = ExtResource("16")
+lines = PackedStringArray("NOTICE!", "ROUTE 12 may be blocked off by a sleeping POKéMON.", "Detour through ROCK TUNNEL to LAVENDER TOWN.", "VERMILION POLICE")
+model = "hgss/vermilion_city/sign_board"
+model_scale = 0.8
+
+[node name="TrainerTips" type="Node3D" parent="Signs" unique_id=1964182885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 466, 0, -89.2)
+script = ExtResource("16")
+lines = PackedStringArray("TRAINER TIPS", "Press START to open the MENU.")
+model = "hgss/vermilion_city/sign_board"
+model_scale = 0.8
+
+[node name="Items" type="Node3D" parent="." unique_id=85512422]
+
+[node name="Item_vm_max_ether" type="Node3D" parent="Items" unique_id=105307922]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 451, 0, -88.5)
+script = ExtResource("17")
+uid = "vm_max_ether"
+item_id = "max_ether"
+hidden = true
+
+[node name="Item_vm_pearl" type="Node3D" parent="Items" unique_id=1939540245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 504, 0, -60)
+script = ExtResource("17")
+uid = "vm_pearl"
+item_id = "pearl"
+hidden = true
+
+[node name="Item_vm_tinymushroom" type="Node3D" parent="Items" unique_id=1453802932]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 494.5, 2.4, -110)
+script = ExtResource("17")
+uid = "vm_tinymushroom"
+item_id = "tiny_mushroom"
+hidden = true
+
+[node name="Item_vm_stardust" type="Node3D" parent="Items" unique_id=1745553178]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 521, 0, -62)
+script = ExtResource("17")
+uid = "vm_stardust"
+item_id = "stardust"
+hidden = true
+
+[node name="CutTrees" type="Node3D" parent="." unique_id=831309585]
+
+[node name="Statics" type="Node3D" parent="." unique_id=1667440847]
+
+[node name="FlagWalls" type="Node3D" parent="." unique_id=1517375753]
+
+[node name="Triggers" type="Node3D" parent="." unique_id=1075104863]
+
+[node name="VermilionGreenTrigger" type="Area3D" parent="Triggers" unique_id=2062222436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 479, 0, -58.8)
+script = ExtResource("18")
+event = "vermilion_green"
+requires_flags = PackedStringArray("starter_stolen")
+blocks_flags = PackedStringArray("vermilion_green_done")
+size = Vector3(7, 3, 1.3)

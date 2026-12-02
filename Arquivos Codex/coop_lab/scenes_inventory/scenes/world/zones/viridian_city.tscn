@@ -1,0 +1,682 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cqrhwq541w4b0" path="res://scripts/world/zone.gd" id="1"]
+[ext_resource type="Script" uid="uid://dsrisntadms64" path="res://scripts/world/world_builder.gd" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="3"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="4"]
+[ext_resource type="Script" uid="uid://clw8juc1sypgx" path="res://scripts/tall_grass.gd" id="5"]
+[ext_resource type="Script" uid="uid://b3thag1pwxb7w" path="res://scripts/spawn_zone.gd" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="7"]
+[ext_resource type="Texture2D" uid="uid://ccsf6wddmu3t3" path="res://assets/sprites/npc_oldman.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://iilgucjgkc36" path="res://assets/sprites/npc_little_girl.png" id="9"]
+[ext_resource type="Script" uid="uid://dxmrumj5sjjha" path="res://scripts/world/town_visitor.gd" id="10"]
+[ext_resource type="Texture2D" uid="uid://cnqf781ybynr0" path="res://assets/sprites/npc_kid.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://cerermfgsa1w8" path="res://assets/sprites/npc_scientist.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://8vy80ugtrobf" path="res://assets/sprites/npc_woman.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://fjd1f2xk3goa" path="res://assets/sprites/npc_balding_man.png" id="14"]
+[ext_resource type="Script" uid="uid://dby1uy5gdxkaq" path="res://scripts/world/training_attendant.gd" id="15"]
+[ext_resource type="Texture2D" uid="uid://bc254ht080h63" path="res://assets/sprites/npc_camper.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://cbovfrjs1oaqm" path="res://assets/sprites/npc_hiker.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://dup4crndo4a0y" path="res://assets/sprites/npc_youngster.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://b7n6omo444yle" path="res://assets/sprites/npc_lass.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://pn4aeg8c2qu5" path="res://assets/sprites/npc_man.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://duddxie5oglw7" path="res://assets/sprites/npc_bug_catcher.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://dnugcwqfl5a5o" path="res://assets/sprites/npc_gentleman.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://jxj5jjvp4qtt" path="res://assets/sprites/npc_cooltrainer_m.png" id="23"]
+[ext_resource type="Script" uid="uid://cfra8s1cw4euk" path="res://scripts/world/sign_post.gd" id="24"]
+[ext_resource type="Script" uid="uid://duiuago7coixe" path="res://scripts/world/item_pickup.gd" id="25"]
+
+[node name="Zone_viridian_city" type="Node3D" unique_id=1421533220]
+script = ExtResource("1")
+zone_id = "viridian_city"
+display_name = "VIRIDIAN CITY"
+
+[node name="World" type="Node3D" parent="." unique_id=1366861294]
+script = ExtResource("2")
+map_file = "res://data/maps/viridian_city.json"
+
+[node name="Doors" type="Node3D" parent="." unique_id=356726954]
+
+[node name="Door_pokecenter" parent="Doors" unique_id=359672984 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8, 0, -132.2)
+target_scene = "res://scenes/interiors/viridian_city_interiors.tscn"
+target_spawn = "vc_center_in"
+
+[node name="vc_center_door" type="Marker3D" parent="Doors" unique_id=75256069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8, 0, -130.75)
+script = ExtResource("4")
+
+[node name="Door_trainer_school" parent="Doors" unique_id=1877586774 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.7, 0, -147.4)
+target_scene = "res://scenes/interiors/viridian_city_interiors.tscn"
+target_spawn = "vc_school_in"
+
+[node name="vc_school_door" type="Marker3D" parent="Doors" unique_id=976590560]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.7, 0, -145.95)
+script = ExtResource("4")
+
+[node name="Door_pokemart" parent="Doors" unique_id=229898872 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.697, 0, -147.4)
+target_scene = "res://scenes/interiors/viridian_city_interiors.tscn"
+target_spawn = "vc_mart_in"
+
+[node name="vc_mart_door" type="Marker3D" parent="Doors" unique_id=539923596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.697, 0, -145.95)
+script = ExtResource("4")
+
+[node name="Door_house" parent="Doors" unique_id=848612911 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.65, 0, -160.2)
+target_scene = "res://scenes/interiors/viridian_city_interiors.tscn"
+target_spawn = "vc_house_in"
+
+[node name="vc_house_door" type="Marker3D" parent="Doors" unique_id=289520559]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.65, 0, -158.75)
+script = ExtResource("4")
+
+[node name="Door_gym" parent="Doors" unique_id=447843532 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.9, 0, -160.2)
+target_scene = "res://scenes/interiors/viridian_city_interiors.tscn"
+target_spawn = "vc_gym_in"
+requires_flag = "viridian_final_showdown_unlocked"
+locked_lines = PackedStringArray("VIRIDIAN GYM\'s doors are locked…")
+
+[node name="vc_gym_door" type="Marker3D" parent="Doors" unique_id=1448985221]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.9, 0, -158.75)
+script = ExtResource("4")
+
+[node name="Door_garden_house_0_0" parent="Doors" unique_id=1995322830 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.7, 0, -161.2)
+target_scene = "res://scenes/interiors/viridian_city_interiors.tscn"
+target_spawn = "vc_garden_house_0_0_in"
+
+[node name="vc_garden_house_0_0_door" type="Marker3D" parent="Doors" unique_id=1462594768]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.7, 0, -159.75)
+script = ExtResource("4")
+
+[node name="Door_garden_house_0_1" parent="Doors" unique_id=149961563 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, -161.2)
+target_scene = "res://scenes/interiors/viridian_city_interiors.tscn"
+target_spawn = "vc_garden_house_0_1_in"
+
+[node name="vc_garden_house_0_1_door" type="Marker3D" parent="Doors" unique_id=364763604]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, -159.75)
+script = ExtResource("4")
+
+[node name="Door_garden_house_1_0" parent="Doors" unique_id=434075614 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.7, 0, -146.2)
+target_scene = "res://scenes/interiors/viridian_city_interiors.tscn"
+target_spawn = "vc_garden_house_1_0_in"
+
+[node name="vc_garden_house_1_0_door" type="Marker3D" parent="Doors" unique_id=2014479671]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.7, 0, -144.75)
+script = ExtResource("4")
+
+[node name="Door_garden_house_1_1" parent="Doors" unique_id=699857120 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, -146.2)
+target_scene = "res://scenes/interiors/viridian_city_interiors.tscn"
+target_spawn = "vc_garden_house_1_1_in"
+
+[node name="vc_garden_house_1_1_door" type="Marker3D" parent="Doors" unique_id=1501761966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, -144.75)
+script = ExtResource("4")
+
+[node name="Door_garden_house_2_0" parent="Doors" unique_id=1228300880 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.7, 0, -132.2)
+target_scene = "res://scenes/interiors/viridian_city_interiors.tscn"
+target_spawn = "vc_garden_house_2_0_in"
+
+[node name="vc_garden_house_2_0_door" type="Marker3D" parent="Doors" unique_id=83512221]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.7, 0, -130.75)
+script = ExtResource("4")
+
+[node name="Door_garden_house_2_1" parent="Doors" unique_id=745502484 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, -132.2)
+target_scene = "res://scenes/interiors/viridian_city_interiors.tscn"
+target_spawn = "vc_garden_house_2_1_in"
+
+[node name="vc_garden_house_2_1_door" type="Marker3D" parent="Doors" unique_id=540047484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, -130.75)
+script = ExtResource("4")
+
+[node name="vc_south" type="Marker3D" parent="Doors" unique_id=2106519113]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -109)
+script = ExtResource("4")
+
+[node name="vc_gate" type="Marker3D" parent="Doors" unique_id=352345017]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -118)
+script = ExtResource("4")
+
+[node name="vc_center" type="Marker3D" parent="Doors" unique_id=665041150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8, 0, -130.45)
+script = ExtResource("4")
+
+[node name="vc_north" type="Marker3D" parent="Doors" unique_id=715631950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -188)
+script = ExtResource("4")
+
+[node name="vc_west" type="Marker3D" parent="Doors" unique_id=1613943180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, -128)
+script = ExtResource("4")
+
+[node name="vc_gym" type="Marker3D" parent="Doors" unique_id=67174488]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.9, 0, -158.45)
+script = ExtResource("4")
+
+[node name="vc_school" type="Marker3D" parent="Doors" unique_id=1906280722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.7, 0, -145.65)
+script = ExtResource("4")
+
+[node name="vc_pond" type="Marker3D" parent="Doors" unique_id=1978589183]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, -126)
+script = ExtResource("4")
+
+[node name="vc_camp" type="Marker3D" parent="Doors" unique_id=1088384033]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 0, -140.5)
+script = ExtResource("4")
+
+[node name="TallGrass" type="Node3D" parent="." unique_id=25175960]
+
+[node name="Grass1" type="Area3D" parent="TallGrass" unique_id=1032602282]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24, 0, -120)
+script = ExtResource("5")
+size = Vector2(6, 5)
+encounter_table = "res://data/encounters/viridian_city.json"
+
+[node name="Grass2" type="Area3D" parent="TallGrass" unique_id=1990534600]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, -119.5)
+script = ExtResource("5")
+size = Vector2(9, 5)
+encounter_table = "res://data/encounters/viridian_city.json"
+
+[node name="Grass3" type="Area3D" parent="TallGrass" unique_id=1173876676]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.8, 0, -155.5)
+script = ExtResource("5")
+size = Vector2(5, 3)
+encounter_table = "res://data/encounters/viridian_grove.json"
+
+[node name="SpawnZones" type="Node3D" parent="." unique_id=478622948]
+
+[node name="Grove" type="Node3D" parent="SpawnZones" unique_id=1682480838]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24, 0, -165)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/viridian_grove.json"
+size = Vector2(7, 8)
+max_alive = 4
+
+[node name="CliffTop" type="Node3D" parent="SpawnZones" unique_id=33622576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38, 2, -158)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/viridian_city.json"
+size = Vector2(6.2035885, 6.2035885)
+max_alive = 4
+
+[node name="CliffNorth" type="Node3D" parent="SpawnZones" unique_id=129196758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38, 2, -176)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/viridian_city.json"
+size = Vector2(6.2035885, 6.2035885)
+max_alive = 2
+
+[node name="NWLawn" type="Node3D" parent="SpawnZones" unique_id=1393886555]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, -190.5)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/viridian_city.json"
+size = Vector2(5.3173614, 5.3173614)
+max_alive = 4
+
+[node name="PondSwim" type="Node3D" parent="SpawnZones" unique_id=562404002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.8, 0, -121.2)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/viridian_pond.json"
+size = Vector2(4.5, 3)
+mode = "swim"
+
+[node name="RimWest" type="Node3D" parent="SpawnZones" unique_id=381548678]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23, 0, -120)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/viridian_city.json"
+size = Vector2(6, 4)
+max_alive = 1
+
+[node name="RimEast" type="Node3D" parent="SpawnZones" unique_id=436074823]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, -120)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/viridian_city.json"
+size = Vector2(5.3173614, 5.3173614)
+max_alive = 4
+
+[node name="Glade" type="Node3D" parent="SpawnZones" unique_id=1929042998]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.8, 0, -154.5)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/viridian_grove.json"
+size = Vector2(5.3173614, 5.3173614)
+max_alive = 4
+
+[node name="Orchard" type="Node3D" parent="SpawnZones" unique_id=1965089846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 0, -170)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/viridian_grove.json"
+size = Vector2(6.2035885, 6.2035885)
+max_alive = 4
+
+[node name="TownPark" type="Node3D" parent="SpawnZones" unique_id=958714313]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, -175)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/viridian_city.json"
+size = Vector2(5.3173614, 5.3173614)
+max_alive = 1
+
+[node name="NorthMeadowW" type="Node3D" parent="SpawnZones" unique_id=1027500886]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, -190)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/viridian_city.json"
+size = Vector2(6.2035885, 6.2035885)
+max_alive = 5
+
+[node name="NorthMeadowE" type="Node3D" parent="SpawnZones" unique_id=951764312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, -188)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/viridian_city.json"
+size = Vector2(6.2035885, 6.2035885)
+max_alive = 4
+
+[node name="CivicGarden" type="Node3D" parent="SpawnZones" unique_id=1127332441]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.5, 0, -134.2)
+script = ExtResource("6")
+encounter_table = "res://data/encounters/viridian_city.json"
+size = Vector2(3, 2.5)
+max_alive = 2
+
+[node name="NPCs" type="Node3D" parent="." unique_id=1712232536]
+
+[node name="NPC_OldManSleepy" parent="NPCs" unique_id=363712938 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -190.5)
+npc_name = "Old Man"
+sprite_sheet = ExtResource("8")
+lines = PackedStringArray("I absolutely forbid you from\ngoing through here!", "This is private property!")
+start_facing = 1
+lying = true
+hidden_by_flag = "has_pokedex"
+
+[node name="NPC_Granddaughter" parent="NPCs" unique_id=668707989 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0, -189.5)
+npc_name = "Girl"
+sprite_sheet = ExtResource("9")
+lines = PackedStringArray("Oh, Grandpa!\nDon\'t be so mean!", "I\'m so sorry.\nHe hasn\'t had his coffee yet.")
+start_facing = 1
+hidden_by_flag = "has_pokedex"
+
+[node name="NPC_OldManAwake" parent="NPCs" unique_id=8959444 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -189)
+npc_name = "Old Man"
+sprite_sheet = ExtResource("8")
+lines = PackedStringArray("Well, now, I\'ve had my coffee, and\nthat\'s what I need to get going!", "Hm?\nWhat is that red box you have?", "Ah, so you\'re working on your\nPOKéDEX.", "Then let me give you a word of\nadvice.", "Whenever you catch a POKéMON,\nthe POKéDEX automatically updates\nits data.", "…You don\'t know how to catch\na POKéMON?", "I suppose I had better show you\nthen!")
+action = 3
+start_facing = 2
+requires_flag = "has_pokedex"
+
+[node name="NPC_GranddaughterAwake" parent="NPCs" unique_id=299882302 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, -189)
+npc_name = "Girl"
+sprite_sheet = ExtResource("9")
+lines = PackedStringArray("I go shopping in PEWTER CITY\noccasionally.", "I have to take the winding trail in\nVIRIDIAN FOREST when I go.")
+start_facing = 2
+requires_flag = "has_pokedex"
+
+[node name="NPC_OldMan" parent="NPCs" unique_id=1519832815 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.3, 0, -159.4)
+npc_name = "Old Man"
+sprite_sheet = ExtResource("8")
+lines = PackedStringArray("This POKéMON GYM is always closed.", "I wonder who the LEADER is?")
+
+[node name="NPC_Girl" parent="NPCs" unique_id=819492918 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, -126.5)
+script = ExtResource("10")
+routine_stops = [{
+"facing": 0,
+"pos": [-10, -126.5],
+"wait": 6
+}, {
+"facing": 0,
+"pos": [-10, -128.2],
+"wait": 0.2
+}, {
+"facing": 0,
+"pos": [-16.9, -128.2],
+"wait": 0.2
+}, {
+"facing": 0,
+"pos": [-16.9, -126.4],
+"wait": 0.2
+}, {
+"facing": 2,
+"pos": [-16.8, -123.8],
+"wait": 8
+}, {
+"facing": 0,
+"pos": [-16.9, -126.4],
+"wait": 0.2
+}, {
+"facing": 0,
+"pos": [-16.9, -128.2],
+"wait": 0.2
+}, {
+"facing": 0,
+"pos": [-10, -128.2],
+"wait": 0.2
+}]
+start_delay = 0.0
+follower_species = ""
+follower_level = 4
+npc_name = "Girl"
+lines = PackedStringArray("Those POKé BALLS at your waist!\nYou have POKéMON, don\'t you?", "It\'s great that you can carry and\nuse POKéMON anytime, anywhere.")
+
+[node name="NPC_Kid" parent="NPCs" unique_id=772318048 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.1, 0, -139.3)
+script = ExtResource("10")
+routine_stops = [{
+"facing": 3,
+"pos": [6.1, -139.3],
+"wait": 5
+}, {
+"facing": 0,
+"pos": [8.3, -138.8],
+"wait": 0.2
+}, {
+"facing": 0,
+"pos": [11.8, -138.8],
+"wait": 0.2
+}, {
+"facing": 3,
+"pos": [14.65, -138.6],
+"wait": 6
+}, {
+"facing": 0,
+"pos": [11.8, -138.8],
+"wait": 0.2
+}, {
+"facing": 0,
+"pos": [8.3, -138.8],
+"wait": 0.2
+}]
+start_delay = 1.5
+follower_species = "Pidgey"
+follower_level = 4
+npc_name = "School Kid"
+sprite_sheet = ExtResource("11")
+lines = PackedStringArray("I\'m studying type matchups at the Trainer School!", "Water beats Fire, Fire beats Grass, Grass beats Water. Easy!")
+
+[node name="NPC_Scientist" parent="NPCs" unique_id=1310145976 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5, 0, -136.65)
+script = ExtResource("10")
+routine_stops = [{
+"facing": 3,
+"pos": [16.5, -136.65],
+"wait": 8
+}, {
+"facing": 0,
+"pos": [18.4, -136.65],
+"wait": 0.2
+}, {
+"facing": 1,
+"pos": [18.4, -137.5],
+"wait": 7
+}, {
+"facing": 0,
+"pos": [18.4, -136.65],
+"wait": 0.2
+}]
+start_delay = 0.0
+follower_species = ""
+follower_level = 4
+npc_name = "Scientist"
+sprite_sheet = ExtResource("12")
+lines = PackedStringArray("Pokémon tired? The nurse at the Pokémon Center will patch them right up.", "Professor Oak\'s aides pass through Viridian on their way to the League.")
+
+[node name="NPC_MarketBerries" parent="NPCs" unique_id=913325 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.95, 0, -140.65)
+npc_name = "Berry Merchant"
+sprite_sheet = ExtResource("13")
+lines = PackedStringArray("Hi there! May I help you?")
+action = 2
+shop_id = "viridian_berries"
+
+[node name="NPC_MarketIngredients" parent="NPCs" unique_id=1599165438 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.65, 0, -139.75)
+npc_name = "Ingredient Merchant"
+sprite_sheet = ExtResource("14")
+lines = PackedStringArray("Hi there! May I help you?")
+action = 2
+shop_id = "viridian_ingredients"
+
+[node name="NPC_TMMan" parent="NPCs" unique_id=1969769322 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18, 0, -170)
+npc_name = "Fat Man"
+sprite_sheet = ExtResource("14")
+lines = PackedStringArray("Yawn! I must have dozed off in the sun.", "I had this weird dream about a DROWZEE\neating my dream.")
+story_event = "dream_eater_tutor"
+
+[node name="NPC_CampCoordinator" parent="NPCs" unique_id=794649068 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, 0, -142.8)
+script = ExtResource("15")
+train_options = PackedStringArray("Rattata|5|prop_dummy_rattata", "Nidoran M|5|prop_dummy_nidoran_m", "Pidgey|5|prop_dummy_pidgey")
+arena_center = Vector3(31.7, 0, -141)
+arena_size = Vector2(10, 6)
+npc_name = "Camp Coordinator"
+sprite_sheet = ExtResource("16")
+lines = PackedStringArray("Welcome to the Viridian training camp! Hit a board and it gives your Pokémon real EV training — the effort points behind its stats.", "Pick a board by what it trains: RATTATA and PIDGEY give SPEED, NIDORAN M gives ATTACK.", "The board matches your Pokémon\'s level and refills every time you knock it down — keep hitting it as long as you like.", "When you\'ve had enough, open the pause menu and RUN.")
+start_facing = 3
+
+[node name="NPC_CampTraineePP" parent="NPCs" unique_id=219296995 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, -137)
+npc_name = "Trainee Mia"
+sprite_sheet = ExtResource("11")
+lines = PackedStringArray("Every move has its own PP. Use a move up and it goes quiet until you rest.", "Out of battle your Pokémon recover a little PP as you walk — a POKéMON CENTER fills them right up.")
+start_facing = 3
+
+[node name="NPC_CampTraineeFlyer" parent="NPCs" unique_id=295274607 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31, 0, -137)
+npc_name = "Camper Leo"
+sprite_sheet = ExtResource("16")
+lines = PackedStringArray("A wild PIDGEY keeps its distance, then dives in when you look away.", "ROCK, ELECTRIC and ICE attacks really hurt a PIDGEY — throw one and it drops fast.")
+start_facing = 3
+
+[node name="NPC_CampTraineeStamina" parent="NPCs" unique_id=648086941 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, -145)
+npc_name = "Hiker Bo"
+sprite_sheet = ExtResource("17")
+lines = PackedStringArray("Sprinting and jumping burn a fighter\'s stamina. Spend it all and they stagger.", "A staggered Pokémon can neither move nor use a move — give it a moment and the bar refills.")
+start_facing = 2
+
+[node name="NPC_CampTraineeDuo" parent="NPCs" unique_id=485497989 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 0, -137)
+npc_name = "Youngster Sam"
+sprite_sheet = ExtResource("18")
+lines = PackedStringArray("In a wild battle you can bring two Pokémon out at once — hold a number key to call in your second fighter.", "You lead one and the other fights on its own. Press R to swap who you control, and set your partner\'s orders in the pause menu.")
+start_facing = 3
+
+[node name="NPC_CampTraineeTypes" parent="NPCs" unique_id=122997036 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31, 0, -145)
+npc_name = "Student Vera"
+sprite_sheet = ExtResource("19")
+lines = PackedStringArray("Water douses Fire, Fire scorches Grass, and Grass drinks Water. Learn the chart and half your fights are won.", "Check the foe\'s types before you commit — a resisted move barely scratches, however hard it hits.")
+start_facing = 1
+
+[node name="NPC_AvenueWalker" parent="NPCs" unique_id=1675306192 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.65, 0, -151)
+script = ExtResource("10")
+routine_stops = [{
+"facing": 0,
+"pos": [-0.65, -151],
+"wait": 3
+}, {
+"facing": 0,
+"pos": [-0.65, -145],
+"wait": 4
+}]
+start_delay = 1
+follower_species = ""
+follower_level = 4
+npc_name = "Resident"
+sprite_sheet = ExtResource("20")
+lines = PackedStringArray("I like taking the long way home through the avenue.")
+
+[node name="NPC_ForestVisitor" parent="NPCs" unique_id=130448703 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 0, -172)
+script = ExtResource("10")
+routine_stops = [{
+"facing": 0,
+"pos": [0.65, -172],
+"wait": 5
+}, {
+"facing": 0,
+"pos": [0.65, -165],
+"wait": 4
+}]
+start_delay = 2
+follower_species = "Caterpie"
+follower_level = 4
+npc_name = "Bug Catcher"
+sprite_sheet = ExtResource("21")
+lines = PackedStringArray("We\'re resting here before heading into the forest.")
+
+[node name="NPC_GardenNeighbour" parent="NPCs" unique_id=1719286914 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, -143)
+script = ExtResource("10")
+routine_stops = [{
+"facing": 3,
+"pos": [-11, -143],
+"wait": 6
+}, {
+"facing": 2,
+"pos": [-5, -143],
+"wait": 4
+}]
+start_delay = 3
+follower_species = ""
+follower_level = 4
+npc_name = "Neighbour"
+sprite_sheet = ExtResource("13")
+lines = PackedStringArray("The neighbours look after these gardens together.")
+
+[node name="NPC_DogWalker" parent="NPCs" unique_id=1430501538 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, -158)
+script = ExtResource("10")
+routine_stops = [{
+"facing": 0,
+"pos": [-11, -158],
+"wait": 4
+}, {
+"facing": 0,
+"pos": [-5, -158],
+"wait": 6
+}]
+start_delay = 0.0
+follower_species = "Rattata"
+follower_level = 4
+npc_name = "Youngster"
+sprite_sheet = ExtResource("18")
+lines = PackedStringArray("Rattata knows every corner of our neighbourhood!")
+
+[node name="NPC_MarketBrowser" parent="NPCs" unique_id=248900981 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.1, 0, -138.1)
+script = ExtResource("10")
+routine_stops = [{
+"facing": 3,
+"pos": [9.1, -138.1],
+"wait": 7
+}, {
+"facing": 3,
+"pos": [12.4, -138.1],
+"wait": 5
+}]
+start_delay = 1
+follower_species = ""
+follower_level = 4
+npc_name = "Shopper"
+sprite_sheet = ExtResource("22")
+lines = PackedStringArray("I always stop at the market on my way through town.")
+
+[node name="NPC_CenterVisitor" parent="NPCs" unique_id=260403368 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -128.4)
+script = ExtResource("10")
+routine_stops = [{
+"facing": 0,
+"pos": [4, -128.4],
+"wait": 5
+}, {
+"facing": 0,
+"pos": [8, -128.4],
+"wait": 8
+}]
+start_delay = 2
+follower_species = ""
+follower_level = 4
+npc_name = "Trainer"
+sprite_sheet = ExtResource("23")
+lines = PackedStringArray("A little fresh air after a visit to the Pokemon Center.")
+
+[node name="Signs" type="Node3D" parent="." unique_id=89309391]
+
+[node name="ViridianSign" type="Node3D" parent="Signs" unique_id=1393698622]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.2, 0, -122)
+script = ExtResource("24")
+inscription = "WELCOME TO
+VIRIDIAN CITY"
+lines = PackedStringArray("VIRIDIAN CITY", "The Eternally Green Paradise")
+model = "pallet_kit/town_sign"
+model_scale = 2.1
+model_rot = 0
+
+[node name="Route2Sign" type="Node3D" parent="Signs" unique_id=696014691]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6, 0, -192.5)
+script = ExtResource("24")
+lines = PackedStringArray("ROUTE 2", "VIRIDIAN CITY - PEWTER CITY")
+model = "hgss/common/sign_a"
+model_scale = 0.8
+
+[node name="Route22Sign" type="Node3D" parent="Signs" unique_id=774511715]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -41.5, 0, -125.8)
+script = ExtResource("24")
+lines = PackedStringArray("ROUTE 22", "VIRIDIAN CITY - POKÉMON LEAGUE")
+model = "hgss/common/sign_a"
+model_scale = 0.8
+
+[node name="CampSign" type="Node3D" parent="Signs" unique_id=1735915813]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.6, 0, -138.4)
+script = ExtResource("24")
+lines = PackedStringArray("VIRIDIAN TRAINING CAMP", "Hit a board to train a stat — every KO gives effort points.")
+model = "hgss/common/sign_a"
+model_scale = 0.8
+
+[node name="CommunityBoard" type="Node3D" parent="Signs" unique_id=130655272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5, 0, -138.1)
+script = ExtResource("24")
+title = "Community board"
+lines = PackedStringArray("board quests will show here")
+model = "viridian_kit/notice_board"
+model_scale = 1.9
+model_rot = 0
+
+[node name="GardenDirections" type="Node3D" parent="Signs" unique_id=1867552226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.7, 0, -126.1)
+script = ExtResource("24")
+title = "Directions"
+lines = PackedStringArray("West — ROUTE 22")
+model = "viridian_kit/direction_sign"
+
+[node name="Items" type="Node3D" parent="." unique_id=456208214]
+
+[node name="Item_vc_hidden_potion" type="Node3D" parent="Items" unique_id=462419154]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -170)
+script = ExtResource("25")
+uid = "vc_hidden_potion"
+hidden = true
+
+[node name="CutTrees" type="Node3D" parent="." unique_id=399759175]
+
+[node name="Statics" type="Node3D" parent="." unique_id=852370072]
+
+[node name="FlagWalls" type="Node3D" parent="." unique_id=602942367]
+
+[node name="Triggers" type="Node3D" parent="." unique_id=717171842]

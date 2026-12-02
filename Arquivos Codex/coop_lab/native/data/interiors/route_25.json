@@ -1,0 +1,21 @@
+{
+ "town": "route_25",
+ "scene": "res://scenes/interiors/route_25_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "SeaCottage",
+   "scene": "res://scenes/interiors/route_25/SeaCottage.tscn",
+   "rect": [
+    -9.375,
+    -5.0,
+    18.75,
+    10.0
+   ],
+   "spawns": [
+    "r25_cottage_in"
+   ],
+   "next": []
+  }
+ ]
+}

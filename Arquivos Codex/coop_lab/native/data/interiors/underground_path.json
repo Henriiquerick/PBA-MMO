@@ -1,0 +1,39 @@
+{
+ "town": "underground_path",
+ "scene": "res://scenes/interiors/underground_path_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "UndergroundPath",
+   "scene": "res://scenes/interiors/underground_path/UndergroundPath.tscn",
+   "rect": [
+    -4.0,
+    -31.5,
+    8.0,
+    63.0
+   ],
+   "spawns": [
+    "up_r5_in",
+    "up_r6_in"
+   ],
+   "next": [],
+   "field": "rock"
+  },
+  {
+   "node": "UndergroundPathEW",
+   "scene": "res://scenes/interiors/underground_path/UndergroundPathEW.tscn",
+   "rect": [
+    24.5,
+    -4.0,
+    63.0,
+    8.0
+   ],
+   "spawns": [
+    "up_r7_in",
+    "up_r8_in"
+   ],
+   "next": [],
+   "field": "rock"
+  }
+ ]
+}

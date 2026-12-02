@@ -1,0 +1,318 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://m7wldfr8fec3" path="res://scripts/room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bl8xmpadsvjsy" path="res://assets/textures/interior/floor_rock.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cljtape4sbnaj" path="res://assets/textures/interior/wallpaper_cream.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://b67vwqwmm27as" path="res://assets/textures/window_mask.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cthkjov7j0sx8" path="res://assets/textures/interior/window_view.png" id="5"]
+[ext_resource type="Script" uid="uid://bb4cnwqjekehv" path="res://scripts/prop.gd" id="6"]
+[ext_resource type="Script" uid="uid://d1l5p7hown3so" path="res://scripts/interiors/prop_model.gd" id="7"]
+[ext_resource type="Script" uid="uid://bgexylkbqb5a4" path="res://scripts/interiors/window_light.gd" id="8"]
+[ext_resource type="Script" uid="uid://cuwsrgjfx5jp0" path="res://scripts/interiors/crowd.gd" id="9"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="10"]
+
+[node name="PromoColosseum" type="Node3D" unique_id=159054371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, 0)
+metadata/music = "music/indoors"
+metadata/env = "res://resources/look/colosseum_env.tres"
+
+[node name="Room" type="Node3D" parent="." unique_id=108164241]
+script = ExtResource("1")
+size = Vector2(18, 14)
+wall_height = 5.0
+floor_texture = ExtResource("2")
+floor_tint = Color(0.8, 0.72, 0.58, 1)
+wall_texture = ExtResource("3")
+wall_tint = Color(0.88, 0.82, 0.7, 1)
+exit_width = 0.0
+window_side = 1
+window_size = Vector2(8, 3.2)
+window_y = 3.0
+window_mask = ExtResource("4")
+window_view = ExtResource("5")
+wainscot_height = 1.05
+wainscot_color = Color(0.42, 0.33, 0.25, 1)
+
+[node name="Props" type="Node3D" parent="." unique_id=481854692]
+
+[node name="TierN0" type="Node3D" parent="Props" unique_id=1264081960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6.07)
+script = ExtResource("6")
+size = Vector3(18, 0.35, 0.333)
+color = Color(0.52, 0.46, 0.38, 1)
+
+[node name="TierN1" type="Node3D" parent="Props" unique_id=337456605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6.4)
+script = ExtResource("6")
+size = Vector3(18, 0.7, 0.333)
+color = Color(0.52, 0.46, 0.38, 1)
+
+[node name="TierN2" type="Node3D" parent="Props" unique_id=753528369]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6.73)
+script = ExtResource("6")
+size = Vector3(18, 1.05, 0.333)
+color = Color(0.52, 0.46, 0.38, 1)
+
+[node name="TierW0" type="Node3D" parent="Props" unique_id=992962955]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.07, 0, 0)
+script = ExtResource("6")
+size = Vector3(0.333, 0.35, 11)
+color = Color(0.52, 0.46, 0.38, 1)
+
+[node name="TierW1" type="Node3D" parent="Props" unique_id=671569322]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.4, 0, 0)
+script = ExtResource("6")
+size = Vector3(0.333, 0.7, 11)
+color = Color(0.52, 0.46, 0.38, 1)
+
+[node name="TierW2" type="Node3D" parent="Props" unique_id=816824384]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.73, 0, 0)
+script = ExtResource("6")
+size = Vector3(0.333, 1.05, 11)
+color = Color(0.52, 0.46, 0.38, 1)
+
+[node name="TierE0" type="Node3D" parent="Props" unique_id=1886483529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.07, 0, 0)
+script = ExtResource("6")
+size = Vector3(0.333, 0.35, 11)
+color = Color(0.52, 0.46, 0.38, 1)
+
+[node name="TierE1" type="Node3D" parent="Props" unique_id=1485746510]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.4, 0, 0)
+script = ExtResource("6")
+size = Vector3(0.333, 0.7, 11)
+color = Color(0.52, 0.46, 0.38, 1)
+
+[node name="TierE2" type="Node3D" parent="Props" unique_id=2021793269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.73, 0, 0)
+script = ExtResource("6")
+size = Vector3(0.333, 1.05, 11)
+color = Color(0.52, 0.46, 0.38, 1)
+
+[node name="RimN" type="Node3D" parent="Props" unique_id=1437826944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -5)
+script = ExtResource("6")
+size = Vector3(14.4, 0.06, 0.4)
+color = Color(0.3, 0.26, 0.22, 1)
+collide = false
+
+[node name="RimS" type="Node3D" parent="Props" unique_id=1722421931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
+script = ExtResource("6")
+size = Vector3(14.4, 0.06, 0.4)
+color = Color(0.3, 0.26, 0.22, 1)
+collide = false
+
+[node name="RimW" type="Node3D" parent="Props" unique_id=317997792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 0)
+script = ExtResource("6")
+size = Vector3(0.4, 0.06, 10.4)
+color = Color(0.3, 0.26, 0.22, 1)
+collide = false
+
+[node name="RimE" type="Node3D" parent="Props" unique_id=139845002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 0)
+script = ExtResource("6")
+size = Vector3(0.4, 0.06, 10.4)
+color = Color(0.3, 0.26, 0.22, 1)
+collide = false
+
+[node name="BrazierPost_NW" type="Node3D" parent="Props" unique_id=390689929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, -6.2)
+script = ExtResource("7")
+model = "town/pillar-stone"
+model_scale = 2.2
+
+[node name="BrazierFlame_NW" type="Node3D" parent="Props" unique_id=741197154]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 2.6, -6.2)
+script = ExtResource("6")
+shape = 2
+size = Vector3(0.34, 0.42, 0.34)
+color = Color(1, 0.6, 0.22, 1)
+emission = 1.6
+collide = false
+
+[node name="BrazierPost_NE" type="Node3D" parent="Props" unique_id=1081425491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -6.2)
+script = ExtResource("7")
+model = "town/pillar-stone"
+model_scale = 2.2
+
+[node name="BrazierFlame_NE" type="Node3D" parent="Props" unique_id=31021531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 2.6, -6.2)
+script = ExtResource("6")
+shape = 2
+size = Vector3(0.34, 0.42, 0.34)
+color = Color(1, 0.6, 0.22, 1)
+emission = 1.6
+collide = false
+
+[node name="MedallionDisc" type="Node3D" parent="Props" unique_id=387185072]
+script = ExtResource("6")
+size = Vector3(7, 0.02, 5)
+color = Color(0.6, 0.52, 0.39, 1)
+collide = false
+
+[node name="Medallion" type="Node3D" parent="Props" unique_id=1173072164]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 0.05, 0, 0, 0.01, 0)
+script = ExtResource("7")
+model = "nature/statue_ring"
+model_scale = 2.2
+collide = false
+
+[node name="Cover_NW" type="Node3D" parent="Props" unique_id=1562370944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -4.1)
+script = ExtResource("7")
+model = "nature/statue_column"
+model_scale = 2.4
+
+[node name="Cover_NE" type="Node3D" parent="Props" unique_id=872187719]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -4.1)
+script = ExtResource("7")
+model = "nature/statue_columnDamaged"
+model_scale = 2.4
+
+[node name="Cover_SW" type="Node3D" parent="Props" unique_id=2078099091]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 4.1)
+script = ExtResource("7")
+model = "nature/statue_block"
+rot = 15.0
+model_scale = 1.5
+
+[node name="Cover_SE" type="Node3D" parent="Props" unique_id=355395841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 4.1)
+script = ExtResource("7")
+model = "nature/statue_block"
+rot = -15.0
+model_scale = 1.5
+
+[node name="Obelisk_NW" type="Node3D" parent="Props" unique_id=81350450]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, -6)
+script = ExtResource("7")
+model = "nature/statue_obelisk"
+model_scale = 2.6
+
+[node name="Obelisk_NE" type="Node3D" parent="Props" unique_id=1567171788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, -6)
+script = ExtResource("7")
+model = "nature/statue_obelisk"
+model_scale = 2.6
+
+[node name="ArchSide" type="Node3D" parent="Props" unique_id=1561386248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, -6.9)
+script = ExtResource("7")
+model = "town/wall-arch"
+model_scale = 2.0
+collide = false
+
+[node name="ArchTop" type="Node3D" parent="Props" unique_id=1995453227]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.2, -6.9)
+script = ExtResource("7")
+model = "town/wall-arch-top"
+model_scale = 2.0
+collide = false
+
+[node name="BrazierWall_W" type="Node3D" parent="Props" unique_id=951399573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.7, 3.2, -1)
+script = ExtResource("7")
+model = "town/lantern"
+rot = 90.0
+model_scale = 2.0
+collide = false
+
+[node name="BrazierWall_E" type="Node3D" parent="Props" unique_id=128178843]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.7, 3.2, -1)
+script = ExtResource("7")
+model = "town/lantern"
+rot = -90.0
+model_scale = 2.0
+collide = false
+
+[node name="Banner_W" type="Node3D" parent="Props" unique_id=1415471132]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.8, 2.6, 0)
+script = ExtResource("7")
+model = "town/banner-red"
+rot = 90.0
+model_scale = 2.2
+collide = false
+
+[node name="Banner_E" type="Node3D" parent="Props" unique_id=1284594301]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.8, 2.6, 0)
+script = ExtResource("7")
+model = "town/banner-green"
+rot = -90.0
+model_scale = 2.2
+collide = false
+
+[node name="WindowLight" type="Node3D" parent="." unique_id=2096638000]
+transform = Transform3D(-0.9486833, 0.1911759, -0.25189635, 0, 0.79656625, 0.60455126, 0.31622776, 0.5735277, -0.7556891, 0, 3, -6.75)
+script = ExtResource("8")
+cookie = ExtResource("4")
+win_size = Vector2(8, 3.2)
+length = 18.0
+energy = 14.0
+spot_angle = 50.0
+
+[node name="Lamp0" type="OmniLight3D" parent="." unique_id=1402154892]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 3.5, -3)
+light_color = Color(1, 0.86, 0.68, 1)
+omni_range = 16.0
+
+[node name="Lamp1" type="OmniLight3D" parent="." unique_id=1709163692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3.5, -3)
+light_color = Color(1, 0.86, 0.68, 1)
+omni_range = 16.0
+
+[node name="Lamp2" type="OmniLight3D" parent="." unique_id=2143655469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 3.5, 3)
+light_color = Color(1, 0.86, 0.68, 1)
+omni_range = 16.0
+
+[node name="Lamp3" type="OmniLight3D" parent="." unique_id=1631775097]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3.5, 3)
+light_color = Color(1, 0.86, 0.68, 1)
+omni_range = 16.0
+
+[node name="Lamp4" type="OmniLight3D" parent="." unique_id=1382942154]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 2.4, -6.2)
+light_color = Color(1, 0.66, 0.3, 1)
+light_energy = 1.4
+omni_range = 7.0
+
+[node name="Lamp5" type="OmniLight3D" parent="." unique_id=1845122825]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 2.4, -6.2)
+light_color = Color(1, 0.66, 0.3, 1)
+light_energy = 1.4
+omni_range = 7.0
+
+[node name="Lamp6" type="OmniLight3D" parent="." unique_id=1678919357]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.7, 2.4, -1)
+light_color = Color(1, 0.66, 0.3, 1)
+light_energy = 1.4
+omni_range = 7.0
+
+[node name="Lamp7" type="OmniLight3D" parent="." unique_id=1170254510]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.7, 2.4, -1)
+light_color = Color(1, 0.66, 0.3, 1)
+light_energy = 1.4
+omni_range = 7.0
+
+[node name="Crowd" type="Node3D" parent="." unique_id=1929597222]
+script = ExtResource("9")
+
+[node name="promo_colosseum_in" type="Marker3D" parent="." unique_id=1771662591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5.5)
+script = ExtResource("10")
+facing = 3
+
+[node name="ColosseumArenaCenter" type="Marker3D" parent="." unique_id=1489865243]
+
+[node name="ColosseumDuelNorth" type="Marker3D" parent="." unique_id=2031026270]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -5.5)
+
+[node name="ColosseumDuelSouth" type="Marker3D" parent="." unique_id=772947287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5.5)
+
+[node name="BattleSpot" type="Marker3D" parent="." unique_id=592302470]
+
+[node name="ColosseumCameraAnchor" type="Marker3D" parent="." unique_id=1960115021]

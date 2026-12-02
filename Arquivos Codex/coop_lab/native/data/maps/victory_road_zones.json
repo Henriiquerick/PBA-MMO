@@ -1,0 +1,141 @@
+{
+ "1f": [
+  {
+   "id": "1f_mouth",
+   "kind": "exit",
+   "rect": [
+    -12.6,
+    8.1,
+    -9.9,
+    10.8
+   ],
+   "trainers": [],
+   "poi": ""
+  },
+  {
+   "id": "1f_east_hall",
+   "kind": "battle",
+   "rect": [
+    -0.9,
+    -9.0,
+    8.1,
+    0.0
+   ],
+   "trainers": [],
+   "poi": "stalagmite"
+  },
+  {
+   "id": "1f_south_hall",
+   "kind": "battle",
+   "rect": [
+    -0.9,
+    0.9,
+    8.1,
+    9.9
+   ],
+   "trainers": [],
+   "poi": "pool"
+  }
+ ],
+ "2f": [
+  {
+   "id": "2f_exit",
+   "kind": "exit",
+   "rect": [
+    18.45,
+    -14.4,
+    21.15,
+    -6.3
+   ],
+   "trainers": [],
+   "poi": ""
+  },
+  {
+   "id": "2f_nw_hall",
+   "kind": "battle",
+   "rect": [
+    -10.35,
+    -13.5,
+    -3.15,
+    -5.4
+   ],
+   "trainers": [
+    "pokemaniac_dawson"
+   ],
+   "poi": "crystal"
+  },
+  {
+   "id": "2f_north_hall",
+   "kind": "battle",
+   "rect": [
+    -2.25,
+    -13.5,
+    6.75,
+    -4.5
+   ],
+   "trainers": [
+    "juggler_gregory"
+   ],
+   "poi": "stalagmite"
+  },
+  {
+   "id": "2f_south_hall",
+   "kind": "battle",
+   "rect": [
+    -5.85,
+    4.5,
+    3.15,
+    13.5
+   ],
+   "trainers": [
+    "juggler_nelson"
+   ],
+   "poi": "pool"
+  }
+ ],
+ "3f": [
+  {
+   "id": "3f_centre_hall",
+   "kind": "battle",
+   "rect": [
+    -7.2,
+    -7.2,
+    4.5,
+    -0.9
+   ],
+   "trainers": [
+    "cooltrainer_george"
+   ],
+   "poi": "crystal"
+  },
+  {
+   "id": "3f_sw_hall",
+   "kind": "battle",
+   "rect": [
+    -19.8,
+    -0.9,
+    -7.2,
+    12.6
+   ],
+   "trainers": [
+    "cooltrainer_colby",
+    "cooltrainer_alexa"
+   ],
+   "poi": "stalagmite"
+  },
+  {
+   "id": "3f_east_hall",
+   "kind": "battle",
+   "rect": [
+    13.5,
+    -6.3,
+    22.5,
+    2.7
+   ],
+   "trainers": [
+    "cooltrainer_ray_tyra"
+   ],
+   "poi": "pool"
+  }
+ ]
+}

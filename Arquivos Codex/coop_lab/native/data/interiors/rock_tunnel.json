@@ -1,0 +1,50 @@
+{
+ "town": "rock_tunnel",
+ "scene": "res://scenes/interiors/rock_tunnel_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "RockTunnel1F",
+   "scene": "res://scenes/interiors/rock_tunnel/RockTunnel1F.tscn",
+   "rect": [
+    -21.6,
+    -18.0,
+    43.2,
+    36.0
+   ],
+   "spawns": [
+    "rt_north_in",
+    "rt_1f_from_b1f_1",
+    "rt_1f_from_b1f_2",
+    "rt_1f_from_b1f_3",
+    "rt_1f_from_b1f_4",
+    "rt_south_in"
+   ],
+   "next": [
+    "RockTunnelB1F"
+   ],
+   "field": "rock"
+  },
+  {
+   "node": "RockTunnelB1F",
+   "scene": "res://scenes/interiors/rock_tunnel/RockTunnelB1F.tscn",
+   "rect": [
+    28.1,
+    -18.0,
+    55.800000000000004,
+    36.0
+   ],
+   "spawns": [
+    "rt_b1f_in",
+    "rt_b1f_from_1f_1",
+    "rt_b1f_from_1f_2",
+    "rt_b1f_from_1f_3",
+    "rt_b1f_from_1f_4"
+   ],
+   "next": [
+    "RockTunnel1F"
+   ],
+   "field": "rock"
+  }
+ ]
+}

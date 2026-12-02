@@ -1,0 +1,828 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cqrhwq541w4b0" path="res://scripts/world/zone.gd" id="1"]
+[ext_resource type="Script" uid="uid://dsrisntadms64" path="res://scripts/world/world_builder.gd" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="3"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="4"]
+[ext_resource type="Script" uid="uid://cfra8s1cw4euk" path="res://scripts/world/sign_post.gd" id="5"]
+[ext_resource type="Script" uid="uid://clw8juc1sypgx" path="res://scripts/tall_grass.gd" id="6"]
+[ext_resource type="Script" uid="uid://b3thag1pwxb7w" path="res://scripts/spawn_zone.gd" id="7"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="8"]
+[ext_resource type="Texture2D" uid="uid://voyoq2xgwg3k" path="res://assets/sprites/npc_rocket_m.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://fjd1f2xk3goa" path="res://assets/sprites/npc_balding_man.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://iilgucjgkc36" path="res://assets/sprites/npc_little_girl.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://8vy80ugtrobf" path="res://assets/sprites/npc_woman.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://ccsf6wddmu3t3" path="res://assets/sprites/npc_oldman.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://cnqf781ybynr0" path="res://assets/sprites/npc_kid.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://cerermfgsa1w8" path="res://assets/sprites/npc_scientist.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://b7n6omo444yle" path="res://assets/sprites/npc_lass.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://dxd2mw0js4nud" path="res://assets/sprites/npc_worker.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://dnugcwqfl5a5o" path="res://assets/sprites/npc_gentleman.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://b0yiibnxu7grd" path="res://assets/sprites/npc_cooltrainer_f.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://dup4crndo4a0y" path="res://assets/sprites/npc_youngster.png" id="20"]
+[ext_resource type="Script" uid="uid://duiuago7coixe" path="res://scripts/world/item_pickup.gd" id="21"]
+
+[node name="Zone_celadon_city" type="Node3D" unique_id=1333827804]
+script = ExtResource("1")
+zone_id = "celadon_city"
+display_name = "CELADON CITY"
+
+[node name="World" type="Node3D" parent="." unique_id=2135143032]
+script = ExtResource("2")
+map_file = "res://data/maps/celadon_city.json"
+
+[node name="Doors" type="Node3D" parent="." unique_id=1624551897]
+
+[node name="Door_dept_store" parent="Doors" unique_id=1312802016 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 290, 0, -283.85)
+target_scene = "res://scenes/interiors/celadon_dept_interiors.tscn"
+target_spawn = "cd_1f_in"
+
+[node name="cd_1f_door" type="Marker3D" parent="Doors" unique_id=911235338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 290, 0, -282.4)
+script = ExtResource("4")
+
+[node name="Door_mansion" parent="Doors" unique_id=893320998 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 325, 0, -283.85)
+target_scene = "res://scenes/interiors/celadon_mansion_interiors.tscn"
+target_spawn = "cm_1f_in"
+
+[node name="cm_1f_door" type="Marker3D" parent="Doors" unique_id=749225364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 325, 0, -282.4)
+script = ExtResource("4")
+
+[node name="Door_pokecenter" parent="Doors" unique_id=1012629562 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 359, 0, -283.85)
+target_scene = "res://scenes/interiors/celadon_interiors.tscn"
+target_spawn = "cl_center_in"
+
+[node name="cl_center_door" type="Marker3D" parent="Doors" unique_id=285796484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 359, 0, -282.4)
+script = ExtResource("4")
+
+[node name="Door_game_corner" parent="Doors" unique_id=1884568110 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 332.5, 0, -261.35)
+target_scene = "res://scenes/interiors/celadon_interiors.tscn"
+target_spawn = "cl_gamecorner_in"
+
+[node name="cl_gamecorner_door" type="Marker3D" parent="Doors" unique_id=1615175514]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 332.5, 0, -259.9)
+script = ExtResource("4")
+
+[node name="Door_prize_room" parent="Doors" unique_id=270945204 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 344, 0, -261.35)
+target_scene = "res://scenes/interiors/celadon_interiors.tscn"
+target_spawn = "cl_prize_in"
+
+[node name="cl_prize_door" type="Marker3D" parent="Doors" unique_id=1971951827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 344, 0, -259.9)
+script = ExtResource("4")
+
+[node name="Door_restaurant" parent="Doors" unique_id=1047791963 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 338.5, 0, -248.35)
+target_scene = "res://scenes/interiors/celadon_interiors.tscn"
+target_spawn = "cl_restaurant_in"
+
+[node name="cl_restaurant_door" type="Marker3D" parent="Doors" unique_id=2024056541]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 338.5, 0, -246.9)
+script = ExtResource("4")
+
+[node name="Door_house" parent="Doors" unique_id=972319319 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 347.5, 0, -248.35)
+target_scene = "res://scenes/interiors/celadon_interiors.tscn"
+target_spawn = "cl_house_in"
+
+[node name="cl_house_door" type="Marker3D" parent="Doors" unique_id=385494521]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 347.5, 0, -246.9)
+script = ExtResource("4")
+
+[node name="Door_hotel" parent="Doors" unique_id=220836613 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.5, 0, -248.35)
+target_scene = "res://scenes/interiors/celadon_interiors.tscn"
+target_spawn = "cl_hotel_in"
+
+[node name="cl_hotel_door" type="Marker3D" parent="Doors" unique_id=994379998]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.5, 0, -246.9)
+script = ExtResource("4")
+
+[node name="Door_gym" parent="Doors" unique_id=1431128304 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, -262.35)
+target_scene = "res://scenes/interiors/celadon_gym_interiors.tscn"
+target_spawn = "cg_gym_in"
+
+[node name="cg_gym_door" type="Marker3D" parent="Doors" unique_id=1345925354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, -260.9)
+script = ExtResource("4")
+
+[node name="Door_shop_1_flowers" type="Node3D" parent="Doors" unique_id=366420653]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 284.027, 0, -283.1)
+script = ExtResource("5")
+title = "FLOWERS"
+lines = PackedStringArray("Roses, tulips and lilies fill the window.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_2_bakery" type="Node3D" parent="Doors" unique_id=684089245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296.167, 0, -283.1)
+script = ExtResource("5")
+title = "BAKERY"
+lines = PackedStringArray("Warm bread smell drifts out. Sold out for today.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_3_boutique" type="Node3D" parent="Doors" unique_id=2099451695]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 299.673, 0, -283.1)
+script = ExtResource("5")
+title = "BOUTIQUE"
+lines = PackedStringArray("Spring fashions in the window.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_4_café" type="Node3D" parent="Doors" unique_id=1843424000]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 303.433, 0, -283.1)
+script = ExtResource("5")
+title = "CAFÉ"
+lines = PackedStringArray("A card on the door: \'Back in five minutes.\'", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_5_toys" type="Node3D" parent="Doors" unique_id=333435993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 307.142, 0, -283.1)
+script = ExtResource("5")
+title = "TOYS"
+lines = PackedStringArray("Plush POKéMON fill the window.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_6_books" type="Node3D" parent="Doors" unique_id=1422728241]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 310.759, 0, -283.1)
+script = ExtResource("5")
+title = "BOOKS"
+lines = PackedStringArray("A shelf of trainer guides in the window.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_7_shoes" type="Node3D" parent="Doors" unique_id=1483077713]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 314.271, 0, -283.1)
+script = ExtResource("5")
+title = "SHOES"
+lines = PackedStringArray("Running shoes! Sale on every size.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_8_teas" type="Node3D" parent="Doors" unique_id=2054647115]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 317.875, 0, -283.1)
+script = ExtResource("5")
+title = "TEAS"
+lines = PackedStringArray("Herbal tea brewed fresh. Come back later.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_9_candy" type="Node3D" parent="Doors" unique_id=150631785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329.175, 0, -283.1)
+script = ExtResource("5")
+title = "CANDY"
+lines = PackedStringArray("Jars of sweets line the window.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_10_salon" type="Node3D" parent="Doors" unique_id=1463563191]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 332.631, 0, -283.1)
+script = ExtResource("5")
+title = "SALON"
+lines = PackedStringArray("Please ring for an appointment.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_11_photo" type="Node3D" parent="Doors" unique_id=526538608]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 336.086, 0, -283.1)
+script = ExtResource("5")
+title = "PHOTO"
+lines = PackedStringArray("Photo prints while you wait... usually.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_12_deli" type="Node3D" parent="Doors" unique_id=429604687]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 339.615, 0, -283.1)
+script = ExtResource("5")
+title = "DELI"
+lines = PackedStringArray("Cheese, ham and fresh rolls. Closed right now.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_13_gems" type="Node3D" parent="Doors" unique_id=279949660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 343.001, 0, -283.1)
+script = ExtResource("5")
+title = "GEMS"
+lines = PackedStringArray("A single ring glitters behind the glass.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_14_fruit" type="Node3D" parent="Doors" unique_id=142598920]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 346.507, 0, -283.1)
+script = ExtResource("5")
+title = "FRUIT"
+lines = PackedStringArray("Crates of fruit stand out front.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_15_noodles" type="Node3D" parent="Doors" unique_id=187118587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 350.267, 0, -283.1)
+script = ExtResource("5")
+title = "NOODLES"
+lines = PackedStringArray("The lunch rush is over. Back this evening.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_16_clothes" type="Node3D" parent="Doors" unique_id=1163877520]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 353.976, 0, -283.1)
+script = ExtResource("5")
+title = "CLOTHES"
+lines = PackedStringArray("Jackets and scarves on mannequins.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_17_pizza" type="Node3D" parent="Doors" unique_id=822656192]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 364.14, 0, -283.1)
+script = ExtResource("5")
+title = "PIZZA"
+lines = PackedStringArray("The oven is cold. Back at six.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_18_sushi" type="Node3D" parent="Doors" unique_id=2006236841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 367.652, 0, -283.1)
+script = ExtResource("5")
+title = "SUSHI"
+lines = PackedStringArray("Plastic sushi in the window looks real.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_19_hats" type="Node3D" parent="Doors" unique_id=208617788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 371.256, 0, -283.1)
+script = ExtResource("5")
+title = "HATS"
+lines = PackedStringArray("A hat for every head.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_20_music" type="Node3D" parent="Doors" unique_id=930227137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 374.966, 0, -283.1)
+script = ExtResource("5")
+title = "MUSIC"
+lines = PackedStringArray("A guitar hangs in the window.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_21_games" type="Node3D" parent="Doors" unique_id=577611442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 378.422, 0, -283.1)
+script = ExtResource("5")
+title = "GAMES"
+lines = PackedStringArray("Board games stacked to the ceiling.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_22_sweets" type="Node3D" parent="Doors" unique_id=258826588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 324.08, 0, -260.6)
+script = ExtResource("5")
+title = "SWEETS"
+lines = PackedStringArray("Cakes under glass. Sold out.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_23_tailor" type="Node3D" parent="Doors" unique_id=322017042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 327.609, 0, -260.6)
+script = ExtResource("5")
+title = "TAILOR"
+lines = PackedStringArray("Suits pinned and waiting for pickup.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_24_cheese" type="Node3D" parent="Doors" unique_id=644050208]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 338.826, 0, -260.6)
+script = ExtResource("5")
+title = "CHEESE"
+lines = PackedStringArray("A wheel of cheese as big as a table.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_25_fish" type="Node3D" parent="Doors" unique_id=1802082469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 371.491, 0, -260.6)
+script = ExtResource("5")
+title = "FISH"
+lines = PackedStringArray("The fish counter is empty.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_26_gifts" type="Node3D" parent="Doors" unique_id=1976429959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 375.251, 0, -260.6)
+script = ExtResource("5")
+title = "GIFTS"
+lines = PackedStringArray("Gift boxes tied with ribbon.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_27_watches" type="Node3D" parent="Doors" unique_id=215220259]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 378.96, 0, -260.6)
+script = ExtResource("5")
+title = "WATCHES"
+lines = PackedStringArray("Every clock shows a different time.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_28_soda" type="Node3D" parent="Doors" unique_id=2002244729]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 343, 0, -247.6)
+script = ExtResource("5")
+title = "SODA"
+lines = PackedStringArray("A fizzy drinks poster in the window.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_29_pasta" type="Node3D" parent="Doors" unique_id=512673184]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 351.208, 0, -247.6)
+script = ExtResource("5")
+title = "PASTA"
+lines = PackedStringArray("Fresh pasta, made every morning.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_30_kites" type="Node3D" parent="Doors" unique_id=2005456290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 354.812, 0, -247.6)
+script = ExtResource("5")
+title = "KITES"
+lines = PackedStringArray("Kites of every colour hang inside.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_31_sports" type="Node3D" parent="Doors" unique_id=1411136325]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 358.522, 0, -247.6)
+script = ExtResource("5")
+title = "SPORTS"
+lines = PackedStringArray("Rackets and balls in the window.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_32_party" type="Node3D" parent="Doors" unique_id=676714146]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 367.862, 0, -247.6)
+script = ExtResource("5")
+title = "PARTY"
+lines = PackedStringArray("Balloons and streamers inside.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_33_tools" type="Node3D" parent="Doors" unique_id=827702074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 324.433, 0, -274.9)
+script = ExtResource("5")
+title = "TOOLS"
+lines = PackedStringArray("Hammers and saws on the wall.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_34_linen" type="Node3D" parent="Doors" unique_id=1777549078]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 327.783, 0, -274.9)
+script = ExtResource("5")
+title = "LINEN"
+lines = PackedStringArray("Neatly folded sheets and towels.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_35_grill" type="Node3D" parent="Doors" unique_id=276367151]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 331.133, 0, -274.9)
+script = ExtResource("5")
+title = "GRILL"
+lines = PackedStringArray("The smell of barbecue lingers.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_36_diner" type="Node3D" parent="Doors" unique_id=567533406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 334.607, 0, -274.9)
+script = ExtResource("5")
+title = "DINER"
+lines = PackedStringArray("A neon \'open\' sign, switched off.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_37_maps" type="Node3D" parent="Doors" unique_id=1972719386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 338.225, 0, -274.9)
+script = ExtResource("5")
+title = "MAPS"
+lines = PackedStringArray("Maps of KANTO fill the window.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_38_crafts" type="Node3D" parent="Doors" unique_id=2145212213]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 341.824, 0, -274.9)
+script = ExtResource("5")
+title = "CRAFTS"
+lines = PackedStringArray("Yarn, beads and paint pots.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_39_coffee" type="Node3D" parent="Doors" unique_id=1717107039]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 374.05, 0, -274.9)
+script = ExtResource("5")
+title = "COFFEE"
+lines = PackedStringArray("The espresso machine hums inside.", "The shop is closed for now.")
+model = ""
+
+[node name="Door_shop_40_meats" type="Node3D" parent="Doors" unique_id=1862369312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 377.699, 0, -274.9)
+script = ExtResource("5")
+title = "MEATS"
+lines = PackedStringArray("Sausages hang in the window.", "The shop is closed for now.")
+model = ""
+
+[node name="cc_east" type="Marker3D" parent="Doors" unique_id=1515384015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 376, 0, -279)
+script = ExtResource("4")
+
+[node name="cc_store" type="Marker3D" parent="Doors" unique_id=1390504247]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 290, 0, -279)
+script = ExtResource("4")
+
+[node name="cc_mansion" type="Marker3D" parent="Doors" unique_id=324709925]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 325, 0, -279)
+script = ExtResource("4")
+
+[node name="cc_center" type="Marker3D" parent="Doors" unique_id=1830568471]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 359, 0, -279)
+script = ExtResource("4")
+
+[node name="cc_west" type="Marker3D" parent="Doors" unique_id=2052170715]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 272, 0, -260)
+script = ExtResource("4")
+
+[node name="cc_gym" type="Marker3D" parent="Doors" unique_id=1113043791]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 281, 0, -260)
+script = ExtResource("4")
+
+[node name="cc_game_corner" type="Marker3D" parent="Doors" unique_id=1185087434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 332.5, 0, -257)
+script = ExtResource("4")
+
+[node name="cc_hotel" type="Marker3D" parent="Doors" unique_id=1962615312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 362.5, 0, -244)
+script = ExtResource("4")
+
+[node name="cc_garden" type="Marker3D" parent="Doors" unique_id=181125983]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296, 0, -262)
+script = ExtResource("4")
+
+[node name="cc_east_park" type="Marker3D" parent="Doors" unique_id=41107677]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 361, 0, -262.5)
+script = ExtResource("4")
+
+[node name="cc_park" type="Marker3D" parent="Doors" unique_id=1525690211]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 345, 0, -236)
+script = ExtResource("4")
+
+[node name="TallGrass" type="Node3D" parent="." unique_id=163782369]
+
+[node name="Grass1" type="Area3D" parent="TallGrass" unique_id=182704328]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 277, 0, -250.5)
+script = ExtResource("6")
+size = Vector2(14, 9)
+encounter_table = "res://data/encounters/celadon_garden.json"
+
+[node name="Grass2" type="Area3D" parent="TallGrass" unique_id=408290817]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 295, 0, -250.5)
+script = ExtResource("6")
+size = Vector2(14, 9)
+encounter_table = "res://data/encounters/celadon_garden.json"
+
+[node name="Grass3" type="Area3D" parent="TallGrass" unique_id=1219295372]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 276, 0, -237.5)
+script = ExtResource("6")
+size = Vector2(12, 9)
+encounter_table = "res://data/encounters/celadon_garden.json"
+
+[node name="SpawnZones" type="Node3D" parent="." unique_id=128032556]
+
+[node name="GardenPondSwim" type="Node3D" parent="SpawnZones" unique_id=1305461574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 294, 0, -234)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/celadon_pond.json"
+size = Vector2(14, 4)
+max_alive = 2
+mode = "swim"
+
+[node name="GardenNorth" type="Node3D" parent="SpawnZones" unique_id=1433813839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 286, 0, -270)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/celadon_garden.json"
+size = Vector2(14, 7)
+
+[node name="GardenWest" type="Node3D" parent="SpawnZones" unique_id=550528694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 277, 0, -248)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/celadon_garden.json"
+size = Vector2(14, 8)
+
+[node name="GardenEast" type="Node3D" parent="SpawnZones" unique_id=753864490]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 295, 0, -248)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/celadon_garden.json"
+size = Vector2(14, 8)
+
+[node name="GardenSouth" type="Node3D" parent="SpawnZones" unique_id=484444215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 276, 0, -236)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/celadon_garden.json"
+size = Vector2(12, 8)
+
+[node name="CityPondSwim" type="Node3D" parent="SpawnZones" unique_id=1062168357]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 316.8, 0, -266)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/celadon_pond.json"
+size = Vector2(5, 5)
+max_alive = 2
+mode = "swim"
+
+[node name="CityPondPark" type="Node3D" parent="SpawnZones" unique_id=1304608773]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 316.5, 0, -272)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/celadon_city.json"
+size = Vector2(9, 3)
+max_alive = 2
+
+[node name="CityEastPark" type="Node3D" parent="SpawnZones" unique_id=1687288699]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 361, 0, -266)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/celadon_city.json"
+size = Vector2(15, 12)
+
+[node name="CityParkWest" type="Node3D" parent="SpawnZones" unique_id=1804902432]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 322, 0, -235)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/celadon_city.json"
+size = Vector2(22, 8)
+
+[node name="CityParkMid" type="Node3D" parent="SpawnZones" unique_id=674599685]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 346, 0, -235)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/celadon_city.json"
+size = Vector2(22, 8)
+
+[node name="CityParkEast" type="Node3D" parent="SpawnZones" unique_id=612706188]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 368, 0, -235)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/celadon_city.json"
+size = Vector2(20, 8)
+
+[node name="CityNorthBand" type="Node3D" parent="SpawnZones" unique_id=962433929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 300, 0, -292)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/celadon_city.json"
+size = Vector2(30, 8)
+
+[node name="CityNorthEast" type="Node3D" parent="SpawnZones" unique_id=390764298]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 344, 0, -292)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/celadon_city.json"
+size = Vector2(30, 8)
+
+[node name="CitySouthRow" type="Node3D" parent="SpawnZones" unique_id=575332496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 366, 0, -251)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/celadon_city.json"
+size = Vector2(14, 4.5)
+max_alive = 2
+
+[node name="CityEastPlaza" type="Node3D" parent="SpawnZones" unique_id=994216842]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 376, 0, -268)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/celadon_city.json"
+size = Vector2(7, 12)
+max_alive = 2
+
+[node name="CitySquare" type="Node3D" parent="SpawnZones" unique_id=77370486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 321.5, 0, -251)
+script = ExtResource("7")
+encounter_table = "res://data/encounters/celadon_city.json"
+size = Vector2(22, 5)
+max_alive = 2
+
+[node name="NPCs" type="Node3D" parent="." unique_id=102143175]
+
+[node name="NPC_CcRocket1" parent="NPCs" unique_id=418669936 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 360, 0, -275.8)
+npc_name = "Rocket"
+sprite_sheet = ExtResource("9")
+lines = PackedStringArray("Keep out of TEAM ROCKET\'s way!")
+
+[node name="NPC_CcFatMan" parent="NPCs" unique_id=302694076 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 340, 0, -275.8)
+npc_name = "Fat Man"
+sprite_sheet = ExtResource("10")
+lines = PackedStringArray("This is my trusted pal, POLIWRATH.", "It evolved from a POLIWHIRL when I used a\nWATER STONE.")
+
+[node name="NPC_CcLittleGirl" parent="NPCs" unique_id=1253589784 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 286, 0, -272)
+npc_name = "Little Girl"
+sprite_sheet = ExtResource("11")
+lines = PackedStringArray("I got my KOFFING in CINNABAR.", "It\'s usually nice, but it breathes poison\nwhen it\'s angry.")
+
+[node name="NPC_CcWoman" parent="NPCs" unique_id=757051166 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 300, 0, -262.5)
+npc_name = "Woman"
+sprite_sheet = ExtResource("12")
+lines = PackedStringArray("CELADON takes pride in its efforts to\nkeep the city beautiful.", "That\'s why the new GAME CORNER is bad\nfor our city\'s image.")
+
+[node name="NPC_CcOldMan1" parent="NPCs" unique_id=312742101 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 322, 0, -253.5)
+npc_name = "Old Man"
+sprite_sheet = ExtResource("13")
+lines = PackedStringArray("Moan... I blew it all at the slots!", "I knew I should have cashed in my COINS\nfor prizes!")
+
+[node name="NPC_CcSoftboiledTutor" parent="NPCs" unique_id=1720841149 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 316, 0, -276)
+npc_name = "Old Man"
+sprite_sheet = ExtResource("13")
+lines = PackedStringArray("Hello, there!")
+story_event = "soft_boiled_tutor"
+
+[node name="NPC_CcRocket2" parent="NPCs" unique_id=79867073 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 340, 0, -241.5)
+npc_name = "Rocket"
+sprite_sheet = ExtResource("9")
+lines = PackedStringArray("What are you staring at? Get lost, or\nI\'ll punch you.")
+
+[node name="NPC_CcOldMan3" parent="NPCs" unique_id=104544842 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 284, 0, -259.8)
+npc_name = "Old Man"
+sprite_sheet = ExtResource("13")
+lines = PackedStringArray("Heheh! This GYM is great!", "It\'s full of women!")
+
+[node name="NPC_CcBoy" parent="NPCs" unique_id=448662221 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 321, 0, -281.8)
+npc_name = "Boy"
+sprite_sheet = ExtResource("14")
+lines = PackedStringArray("Aaaagh, ow... I scalded my tongue!", "This nice old lady in the MANSION gave\nme some TEA.", "But it was boiling hot! Gotta cool it to\ndrink it.")
+
+[node name="NPC_CcScientist" parent="NPCs" unique_id=758471208 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 358, 0, -254)
+npc_name = "Scientist"
+sprite_sheet = ExtResource("15")
+lines = PackedStringArray("Oh, what am I to do...", "Someone stole our SILPH SCOPE.", "The thief came running this way, I\'m\nsure of it.", "But I lost sight of him! Where\'d he go?")
+
+[node name="NPC_CcShopper0" parent="NPCs" unique_id=1195701289 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 302, 0, -281.6)
+npc_name = "Shopper"
+sprite_sheet = ExtResource("12")
+lines = PackedStringArray("Everything in CELADON is so fashionable!")
+wander_radius = 2.5
+
+[node name="NPC_CcShopper1" parent="NPCs" unique_id=1257034899 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 312, 0, -281.6)
+npc_name = "Shopper"
+lines = PackedStringArray("I\'m saving up for that jacket in the window.")
+wander_radius = 2.5
+
+[node name="NPC_CcShopper2" parent="NPCs" unique_id=818372076 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 322, 0, -276)
+npc_name = "Lass"
+sprite_sheet = ExtResource("16")
+lines = PackedStringArray("The DEPT. STORE has everything. I\'d live there if I could.")
+wander_radius = 2.5
+
+[node name="NPC_CcShopper3" parent="NPCs" unique_id=1438439349 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 336, 0, -281.6)
+npc_name = "Office Worker"
+sprite_sheet = ExtResource("17")
+lines = PackedStringArray("Lunch break! Where did I park my bag?")
+wander_radius = 2.5
+
+[node name="NPC_CcShopper4" parent="NPCs" unique_id=367572239 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 346, 0, -276)
+npc_name = "Gentleman"
+sprite_sheet = ExtResource("18")
+lines = PackedStringArray("This city is a feast for the eyes.")
+wander_radius = 2.5
+
+[node name="NPC_CcShopper5" parent="NPCs" unique_id=1174899586 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 356, 0, -276)
+npc_name = "Kid"
+sprite_sheet = ExtResource("14")
+lines = PackedStringArray("I want a plush POKéMON from the toy shop!")
+wander_radius = 2.5
+
+[node name="NPC_CcShopper6" parent="NPCs" unique_id=882650000 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 368, 0, -281.6)
+npc_name = "Shopper"
+sprite_sheet = ExtResource("19")
+lines = PackedStringArray("So many shops, so little time.")
+wander_radius = 2.5
+
+[node name="NPC_CcShopper7" parent="NPCs" unique_id=1939719603 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 378, 0, -276)
+npc_name = "Old Man"
+sprite_sheet = ExtResource("13")
+lines = PackedStringArray("I\'ve lived here forty years. The city never sleeps.")
+wander_radius = 2.5
+
+[node name="NPC_CcShopper8" parent="NPCs" unique_id=1188447384 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 318, 0, -258)
+npc_name = "Youngster"
+sprite_sheet = ExtResource("20")
+lines = PackedStringArray("I like to watch the POKéMON in the park.")
+wander_radius = 2.5
+
+[node name="NPC_CcShopper9" parent="NPCs" unique_id=1534723367 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 352, 0, -258)
+npc_name = "Woman"
+sprite_sheet = ExtResource("12")
+lines = PackedStringArray("The restaurant smells wonderful, doesn\'t it?")
+wander_radius = 2.5
+
+[node name="NPC_CcShopper10" parent="NPCs" unique_id=1067218090 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 366, 0, -246)
+npc_name = "Balding Man"
+sprite_sheet = ExtResource("10")
+lines = PackedStringArray("A quiet stroll after a big lunch.")
+wander_radius = 2.5
+
+[node name="NPC_CcShopper11" parent="NPCs" unique_id=1538406742 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 336, 0, -246)
+npc_name = "Little Girl"
+sprite_sheet = ExtResource("11")
+lines = PackedStringArray("I can\'t wait to see the flowers in ERIKA\'s garden!")
+wander_radius = 2.5
+
+[node name="NPC_CcShopper12" parent="NPCs" unique_id=1280928560 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 326, 0, -246)
+npc_name = "Girl"
+lines = PackedStringArray("Pidgey are everywhere in the city. They\'re so tame.")
+wander_radius = 2.5
+
+[node name="NPC_CcShopper13" parent="NPCs" unique_id=1232264436 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 376, 0, -250)
+npc_name = "Shopper"
+sprite_sheet = ExtResource("16")
+lines = PackedStringArray("Careful, the street\'s busy this time of day.")
+wander_radius = 2.5
+
+[node name="NPC_MarketBerries" parent="NPCs" unique_id=1773532148 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 355, 0, -271.4)
+npc_name = "Berry Merchant"
+sprite_sheet = ExtResource("12")
+lines = PackedStringArray("Hi there! May I help you?")
+action = 2
+shop_id = "celadon_berries"
+
+[node name="NPC_MarketIngredients" parent="NPCs" unique_id=725022042 instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 367, 0, -271.4)
+npc_name = "Ingredient Merchant"
+sprite_sheet = ExtResource("10")
+lines = PackedStringArray("Hi there! May I help you?")
+action = 2
+shop_id = "celadon_ingredients"
+
+[node name="Signs" type="Node3D" parent="." unique_id=414756914]
+
+[node name="Route7Sign" type="Node3D" parent="Signs" unique_id=1936387701]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 379, 0, -275.8)
+script = ExtResource("5")
+lines = PackedStringArray("ROUTE 7", "SAFFRON CITY - EAST")
+model = "hgss/celadon_city/sign_board"
+model_scale = 0.8
+
+[node name="Route16Sign" type="Node3D" parent="Signs" unique_id=1243873029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 270, 0, -262.4)
+script = ExtResource("5")
+lines = PackedStringArray("ROUTE 16", "FUCHSIA CITY - WEST")
+model = "hgss/celadon_city/sign_board"
+model_scale = 0.8
+
+[node name="CcSignDept" type="Node3D" parent="Signs" unique_id=1255037730]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 296, 0, -281.8)
+script = ExtResource("5")
+lines = PackedStringArray("Find what you need at the CELADON DEPT. STORE!")
+model = "hgss/celadon_city/sign_board"
+model_scale = 0.8
+
+[node name="CcSignCity" type="Node3D" parent="Signs" unique_id=255619133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 310.8, 0, -274)
+script = ExtResource("5")
+lines = PackedStringArray("CELADON CITY", "The City of Rainbow Dreams")
+model = "hgss/celadon_city/sign_board"
+model_scale = 0.8
+
+[node name="CcSignMansion" type="Node3D" parent="Signs" unique_id=167843953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 329, 0, -281.8)
+script = ExtResource("5")
+lines = PackedStringArray("CELADON MANSION")
+model = "hgss/celadon_city/sign_board"
+model_scale = 0.8
+
+[node name="CcSignXAcc" type="Node3D" parent="Signs" unique_id=1063993480]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 336, 0, -275.6)
+script = ExtResource("5")
+lines = PackedStringArray("TRAINER TIPS", "X ACCURACY boosts the accuracy of techniques.", "DIRE HIT jacks up the likelihood of critical hits.", "Get your items at the CELADON DEPT. STORE!")
+model = "hgss/celadon_city/sign_board"
+model_scale = 0.8
+
+[node name="CcSignGameCorner" type="Node3D" parent="Signs" unique_id=1432181896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 330, 0, -259.8)
+script = ExtResource("5")
+lines = PackedStringArray("ROCKET GAME CORNER", "The playground for grown-ups!")
+model = "hgss/celadon_city/sign_board"
+model_scale = 0.8
+
+[node name="CcSignPrize" type="Node3D" parent="Signs" unique_id=305403076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 341, 0, -259.8)
+script = ExtResource("5")
+lines = PackedStringArray("COINS exchanged for prizes!", "PRIZE EXCHANGE")
+model = "hgss/celadon_city/sign_board"
+model_scale = 0.8
+
+[node name="CcSignGuard" type="Node3D" parent="Signs" unique_id=953204857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 354, 0, -259.8)
+script = ExtResource("5")
+lines = PackedStringArray("TRAINER TIPS", "GUARD SPEC. protects POKéMON from status-reduction moves during battle.", "Get your items at the CELADON DEPT. STORE!")
+model = "hgss/celadon_city/sign_board"
+model_scale = 0.8
+
+[node name="CcSignGym" type="Node3D" parent="Signs" unique_id=1546660371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 286.5, 0, -262.4)
+script = ExtResource("5")
+lines = PackedStringArray("CELADON CITY POKéMON GYM", "LEADER: ERIKA", "The Nature-Loving Princess!")
+model = "hgss/celadon_city/sign_board"
+model_scale = 0.8
+
+[node name="Items" type="Node3D" parent="." unique_id=1907894662]
+
+[node name="Item_cc_ether" type="Node3D" parent="Items" unique_id=1588487438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 274, 0, -298.5)
+script = ExtResource("21")
+uid = "cc_ether"
+item_id = "ether"
+
+[node name="CutTrees" type="Node3D" parent="." unique_id=233626895]
+
+[node name="Statics" type="Node3D" parent="." unique_id=206889637]
+
+[node name="FlagWalls" type="Node3D" parent="." unique_id=876079859]
+
+[node name="Triggers" type="Node3D" parent="." unique_id=1429304569]

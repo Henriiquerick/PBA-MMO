@@ -1,0 +1,42 @@
+{
+ "town": "rocket_hideout",
+ "scene": "res://scenes/interiors/rocket_hideout_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "RocketHideoutB1F",
+   "scene": "res://scenes/interiors/rocket_hideout/RocketHideoutB1F.tscn",
+   "rect": [
+    -21.0,
+    -21.0,
+    42.0,
+    42.0
+   ],
+   "spawns": [
+    "rh_b1f_in",
+    "rh_b1f_from_gc",
+    "rh_b1f_from_below"
+   ],
+   "next": [
+    "RocketHideoutB2F"
+   ]
+  },
+  {
+   "node": "RocketHideoutB2F",
+   "scene": "res://scenes/interiors/rocket_hideout/RocketHideoutB2F.tscn",
+   "rect": [
+    35.0,
+    -21.0,
+    42.0,
+    42.0
+   ],
+   "spawns": [
+    "rh_b2f_in",
+    "rh_b2f_from_above"
+   ],
+   "next": [
+    "RocketHideoutB1F"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://m7wldfr8fec3" path="res://scripts/room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bph81tmmy68tc" path="res://assets/textures/interior/floor_mart.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cljtape4sbnaj" path="res://assets/textures/interior/wallpaper_cream.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://b67vwqwmm27as" path="res://assets/textures/window_mask.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cthkjov7j0sx8" path="res://assets/textures/interior/window_view.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://boeyvd6su0iwh" path="res://assets/textures/interior/window_view_night.png" id="6"]
+[ext_resource type="Script" uid="uid://d1l5p7hown3so" path="res://scripts/interiors/prop_model.gd" id="7"]
+[ext_resource type="Script" uid="uid://bb4cnwqjekehv" path="res://scripts/prop.gd" id="8"]
+[ext_resource type="Script" uid="uid://bgexylkbqb5a4" path="res://scripts/interiors/window_light.gd" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="10"]
+[ext_resource type="Texture2D" uid="uid://dbyn4wyv00e8i" path="res://assets/sprites/npc_clerk.png" id="11"]
+[ext_resource type="Script" uid="uid://1ydswchs8unn" path="res://scripts/interiors/mart_stock.gd" id="12"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="13"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="14"]
+
+[node name="PokeMart" type="Node3D" unique_id=1041378378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 56, 0, 0)
+metadata/music = "music/indoors"
+metadata/env = "res://resources/look/center_mart_env.tres"
+metadata/sun_scale = 0.0
+
+[node name="Room" type="Node3D" parent="." unique_id=1191204008]
+script = ExtResource("1")
+size = Vector2(13.75, 7.5)
+floor_texture = ExtResource("2")
+wall_texture = ExtResource("3")
+exit_x = -1.25
+exit_width = 2.0
+window_side = 1
+window_size = Vector2(1.8, 0.9)
+window_y = 1.9
+window_mask = ExtResource("4")
+window_view = ExtResource("5")
+window_view_night = ExtResource("6")
+wainscot_height = 1.0
+wainscot_color = Color(0.4, 0.56, 0.8, 1)
+
+[node name="Props" type="Node3D" parent="." unique_id=571387014]
+
+[node name="Plant" type="Node3D" parent="Props" unique_id=298154480]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.312, 0, -3.25)
+script = ExtResource("7")
+model = "furniture/pottedPlant"
+model_scale = 3.0
+
+[node name="PosterFrame" type="Node3D" parent="Props" unique_id=1159807894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.975, 1.188, -3.688)
+script = ExtResource("8")
+size = Vector3(1.5, 1.188, 0.062)
+color = Color(0.55, 0.42, 0.3, 1)
+collide = false
+
+[node name="Poster" type="Node3D" parent="Props" unique_id=2046970203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.975, 1.25, -3.663)
+script = ExtResource("8")
+size = Vector3(1.375, 1.062, 0.075)
+color = Color(0.96, 0.95, 0.9, 1)
+collide = false
+
+[node name="PosterLine1" type="Node3D" parent="Props" unique_id=1607676634]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.975, 2.025, -3.625)
+script = ExtResource("8")
+size = Vector3(1, 0.125, 0.025)
+color = Color(0.86, 0.28, 0.24, 1)
+collide = false
+
+[node name="PosterLine2" type="Node3D" parent="Props" unique_id=551437458]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.975, 1.7, -3.625)
+script = ExtResource("8")
+size = Vector3(1, 0.125, 0.025)
+color = Color(0.3, 0.45, 0.8, 1)
+collide = false
+
+[node name="PosterLine3" type="Node3D" parent="Props" unique_id=1330729477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.975, 1.375, -3.625)
+script = ExtResource("8")
+size = Vector3(1, 0.125, 0.025)
+color = Color(0.92, 0.78, 0.28, 1)
+collide = false
+
+[node name="Boxes" type="Node3D" parent="Props" unique_id=536980892]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.188, 0, -2.062)
+script = ExtResource("7")
+model = "furniture/cardboardBoxClosed"
+model_scale = 3.5
+
+[node name="BoxesTop" type="Node3D" parent="Props" unique_id=262661994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.25, 1, -2.125)
+script = ExtResource("7")
+model = "furniture/cardboardBoxClosed"
+model_scale = 2.0
+collide = false
+
+[node name="Counter" type="Node3D" parent="Props" unique_id=535977447]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.688, 0, -2.125)
+script = ExtResource("7")
+base = "res://assets/models/mart_kit/"
+model = "pkmnmart-counter"
+model_scale = 1.25
+model_stretch = Vector3(3.17, 2.954, 2.557)
+collide = false
+
+[node name="CounterFront" type="Node3D" parent="Props" unique_id=89651089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.688, 0, -0.988)
+visible = false
+script = ExtResource("8")
+size = Vector3(3.875, 0.812, 0.812)
+color = Color(0, 0, 0, 1)
+
+[node name="CounterSide" type="Node3D" parent="Props" unique_id=1035202388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.312, 0, -2.125)
+visible = false
+script = ExtResource("8")
+size = Vector3(0.875, 0.812, 3.125)
+color = Color(0, 0, 0, 1)
+
+[node name="WallShelfW" type="Node3D" parent="Props" unique_id=281389558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.25, 0, -3.375)
+script = ExtResource("7")
+base = "res://assets/models/mart_kit/"
+model = "pkmnmart-library"
+model_scale = 2.1
+
+[node name="WallShelfE" type="Node3D" parent="Props" unique_id=1296906795]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.75, 0, -3.375)
+script = ExtResource("7")
+base = "res://assets/models/mart_kit/"
+model = "pkmnmart-library"
+model_scale = 2.1
+
+[node name="IslandA" type="Node3D" parent="Props" unique_id=1305550147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.625, 0, 0.5)
+script = ExtResource("7")
+base = "res://assets/models/mart_kit/"
+model = "pkmnmart-shelf"
+rot = 90.0
+model_scale = 2.25
+
+[node name="IslandB" type="Node3D" parent="Props" unique_id=695413200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.625, 0, 0.5)
+script = ExtResource("7")
+base = "res://assets/models/mart_kit/"
+model = "pkmnmart-shelf"
+rot = 90.0
+model_scale = 2.25
+
+[node name="WindowLight" type="Node3D" parent="." unique_id=241761296]
+transform = Transform3D(-0.9486833, 0.1911759, -0.25189635, 0, 0.79656625, 0.60455126, 0.31622776, 0.5735277, -0.7556891, 0, 1.9, -3.5)
+script = ExtResource("9")
+cookie = ExtResource("4")
+win_size = Vector2(1.8, 0.9)
+length = 12.0
+energy = 1.2
+spot_angle = 38.0
+track_period_energy = true
+
+[node name="Lamp0" type="OmniLight3D" parent="." unique_id=1211290454]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.375, 4, 0)
+light_color = Color(1, 0.96, 0.9, 1)
+light_energy = 1.1
+light_size = 0.5
+shadow_enabled = true
+omni_range = 11.25
+
+[node name="Lamp1" type="OmniLight3D" parent="." unique_id=527670890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.375, 4, 0)
+light_color = Color(1, 0.96, 0.9, 1)
+light_energy = 1.1
+light_size = 0.5
+shadow_enabled = true
+omni_range = 11.25
+
+[node name="NPC_Clerk" parent="." unique_id=1523842631 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -1.938)
+npc_name = "Clerk"
+sprite_sheet = ExtResource("11")
+lines = PackedStringArray("Poké Balls 200, Potions 300, Antidotes 100, Parlyz Heals 200.", "Awakenings 250, Burn Heals 250, Escape Ropes 550, Repels 350.")
+action = 2
+metadata/shop = "pewter"
+
+[node name="MartStock" type="Node3D" parent="." unique_id=677363942]
+script = ExtResource("12")
+
+[node name="pw_mart_in" type="Marker3D" parent="." unique_id=804959955]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.25, 0, 2.75)
+script = ExtResource("13")
+facing = 3
+
+[node name="ExitDoor" parent="." unique_id=1819757999 instance=ExtResource("14")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.25, 0, 5.5)
+target_scene = "res://scenes/world/overworld.tscn"
+target_spawn = "pw_mart_door"

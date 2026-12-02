@@ -1,0 +1,22 @@
+{
+ "town": "route_11",
+ "scene": "res://scenes/interiors/route_11_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "Route11EastGate",
+   "scene": "res://scenes/interiors/route_11/Route11EastGate.tscn",
+   "rect": [
+    -6.0,
+    -4.5,
+    12.0,
+    9.0
+   ],
+   "spawns": [
+    "r11_gate_in",
+    "r11_gate_e_in"
+   ],
+   "next": []
+  }
+ ]
+}

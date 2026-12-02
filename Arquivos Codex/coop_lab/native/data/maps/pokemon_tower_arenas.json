@@ -1,0 +1,621 @@
+{
+ "_doc": "N56f-4: tower battle rings computed from data/maps/pokemon_tower_floors.json by tools/gen_tower_arenas.py (largest all-floor rect containing both fighters, tombs count as floor, walls/counters/warps excluded, cap 18x11 tiles). `center` is room-local metres for a Tower marker; `arena` is [w,d] metres. Re-run the tool, do not hand-edit.",
+ "tile": 0.9,
+ "cap_tiles": [
+  18,
+  11
+ ],
+ "target_tiles": [
+  14,
+  9
+ ],
+ "floors": {
+  "1f": {
+   "entries": [],
+   "zones": []
+  },
+  "2f": {
+   "entries": [],
+   "zones": []
+  },
+  "3f": {
+   "entries": [
+    {
+     "trainer_id": "channeler_patricia",
+     "marker": "Tower3FArenaPatricia",
+     "center": [
+      -0.45,
+      0.0,
+      2.25
+     ],
+     "arena": [
+      4.5,
+      9.9
+     ],
+     "rect": [
+      9,
+      7,
+      13,
+      17
+     ],
+     "spots": [
+      [
+       10,
+       14
+      ],
+      [
+       10,
+       17
+      ]
+     ]
+    },
+    {
+     "trainer_id": "channeler_carly",
+     "marker": "Tower3FArenaCarly",
+     "center": [
+      -0.45,
+      0.0,
+      0.45
+     ],
+     "arena": [
+      11.7,
+      9.9
+     ],
+     "rect": [
+      5,
+      5,
+      17,
+      15
+     ],
+     "spots": [
+      [
+       9,
+       9
+      ],
+      [
+       9,
+       12
+      ]
+     ]
+    },
+    {
+     "trainer_id": "channeler_hope",
+     "marker": "Tower3FArenaHope",
+     "center": [
+      0.9,
+      0.0,
+      -0.45
+     ],
+     "arena": [
+      9.0,
+      9.9
+     ],
+     "rect": [
+      8,
+      4,
+      17,
+      14
+     ],
+     "spots": [
+      [
+       12,
+       4
+      ],
+      [
+       12,
+       6
+      ]
+     ]
+    }
+   ],
+   "zones": [
+    {
+     "name": "Tower3FRoamer1",
+     "tile": [
+      15,
+      15
+     ],
+     "pos": [
+      3.15,
+      0.0,
+      4.95
+     ],
+     "center": [
+      -0.45,
+      0.0,
+      0.45
+     ],
+     "arena": [
+      11.7,
+      9.9
+     ],
+     "rect": [
+      5,
+      5,
+      17,
+      15
+     ],
+     "table": "pokemon_tower_3f",
+     "radius": 4.0,
+     "max": 2,
+     "roam": 7.0,
+     "spots": [
+      [
+       15,
+       15
+      ],
+      [
+       18,
+       15
+      ]
+     ]
+    }
+   ]
+  },
+  "4f": {
+   "entries": [
+    {
+     "trainer_id": "channeler_laurel",
+     "marker": "Tower4FArenaLaurel",
+     "center": [
+      -0.45,
+      0.0,
+      0.45
+     ],
+     "arena": [
+      11.7,
+      9.9
+     ],
+     "rect": [
+      5,
+      5,
+      17,
+      15
+     ],
+     "spots": [
+      [
+       17,
+       7
+      ],
+      [
+       17,
+       10
+      ]
+     ]
+    },
+    {
+     "trainer_id": "channeler_jody",
+     "marker": "Tower4FArenaJody",
+     "center": [
+      -0.45,
+      0.0,
+      0.45
+     ],
+     "arena": [
+      11.7,
+      9.9
+     ],
+     "rect": [
+      5,
+      5,
+      17,
+      15
+     ],
+     "spots": [
+      [
+       15,
+       13
+      ],
+      [
+       10,
+       13
+      ]
+     ]
+    },
+    {
+     "trainer_id": "channeler_paula",
+     "marker": "Tower4FArenaPaula",
+     "center": [
+      -0.9,
+      0.0,
+      3.15
+     ],
+     "arena": [
+      12.6,
+      4.5
+     ],
+     "rect": [
+      4,
+      11,
+      17,
+      15
+     ],
+     "spots": [
+      [
+       4,
+       12
+      ],
+      [
+       6,
+       12
+      ]
+     ]
+    }
+   ],
+   "zones": [
+    {
+     "name": "Tower4FRoamer1",
+     "tile": [
+      12,
+      3
+     ],
+     "pos": [
+      0.45,
+      0.0,
+      -5.85
+     ],
+     "center": [
+      -0.45,
+      0.0,
+      -1.35
+     ],
+     "arena": [
+      8.1,
+      9.9
+     ],
+     "rect": [
+      7,
+      3,
+      15,
+      13
+     ],
+     "table": "pokemon_tower_4f",
+     "radius": 4.0,
+     "max": 1,
+     "roam": 7.0,
+     "spots": [
+      [
+       12,
+       3
+      ],
+      [
+       12,
+       7
+      ]
+     ]
+    }
+   ]
+  },
+  "5f": {
+   "entries": [
+    {
+     "trainer_id": "channeler_ruth",
+     "marker": "Tower5FArenaRuth",
+     "center": [
+      0.9,
+      0.0,
+      -0.45
+     ],
+     "arena": [
+      9.0,
+      9.9
+     ],
+     "rect": [
+      8,
+      4,
+      17,
+      14
+     ],
+     "spots": [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       6
+      ]
+     ]
+    },
+    {
+     "trainer_id": "channeler_tammy",
+     "marker": "Tower5FArenaTammy",
+     "center": [
+      -0.45,
+      0.0,
+      -2.25
+     ],
+     "arena": [
+      15.3,
+      2.7
+     ],
+     "rect": [
+      3,
+      6,
+      19,
+      8
+     ],
+     "spots": [
+      [
+       19,
+       7
+      ],
+      [
+       16,
+       7
+      ]
+     ]
+    },
+    {
+     "trainer_id": "channeler_karina",
+     "marker": "Tower5FArenaKarina",
+     "center": [
+      -0.45,
+      0.0,
+      0.45
+     ],
+     "arena": [
+      11.7,
+      9.9
+     ],
+     "rect": [
+      5,
+      5,
+      17,
+      15
+     ],
+     "spots": [
+      [
+       7,
+       12
+      ],
+      [
+       9,
+       12
+      ]
+     ]
+    },
+    {
+     "trainer_id": "channeler_janae",
+     "marker": "Tower5FArenaJanae",
+     "center": [
+      -0.45,
+      0.0,
+      2.25
+     ],
+     "arena": [
+      4.5,
+      9.9
+     ],
+     "rect": [
+      9,
+      7,
+      13,
+      17
+     ],
+     "spots": [
+      [
+       11,
+       16
+      ],
+      [
+       11,
+       17
+      ]
+     ]
+    }
+   ],
+   "zones": [
+    {
+     "name": "Tower5FRoamer1",
+     "tile": [
+      13,
+      9
+     ],
+     "pos": [
+      1.35,
+      0.0,
+      -0.45
+     ],
+     "center": [
+      -0.45,
+      0.0,
+      0.45
+     ],
+     "arena": [
+      11.7,
+      9.9
+     ],
+     "rect": [
+      5,
+      5,
+      17,
+      15
+     ],
+     "table": "pokemon_tower_5f",
+     "radius": 4.0,
+     "max": 2,
+     "roam": 7.0,
+     "spots": [
+      [
+       13,
+       9
+      ],
+      [
+       13,
+       13
+      ]
+     ]
+    }
+   ]
+  },
+  "6f": {
+   "entries": [
+    {
+     "trainer_id": "rival_blue_tower",
+     "marker": "Tower6FArenaBlue",
+     "center": [
+      -1.35,
+      0.0,
+      -1.35
+     ],
+     "arena": [
+      13.5,
+      9.9
+     ],
+     "rect": [
+      3,
+      3,
+      17,
+      13
+     ],
+     "spots": [
+      [
+       5,
+       9
+      ],
+      [
+       17,
+       9
+      ]
+     ]
+    }
+   ],
+   "zones": []
+  },
+  "7f": {
+   "entries": [
+    {
+     "trainer_id": "rocket_grunt_tower_1",
+     "marker": "Tower7FArenaGrunt1",
+     "center": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "arena": [
+      14.4,
+      9.0
+     ],
+     "rect": [
+      4,
+      5,
+      19,
+      14
+     ],
+     "spots": [
+      [
+       3,
+       11
+      ],
+      [
+       12,
+       11
+      ]
+     ]
+    },
+    {
+     "trainer_id": "rocket_grunt_tower_2",
+     "marker": "Tower7FArenaGrunt2",
+     "center": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "arena": [
+      14.4,
+      9.0
+     ],
+     "rect": [
+      4,
+      5,
+      19,
+      14
+     ],
+     "spots": [
+      [
+       20,
+       9
+      ],
+      [
+       11,
+       9
+      ]
+     ]
+    },
+    {
+     "trainer_id": "rocket_grunt_tower_3",
+     "marker": "Tower7FArenaGrunt3",
+     "center": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "arena": [
+      14.4,
+      9.0
+     ],
+     "rect": [
+      4,
+      5,
+      19,
+      14
+     ],
+     "spots": [
+      [
+       3,
+       7
+      ],
+      [
+       12,
+       7
+      ]
+     ]
+    }
+   ],
+   "zones": [
+    {
+     "name": "Tower7FRoamer1",
+     "tile": [
+      19,
+      13
+     ],
+     "pos": [
+      6.75,
+      0.0,
+      3.15
+     ],
+     "center": [
+      0.0,
+      0.0,
+      -1.35
+     ],
+     "arena": [
+      16.2,
+      9.9
+     ],
+     "rect": [
+      3,
+      3,
+      20,
+      13
+     ],
+     "table": "pokemon_tower_7f",
+     "radius": 4.0,
+     "max": 1,
+     "roam": 7.0,
+     "spots": [
+      [
+       19,
+       13
+      ],
+      [
+       15,
+       13
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

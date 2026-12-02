@@ -1,0 +1,70 @@
+{
+ "north": {
+  "warps": [
+   {
+    "x": 6,
+    "y": 4,
+    "dest_map": "MAP_DIGLETTS_CAVE_B1F",
+    "dest_warp_id": "0"
+   },
+   {
+    "x": 4,
+    "y": 6,
+    "dest_map": "MAP_ROUTE2",
+    "dest_warp_id": "3"
+   }
+  ],
+  "objects": [
+   {
+    "x": 4,
+    "y": 4,
+    "graphics_id": "OBJ_EVENT_GFX_HIKER",
+    "script": "DiglettsCave_NorthEntrance_EventScript_Hiker"
+   }
+  ],
+  "bg": []
+ },
+ "south": {
+  "warps": [
+   {
+    "x": 4,
+    "y": 6,
+    "dest_map": "MAP_ROUTE11",
+    "dest_warp_id": "0"
+   },
+   {
+    "x": 6,
+    "y": 4,
+    "dest_map": "MAP_DIGLETTS_CAVE_B1F",
+    "dest_warp_id": "1"
+   }
+  ],
+  "objects": [
+   {
+    "x": 4,
+    "y": 4,
+    "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1",
+    "script": "DiglettsCave_SouthEntrance_EventScript_OldMan"
+   }
+  ],
+  "bg": []
+ },
+ "b1f": {
+  "warps": [
+   {
+    "x": 3,
+    "y": 3,
+    "dest_map": "MAP_DIGLETTS_CAVE_NORTH_ENTRANCE",
+    "dest_warp_id": "0"
+   },
+   {
+    "x": 82,
+    "y": 71,
+    "dest_map": "MAP_DIGLETTS_CAVE_SOUTH_ENTRANCE",
+    "dest_warp_id": "1"
+   }
+  ],
+  "objects": [],
+  "bg": []
+ }
+}

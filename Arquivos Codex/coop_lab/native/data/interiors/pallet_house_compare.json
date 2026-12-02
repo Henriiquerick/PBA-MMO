@@ -1,0 +1,68 @@
+{
+ "town": "pallet_house_compare",
+ "scene": "res://scenes/tests/pallet_house_compare.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "HouseBW2",
+   "scene": "res://scenes/interiors/pallet_house_compare/HouseBW2.tscn",
+   "rect": [
+    -6.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "housebw2"
+   ],
+   "next": []
+  },
+  {
+   "node": "HouseDP",
+   "scene": "res://scenes/interiors/pallet_house_compare/HouseDP.tscn",
+   "rect": [
+    50.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "housedp",
+    "dp_stairs"
+   ],
+   "next": [
+    "BedroomDP"
+   ]
+  },
+  {
+   "node": "HousePlatinum",
+   "scene": "res://scenes/interiors/pallet_house_compare/HousePlatinum.tscn",
+   "rect": [
+    106.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "houseplatinum"
+   ],
+   "next": []
+  },
+  {
+   "node": "BedroomDP",
+   "scene": "res://scenes/interiors/pallet_house_compare/BedroomDP.tscn",
+   "rect": [
+    162.5,
+    -4.0,
+    11,
+    8
+   ],
+   "spawns": [
+    "bedroom_dp"
+   ],
+   "next": [
+    "HouseDP"
+   ]
+  }
+ ]
+}

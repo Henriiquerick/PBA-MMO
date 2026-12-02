@@ -1,0 +1,200 @@
+{
+ "town": "lavender",
+ "scene": "res://scenes/interiors/lavender_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "PokemonCenter",
+   "scene": "res://scenes/interiors/lavender/PokemonCenter.tscn",
+   "rect": [
+    -7.5,
+    -3.5,
+    15,
+    7
+   ],
+   "spawns": [
+    "lv_center_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PokeMart",
+   "scene": "res://scenes/interiors/lavender/PokeMart.tscn",
+   "rect": [
+    50.5,
+    -3.0,
+    11,
+    6
+   ],
+   "spawns": [
+    "lv_mart_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "LavenderVolunteerHouse",
+   "scene": "res://scenes/interiors/lavender/LavenderVolunteerHouse.tscn",
+   "rect": [
+    105.5,
+    -3.5,
+    13,
+    7
+   ],
+   "spawns": [
+    "lv_volunteer_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "LavenderHouse1",
+   "scene": "res://scenes/interiors/lavender/LavenderHouse1.tscn",
+   "rect": [
+    162.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "lv_house1_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "LavenderHouse2",
+   "scene": "res://scenes/interiors/lavender/LavenderHouse2.tscn",
+   "rect": [
+    218.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "lv_house2_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PokemonTower1F",
+   "scene": "res://scenes/interiors/lavender/PokemonTower1F.tscn",
+   "rect": [
+    269.2,
+    -9.0,
+    21.6,
+    18.0
+   ],
+   "spawns": [
+    "lv_tower_in",
+    "lv_tower_1f_1"
+   ],
+   "next": [
+    "PokemonTower2F"
+   ]
+  },
+  {
+   "node": "PokemonTower2F",
+   "scene": "res://scenes/interiors/lavender/PokemonTower2F.tscn",
+   "rect": [
+    325.2,
+    -9.0,
+    21.6,
+    18.0
+   ],
+   "spawns": [
+    "lv_tower_2f_1",
+    "lv_tower_2f_2"
+   ],
+   "next": [
+    "PokemonTower3F",
+    "PokemonTower1F"
+   ]
+  },
+  {
+   "node": "PokemonTower3F",
+   "scene": "res://scenes/interiors/lavender/PokemonTower3F.tscn",
+   "rect": [
+    381.2,
+    -9.0,
+    21.6,
+    18.0
+   ],
+   "spawns": [
+    "lv_tower_3f_1",
+    "lv_tower_3f_2"
+   ],
+   "next": [
+    "PokemonTower2F",
+    "PokemonTower4F"
+   ]
+  },
+  {
+   "node": "PokemonTower4F",
+   "scene": "res://scenes/interiors/lavender/PokemonTower4F.tscn",
+   "rect": [
+    437.2,
+    -9.0,
+    21.6,
+    18.0
+   ],
+   "spawns": [
+    "lv_tower_4f_1",
+    "lv_tower_4f_2"
+   ],
+   "next": [
+    "PokemonTower5F",
+    "PokemonTower3F"
+   ]
+  },
+  {
+   "node": "PokemonTower5F",
+   "scene": "res://scenes/interiors/lavender/PokemonTower5F.tscn",
+   "rect": [
+    493.2,
+    -9.0,
+    21.6,
+    18.0
+   ],
+   "spawns": [
+    "lv_tower_5f_1",
+    "lv_tower_5f_2"
+   ],
+   "next": [
+    "PokemonTower4F",
+    "PokemonTower6F"
+   ]
+  },
+  {
+   "node": "PokemonTower6F",
+   "scene": "res://scenes/interiors/lavender/PokemonTower6F.tscn",
+   "rect": [
+    549.2,
+    -9.0,
+    21.6,
+    18.0
+   ],
+   "spawns": [
+    "lv_tower_6f_1",
+    "lv_tower_6f_2"
+   ],
+   "next": [
+    "PokemonTower7F",
+    "PokemonTower5F"
+   ]
+  },
+  {
+   "node": "PokemonTower7F",
+   "scene": "res://scenes/interiors/lavender/PokemonTower7F.tscn",
+   "rect": [
+    605.2,
+    -9.0,
+    21.6,
+    18.0
+   ],
+   "spawns": [
+    "lv_tower_7f_1"
+   ],
+   "next": [
+    "PokemonTower6F"
+   ]
+  }
+ ]
+}

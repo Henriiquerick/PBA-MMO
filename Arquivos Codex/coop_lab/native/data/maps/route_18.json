@@ -1,0 +1,1686 @@
+{
+ "id": "route_18",
+ "name": "ROUTE 18",
+ "rect": [
+  168,
+  74,
+  120,
+  40
+ ],
+ "neighbors": [
+  "route_17",
+  "fuchsia_city"
+ ],
+ "paths": [
+  [
+   190.0,
+   74.0,
+   4.0,
+   18.0
+  ],
+  [
+   190.0,
+   90.0,
+   28.0,
+   4.0
+  ],
+  [
+   214.0,
+   87.0,
+   4.0,
+   7.0
+  ],
+  [
+   214.0,
+   87.0,
+   28.0,
+   4.0
+  ],
+  [
+   238.0,
+   87.0,
+   4.0,
+   7.0
+  ],
+  [
+   238.0,
+   90.0,
+   16.0,
+   4.0
+  ],
+  [
+   260.0,
+   90.0,
+   7.0,
+   4.0
+  ],
+  [
+   244.0,
+   90.0,
+   4.0,
+   16.0
+  ],
+  [
+   244.0,
+   102.0,
+   26.0,
+   4.0
+  ],
+  [
+   266.0,
+   90.0,
+   4.0,
+   16.0
+  ],
+  [
+   266.0,
+   90.0,
+   22.0,
+   4.0
+  ],
+  [
+   218.0,
+   91.0,
+   4.0,
+   17.0
+  ],
+  [
+   274.0,
+   86.0,
+   4.0,
+   4.0
+  ]
+ ],
+ "courts": [],
+ "water": [
+  {
+   "rect": [
+    168.0,
+    74.0,
+    4.0,
+    40.0
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    172.0,
+    95.5,
+    44.5,
+    18.5
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    223.5,
+    107.5,
+    64.0,
+    6.5
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    201.0,
+    74.0,
+    31.0,
+    11.5
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    172.0,
+    74.0,
+    11.0,
+    21.5
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    223.5,
+    95.5,
+    19.0,
+    12.0
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    271.5,
+    98.0,
+    16.0,
+    9.5
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    223.5,
+    92.5,
+    13.0,
+    3.0
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    201.0,
+    85.5,
+    11.5,
+    3.0
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    216.5,
+    109.5,
+    7.0,
+    4.5
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    183.0,
+    91.0,
+    5.5,
+    4.5
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    271.5,
+    95.5,
+    7.5,
+    2.5
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  }
+ ],
+ "buildings": [
+  {
+   "id": "r18_cycling_gate",
+   "model": "hgss/route_2/gatehouse",
+   "scale": 0.8,
+   "pos": [
+    257.5,
+    91.0
+   ],
+   "rot": -90.0,
+   "message": {
+    "title": "CYCLING ROAD",
+    "lines": [
+     "CYCLING ROAD EAST ENTRANCE",
+     "No pedestrians permitted! Bicycles only."
+    ]
+   }
+  }
+ ],
+ "tree_lines": [
+  {
+   "from": [
+    234.0,
+    75.5
+   ],
+   "to": [
+    244.0,
+    75.5
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    244.0,
+    75.5
+   ],
+   "to": [
+    268.0,
+    75.5
+   ],
+   "rows": 6,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    285.0,
+    75.5
+   ],
+   "to": [
+    287.0,
+    75.5
+   ],
+   "rows": 6,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    244.0,
+    87.2
+   ],
+   "to": [
+    266.0,
+    87.2
+   ],
+   "rows": 1,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    250.0,
+    98.4
+   ],
+   "to": [
+    264.0,
+    98.4
+   ],
+   "rows": 1,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  }
+ ],
+ "trees": [],
+ "props": [
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    276.0,
+    80.5
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    281.4,
+    80.5
+   ],
+   "scale": 2.5833750793011476,
+   "rot": 79,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    281.3,
+    81.55
+   ],
+   "scale": 2.637775197767295,
+   "rot": 181,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    280.99,
+    82.57
+   ],
+   "scale": 2.7176471935554902,
+   "rot": 147,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    280.49,
+    83.5
+   ],
+   "scale": 2.322984425177899,
+   "rot": 144,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    279.82,
+    84.32
+   ],
+   "scale": 2.478199507392422,
+   "rot": 98,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    279.0,
+    84.99
+   ],
+   "scale": 3.026219186357858,
+   "rot": 104,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    278.07,
+    85.49
+   ],
+   "scale": 2.995521657606668,
+   "rot": 299,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    273.93,
+    85.49
+   ],
+   "scale": 2.833106501240608,
+   "rot": 51,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    273.0,
+    84.99
+   ],
+   "scale": 2.8471452476146126,
+   "rot": 238,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    272.18,
+    84.32
+   ],
+   "scale": 2.6068786759891407,
+   "rot": 42,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    271.51,
+    83.5
+   ],
+   "scale": 2.72662402291307,
+   "rot": 211,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    271.01,
+    82.57
+   ],
+   "scale": 2.8089732806255645,
+   "rot": 156,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    270.7,
+    81.55
+   ],
+   "scale": 2.802547397408861,
+   "rot": 248,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    270.6,
+    80.5
+   ],
+   "scale": 2.378585064413181,
+   "rot": 346,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    270.7,
+    79.45
+   ],
+   "scale": 2.4606576263325994,
+   "rot": 342,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    271.01,
+    78.43
+   ],
+   "scale": 2.9520841514997023,
+   "rot": 103,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    271.51,
+    77.5
+   ],
+   "scale": 2.901917050031206,
+   "rot": 298,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    272.18,
+    76.68
+   ],
+   "scale": 2.5400029863667792,
+   "rot": 166,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    273.0,
+    76.01
+   ],
+   "scale": 2.311915615295002,
+   "rot": 146,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    273.93,
+    75.51
+   ],
+   "scale": 2.6603376749455445,
+   "rot": 164,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    274.95,
+    75.2
+   ],
+   "scale": 3.0068723969163242,
+   "rot": 346,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    276.0,
+    75.1
+   ],
+   "scale": 2.63110151492461,
+   "rot": 121,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    277.05,
+    75.2
+   ],
+   "scale": 2.617441168686409,
+   "rot": 70,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallA",
+   "pos": [
+    278.07,
+    75.51
+   ],
+   "scale": 2.8965815065575478,
+   "rot": 330,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    279.0,
+    76.01
+   ],
+   "scale": 2.7488553014870076,
+   "rot": 115,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    279.82,
+    76.68
+   ],
+   "scale": 2.658773955420854,
+   "rot": 184,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    280.49,
+    77.5
+   ],
+   "scale": 2.528567577891786,
+   "rot": 350,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    280.99,
+    78.43
+   ],
+   "scale": 2.4323175130217534,
+   "rot": 13,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "nature/rock_smallC",
+   "pos": [
+    281.3,
+    79.45
+   ],
+   "scale": 2.354893145320266,
+   "rot": 346,
+   "arena_wall": 0.55,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    196.5,
+    89.0
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  }
+ ],
+ "fences": [
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    213.4,
+    86.4
+   ],
+   "to": [
+    242.6,
+    86.4
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    200.0,
+    89.4
+   ],
+   "to": [
+    213.4,
+    89.4
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    242.6,
+    89.4
+   ],
+   "to": [
+    254.6,
+    89.4
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    259.4,
+    89.4
+   ],
+   "to": [
+    273.4,
+    89.4
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    278.6,
+    89.4
+   ],
+   "to": [
+    288.0,
+    89.4
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    248.6,
+    101.4
+   ],
+   "to": [
+    265.4,
+    101.4
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    268.0,
+    88.0
+   ],
+   "to": [
+    273.4,
+    88.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    278.6,
+    88.0
+   ],
+   "to": [
+    284.0,
+    88.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    184.0,
+    90.0
+   ],
+   "to": [
+    189.4,
+    90.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    222.6,
+    91.6
+   ],
+   "to": [
+    237.4,
+    91.6
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    189.4,
+    94.6
+   ],
+   "to": [
+    217.4,
+    94.6
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    237.4,
+    94.6
+   ],
+   "to": [
+    243.4,
+    94.6
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    248.6,
+    94.6
+   ],
+   "to": [
+    254.6,
+    94.6
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    259.4,
+    94.6
+   ],
+   "to": [
+    265.4,
+    94.6
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    270.6,
+    94.6
+   ],
+   "to": [
+    288.0,
+    94.6
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    243.4,
+    106.6
+   ],
+   "to": [
+    270.6,
+    106.6
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    217.4,
+    108.6
+   ],
+   "to": [
+    222.6,
+    108.6
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    184.0,
+    74.0
+   ],
+   "to": [
+    184.0,
+    90.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    189.4,
+    90.0
+   ],
+   "to": [
+    189.4,
+    94.6
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    213.4,
+    86.4
+   ],
+   "to": [
+    213.4,
+    89.4
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    217.4,
+    94.6
+   ],
+   "to": [
+    217.4,
+    108.6
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    237.4,
+    91.6
+   ],
+   "to": [
+    237.4,
+    94.6
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    243.4,
+    94.6
+   ],
+   "to": [
+    243.4,
+    106.6
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    259.4,
+    89.4
+   ],
+   "to": [
+    259.4,
+    94.6
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    265.4,
+    94.6
+   ],
+   "to": [
+    265.4,
+    101.4
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    268.0,
+    74.0
+   ],
+   "to": [
+    268.0,
+    88.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    273.4,
+    88.0
+   ],
+   "to": [
+    273.4,
+    89.4
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    200.0,
+    74.0
+   ],
+   "to": [
+    200.0,
+    89.4
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    222.6,
+    91.6
+   ],
+   "to": [
+    222.6,
+    108.6
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    242.6,
+    86.4
+   ],
+   "to": [
+    242.6,
+    89.4
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    248.6,
+    94.6
+   ],
+   "to": [
+    248.6,
+    101.4
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    254.6,
+    89.4
+   ],
+   "to": [
+    254.6,
+    94.6
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    270.6,
+    94.6
+   ],
+   "to": [
+    270.6,
+    106.6
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    278.6,
+    88.0
+   ],
+   "to": [
+    278.6,
+    89.4
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    284.0,
+    74.0
+   ],
+   "to": [
+    284.0,
+    88.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    268.0,
+    74.4
+   ],
+   "to": [
+    284.0,
+    74.4
+   ]
+  }
+ ],
+ "flower_beds": [
+  {
+   "center": [
+    185.6,
+    78.0
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    185.6,
+    81.0
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    185.6,
+    84.0
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    185.6,
+    87.0
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    198.4,
+    78.0
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    198.4,
+    81.0
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    198.4,
+    84.0
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    198.4,
+    87.0
+   ],
+   "radius": 0.8,
+   "tile": true
+  }
+ ],
+ "ledges": [],
+ "ledge_lines": [],
+ "walls": [
+  [
+   168.0,
+   74.0,
+   1.0,
+   40.0
+  ],
+  [
+   168.0,
+   113.0,
+   120.0,
+   1.0
+  ],
+  [
+   287.0,
+   74.0,
+   1.0,
+   16.0
+  ],
+  [
+   287.0,
+   94.0,
+   1.0,
+   20.0
+  ],
+  [
+   168.0,
+   73.0,
+   22.0,
+   1.0
+  ],
+  [
+   194.0,
+   73.0,
+   94.0,
+   1.0
+  ]
+ ],
+ "tall_grass": [
+  {
+   "pos": [
+    250.5,
+    104.0
+   ],
+   "size": [
+    5,
+    4
+   ],
+   "table": "route_18",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    264.0,
+    104.0
+   ],
+   "size": [
+    5,
+    4
+   ],
+   "table": "route_18",
+   "y": 0.0
+  }
+ ],
+ "plateaus": [],
+ "spawn_zones": [
+  {
+   "name": "R18Lake0",
+   "pos": [
+    194.25,
+    104.75
+   ],
+   "size": [
+    43.5,
+    17.5
+   ],
+   "max": 2,
+   "table": "route_18_water",
+   "mode": "swim",
+   "y": 0.0
+  },
+  {
+   "name": "R18Lake1",
+   "pos": [
+    255.5,
+    110.75
+   ],
+   "size": [
+    63.0,
+    5.5
+   ],
+   "max": 2,
+   "table": "route_18_water",
+   "mode": "swim",
+   "y": 0.0
+  },
+  {
+   "name": "R18Lake2",
+   "pos": [
+    216.5,
+    79.75
+   ],
+   "size": [
+    30.0,
+    10.5
+   ],
+   "max": 2,
+   "table": "route_18_water",
+   "mode": "swim",
+   "y": 0.0
+  },
+  {
+   "name": "R18Lake3",
+   "pos": [
+    177.5,
+    84.75
+   ],
+   "size": [
+    10.0,
+    20.5
+   ],
+   "max": 2,
+   "table": "route_18_water",
+   "mode": "swim",
+   "y": 0.0
+  },
+  {
+   "name": "R18Lake4",
+   "pos": [
+    233.0,
+    101.5
+   ],
+   "size": [
+    18.0,
+    11.0
+   ],
+   "max": 2,
+   "table": "route_18_water",
+   "mode": "swim",
+   "y": 0.0
+  },
+  {
+   "name": "R18SeaW",
+   "pos": [
+    170.0,
+    94.0
+   ],
+   "size": [
+    3.0,
+    36.0
+   ],
+   "max": 2,
+   "table": "route_18_water",
+   "mode": "swim",
+   "y": 0.0
+  },
+  {
+   "name": "R18Field",
+   "pos": [
+    192.0,
+    82.0
+   ],
+   "size": [
+    12,
+    14
+   ],
+   "max": 2,
+   "table": "route_18_grove",
+   "y": 0.0
+  },
+  {
+   "name": "R18Road",
+   "pos": [
+    210.0,
+    92.0
+   ],
+   "size": [
+    40,
+    5
+   ],
+   "max": 2,
+   "table": "route_18_grove",
+   "y": 0.0
+  },
+  {
+   "name": "R18Lot",
+   "pos": [
+    258.0,
+    104.0
+   ],
+   "size": [
+    24,
+    6
+   ],
+   "max": 3,
+   "table": "route_18",
+   "y": 0.0
+  },
+  {
+   "name": "R18Clearing",
+   "pos": [
+    276.0,
+    80.5
+   ],
+   "size": [
+    14,
+    10
+   ],
+   "max": 3,
+   "table": "route_18",
+   "y": 0.0
+  },
+  {
+   "name": "R18RoadE",
+   "pos": [
+    276.0,
+    92.0
+   ],
+   "size": [
+    14,
+    5
+   ],
+   "max": 2,
+   "table": "route_18_grove",
+   "y": 0.0
+  }
+ ],
+ "npcs": [
+  {
+   "name": "Birdwatcher",
+   "node": "NPC_R18Birdwatcher",
+   "pos": [
+    272.6,
+    93.5
+   ],
+   "sprite": "npc_hiker.png",
+   "facing": 3,
+   "lines": [
+    "A huge LICKITUNG is hiding in the forest clearing north of this road.",
+    "The side road is just east of me. Go in by the middle: it hates being surprised."
+   ],
+   "y": 0.0
+  }
+ ],
+ "signs": [
+  {
+   "name": "CyclingRoadEntranceSign",
+   "pos": [
+    241.6,
+    90.45
+   ],
+   "title": "Sign",
+   "model": "hgss/route_1/sign_route",
+   "model_scale": 0.8,
+   "lines": [
+    "CYCLING ROAD",
+    "No pedestrians permitted!"
+   ],
+   "frlg": "Route18_EventScript_CyclingRoadSign",
+   "y": 0.0
+  },
+  {
+   "name": "Route18Sign",
+   "pos": [
+    272.4,
+    90.45
+   ],
+   "title": "Sign",
+   "model": "hgss/route_1/sign_route",
+   "model_scale": 0.8,
+   "lines": [
+    "ROUTE 18",
+    "CELADON CITY - FUCHSIA CITY"
+   ],
+   "frlg": "Route18_EventScript_RouteSign",
+   "y": 0.0
+  }
+ ],
+ "arrivals": [
+  {
+   "name": "r18_north",
+   "pos": [
+    192.0,
+    80.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "r18_road",
+   "pos": [
+    205.0,
+    92.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "r18_lot",
+   "pos": [
+    257.0,
+    104.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "r18_east",
+   "pos": [
+    276.0,
+    92.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "r18_clearing",
+   "pos": [
+    276.0,
+    86.5
+   ],
+   "y": 0.0
+  }
+ ],
+ "items": [
+  {
+   "uid": "r18_hyper_potion",
+   "item": "hyper_potion",
+   "count": 1,
+   "pos": [
+    220.0,
+    106.5
+   ],
+   "hidden": true,
+   "y": 0.0
+  },
+  {
+   "uid": "r18_ether",
+   "item": "ether",
+   "count": 1,
+   "pos": [
+    185.6,
+    75.6
+   ],
+   "hidden": true,
+   "y": 0.0
+  },
+  {
+   "uid": "r18_great_ball",
+   "item": "great_ball",
+   "count": 1,
+   "pos": [
+    282.5,
+    86.5
+   ],
+   "hidden": false,
+   "y": 0.0
+  }
+ ],
+ "triggers": [],
+ "cut_trees": [],
+ "trainers": [
+  {
+   "id": "route18_wilton",
+   "node": "Trainer_wilton",
+   "pos": [
+    244.25,
+    97.0
+   ],
+   "facing": 2,
+   "sight": 5.0,
+   "y": 0.0
+  },
+  {
+   "id": "route18_ramiro",
+   "node": "Trainer_ramiro",
+   "pos": [
+    257.0,
+    102.25
+   ],
+   "facing": 0,
+   "sight": 5.0,
+   "y": 0.0
+  },
+  {
+   "id": "route18_jacob",
+   "node": "Trainer_jacob",
+   "pos": [
+    269.75,
+    98.0
+   ],
+   "facing": 1,
+   "sight": 5.0,
+   "y": 0.0
+  }
+ ],
+ "flag_walls": [],
+ "statics": [
+  {
+   "uid": "r18_boss",
+   "species": "Lickitung",
+   "level": 34,
+   "pos": [
+    276.0,
+    80.5
+   ],
+   "hidden": true,
+   "facing": 0,
+   "arena": {
+    "center": [
+     276.0,
+     80.5
+    ],
+    "size": [
+     12.0,
+     12.0
+    ]
+   },
+   "y": 0.0
+  }
+ ],
+ "sun_shafts": [],
+ "doors": [],
+ "markers": [
+  {
+   "name": "R18RingWilton",
+   "pos": [
+    246.0,
+    97.0
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R18RingRamiro",
+   "pos": [
+    258.5,
+    104.0
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "R18RingJacob",
+   "pos": [
+    268.0,
+    98.0
+   ],
+   "arena": [
+    8,
+    4
+   ]
+  }
+ ]
+}

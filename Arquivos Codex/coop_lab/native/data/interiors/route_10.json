@@ -1,0 +1,21 @@
+{
+ "town": "route_10",
+ "scene": "res://scenes/interiors/route_10_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "PokemonCenter",
+   "scene": "res://scenes/interiors/route_10/PokemonCenter.tscn",
+   "rect": [
+    -7.5,
+    -3.5,
+    15,
+    7
+   ],
+   "spawns": [
+    "r10_center_in"
+   ],
+   "next": []
+  }
+ ]
+}

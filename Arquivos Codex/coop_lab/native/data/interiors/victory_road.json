@@ -1,0 +1,69 @@
+{
+ "town": "victory_road",
+ "scene": "res://scenes/interiors/victory_road_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "VictoryRoad1F",
+   "scene": "res://scenes/interiors/victory_road/VictoryRoad1F.tscn",
+   "rect": [
+    -21.6,
+    -10.8,
+    43.2,
+    21.6
+   ],
+   "spawns": [
+    "vr_1f_in",
+    "vr_1f_from_2f"
+   ],
+   "next": [
+    "VictoryRoad2F"
+   ],
+   "field": "rock"
+  },
+  {
+   "node": "VictoryRoad2F",
+   "scene": "res://scenes/interiors/victory_road/VictoryRoad2F.tscn",
+   "rect": [
+    33.05,
+    -14.4,
+    45.9,
+    28.8
+   ],
+   "spawns": [
+    "vr_2f_exit_in",
+    "vr_2f_from_1f",
+    "vr_2f_from_3f_1",
+    "vr_2f_from_3f_2",
+    "vr_2f_from_3f_3",
+    "vr_2f_from_3f_4",
+    "vr_2f_from_hole"
+   ],
+   "next": [
+    "VictoryRoad1F",
+    "VictoryRoad3F"
+   ],
+   "field": "rock"
+  },
+  {
+   "node": "VictoryRoad3F",
+   "scene": "res://scenes/interiors/victory_road/VictoryRoad3F.tscn",
+   "rect": [
+    88.6,
+    -14.4,
+    46.800000000000004,
+    28.8
+   ],
+   "spawns": [
+    "vr_3f_from_2f_1",
+    "vr_3f_from_2f_2",
+    "vr_3f_from_2f_3",
+    "vr_3f_from_2f_4"
+   ],
+   "next": [
+    "VictoryRoad2F"
+   ],
+   "field": "rock"
+  }
+ ]
+}

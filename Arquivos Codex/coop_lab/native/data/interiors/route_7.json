@@ -1,0 +1,37 @@
+{
+ "town": "route_7",
+ "scene": "res://scenes/interiors/route_7_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "Route7SaffronGate",
+   "scene": "res://scenes/interiors/route_7/Route7SaffronGate.tscn",
+   "rect": [
+    -6.25,
+    -8.125,
+    12.5,
+    16.25
+   ],
+   "spawns": [
+    "r7_gate_in",
+    "r7_gate_city_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "Route7UndergroundPath",
+   "scene": "res://scenes/interiors/route_7/Route7UndergroundPath.tscn",
+   "rect": [
+    49.5,
+    -5.0,
+    13,
+    10
+   ],
+   "spawns": [
+    "r7_ug_in",
+    "r7_ug_stair"
+   ],
+   "next": []
+  }
+ ]
+}

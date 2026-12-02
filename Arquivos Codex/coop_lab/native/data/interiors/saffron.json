@@ -1,0 +1,139 @@
+{
+ "town": "saffron",
+ "scene": "res://scenes/interiors/saffron_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "PokeMart",
+   "scene": "res://scenes/interiors/saffron/PokeMart.tscn",
+   "rect": [
+    -5.5,
+    -3.0,
+    11,
+    6
+   ],
+   "spawns": [
+    "sf_mart_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PokemonCenter",
+   "scene": "res://scenes/interiors/saffron/PokemonCenter.tscn",
+   "rect": [
+    48.5,
+    -3.5,
+    15,
+    7
+   ],
+   "spawns": [
+    "sf_center_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "SaffronMrPsychicHouse",
+   "scene": "res://scenes/interiors/saffron/SaffronMrPsychicHouse.tscn",
+   "rect": [
+    106.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "sf_mr_psychic_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "SaffronHouse",
+   "scene": "res://scenes/interiors/saffron/SaffronHouse.tscn",
+   "rect": [
+    162.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "sf_house_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "SaffronCopycat1F",
+   "scene": "res://scenes/interiors/saffron/SaffronCopycat1F.tscn",
+   "rect": [
+    218.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "sf_copycat1f_in",
+    "sf_copycat1f_from_above"
+   ],
+   "next": [
+    "SaffronCopycat2F"
+   ]
+  },
+  {
+   "node": "SaffronCopycat2F",
+   "scene": "res://scenes/interiors/saffron/SaffronCopycat2F.tscn",
+   "rect": [
+    274.5,
+    -3.5,
+    11,
+    7
+   ],
+   "spawns": [
+    "sf_copycat2f_in",
+    "sf_copycat2f_from_below"
+   ],
+   "next": [
+    "SaffronCopycat1F"
+   ]
+  },
+  {
+   "node": "SaffronFanClub",
+   "scene": "res://scenes/interiors/saffron/SaffronFanClub.tscn",
+   "rect": [
+    330.5,
+    -7.0,
+    11,
+    14
+   ],
+   "spawns": [
+    "sf_fan_club_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "SaffronDojo",
+   "scene": "res://scenes/interiors/saffron/SaffronDojo.tscn",
+   "rect": [
+    380.0,
+    -10.0,
+    24,
+    20
+   ],
+   "spawns": [
+    "sf_dojo_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "SaffronGym",
+   "scene": "res://scenes/interiors/saffron/SaffronGym.tscn",
+   "rect": [
+    434.0,
+    -12.0,
+    28,
+    24
+   ],
+   "spawns": [
+    "sf_gym_in"
+   ],
+   "next": []
+  }
+ ]
+}

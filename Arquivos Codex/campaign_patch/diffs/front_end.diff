@@ -1,0 +1,28 @@
+--- original/front_end.gd
++++ v9/front_end.gd
+@@ -46,6 +46,25 @@
+ 
+ 
+ func _ready() -> void :
++	if "--coop-campaign" in OS.get_cmdline_user_args():
++		SaveGame.enabled = false
++		set_process(false)
++		set_process_input(false)
++		set_process_unhandled_input(false)
++		var session = load("res://coop/campaign.gd").new()
++		session.name = "LanCampaign"
++		get_tree().root.add_child.call_deferred(session)
++		return
++	if "--coop" in OS.get_cmdline_user_args():
++		set_process(false)
++		set_process_input(false)
++		set_process_unhandled_input(false)
++		get_tree().change_scene_to_file.call_deferred("res://coop/arena.tscn")
++		return
++	print("[campaign-lan] solo_original_boot")
++	_normal_ready()
++
++func _normal_ready() -> void :
+ 	add_to_group("front_end")
+ 	theme = UiKit.theme()
+ 	UiKit.setup_input()

@@ -1,0 +1,228 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cqrhwq541w4b0" path="res://scripts/world/zone.gd" id="1"]
+[ext_resource type="Script" uid="uid://dsrisntadms64" path="res://scripts/world/world_builder.gd" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="3"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="4"]
+[ext_resource type="Script" uid="uid://b3thag1pwxb7w" path="res://scripts/spawn_zone.gd" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://8vy80ugtrobf" path="res://assets/sprites/npc_woman.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://ccsf6wddmu3t3" path="res://assets/sprites/npc_oldman.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://fjd1f2xk3goa" path="res://assets/sprites/npc_balding_man.png" id="9"]
+[ext_resource type="Script" uid="uid://cfra8s1cw4euk" path="res://scripts/world/sign_post.gd" id="10"]
+[ext_resource type="Script" uid="uid://c2emrqjhvd58b" path="res://scripts/world/story_trigger.gd" id="11"]
+
+[node name="Zone_cinnabar_island" type="Node3D" unique_id=1853094626]
+script = ExtResource("1")
+zone_id = "cinnabar_island"
+display_name = "CINNABAR ISLAND"
+
+[node name="World" type="Node3D" parent="." unique_id=25499363]
+script = ExtResource("2")
+map_file = "res://data/maps/cinnabar_island.json"
+
+[node name="Doors" type="Node3D" parent="." unique_id=229186555]
+
+[node name="Door_cn_gym" parent="Doors" unique_id=1123253607 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 77, 0, 224)
+target_scene = "res://scenes/interiors/cinnabar_interiors.tscn"
+target_spawn = "cn_gym_in"
+requires_flag = "blaine_lab_done"
+locked_lines = PackedStringArray("CINNABAR ISLAND POKéMON GYM", "The door is locked. The leader is out. Maybe someone at the LAB knows where he is.")
+
+[node name="cn_gym_door" type="Marker3D" parent="Doors" unique_id=1120773386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 77, 0, 225.45)
+script = ExtResource("4")
+
+[node name="Door_cn_lab" parent="Doors" unique_id=1000217163 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 59.5, 0, 235)
+target_scene = "res://scenes/interiors/cinnabar_interiors.tscn"
+target_spawn = "cn_lab_in"
+
+[node name="cn_lab_door" type="Marker3D" parent="Doors" unique_id=1649846611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 59.5, 0, 236.45)
+script = ExtResource("4")
+
+[node name="Door_cn_center" parent="Doors" unique_id=390545600 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67, 0, 235)
+target_scene = "res://scenes/interiors/cinnabar_interiors.tscn"
+target_spawn = "cn_center_in"
+
+[node name="cn_center_door" type="Marker3D" parent="Doors" unique_id=990014569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67, 0, 236.45)
+script = ExtResource("4")
+
+[node name="Door_cn_mart" parent="Doors" unique_id=673640724 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.5, 0, 235)
+target_scene = "res://scenes/interiors/cinnabar_interiors.tscn"
+target_spawn = "cn_mart_in"
+
+[node name="cn_mart_door" type="Marker3D" parent="Doors" unique_id=814689060]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.5, 0, 236.45)
+script = ExtResource("4")
+
+[node name="cn_center" type="Marker3D" parent="Doors" unique_id=914085882]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66, 0, 228)
+script = ExtResource("4")
+
+[node name="cn_south" type="Marker3D" parent="Doors" unique_id=1410810034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66, 0, 238)
+script = ExtResource("4")
+
+[node name="cn_landing" type="Marker3D" parent="Doors" unique_id=1912690308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80.5, 0, 232)
+script = ExtResource("4")
+
+[node name="cn_beach" type="Marker3D" parent="Doors" unique_id=399778776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66, 0, 244)
+script = ExtResource("4")
+
+[node name="cn_volcano" type="Marker3D" parent="Doors" unique_id=1964878821]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 51, 0, 240.4)
+script = ExtResource("4")
+
+[node name="Door_volcano" parent="Doors" unique_id=1138701030 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 51, 0, 238.2)
+target_scene = "res://scenes/interiors/volcano_interiors.tscn"
+target_spawn = "vc_in"
+
+[node name="cn_volcano2" type="Marker3D" parent="Doors" unique_id=1022363476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 51, 0, 239.8)
+script = ExtResource("4")
+
+[node name="Markers" type="Node3D" parent="." unique_id=1937685485]
+
+[node name="CnLanding" type="Marker3D" parent="Markers" unique_id=37083601]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 82, 0, 232)
+
+[node name="TallGrass" type="Node3D" parent="." unique_id=474879444]
+
+[node name="SpawnZones" type="Node3D" parent="." unique_id=369610524]
+
+[node name="CnSeaW" type="Node3D" parent="SpawnZones" unique_id=821891218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43, 0, 238)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/cinnabar_water.json"
+size = Vector2(4, 14)
+max_alive = 2
+mode = "swim"
+
+[node name="CnSeaS" type="Node3D" parent="SpawnZones" unique_id=476902899]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 64, 0, 251)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/cinnabar_water.json"
+size = Vector2(38, 4)
+mode = "swim"
+
+[node name="CnSeaE" type="Node3D" parent="SpawnZones" unique_id=691814353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 86, 0, 232)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/cinnabar_water.json"
+size = Vector2(3, 24)
+max_alive = 2
+mode = "swim"
+
+[node name="CnBeach" type="Node3D" parent="SpawnZones" unique_id=10653456]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66, 0, 245.5)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/cinnabar_beach.json"
+size = Vector2(30, 3)
+
+[node name="CnNorthStreet" type="Node3D" parent="SpawnZones" unique_id=1448992743]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 65, 0, 228)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/cinnabar_ring.json"
+size = Vector2(30, 2.5)
+max_alive = 2
+
+[node name="CnSouthStreet" type="Node3D" parent="SpawnZones" unique_id=1569403037]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66, 0, 238)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/cinnabar_ring.json"
+size = Vector2(30, 2.5)
+max_alive = 2
+
+[node name="CnGarden" type="Node3D" parent="SpawnZones" unique_id=5976]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68, 0, 241.2)
+script = ExtResource("5")
+encounter_table = "res://data/encounters/cinnabar_ring.json"
+size = Vector2(18, 2)
+max_alive = 1
+
+[node name="NPCs" type="Node3D" parent="." unique_id=1883910071]
+
+[node name="NPC_CnWoman" parent="NPCs" unique_id=2138117305 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 70, 0, 228)
+npc_name = "Woman"
+sprite_sheet = ExtResource("7")
+lines = PackedStringArray("CINNABAR GYM\'s BLAINE is quite the odd fellow.", "He\'s lived on the island since way before the LAB was built.")
+
+[node name="NPC_CnOldMan" parent="NPCs" unique_id=1512963374 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 0, 238)
+npc_name = "Old Man"
+sprite_sheet = ExtResource("8")
+lines = PackedStringArray("Scientists conduct experiments in the LAB.", "They even bring fossils back to life there!")
+
+[node name="NPC_MarketBerries" parent="NPCs" unique_id=1402606233 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 72, 0, 242.7)
+npc_name = "Berry Merchant"
+sprite_sheet = ExtResource("7")
+lines = PackedStringArray("Hi there! May I help you?")
+action = 2
+shop_id = "cinnabar_berries"
+
+[node name="NPC_MarketIngredients" parent="NPCs" unique_id=807625117 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 75.2, 0, 242.7)
+npc_name = "Ingredient Merchant"
+sprite_sheet = ExtResource("9")
+lines = PackedStringArray("Hi there! May I help you?")
+action = 2
+shop_id = "cinnabar_ingredients"
+
+[node name="Signs" type="Node3D" parent="." unique_id=1275074948]
+
+[node name="CinnabarEastSign" type="Node3D" parent="Signs" unique_id=1386134574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 79, 0, 231.6)
+script = ExtResource("10")
+lines = PackedStringArray("CINNABAR ISLAND", "The Fiery Town of Burning Desire")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="CinnabarIslandSign" type="Node3D" parent="Signs" unique_id=1479182679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 70, 0, 225.6)
+script = ExtResource("10")
+lines = PackedStringArray("CINNABAR ISLAND", "The Fiery Town of Burning Desire")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="PokemonLabSign" type="Node3D" parent="Signs" unique_id=1402166066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 62.8, 0, 235.4)
+script = ExtResource("10")
+lines = PackedStringArray("POKéMON LAB")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="CinnabarGymSign" type="Node3D" parent="Signs" unique_id=5056197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81, 0, 225.2)
+script = ExtResource("10")
+lines = PackedStringArray("CINNABAR ISLAND POKéMON GYM", "LEADER: BLAINE The Hotheaded Quiz Master!")
+model = "hgss/fuchsia_city/sign_board"
+model_scale = 0.8
+
+[node name="Items" type="Node3D" parent="." unique_id=721971217]
+
+[node name="CutTrees" type="Node3D" parent="." unique_id=1995599180]
+
+[node name="Statics" type="Node3D" parent="." unique_id=1330834355]
+
+[node name="FlagWalls" type="Node3D" parent="." unique_id=1596499668]
+
+[node name="Triggers" type="Node3D" parent="." unique_id=1147202286]
+
+[node name="CinnabarGreenTrigger" type="Area3D" parent="Triggers" unique_id=1470305477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 77, 0, 226.8)
+script = ExtResource("11")
+event = "cinnabar_green"
+requires_flags = PackedStringArray("volcano_badge")
+blocks_flags = PackedStringArray("saffron_open")
+size = Vector3(3, 3, 0.8)

@@ -1,0 +1,3927 @@
+{
+ "id": "fuchsia_city",
+ "name": "FUCHSIA CITY",
+ "rect": [
+  288,
+  54,
+  152,
+  80
+ ],
+ "neighbors": [
+  "route_18",
+  "route_15",
+  "route_19",
+  "safari_zone"
+ ],
+ "paths": [
+  [
+   288.0,
+   90.0,
+   107.5,
+   4.0
+  ],
+  [
+   358.0,
+   62.0,
+   3.0,
+   28.0
+  ],
+  [
+   316.0,
+   74.5,
+   82.0,
+   3.0
+  ],
+  [
+   314.0,
+   94.0,
+   3.0,
+   15.0
+  ],
+  [
+   392.5,
+   94.0,
+   3.0,
+   15.0
+  ],
+  [
+   314.0,
+   106.0,
+   107.0,
+   3.0
+  ],
+  [
+   421.0,
+   109.0,
+   4.0,
+   21.5
+  ],
+  [
+   421.0,
+   126.5,
+   19.0,
+   4.0
+  ],
+  [
+   325.8,
+   104.2,
+   2.0,
+   1.7999999999999972
+  ],
+  [
+   334.0,
+   104.2,
+   2.0,
+   1.7999999999999972
+  ],
+  [
+   340.8,
+   104.2,
+   2.0,
+   1.7999999999999972
+  ],
+  [
+   348.5,
+   104.2,
+   2.0,
+   1.7999999999999972
+  ],
+  [
+   359.0,
+   104.2,
+   2.0,
+   1.7999999999999972
+  ],
+  [
+   367.0,
+   104.2,
+   2.0,
+   1.7999999999999972
+  ],
+  [
+   336.0,
+   88.2,
+   2.0,
+   1.7999999999999972
+  ],
+  [
+   351.0,
+   88.2,
+   2.0,
+   1.7999999999999972
+  ],
+  [
+   339.0,
+   109.0,
+   3.0,
+   11.5
+  ]
+ ],
+ "courts": [],
+ "water": [
+  {
+   "rect": [
+    318.5,
+    62.5,
+    6.0,
+    4.0
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    318.5,
+    81.0,
+    9.0,
+    6.0
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    365.0,
+    96.0,
+    7.0,
+    2.6
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    295.0,
+    62.0,
+    19.0,
+    22.0
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "bank",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    328.0,
+    129.5,
+    24.0,
+    4.5
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "beach",
+    "s": "bank"
+   }
+  },
+  {
+   "rect": [
+    380.0,
+    129.5,
+    38.0,
+    4.5
+   ],
+   "level": -0.5,
+   "shores": {
+    "w": "bank",
+    "e": "bank",
+    "n": "beach",
+    "s": "bank"
+   }
+  }
+ ],
+ "buildings": [
+  {
+   "id": "fc_gym",
+   "model": "hgss/fuchsia_city/gym",
+   "pos": [
+    326.8,
+    102.08
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "fc_gym_in",
+    "spawn": "fc_gym_door",
+    "target_scene": "res://scenes/interiors/fuchsia_interiors.tscn",
+    "requires_flag": "tower_koga_done",
+    "locked_lines": [
+     "FUCHSIA CITY POKéMON GYM",
+     "The door is locked. LEADER KOGA is away on urgent business."
+    ]
+   },
+   "board": {
+    "text": "FUCHSIA CITY\nPOKéMON GYM\nLEADER: KOGA",
+    "color": "#7b4aa8",
+    "ball": false,
+    "side": 1
+   },
+   "y": 0.0
+  },
+  {
+   "id": "fc_house1",
+   "model": "hgss/fuchsia_city/house_a",
+   "pos": [
+    335.0,
+    102.294
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "fc_house1_in",
+    "spawn": "fc_house1_door",
+    "target_scene": "res://scenes/interiors/fuchsia_interiors.tscn"
+   },
+   "y": 0.0
+  },
+  {
+   "id": "fc_house3",
+   "model": "hgss/fuchsia_city/house_c",
+   "pos": [
+    341.8,
+    102.15
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "fc_house3_in",
+    "spawn": "fc_house3_door",
+    "target_scene": "res://scenes/interiors/fuchsia_interiors.tscn"
+   },
+   "y": 0.0
+  },
+  {
+   "id": "fc_center",
+   "model": "hgss/fuchsia_city/pokecenter",
+   "pos": [
+    349.5,
+    102.126
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "fc_center_in",
+    "spawn": "fc_center_door",
+    "target_scene": "res://scenes/interiors/fuchsia_interiors.tscn"
+   },
+   "board": {
+    "text": "POKéMON\nCENTER",
+    "color": "#d8423a",
+    "ball": true,
+    "side": 1
+   },
+   "y": 0.0
+  },
+  {
+   "id": "fc_warden",
+   "model": "hgss/fuchsia_city/house_c",
+   "pos": [
+    360.0,
+    102.15
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "fc_warden_in",
+    "spawn": "fc_warden_door",
+    "target_scene": "res://scenes/interiors/fuchsia_interiors.tscn"
+   },
+   "y": 0.0
+  },
+  {
+   "id": "fc_house2",
+   "model": "hgss/fuchsia_city/house_b",
+   "pos": [
+    368.0,
+    102.474
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "fc_house2_in",
+    "spawn": "fc_house2_door",
+    "target_scene": "res://scenes/interiors/fuchsia_interiors.tscn"
+   },
+   "back_door": {
+    "target_scene": "res://scenes/interiors/fuchsia_interiors.tscn",
+    "target_spawn": "fc_house2_back_in",
+    "spawn": "fc_house2_back_door"
+   },
+   "y": 0.0
+  },
+  {
+   "id": "fc_mart",
+   "model": "hgss/fuchsia_city/pokemart",
+   "pos": [
+    337.0,
+    86.71
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "fc_mart_in",
+    "spawn": "fc_mart_door",
+    "target_scene": "res://scenes/interiors/fuchsia_interiors.tscn"
+   },
+   "board": {
+    "text": "POKé\nMART",
+    "color": "#2f6cc9",
+    "ball": false,
+    "side": 1
+   },
+   "y": 0.0
+  },
+  {
+   "id": "fc_office",
+   "model": "hgss/fuchsia_city/safari_office",
+   "pos": [
+    352.0,
+    84.57
+   ],
+   "scale": 0.8,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "fc_safari_office_in",
+    "spawn": "fc_safari_office_door",
+    "target_scene": "res://scenes/interiors/fuchsia_interiors.tscn"
+   },
+   "y": 0.0
+  },
+  {
+   "id": "fc_safari_gate",
+   "model": "hgss/fuchsia_city/safari_gate",
+   "pos": [
+    359.5,
+    56.7
+   ],
+   "scale": 1.0,
+   "door_dx": 0.0,
+   "door": {
+    "target_spawn": "fc_safari_in",
+    "spawn": "fc_safari_door",
+    "target_scene": "res://scenes/interiors/fuchsia_interiors.tscn"
+   },
+   "back_door": {
+    "target_scene": "res://scenes/interiors/fuchsia_interiors.tscn",
+    "target_spawn": "fc_safari_back_in",
+    "spawn": "sz_gate"
+   },
+   "y": 0.0
+  }
+ ],
+ "tree_lines": [
+  {
+   "from": [
+    290.0,
+    55.5
+   ],
+   "to": [
+    356.0,
+    55.5
+   ],
+   "rows": 2,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    363.0,
+    55.5
+   ],
+   "to": [
+    438.0,
+    55.5
+   ],
+   "rows": 2,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    402.0,
+    58.0
+   ],
+   "to": [
+    438.0,
+    58.0
+   ],
+   "rows": 12,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    402.0,
+    82.0
+   ],
+   "to": [
+    438.0,
+    82.0
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    289.5,
+    58.0
+   ],
+   "to": [
+    289.5,
+    86.5
+   ],
+   "rows": 2,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    289.5,
+    95.8
+   ],
+   "to": [
+    289.5,
+    131.0
+   ],
+   "rows": 2,
+   "out": [
+    1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    438.5,
+    58.0
+   ],
+   "to": [
+    438.5,
+    122.5
+   ],
+   "rows": 2,
+   "out": [
+    -1,
+    0
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    290.0,
+    119.0
+   ],
+   "to": [
+    312.0,
+    119.0
+   ],
+   "rows": 6,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    290.0,
+    132.2
+   ],
+   "to": [
+    312.0,
+    132.2
+   ],
+   "rows": 2,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    419.5,
+    133.0
+   ],
+   "to": [
+    438.0,
+    133.0
+   ],
+   "rows": 1,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    398.0,
+    113.0
+   ],
+   "to": [
+    416.5,
+    113.0
+   ],
+   "rows": 5,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  },
+  {
+   "from": [
+    428.0,
+    100.0
+   ],
+   "to": [
+    436.0,
+    100.0
+   ],
+   "rows": 12,
+   "out": [
+    0,
+    1
+   ],
+   "models": [
+    "hgss/common/tree"
+   ]
+  }
+ ],
+ "trees": [
+  {
+   "pos": [
+    294.0,
+    104.5
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    299.0,
+    108.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    304.0,
+    104.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    309.0,
+    109.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    295.0,
+    112.5
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    402.0,
+    60.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    406.0,
+    60.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    410.0,
+    60.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    414.0,
+    60.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    418.0,
+    60.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    422.0,
+    60.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    426.0,
+    60.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    430.0,
+    60.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    434.0,
+    60.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    404.0,
+    64.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    408.0,
+    64.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    412.0,
+    64.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    416.0,
+    64.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    420.0,
+    64.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    424.0,
+    64.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    428.0,
+    64.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    432.0,
+    64.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    436.0,
+    64.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    402.0,
+    68.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    406.0,
+    68.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    410.0,
+    68.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    414.0,
+    68.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    418.0,
+    68.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    422.0,
+    68.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    426.0,
+    68.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    430.0,
+    68.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    434.0,
+    68.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    404.0,
+    72.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    408.0,
+    72.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    412.0,
+    72.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    416.0,
+    72.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    420.0,
+    72.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    424.0,
+    72.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    428.0,
+    72.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    432.0,
+    72.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    436.0,
+    72.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    402.0,
+    76.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    406.0,
+    76.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    410.0,
+    76.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    414.0,
+    76.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    418.0,
+    76.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    422.0,
+    76.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    426.0,
+    76.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    430.0,
+    76.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    434.0,
+    76.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    404.0,
+    80.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    408.0,
+    80.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    412.0,
+    80.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    416.0,
+    80.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    420.0,
+    80.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    424.0,
+    80.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    428.0,
+    80.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    432.0,
+    80.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    436.0,
+    80.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    402.0,
+    84.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    406.0,
+    84.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    410.0,
+    84.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    414.0,
+    84.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    418.0,
+    84.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    422.0,
+    84.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    426.0,
+    84.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    430.0,
+    84.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    434.0,
+    84.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    400.0,
+    88.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    404.0,
+    88.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    408.0,
+    88.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    412.0,
+    88.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    416.0,
+    88.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    420.0,
+    88.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    424.0,
+    88.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    428.0,
+    88.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    432.0,
+    88.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    436.0,
+    88.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    402.0,
+    92.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    406.0,
+    92.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    410.0,
+    92.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    414.0,
+    92.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    418.0,
+    92.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    422.0,
+    92.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    426.0,
+    92.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    430.0,
+    92.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    434.0,
+    92.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    400.0,
+    96.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    404.0,
+    96.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    408.0,
+    96.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    412.0,
+    96.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    416.0,
+    96.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    420.0,
+    96.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    424.0,
+    96.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    428.0,
+    96.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    432.0,
+    96.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    436.0,
+    96.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    398.0,
+    118.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    402.0,
+    118.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    406.0,
+    118.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    410.0,
+    118.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    414.0,
+    118.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    400.0,
+    122.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    404.0,
+    122.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    408.0,
+    122.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    412.0,
+    122.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    428.0,
+    104.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    432.0,
+    104.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    436.0,
+    104.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    430.0,
+    108.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    434.0,
+    108.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    428.0,
+    112.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    432.0,
+    112.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    436.0,
+    112.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    430.0,
+    116.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    434.0,
+    116.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    428.0,
+    120.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    432.0,
+    120.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    436.0,
+    120.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    430.0,
+    124.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    434.0,
+    124.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    398.0,
+    98.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    402.0,
+    98.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    406.0,
+    98.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    410.0,
+    98.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    414.0,
+    98.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    418.0,
+    98.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    422.0,
+    98.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    400.0,
+    102.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    404.0,
+    102.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    408.0,
+    102.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    412.0,
+    102.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    416.0,
+    102.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    420.0,
+    102.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  },
+  {
+   "pos": [
+    424.0,
+    102.0
+   ],
+   "model": "hgss/common/tree",
+   "y": 0.0
+  }
+ ],
+ "props": [
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    317.4,
+    61.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    328.6,
+    61.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    333.4,
+    61.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    344.6,
+    61.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    369.4,
+    61.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    380.6,
+    61.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    385.4,
+    61.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    396.6,
+    61.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    317.4,
+    80.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    328.6,
+    80.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    367.4,
+    80.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    380.6,
+    80.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    319.5,
+    96.9
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    321.9,
+    96.9
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    324.3,
+    96.9
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    326.7,
+    96.9
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    329.1,
+    96.9
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    331.5,
+    96.9
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    333.9,
+    96.9
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    336.3,
+    96.9
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    338.7,
+    96.9
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    341.1,
+    96.9
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    343.5,
+    96.9
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    345.9,
+    96.9
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    348.3,
+    96.9
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    350.7,
+    96.9
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    297.0,
+    106.0
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    307.0,
+    106.5
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    302.0,
+    96.8
+   ],
+   "scale": 1.0,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    405.0,
+    101.0
+   ],
+   "scale": 1.0,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    292.0,
+    89.1
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    300.0,
+    89.1
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    308.0,
+    89.1
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    320.0,
+    89.1
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    345.0,
+    89.1
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    363.0,
+    89.1
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    372.0,
+    89.1
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    380.0,
+    89.1
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    388.0,
+    89.1
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    322.0,
+    105.3
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    332.0,
+    105.3
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    338.5,
+    105.3
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    345.5,
+    105.3
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    355.0,
+    105.3
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    364.0,
+    105.3
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    372.0,
+    105.3
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    384.0,
+    105.3
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    396.0,
+    105.3
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/lamp",
+   "pos": [
+    408.0,
+    105.3
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    319.0,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    320.5,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    322.0,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    323.5,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    325.0,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    326.5,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    335.0,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    336.5,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    338.0,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    339.5,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    341.0,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    342.5,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    371.0,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    372.5,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    374.0,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    375.5,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    377.0,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    378.5,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    387.0,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    388.5,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    390.0,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    391.5,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    393.0,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    394.5,
+    61.4
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    330.0,
+    113.0
+   ],
+   "scale": 1.0,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    352.0,
+    113.0
+   ],
+   "scale": 1.0,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bench",
+   "pos": [
+    376.0,
+    113.0
+   ],
+   "scale": 1.0,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/umbrella",
+   "pos": [
+    334.0,
+    122.6
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/umbrella",
+   "pos": [
+    350.5,
+    124.0
+   ],
+   "scale": 0.8,
+   "rot": 180,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/umbrella",
+   "pos": [
+    358.0,
+    122.4
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/umbrella",
+   "pos": [
+    368.0,
+    124.2
+   ],
+   "scale": 0.8,
+   "rot": 180,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/fuchsia_city/umbrella",
+   "pos": [
+    382.0,
+    122.8
+   ],
+   "scale": 0.8,
+   "rot": 0,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    402.5,
+    120.6
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    403.2,
+    123.0
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/boulder",
+   "pos": [
+    402.4,
+    125.2
+   ],
+   "scale": 0.8,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    404.2,
+    121.8
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/bush",
+   "pos": [
+    404.0,
+    124.2
+   ],
+   "scale": 1.1199999999999999,
+   "cover": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_stall",
+   "pos": [
+    345.0,
+    116.4
+   ],
+   "scale": 1.0,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_sign_pinap",
+   "pos": [
+    343.45,
+    117.8
+   ],
+   "scale": 1.0,
+   "rot": 180,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_stall",
+   "pos": [
+    355.0,
+    116.4
+   ],
+   "scale": 1.0,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  },
+  {
+   "model": "hgss/common/market_sign_ingredients",
+   "pos": [
+    356.55,
+    117.8
+   ],
+   "scale": 1.0,
+   "rot": 180,
+   "collide": "box",
+   "on_path": true,
+   "y": 0.0
+  }
+ ],
+ "fences": [
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    316.0,
+    60.0
+   ],
+   "to": [
+    316.0,
+    72.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    330.0,
+    60.0
+   ],
+   "to": [
+    330.0,
+    72.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    316.0,
+    60.0
+   ],
+   "to": [
+    330.0,
+    60.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    316.0,
+    72.0
+   ],
+   "to": [
+    321.5,
+    72.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    324.5,
+    72.0
+   ],
+   "to": [
+    330.0,
+    72.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    332.0,
+    60.0
+   ],
+   "to": [
+    332.0,
+    72.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    346.0,
+    60.0
+   ],
+   "to": [
+    346.0,
+    72.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    332.0,
+    60.0
+   ],
+   "to": [
+    346.0,
+    60.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    332.0,
+    72.0
+   ],
+   "to": [
+    337.5,
+    72.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    340.5,
+    72.0
+   ],
+   "to": [
+    346.0,
+    72.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    368.0,
+    60.0
+   ],
+   "to": [
+    368.0,
+    72.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    382.0,
+    60.0
+   ],
+   "to": [
+    382.0,
+    72.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    368.0,
+    60.0
+   ],
+   "to": [
+    382.0,
+    60.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    368.0,
+    72.0
+   ],
+   "to": [
+    373.5,
+    72.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    376.5,
+    72.0
+   ],
+   "to": [
+    382.0,
+    72.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    384.0,
+    60.0
+   ],
+   "to": [
+    384.0,
+    72.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    398.0,
+    60.0
+   ],
+   "to": [
+    398.0,
+    72.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    384.0,
+    60.0
+   ],
+   "to": [
+    398.0,
+    60.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    384.0,
+    72.0
+   ],
+   "to": [
+    389.5,
+    72.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    392.5,
+    72.0
+   ],
+   "to": [
+    398.0,
+    72.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    316.0,
+    79.0
+   ],
+   "to": [
+    316.0,
+    90.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    330.0,
+    79.0
+   ],
+   "to": [
+    330.0,
+    90.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    316.0,
+    79.0
+   ],
+   "to": [
+    330.0,
+    79.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    316.0,
+    90.0
+   ],
+   "to": [
+    321.5,
+    90.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    324.5,
+    90.0
+   ],
+   "to": [
+    330.0,
+    90.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    366.0,
+    79.0
+   ],
+   "to": [
+    366.0,
+    90.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    382.0,
+    79.0
+   ],
+   "to": [
+    382.0,
+    90.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    366.0,
+    79.0
+   ],
+   "to": [
+    382.0,
+    79.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    366.0,
+    90.0
+   ],
+   "to": [
+    372.5,
+    90.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    375.5,
+    90.0
+   ],
+   "to": [
+    382.0,
+    90.0
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    354.0,
+    95.5
+   ],
+   "to": [
+    361.0,
+    95.5
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    364.0,
+    95.5
+   ],
+   "to": [
+    377.0,
+    95.5
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    354.0,
+    95.5
+   ],
+   "to": [
+    354.0,
+    100.5
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    377.0,
+    95.5
+   ],
+   "to": [
+    377.0,
+    100.5
+   ]
+  },
+  {
+   "model": "hgss/common/fence",
+   "scale": 0.8,
+   "from": [
+    318.0,
+    95.5
+   ],
+   "to": [
+    352.0,
+    95.5
+   ]
+  }
+ ],
+ "flower_beds": [
+  {
+   "center": [
+    356.5,
+    97.5
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    356.5,
+    99.5
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    374.5,
+    99.0
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    297.0,
+    96.8
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    308.0,
+    96.8
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    398.0,
+    97.0
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    398.0,
+    101.0
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    404.0,
+    97.0
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    328.2,
+    111.6
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    331.8,
+    111.6
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    350.2,
+    111.6
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    353.8,
+    111.6
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    374.2,
+    111.6
+   ],
+   "radius": 0.8,
+   "tile": true
+  },
+  {
+   "center": [
+    377.8,
+    111.6
+   ],
+   "radius": 0.8,
+   "tile": true
+  }
+ ],
+ "ledges": [],
+ "ledge_lines": [
+  {
+   "from": [
+    322.0,
+    98.5
+   ],
+   "to": [
+    322.0,
+    105.5
+   ],
+   "dir": "w"
+  },
+  {
+   "from": [
+    355.5,
+    98.5
+   ],
+   "to": [
+    355.5,
+    105.5
+   ],
+   "dir": "e"
+  },
+  {
+   "from": [
+    356.0,
+    118.0
+   ],
+   "to": [
+    370.0,
+    118.0
+   ],
+   "dir": "s"
+  }
+ ],
+ "walls": [
+  [
+   288.0,
+   54.0,
+   68.0,
+   1.0
+  ],
+  [
+   363.0,
+   54.0,
+   77.0,
+   1.0
+  ],
+  [
+   288.0,
+   133.0,
+   64.0,
+   1.0
+  ],
+  [
+   380.0,
+   133.0,
+   60.0,
+   1.0
+  ],
+  [
+   288.0,
+   54.0,
+   1.0,
+   36.0
+  ],
+  [
+   288.0,
+   94.0,
+   1.0,
+   40.0
+  ],
+  [
+   439.0,
+   54.0,
+   1.0,
+   72.5
+  ],
+  [
+   439.0,
+   130.5,
+   1.0,
+   3.5
+  ]
+ ],
+ "tall_grass": [
+  {
+   "pos": [
+    412.0,
+    101.0
+   ],
+   "size": [
+    8,
+    6
+   ],
+   "table": "fuchsia_ring",
+   "y": 0.0
+  }
+ ],
+ "plateaus": [
+  {
+   "id": "fc_beach_cliff",
+   "rect": [
+    314.0,
+    114.0,
+    14.0,
+    20.0
+   ],
+   "h": 2.0,
+   "ramps": [],
+   "ledges": [],
+   "open": [],
+   "top": "rock"
+  }
+ ],
+ "spawn_zones": [
+  {
+   "name": "FcLake",
+   "pos": [
+    304.5,
+    73.0
+   ],
+   "size": [
+    16.0,
+    18.0
+   ],
+   "max": 2,
+   "table": "fuchsia_water",
+   "mode": "swim",
+   "y": 0.0
+  },
+  {
+   "name": "FcGrove",
+   "pos": [
+    301.0,
+    106.0
+   ],
+   "size": [
+    18,
+    14
+   ],
+   "max": 2,
+   "table": "fuchsia_ring",
+   "y": 0.0
+  },
+  {
+   "name": "FcMeadow",
+   "pos": [
+    412.0,
+    100.0
+   ],
+   "size": [
+    24,
+    10
+   ],
+   "max": 3,
+   "table": "fuchsia_ring",
+   "y": 0.0
+  },
+  {
+   "name": "FcBayW",
+   "pos": [
+    340.0,
+    131.8
+   ],
+   "size": [
+    20.0,
+    2.5
+   ],
+   "max": 1,
+   "table": "fuchsia_water",
+   "mode": "swim",
+   "y": 0.0
+  },
+  {
+   "name": "FcBayE",
+   "pos": [
+    399.0,
+    131.8
+   ],
+   "size": [
+    34.0,
+    2.5
+   ],
+   "max": 2,
+   "table": "fuchsia_water",
+   "mode": "swim",
+   "y": 0.0
+  },
+  {
+   "name": "FcMainStreet",
+   "pos": [
+    340.0,
+    92.0
+   ],
+   "size": [
+    90.0,
+    3.0
+   ],
+   "max": 2,
+   "table": "fuchsia_ring",
+   "y": 0.0
+  },
+  {
+   "name": "FcPromenade",
+   "pos": [
+    358.0,
+    76.0
+   ],
+   "size": [
+    78.0,
+    2.5
+   ],
+   "max": 2,
+   "table": "fuchsia_ring",
+   "y": 0.0
+  },
+  {
+   "name": "FcSouthStreet",
+   "pos": [
+    366.0,
+    107.5
+   ],
+   "size": [
+    96.0,
+    2.5
+   ],
+   "max": 2,
+   "table": "fuchsia_ring",
+   "y": 0.0
+  },
+  {
+   "name": "FcGarden",
+   "pos": [
+    366.0,
+    115.0
+   ],
+   "size": [
+    60.0,
+    3.0
+   ],
+   "max": 2,
+   "table": "fuchsia_ring",
+   "y": 0.0
+  },
+  {
+   "name": "FcBeach",
+   "pos": [
+    362.0,
+    123.0
+   ],
+   "size": [
+    60.0,
+    3.5
+   ],
+   "max": 3,
+   "table": "fuchsia_beach",
+   "y": 0.0
+  }
+ ],
+ "npcs": [
+  {
+   "name": "Fat Man",
+   "node": "NPC_FcErik",
+   "pos": [
+    384.0,
+    95.2
+   ],
+   "sprite": "npc_balding_man.png",
+   "facing": 0,
+   "lines": [
+    "ERIK: Where's SARA?",
+    "I said I'd meet her here."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Youngster",
+   "node": "NPC_FcYoungster",
+   "pos": [
+    370.5,
+    78.8
+   ],
+   "sprite": "npc_youngster.png",
+   "facing": 3,
+   "lines": [
+    "That item ball in there…",
+    "Were you wanting that?",
+    "Me, too!",
+    "…Huh? That's a POKéMON?"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Little Boy",
+   "node": "NPC_FcLittleBoy",
+   "pos": [
+    334.5,
+    95.2
+   ],
+   "sprite": "npc_kid.png",
+   "facing": 0,
+   "lines": [
+    "Did you try the SAFARI GAME?",
+    "There are some rare POKéMON that can only be caught there."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Old Man",
+   "node": "NPC_FcOldMan",
+   "pos": [
+    388.0,
+    94.8
+   ],
+   "sprite": "npc_oldman.png",
+   "facing": 0,
+   "lines": [
+    "The SAFARI ZONE has a zoo in front of the entrance.",
+    "Out back is the SAFARI GAME for catching POKéMON."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Lass",
+   "node": "NPC_FcLass",
+   "pos": [
+    395.0,
+    78.8
+   ],
+   "sprite": "npc_lass.png",
+   "facing": 0,
+   "lines": [
+    "My father is the GYM LEADER of this town.",
+    "I'm training to use POISON POKéMON as well as my father."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Bug Catcher",
+   "node": "NPC_FcMoveTutor",
+   "pos": [
+    343.0,
+    76.2
+   ],
+   "sprite": "npc_bug_catcher.png",
+   "facing": 0,
+   "story_event": "substitute_tutor",
+   "lines": [
+    "Aww, I wish I was a KANGASKHAN baby."
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Berry Merchant",
+   "node": "NPC_MarketBerries",
+   "pos": [
+    345.0,
+    117.6
+   ],
+   "sprite": "npc_woman.png",
+   "facing": 0,
+   "action": 2,
+   "shop": "fuchsia_berries",
+   "lines": [
+    "Hi there! May I help you?"
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "Ingredient Merchant",
+   "node": "NPC_MarketIngredients",
+   "pos": [
+    355.0,
+    117.6
+   ],
+   "sprite": "npc_balding_man.png",
+   "facing": 0,
+   "action": 2,
+   "shop": "fuchsia_ingredients",
+   "lines": [
+    "Hi there! May I help you?"
+   ],
+   "y": 0.0
+  }
+ ],
+ "signs": [
+  {
+   "name": "SignKabuto",
+   "pos": [
+    325.6,
+    73.0
+   ],
+   "title": "Sign",
+   "model": "hgss/fuchsia_city/sign_board",
+   "model_scale": 0.8,
+   "lines": [
+    "Name: KABUTO",
+    "An extremely rare POKéMON that was regenerated from a fossil."
+   ],
+   "frlg": "FuchsiaCity_EventScript_Kabuto",
+   "y": 0.0
+  },
+  {
+   "name": "SignKangaskhan",
+   "pos": [
+    341.6,
+    73.0
+   ],
+   "title": "Sign",
+   "model": "hgss/fuchsia_city/sign_board",
+   "model_scale": 0.8,
+   "lines": [
+    "Name: KANGASKHAN",
+    "A maternal POKéMON that raises its young in a pouch on its belly."
+   ],
+   "frlg": "FuchsiaCity_EventScript_Kangaskhan",
+   "y": 0.0
+  },
+  {
+   "name": "SignVoltorb",
+   "pos": [
+    377.6,
+    73.0
+   ],
+   "title": "Sign",
+   "model": "hgss/fuchsia_city/sign_board",
+   "model_scale": 0.8,
+   "lines": [
+    "Name: VOLTORB",
+    "The very image of a POKé BALL."
+   ],
+   "frlg": "FuchsiaCity_EventScript_Voltorb",
+   "y": 0.0
+  },
+  {
+   "name": "SignChansey",
+   "pos": [
+    393.6,
+    73.0
+   ],
+   "title": "Sign",
+   "model": "hgss/fuchsia_city/sign_board",
+   "model_scale": 0.8,
+   "lines": [
+    "Name: CHANSEY",
+    "Catching one is all up to chance."
+   ],
+   "frlg": "FuchsiaCity_EventScript_Chansey",
+   "y": 0.0
+  },
+  {
+   "name": "SignLapras",
+   "pos": [
+    331.6,
+    89.2
+   ],
+   "title": "Sign",
+   "model": "hgss/fuchsia_city/sign_board",
+   "model_scale": 0.8,
+   "lines": [
+    "Name: LAPRAS",
+    "AKA the king of the seas."
+   ],
+   "frlg": "FuchsiaCity_EventScript_Lapras",
+   "y": 0.0
+  },
+  {
+   "name": "SignSlowpoke",
+   "pos": [
+    383.6,
+    89.2
+   ],
+   "title": "Sign",
+   "model": "hgss/fuchsia_city/sign_board",
+   "model_scale": 0.8,
+   "lines": [
+    "Name: SLOWPOKE",
+    "Friendly and very slow moving."
+   ],
+   "frlg": "FuchsiaCity_EventScript_Slowpoke",
+   "y": 0.0
+  },
+  {
+   "name": "FuchsiaCitySign",
+   "pos": [
+    363.5,
+    89.0
+   ],
+   "title": "Sign",
+   "model": "hgss/fuchsia_city/sign_board",
+   "model_scale": 0.8,
+   "lines": [
+    "FUCHSIA CITY",
+    "Behold! It's Passion Pink!"
+   ],
+   "frlg": "FuchsiaCity_EventScript_CitySign",
+   "y": 0.0
+  },
+  {
+   "name": "SafariParadiseSign",
+   "pos": [
+    356.0,
+    89.0
+   ],
+   "title": "Sign",
+   "model": "hgss/fuchsia_city/sign_board",
+   "model_scale": 0.8,
+   "lines": [
+    "POKéMON PARADISE",
+    "SAFARI ZONE"
+   ],
+   "frlg": "FuchsiaCity_EventScript_SafariSign",
+   "y": 0.0
+  },
+  {
+   "name": "SafariGameSign",
+   "pos": [
+    356.4,
+    66.0
+   ],
+   "title": "Sign",
+   "model": "hgss/fuchsia_city/sign_board",
+   "model_scale": 0.8,
+   "lines": [
+    "SAFARI GAME",
+    "POKéMON-U-CATCH!"
+   ],
+   "frlg": "FuchsiaCity_EventScript_SafariGameSign",
+   "y": 0.0
+  },
+  {
+   "name": "FuchsiaGymSign",
+   "pos": [
+    321.0,
+    104.4
+   ],
+   "title": "Sign",
+   "model": "hgss/fuchsia_city/sign_board",
+   "model_scale": 0.8,
+   "lines": [
+    "FUCHSIA CITY POKéMON GYM",
+    "LEADER: KOGA The Poisonous Ninja Master"
+   ],
+   "frlg": "FuchsiaCity_EventScript_GymSign",
+   "y": 0.0
+  },
+  {
+   "name": "WardenHomeSign",
+   "pos": [
+    363.5,
+    104.4
+   ],
+   "title": "Sign",
+   "model": "hgss/fuchsia_city/sign_board",
+   "model_scale": 0.8,
+   "lines": [
+    "SAFARI ZONE",
+    "WARDEN'S HOME"
+   ],
+   "frlg": "FuchsiaCity_EventScript_WardenSign",
+   "y": 0.0
+  }
+ ],
+ "arrivals": [
+  {
+   "name": "fc_shore",
+   "pos": [
+    340.5,
+    117.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "fc_west",
+   "pos": [
+    296.0,
+    92.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "fc_center",
+   "pos": [
+    352.0,
+    92.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "fc_pens",
+   "pos": [
+    350.0,
+    76.0
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "fc_south",
+   "pos": [
+    340.0,
+    107.5
+   ],
+   "y": 0.0
+  },
+  {
+   "name": "fc_east",
+   "pos": [
+    430.0,
+    128.5
+   ],
+   "y": 0.0
+  }
+ ],
+ "items": [
+  {
+   "uid": "fc_max_revive",
+   "item": "max_revive",
+   "count": 1,
+   "pos": [
+    359.0,
+    99.5
+   ],
+   "hidden": true,
+   "y": 0.0
+  },
+  {
+   "uid": "fc_pecha",
+   "item": "pecha_berry",
+   "count": 1,
+   "pos": [
+    294.2,
+    76.0
+   ],
+   "hidden": true,
+   "y": 0.0
+  }
+ ],
+ "triggers": [
+  {
+   "node": "FuchsiaGreenWest",
+   "event": "fuchsia_green",
+   "pos": [
+    298.0,
+    92.0
+   ],
+   "size": [
+    1.2,
+    3,
+    7
+   ],
+   "requires": [
+    "vermilion_green_done"
+   ],
+   "blocks": [
+    "fuchsia_green_met"
+   ],
+   "y": 0.0
+  },
+  {
+   "node": "FuchsiaGreenEast",
+   "event": "fuchsia_green",
+   "pos": [
+    432.5,
+    128.5
+   ],
+   "size": [
+    1.2,
+    3,
+    6
+   ],
+   "requires": [
+    "vermilion_green_done"
+   ],
+   "blocks": [
+    "fuchsia_green_met"
+   ],
+   "y": 0.0
+  }
+ ],
+ "cut_trees": [],
+ "trainers": [],
+ "flag_walls": [],
+ "statics": [
+  {
+   "uid": "fc_zoo_kabuto",
+   "species": "Kabuto",
+   "level": 5,
+   "pos": [
+    327.0,
+    67.5
+   ],
+   "hidden": false,
+   "facing": 0,
+   "battle": false,
+   "talk_message": "An extremely rare POKéMON that was regenerated from a fossil.",
+   "y": 0.0
+  },
+  {
+   "uid": "fc_zoo_kangaskhan",
+   "species": "Kangaskhan",
+   "level": 5,
+   "pos": [
+    339.0,
+    66.5
+   ],
+   "hidden": false,
+   "facing": 0,
+   "battle": false,
+   "talk_message": "A maternal POKéMON that raises its young in a pouch on its belly.",
+   "y": 0.0
+  },
+  {
+   "uid": "fc_zoo_voltorb",
+   "species": "Voltorb",
+   "level": 5,
+   "pos": [
+    375.0,
+    66.5
+   ],
+   "hidden": false,
+   "facing": 0,
+   "battle": false,
+   "talk_message": "The very image of a POKé BALL.",
+   "y": 0.0
+  },
+  {
+   "uid": "fc_zoo_chansey",
+   "species": "Chansey",
+   "level": 5,
+   "pos": [
+    391.0,
+    66.5
+   ],
+   "hidden": false,
+   "facing": 0,
+   "battle": false,
+   "talk_message": "Catching one is all up to chance.",
+   "y": 0.0
+  },
+  {
+   "uid": "fc_zoo_lapras",
+   "species": "Lapras",
+   "level": 5,
+   "pos": [
+    323.0,
+    84.5
+   ],
+   "hidden": false,
+   "facing": 0,
+   "on_water": true,
+   "battle": false,
+   "talk_message": "AKA the king of the seas.",
+   "y": 0.0
+  },
+  {
+   "uid": "fc_zoo_slowpoke",
+   "species": "Slowpoke",
+   "level": 5,
+   "pos": [
+    374.0,
+    84.0
+   ],
+   "hidden": false,
+   "facing": 0,
+   "battle": false,
+   "talk_message": "Friendly and very slow moving.",
+   "y": 0.0
+  }
+ ],
+ "sun_shafts": [],
+ "doors": [],
+ "markers": [],
+ "floor": [
+  {
+   "rect": [
+    327.0,
+    119.5,
+    74.0,
+    7.4
+   ],
+   "tex": "sand",
+   "soft": 2.6,
+   "fade": [
+    0,
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "rect": [
+    352.0,
+    126.5,
+    28.0,
+    7.5
+   ],
+   "tex": "sand",
+   "soft": 0.0,
+   "fade": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

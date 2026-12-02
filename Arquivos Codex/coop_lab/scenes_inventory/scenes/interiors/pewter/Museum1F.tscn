@@ -1,0 +1,256 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://m7wldfr8fec3" path="res://scripts/room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://c5hpf3prk5n1h" path="res://assets/textures/interior/floor_center.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cljtape4sbnaj" path="res://assets/textures/interior/wallpaper_cream.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://b67vwqwmm27as" path="res://assets/textures/window_mask.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cthkjov7j0sx8" path="res://assets/textures/interior/window_view.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://boeyvd6su0iwh" path="res://assets/textures/interior/window_view_night.png" id="6"]
+[ext_resource type="Script" uid="uid://d1l5p7hown3so" path="res://scripts/interiors/prop_model.gd" id="7"]
+[ext_resource type="Script" uid="uid://bb4cnwqjekehv" path="res://scripts/prop.gd" id="8"]
+[ext_resource type="Script" uid="uid://bgexylkbqb5a4" path="res://scripts/interiors/window_light.gd" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="10"]
+[ext_resource type="Texture2D" uid="uid://8vy80ugtrobf" path="res://assets/sprites/npc_woman.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://pn4aeg8c2qu5" path="res://assets/sprites/npc_man.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://ccsf6wddmu3t3" path="res://assets/sprites/npc_oldman.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://cerermfgsa1w8" path="res://assets/sprites/npc_scientist.png" id="14"]
+[ext_resource type="Script" uid="uid://bl8ch7ka03sln" path="res://scripts/interiors/museum_fossil.gd" id="15"]
+[ext_resource type="Script" uid="uid://cfra8s1cw4euk" path="res://scripts/world/sign_post.gd" id="16"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="17"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="18"]
+
+[node name="Museum1F" type="Node3D" unique_id=1673577138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 168, 0, 0)
+metadata/music = "music/indoors"
+metadata/sun_scale = 0.0
+
+[node name="Room" type="Node3D" parent="." unique_id=1628102772]
+script = ExtResource("1")
+size = Vector2(21.25, 10)
+wall_height = 3.5
+floor_texture = ExtResource("2")
+floor_tint = Color(0.72, 0.72, 0.69, 1)
+wall_texture = ExtResource("3")
+wall_tint = Color(0.94, 0.95, 0.95, 1)
+exit_x = 6.25
+exit_width = 2.0
+window_side = 1
+window_offset = -0.3
+window_size = Vector2(2.2, 1.2)
+window_y = 2.1
+window_mask = ExtResource("4")
+window_view = ExtResource("5")
+window_view_night = ExtResource("6")
+wainscot_height = 0.9
+wainscot_color = Color(0.46, 0.53, 0.55, 1)
+
+[node name="Props" type="Node3D" parent="." unique_id=1409508538]
+
+[node name="AerodactylCase" type="Node3D" parent="Props" unique_id=1708900045]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 0, -2.45)
+script = ExtResource("7")
+base = "res://assets/models/museum_kit/"
+model = "display_case_3"
+model_scale = 1.5
+model_stretch = Vector3(1, 0.6, 1)
+
+[node name="AerodactylLabel" type="Node3D" parent="Props" unique_id=492687850]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 0.28, -1.84)
+script = ExtResource("8")
+size = Vector3(1.5, 0.18, 0.06)
+color = Color(0.89, 0.84, 0.66, 1)
+collide = false
+
+[node name="KabutopsCase" type="Node3D" parent="Props" unique_id=1715430742]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 0, 1.1)
+script = ExtResource("7")
+base = "res://assets/models/museum_kit/"
+model = "display_case_3"
+model_scale = 1.5
+model_stretch = Vector3(1, 0.6, 1)
+
+[node name="KabutopsLabel" type="Node3D" parent="Props" unique_id=487679041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 0.28, 1.71)
+script = ExtResource("8")
+size = Vector3(1.5, 0.18, 0.06)
+color = Color(0.89, 0.84, 0.66, 1)
+collide = false
+
+[node name="ArchiveCase" type="Node3D" parent="Props" unique_id=1535134455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6, 0, -4.35)
+script = ExtResource("7")
+base = "res://assets/models/museum_kit/"
+model = "display_case_1"
+model_scale = 0.8
+
+[node name="MineralCase" type="Node3D" parent="Props" unique_id=2077512165]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.7, 0, -4.35)
+script = ExtResource("7")
+base = "res://assets/models/museum_kit/"
+model = "display_case_2"
+model_scale = 0.9
+
+[node name="ReceptionDesk" type="Node3D" parent="Props" unique_id=1518991012]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.1, 0, 0)
+script = ExtResource("7")
+base = "res://assets/models/museum_kit/"
+model = "reception_L"
+collide = false
+
+[node name="ReceptionBoundary" type="Node3D" parent="Props" unique_id=2137732828]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 0)
+visible = false
+script = ExtResource("8")
+size = Vector3(0.65, 3.5, 10.4)
+color = Color(0, 0, 0, 1)
+
+[node name="ReceptionReturn" type="Node3D" parent="Props" unique_id=1191216240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.4, 0, -4.775)
+visible = false
+script = ExtResource("8")
+size = Vector3(2.2, 1, 0.65)
+color = Color(0, 0, 0, 1)
+
+[node name="PlantNW" type="Node3D" parent="Props" unique_id=696203100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.45, 0, -4.05)
+script = ExtResource("7")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "plant"
+model_scale = 0.75
+
+[node name="PlantSW" type="Node3D" parent="Props" unique_id=1534597261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.45, 0, 3.85)
+script = ExtResource("7")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "plant"
+model_scale = 0.75
+
+[node name="PlantNE" type="Node3D" parent="Props" unique_id=447662570]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.85, 0, -3.5)
+script = ExtResource("7")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "plant"
+model_scale = 0.75
+
+[node name="PlantSE" type="Node3D" parent="Props" unique_id=1288031283]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.85, 0, 0.6)
+script = ExtResource("7")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "plant"
+model_scale = 0.75
+
+[node name="EntranceMat" type="Node3D" parent="Props" unique_id=1250572507]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.25, 0.012, 4.05)
+script = ExtResource("8")
+size = Vector3(2, 0.015, 1.5)
+color = Color(0.34, 0.43, 0.48, 1)
+collide = false
+
+[node name="WindowLight" type="Node3D" parent="." unique_id=1688639922]
+transform = Transform3D(-0.9486833, 0.1911759, -0.25189635, 0, 0.79656625, 0.60455126, 0.31622776, 0.5735277, -0.7556891, -0.3, 2.1, -4.75)
+script = ExtResource("9")
+cookie = ExtResource("4")
+win_size = Vector2(2.2, 1.2)
+length = 12.0
+energy = 2.0
+spot_angle = 38.0
+track_period_energy = true
+
+[node name="Lamp0" type="OmniLight3D" parent="." unique_id=434716936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 3.2, -2.5)
+light_color = Color(1, 0.96, 0.88, 1)
+light_size = 0.5
+shadow_enabled = true
+omni_range = 10.0
+
+[node name="Lamp1" type="OmniLight3D" parent="." unique_id=1704555464]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 3.2, 2.5)
+light_color = Color(1, 0.96, 0.88, 1)
+light_size = 0.5
+shadow_enabled = true
+omni_range = 10.0
+
+[node name="Lamp2" type="OmniLight3D" parent="." unique_id=1737617828]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 3.2, -2.5)
+light_color = Color(1, 0.96, 0.88, 1)
+light_size = 0.5
+shadow_enabled = true
+omni_range = 10.0
+
+[node name="Lamp3" type="OmniLight3D" parent="." unique_id=835973705]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 3.2, 2.5)
+light_color = Color(1, 0.96, 0.88, 1)
+light_size = 0.5
+shadow_enabled = true
+omni_range = 10.0
+
+[node name="NPC_Receptionist" parent="." unique_id=1644950563 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.85, 0, 3.15)
+npc_name = "Clara"
+sprite_sheet = ExtResource("11")
+lines = PackedStringArray("Welcome to the MUSEUM OF SCIENCE!", "The fossil gallery is on your left. The research laboratory has its own entrance next door.")
+start_facing = 1
+
+[node name="NPC_MuseumAssistant" parent="." unique_id=1355312806 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.85, 0, 1.1)
+npc_name = "Simon"
+sprite_sheet = ExtResource("12")
+lines = PackedStringArray("We have two fossils of rare, prehistoric POKéMON on exhibit.", "You can read their labels from the gallery side of the counter.")
+start_facing = 1
+
+[node name="NPC_FossilVisitor" parent="." unique_id=1818924738 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, -1.25)
+npc_name = "Walter"
+sprite_sheet = ExtResource("13")
+lines = PackedStringArray("I should be grateful for my long life.", "Never did I think I would get to see the bones of a dragon!")
+start_facing = 2
+
+[node name="NPC_SeismicTossTutor" parent="." unique_id=819017023 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -2.9)
+npc_name = "Scientist"
+sprite_sheet = ExtResource("14")
+lines = PackedStringArray("The secrets of space… The mysteries of earth…", "There are so many things about which we know so little.")
+story_event = "seismic_toss_tutor"
+
+[node name="AerodactylFossilArt" type="Node3D" parent="." unique_id=537998317]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 0.9, -1.879)
+script = ExtResource("15")
+
+[node name="KabutopsFossilArt" type="Node3D" parent="." unique_id=1515181236]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 0.9, 1.671)
+script = ExtResource("15")
+fossil = 1
+
+[node name="AerodactylPlaque" type="Node3D" parent="." unique_id=1921562940]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 0, -1.45)
+script = ExtResource("16")
+title = "AERODACTYL FOSSIL"
+lines = PackedStringArray("A primitive and rare POKéMON.")
+model = ""
+model_scale = 0.8
+
+[node name="KabutopsPlaque" type="Node3D" parent="." unique_id=2086753337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 0, 2.1)
+script = ExtResource("16")
+title = "KABUTOPS FOSSIL"
+lines = PackedStringArray("A primitive and rare POKéMON.")
+model = ""
+model_scale = 0.8
+
+[node name="MineralPlaque" type="Node3D" parent="." unique_id=474584559]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.7, 0, -3.15)
+script = ExtResource("16")
+title = "MINERAL COLLECTION"
+lines = PackedStringArray("Rock samples collected in the mountains around PEWTER CITY.")
+model = ""
+model_scale = 0.8
+
+[node name="pw_museum_in" type="Marker3D" parent="." unique_id=383573661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.25, 0, 3.9)
+script = ExtResource("17")
+facing = 3
+
+[node name="ExitDoor" parent="." unique_id=2009830464 instance=ExtResource("18")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.25, 0, 6.4)
+target_scene = "res://scenes/world/overworld.tscn"
+target_spawn = "pw_museum_door"

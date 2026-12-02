@@ -1,0 +1,72 @@
+{
+  "player_id": "eeaee27dd99d03d24d3ba177533d05de",
+  "generation": 576,
+  "source": "C:\\Users\\Rickson\\Downloads\\teste_real_pokemon\\PBA-Coop-Comunidade-Alpha1\\userdata",
+  "files": [
+    {
+      "file": "coop/profile.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "coop/Godot/app_userdata/Pokémon Battle Advanced/analytics.cfg",
+      "sha256": "c02c2a6976dbf11a110e6405fed8f7ae500ec16899a91f739fc0cc04da0df3f9"
+    },
+    {
+      "file": "coop/Godot/app_userdata/Pokémon Battle Advanced/campaign_audit.jsonl",
+      "sha256": "d58a05a3eb7db88bccfd4082e9d328213ab9f534e439fe9d49a1e85c2037a607"
+    },
+    {
+      "file": "coop/Godot/app_userdata/Pokémon Battle Advanced/campaign_input.json",
+      "sha256": "84ac5060e12d3a873143055bb98ff598b34a01fbaf56d7bdc1ea2d827829ce97"
+    },
+    {
+      "file": "coop/Godot/app_userdata/Pokémon Battle Advanced/campaign_test_snapshot.json",
+      "sha256": "d77c2affa912b82ffb9f015f7194883b04d3f2099cb492bc3f5e360710d117d5"
+    },
+    {
+      "file": "coop/Godot/app_userdata/Pokémon Battle Advanced/save.json",
+      "sha256": "84ac5060e12d3a873143055bb98ff598b34a01fbaf56d7bdc1ea2d827829ce97"
+    },
+    {
+      "file": "coop/Godot/app_userdata/Pokémon Battle Advanced/settings.cfg",
+      "sha256": "af3cb890763a854ad45bd8e7465c6ae93b6f1777be4adf86eceabc4ca131725a"
+    },
+    {
+      "file": "coop/Godot/app_userdata/Pokémon Battle Advanced/coop_s3/profile.json",
+      "sha256": "4cf490a5579b2b3b461760619007d60cc49390341158982007cc400af270fb5c"
+    },
+    {
+      "file": "coop/Godot/app_userdata/Pokémon Battle Advanced/coop_s3/profile.json.bak",
+      "sha256": "4a8f20ba7c47726461674c2e361487a0b013ee4cf88dff66769d9cf90f97d848"
+    },
+    {
+      "file": "coop/Godot/app_userdata/Pokémon Battle Advanced/duckpanel/dpk_pjei7BORcUL7JGQfGzP340CmVgjDrAXZ.json",
+      "sha256": "3a8ab9b46763080932c49be9afb1cc5c0e3b01c84eb1c218d28da07f5cfa620d"
+    },
+    {
+      "file": "coop/Godot/app_userdata/Pokémon Battle Advanced/logs/godot.log",
+      "sha256": "3737913a94cc27bf7029f96d999cba6b2b5cc8575c78e89e34004f930dde22a9"
+    },
+    {
+      "file": "coop/Godot/app_userdata/Pokémon Battle Advanced/logs/godot2026-11-27T19.26.50.log",
+      "sha256": "acf003a6bbd6f37d22a1cff762a201647c31a3629b74c4722414dabffa071e8d"
+    },
+    {
+      "file": "coop/Godot/app_userdata/Pokémon Battle Advanced/logs/godot2026-11-27T19.27.04.log",
+      "sha256": "326ca05e7b40d85d137d65b87d38480b6e7757f6718ac847e05edf9f17ebcc92"
+    },
+    {
+      "file": "coop/Godot/app_userdata/Pokémon Battle Advanced/logs/godot2026-11-27T20.16.51.log",
+      "sha256": "11eb9e5645f29a20ad77d0b6ba7d3ce330e221d298171de9bb0bd6775e787fa6"
+    },
+    {
+      "file": "coop/Godot/app_userdata/Pokémon Battle Advanced/logs/godot2026-11-27T20.20.02.log",
+      "sha256": "7b3155838a03e87906da4bd292eb2382fc5558afe41deda59b80070f319535c3"
+    },
+    {
+      "file": "coop/Godot/app_userdata/Pokémon Battle Advanced/vulkan/pipelines.forward_plus.nvidia_geforce_rtx_5060.cache",
+      "sha256": "4ea5d81f536808bc8a9b2af77c6c3e1f1b96e47a47c81148ecf56e13a89d1ea5"
+    }
+  ],
+  "excluded": "generated shader caches (Windows MAX_PATH)"
+}

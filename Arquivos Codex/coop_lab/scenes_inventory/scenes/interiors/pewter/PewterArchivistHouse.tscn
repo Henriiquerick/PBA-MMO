@@ -1,0 +1,164 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://m7wldfr8fec3" path="res://scripts/room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://53aud63kbbr3" path="res://assets/textures/interior/floor_wood.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cljtape4sbnaj" path="res://assets/textures/interior/wallpaper_cream.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://b67vwqwmm27as" path="res://assets/textures/window_mask.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cthkjov7j0sx8" path="res://assets/textures/interior/window_view.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://boeyvd6su0iwh" path="res://assets/textures/interior/window_view_night.png" id="6"]
+[ext_resource type="Script" uid="uid://bb4cnwqjekehv" path="res://scripts/prop.gd" id="7"]
+[ext_resource type="Script" uid="uid://d1l5p7hown3so" path="res://scripts/interiors/prop_model.gd" id="8"]
+[ext_resource type="Script" uid="uid://bgexylkbqb5a4" path="res://scripts/interiors/window_light.gd" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="10"]
+[ext_resource type="Texture2D" uid="uid://8vy80ugtrobf" path="res://assets/sprites/npc_woman.png" id="11"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="13"]
+
+[node name="PewterArchivistHouse" type="Node3D" unique_id=770638568]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 392, 0, 0)
+metadata/music = "music/indoors"
+metadata/sun_scale = 0.0
+
+[node name="Room" type="Node3D" parent="." unique_id=60462075]
+script = ExtResource("1")
+floor_texture = ExtResource("2")
+wall_texture = ExtResource("3")
+window_side = 1
+window_offset = -0.6
+window_size = Vector2(1.3, 1.2)
+window_y = 1.75
+window_mask = ExtResource("4")
+window_view = ExtResource("5")
+window_view_night = ExtResource("6")
+window_curtain = Color(0.57, 0.61, 0.53, 1)
+wainscot_height = 0.8
+wainscot_color = Color(0.57, 0.61, 0.53, 1)
+
+[node name="Props" type="Node3D" parent="." unique_id=1718441358]
+
+[node name="Rug" type="Node3D" parent="Props" unique_id=16941679]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.012, -0.2)
+script = ExtResource("7")
+size = Vector3(4.2, 0.015, 3.4)
+color = Color(0.57, 0.61, 0.53, 1)
+collide = false
+
+[node name="PlantSW" type="Node3D" parent="Props" unique_id=2083954921]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2, 0, 3)
+script = ExtResource("8")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "plant"
+model_scale = 0.65
+
+[node name="PlantSE" type="Node3D" parent="Props" unique_id=1198106267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2, 0, 3)
+script = ExtResource("8")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "plant"
+model_scale = 0.65
+
+[node name="ShelfW" type="Node3D" parent="Props" unique_id=636119532]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6, 0, -3.45)
+script = ExtResource("8")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "shelf"
+
+[node name="ShelfE" type="Node3D" parent="Props" unique_id=1767530873]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, -3.45)
+script = ExtResource("8")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "shelf"
+
+[node name="Desk" type="Node3D" parent="Props" unique_id=1363317152]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -3.3)
+script = ExtResource("8")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "desk"
+model_scale = 0.9
+
+[node name="Bed" type="Node3D" parent="Props" unique_id=1736058203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0, -2.6)
+script = ExtResource("8")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "bed"
+model_scale = 0.85
+
+[node name="Sofa" type="Node3D" parent="Props" unique_id=951449861]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 0.3)
+script = ExtResource("8")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "17_sofa_3"
+rot = 90.0
+model_scale = 0.8
+
+[node name="DiningTable" type="Node3D" parent="Props" unique_id=2060709387]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, -0.2)
+script = ExtResource("8")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "00_table_1"
+model_stretch = Vector3(1.6, 1, 1.3)
+collide = false
+
+[node name="DiningTableBlocker" type="Node3D" parent="Props" unique_id=648716390]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, -0.2)
+visible = false
+script = ExtResource("7")
+size = Vector3(1.4, 0.75, 1.15)
+color = Color(0, 0, 0, 1)
+
+[node name="Chair" type="Node3D" parent="Props" unique_id=302874139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2, 0, -0.7)
+script = ExtResource("8")
+base = "res://assets/models/pallet_house_comparison/dp/"
+model = "18_sofa_4"
+rot = 180.0
+model_scale = 0.65
+
+[node name="WindowLight" type="Node3D" parent="." unique_id=566174769]
+transform = Transform3D(-0.9486833, 0.1911759, -0.25189635, 0, 0.79656625, 0.60455126, 0.31622776, 0.5735277, -0.7556891, -0.6, 1.75, -3.75)
+script = ExtResource("9")
+cookie = ExtResource("4")
+win_size = Vector2(1.3, 1.2)
+length = 12.0
+energy = 9.0
+spot_angle = 38.0
+track_period_energy = true
+
+[node name="Lamp0" type="OmniLight3D" parent="." unique_id=1511440089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 3, 0)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 0.85
+light_size = 0.5
+shadow_enabled = true
+omni_range = 10.0
+
+[node name="Lamp1" type="OmniLight3D" parent="." unique_id=1560230175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 3, 0)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 0.75
+light_size = 0.5
+shadow_enabled = true
+omni_range = 10.0
+
+[node name="NPC_Iris" parent="." unique_id=1495343335 instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, 1.2)
+npc_name = "Iris"
+sprite_sheet = ExtResource("11")
+lines = PackedStringArray("Go and see the fossils at the MUSEUM first!", "Then come back. I have something useful for exploring MT. MOON.")
+action = 4
+gift = "escape_rope"
+gift_label = "an ESCAPE ROPE"
+gift_requires_flags = PackedStringArray("visited_pewter_museum")
+gift_ready_lines = PackedStringArray("You visited the MUSEUM! Perhaps you will discover fossils of your own one day.", "Take this ESCAPE ROPE before you explore MT. MOON.")
+done_flag = "gift_pw_iris"
+done_lines = PackedStringArray("An ESCAPE ROPE takes you out of a cave. Remember to pack it before you explore MT. MOON!")
+
+[node name="pw_stone_house_0_1_in" type="Marker3D" parent="." unique_id=1377888543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.1)
+script = ExtResource("12")
+facing = 3
+
+[node name="ExitDoor" parent="." unique_id=1120678364 instance=ExtResource("13")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5.4)
+target_scene = "res://scenes/world/overworld.tscn"
+target_spawn = "pw_stone_house_0_1_door"

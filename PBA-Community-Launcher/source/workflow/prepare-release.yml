@@ -1,0 +1,27 @@
+name: Prepare community alpha artifacts
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - name: Build only own launcher and relay
+        shell: powershell
+        run: |
+          $root = if (Test-Path mmo_sprint011) { 'mmo_sprint011' } else { '.' }
+          & "$root/scripts/Build.ps1"
+          if ($LASTEXITCODE) { throw 'Build failed' }
+          New-Item -ItemType Directory -Force release-draft | Out-Null
+          Copy-Item "$root/bin/PBA-Community-Launcher.exe","$root/bin/PBA-Relay.exe","$root/bin/PBA-Bootstrap.exe","$root/bin/PBA-Server-Admin.exe" release-draft
+          Copy-Item "$root/config/trusted-key.xml" release-draft
+          Get-ChildItem release-draft -File | Get-FileHash -Algorithm SHA256 | Format-Table | Out-String | Set-Content release-draft/hashes.txt
+      - uses: actions/upload-artifact@v4.6.2
+        with:
+          name: launcher-relay-review-only
+          path: release-draft/
+          retention-days: 14
+# Does not publish, sign, fetch the game, or receive a private key.
+# Review artifacts; prepare/sign the compatible mod manifest locally per guide.

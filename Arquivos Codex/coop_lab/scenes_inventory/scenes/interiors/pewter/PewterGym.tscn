@@ -1,0 +1,949 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://m7wldfr8fec3" path="res://scripts/room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bl8xmpadsvjsy" path="res://assets/textures/interior/floor_rock.png" id="2"]
+[ext_resource type="Script" uid="uid://bb4cnwqjekehv" path="res://scripts/prop.gd" id="3"]
+[ext_resource type="Script" uid="uid://d1l5p7hown3so" path="res://scripts/interiors/prop_model.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://b4oyqmlqiip81" path="res://assets/textures/interior/pewter_gym_ring.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://squgdek7my3a" path="res://assets/textures/interior/pewter_gym_arena.png" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="7"]
+[ext_resource type="Texture2D" uid="uid://cvwah7p3yxbu1" path="res://assets/sprites/npc_gym_guide.png" id="8"]
+[ext_resource type="Script" uid="uid://cg51640j4full" path="res://scripts/trainer.gd" id="9"]
+[ext_resource type="Texture2D" uid="uid://c18xebfhau7a2" path="res://assets/sprites/npc_brock.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://bc254ht080h63" path="res://assets/sprites/npc_camper.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://cbovfrjs1oaqm" path="res://assets/sprites/npc_hiker.png" id="12"]
+[ext_resource type="Script" uid="uid://cbshgtcc83tiy" path="res://scripts/interiors/gym_platform.gd" id="13"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="14"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="15"]
+
+[node name="PewterGym" type="Node3D" unique_id=1390032056]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 112, 0, 0)
+metadata/music = "music/indoors"
+metadata/env = "res://resources/look/pewter_gym_env.tres"
+
+[node name="Room" type="Node3D" parent="." unique_id=470405148]
+script = ExtResource("1")
+size = Vector2(30, 44)
+wall_height = 4.5
+floor_texture = ExtResource("2")
+wall_texture = ExtResource("2")
+wall_tint = Color(0.62, 0.63, 0.65, 1)
+exit_width = 2.5
+wainscot_height = 1.2
+wainscot_color = Color(0.34, 0.32, 0.3, 1)
+
+[node name="Props" type="Node3D" parent="." unique_id=1949573044]
+
+[node name="BandW" type="Node3D" parent="Props" unique_id=9366967]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.5, 0, 0.5)
+visible = false
+script = ExtResource("3")
+size = Vector3(13, 3, 7)
+color = Color(0, 0, 0, 1)
+
+[node name="BandW0_0" type="Node3D" parent="Props" unique_id=475819002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4546723, 0, -1.8565382)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 183.6224273529565
+model_scale = 2.9687192163654377
+collide = false
+
+[node name="BandW0_1" type="Node3D" parent="Props" unique_id=996067875]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.7423315, 0, -1.7711811)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 259.0
+model_scale = 2.749672803542013
+collide = false
+
+[node name="BandW0_2" type="Node3D" parent="Props" unique_id=1855643922]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.95183, 0, -1.5693717)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-flat-2"
+rot = 46.0
+model_scale = 2.4419132541447715
+collide = false
+
+[node name="BandW0_3" type="Node3D" parent="Props" unique_id=548837997]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.279273, 0, -1.52354)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 322.0
+model_scale = 2.9684698204244926
+collide = false
+
+[node name="BandW0_4" type="Node3D" parent="Props" unique_id=1152116066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.245319, 0, -1.8720504)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-flat-2"
+rot = 113.0
+model_scale = 2.4297535880338628
+collide = false
+
+[node name="BandW0_5" type="Node3D" parent="Props" unique_id=716829365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.091738, 0, -1.8293246)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 276.0
+model_scale = 2.651483426142879
+collide = false
+
+[node name="BandW1_0" type="Node3D" parent="Props" unique_id=567856595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2062984, 0, 0.5286467)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = -3.0624589745824515
+model_scale = 2.461833427466155
+collide = false
+
+[node name="BandW1_1" type="Node3D" parent="Props" unique_id=452029386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.44547, 0, 0.60824)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 254.0
+model_scale = 2.7714057559041323
+collide = false
+
+[node name="BandW1_2" type="Node3D" parent="Props" unique_id=1751512562]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.645309, 0, 0.41694942)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 232.0
+model_scale = 2.6793611195038043
+collide = false
+
+[node name="BandW1_3" type="Node3D" parent="Props" unique_id=579461656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.94033, 0, 0.24911301)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = 124.0
+model_scale = 2.819396660237743
+collide = false
+
+[node name="BandW1_4" type="Node3D" parent="Props" unique_id=483099574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.335025, 0, 0.37276265)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-flat-2"
+rot = 229.0
+model_scale = 2.9250824973440572
+collide = false
+
+[node name="BandW1_5" type="Node3D" parent="Props" unique_id=2139954978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.402754, 0, 0.65428454)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 84.0
+model_scale = 2.7071596983885295
+collide = false
+
+[node name="BandW2_0" type="Node3D" parent="Props" unique_id=1154269912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2999792, 0, 2.6438155)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-flat-2"
+rot = 6.349700789107516
+model_scale = 2.6530190126860465
+collide = false
+
+[node name="BandW2_1" type="Node3D" parent="Props" unique_id=1733555825]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.2257633, 0, 2.656622)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 179.0
+model_scale = 2.604073417314717
+collide = false
+
+[node name="BandW2_2" type="Node3D" parent="Props" unique_id=686410293]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.1660175, 0, 2.8668087)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-flat-2"
+rot = 47.0
+model_scale = 2.441257769644116
+collide = false
+
+[node name="BandW2_3" type="Node3D" parent="Props" unique_id=640068090]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.066431, 0, 2.4857645)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 359.0
+model_scale = 2.4364016565583317
+collide = false
+
+[node name="BandW2_4" type="Node3D" parent="Props" unique_id=1457865038]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.988761, 0, 2.8322241)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-flat-2"
+rot = 197.0
+model_scale = 2.5707573192564896
+collide = false
+
+[node name="BandW2_5" type="Node3D" parent="Props" unique_id=1293085009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.090137, 0, 2.3702574)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-flat-2"
+rot = 312.0
+model_scale = 2.6132784657242074
+collide = false
+
+[node name="BandE" type="Node3D" parent="Props" unique_id=1411468155]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 0, 0.5)
+visible = false
+script = ExtResource("3")
+size = Vector3(13, 3, 7)
+color = Color(0, 0, 0, 1)
+
+[node name="BandE0_0" type="Node3D" parent="Props" unique_id=157345869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.214026, 0, -1.3499103)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = -2.450455714890415
+model_scale = 2.4776041332112104
+collide = false
+
+[node name="BandE0_1" type="Node3D" parent="Props" unique_id=1665708559]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.2375107, 0, -1.7332965)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = 281.0
+model_scale = 2.6695124405695987
+collide = false
+
+[node name="BandE0_2" type="Node3D" parent="Props" unique_id=819950929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.6208124, 0, -1.476162)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-flat-2"
+rot = 142.0
+model_scale = 2.918390681819109
+collide = false
+
+[node name="BandE0_3" type="Node3D" parent="Props" unique_id=511648838]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.81381, 0, -1.8502092)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-flat-2"
+rot = 77.0
+model_scale = 2.974638722378395
+collide = false
+
+[node name="BandE0_4" type="Node3D" parent="Props" unique_id=376159686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.09041, 0, -1.7905942)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = 301.0
+model_scale = 2.407237835906279
+collide = false
+
+[node name="BandE0_5" type="Node3D" parent="Props" unique_id=794225235]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.156355, 0, -1.5341126)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = 189.0
+model_scale = 2.6513679006751967
+collide = false
+
+[node name="BandE1_0" type="Node3D" parent="Props" unique_id=1934667334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.3790052, 0, 0.7225877)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = -1.040550667131006
+model_scale = 2.814296194281587
+collide = false
+
+[node name="BandE1_1" type="Node3D" parent="Props" unique_id=1615241408]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.3702884, 0, 0.26212224)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-flat-2"
+rot = 201.0
+model_scale = 2.6388417783333904
+collide = false
+
+[node name="BandE1_2" type="Node3D" parent="Props" unique_id=324523696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.3416443, 0, 0.46437612)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 106.0
+model_scale = 2.514365722540085
+collide = false
+
+[node name="BandE1_3" type="Node3D" parent="Props" unique_id=2028095451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.435812, 0, 0.29075897)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 290.0
+model_scale = 2.461427758635133
+collide = false
+
+[node name="BandE1_4" type="Node3D" parent="Props" unique_id=640350363]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.657764, 0, 0.7245994)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 36.0
+model_scale = 2.768242357785258
+collide = false
+
+[node name="BandE1_5" type="Node3D" parent="Props" unique_id=1471472577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.831092, 0, 0.5613675)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = 177.0
+model_scale = 2.7806457471203405
+collide = false
+
+[node name="BandE2_0" type="Node3D" parent="Props" unique_id=1551639362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4255874, 0, 2.4871113)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 179.52948251077555
+model_scale = 2.909362155890769
+collide = false
+
+[node name="BandE2_1" type="Node3D" parent="Props" unique_id=656133327]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8871913, 0, 2.7973132)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 245.0
+model_scale = 2.8442107346568566
+collide = false
+
+[node name="BandE2_2" type="Node3D" parent="Props" unique_id=195112582]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.152612, 0, 2.5170515)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 270.0
+model_scale = 2.5231290040209244
+collide = false
+
+[node name="BandE2_3" type="Node3D" parent="Props" unique_id=1515161752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.211812, 0, 2.8871007)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 152.0
+model_scale = 2.8548857757215624
+collide = false
+
+[node name="BandE2_4" type="Node3D" parent="Props" unique_id=1114625620]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.293785, 0, 2.5134177)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 85.0
+model_scale = 2.7110381142796567
+collide = false
+
+[node name="BandE2_5" type="Node3D" parent="Props" unique_id=764715875]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.59619, 0, 2.7869067)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 313.0
+model_scale = 2.7818651552038265
+collide = false
+
+[node name="SideW0" type="Node3D" parent="Props" unique_id=1587508684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, -20.5)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 205.0
+model_scale = 3.244862867828534
+
+[node name="SideW1" type="Node3D" parent="Props" unique_id=691780974]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, -17.856075)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 252.0
+model_scale = 2.75993438671612
+
+[node name="SideW2" type="Node3D" parent="Props" unique_id=1126740521]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, -15.442739)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 143.0
+model_scale = 3.391682869362456
+
+[node name="SideW3" type="Node3D" parent="Props" unique_id=925235229]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, -12.959394)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 176.0
+model_scale = 3.1540175533600987
+
+[node name="SideW4" type="Node3D" parent="Props" unique_id=984247279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, -10.491058)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 186.0
+model_scale = 3.390430446562288
+
+[node name="SideW5" type="Node3D" parent="Props" unique_id=1788118789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, -8.242735)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 100.0
+model_scale = 2.7814766613845823
+
+[node name="SideW6" type="Node3D" parent="Props" unique_id=1050784953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, -5.8400927)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = 312.0
+model_scale = 3.0992531179502545
+
+[node name="SideW7" type="Node3D" parent="Props" unique_id=1882514276]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, -3.1358314)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = 176.0
+model_scale = 3.3273593583880547
+
+[node name="SideW8" type="Node3D" parent="Props" unique_id=1830248894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, -0.4560451)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 61.0
+model_scale = 3.2677190462385752
+
+[node name="SideW9" type="Node3D" parent="Props" unique_id=2050578792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, 2.2898211)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 244.0
+model_scale = 3.200112367864367
+
+[node name="SideW10" type="Node3D" parent="Props" unique_id=1329466622]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, 5.0232277)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = 170.0
+model_scale = 3.231308344816221
+
+[node name="SideW11" type="Node3D" parent="Props" unique_id=545767003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, 7.2752776)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 205.0
+model_scale = 2.9166707960555587
+
+[node name="SideW12" type="Node3D" parent="Props" unique_id=2008577174]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, 9.921289)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 87.0
+model_scale = 3.179838932507372
+
+[node name="SideW13" type="Node3D" parent="Props" unique_id=1781368370]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, 12.717156)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 238.0
+model_scale = 2.720920560305192
+
+[node name="SideW14" type="Node3D" parent="Props" unique_id=1396471644]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, 15.401058)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 305.0
+model_scale = 3.0892586697728066
+
+[node name="SideW15" type="Node3D" parent="Props" unique_id=2055841772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.1, 0, 18.189241)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 79.0
+model_scale = 3.349974008503005
+
+[node name="SideE0" type="Node3D" parent="Props" unique_id=1281762780]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, -20.5)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 332.0
+model_scale = 2.6171173394575296
+
+[node name="SideE1" type="Node3D" parent="Props" unique_id=568672589]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, -18.238337)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 222.0
+model_scale = 3.346899844045941
+
+[node name="SideE2" type="Node3D" parent="Props" unique_id=1968471332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, -15.446407)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 108.0
+model_scale = 3.260924201452177
+
+[node name="SideE3" type="Node3D" parent="Props" unique_id=1613062820]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, -13.22961)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 123.0
+model_scale = 2.8343733221361753
+
+[node name="SideE4" type="Node3D" parent="Props" unique_id=604073478]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, -10.571403)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = 214.0
+model_scale = 2.807491836216168
+
+[node name="SideE5" type="Node3D" parent="Props" unique_id=1568866628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, -7.870886)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 181.0
+model_scale = 3.328013645052445
+
+[node name="SideE6" type="Node3D" parent="Props" unique_id=970083386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, -5.1322637)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 264.0
+model_scale = 3.06667901763348
+
+[node name="SideE7" type="Node3D" parent="Props" unique_id=648715372]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, -2.6798866)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 77.0
+model_scale = 2.704610607217699
+
+[node name="SideE8" type="Node3D" parent="Props" unique_id=1037884827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, -0.16578269)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 93.0
+model_scale = 3.298244478941708
+
+[node name="SideE9" type="Node3D" parent="Props" unique_id=1387833935]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, 2.3993502)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 242.0
+model_scale = 2.737877369770759
+
+[node name="SideE10" type="Node3D" parent="Props" unique_id=8914593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, 4.970811)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 166.0
+model_scale = 3.0451804999217704
+
+[node name="SideE11" type="Node3D" parent="Props" unique_id=8460628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, 7.5802097)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 54.0
+model_scale = 3.0443534999041977
+
+[node name="SideE12" type="Node3D" parent="Props" unique_id=481622284]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, 10.310146)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 141.0
+model_scale = 2.798795456834472
+
+[node name="SideE13" type="Node3D" parent="Props" unique_id=433330897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, 12.535465)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 287.0
+model_scale = 3.0061711934338566
+
+[node name="SideE14" type="Node3D" parent="Props" unique_id=1831635267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, 14.752185)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 313.0
+model_scale = 2.9545987148619512
+
+[node name="SideE15" type="Node3D" parent="Props" unique_id=1347322045]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, 17.536201)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 354.0
+model_scale = 3.0097291779482553
+
+[node name="SideE16" type="Node3D" parent="Props" unique_id=198167829]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.1, 0, 19.902514)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 244.0
+model_scale = 3.0266283500633366
+
+[node name="Back0" type="Node3D" parent="Props" unique_id=1251319734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.6, 0, -20.8)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 132.0
+model_scale = 3.2195307293081714
+
+[node name="Back1" type="Node3D" parent="Props" unique_id=1876045687]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.2, 0, -20.8)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 70.0
+model_scale = 3.303999870035923
+
+[node name="Back2" type="Node3D" parent="Props" unique_id=2084716366]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.8, 0, -20.8)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = 226.0
+model_scale = 2.872973172630508
+
+[node name="Back3" type="Node3D" parent="Props" unique_id=1434009621]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8, 0, -20.8)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = 123.0
+model_scale = 2.8435276597938928
+
+[node name="Back4" type="Node3D" parent="Props" unique_id=1503804444]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.2, 0, -20.8)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = 342.0
+model_scale = 2.8438724601836043
+
+[node name="Back5" type="Node3D" parent="Props" unique_id=1177394268]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.6, 0, -20.8)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = 79.0
+model_scale = 3.270361610303893
+
+[node name="RingFloor" type="Node3D" parent="Props" unique_id=984105313]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+script = ExtResource("3")
+size = Vector3(12, 0.025, 8)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("5")
+uv_fit = true
+collide = false
+
+[node name="ArenaFloor" type="Node3D" parent="Props" unique_id=343396918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -11)
+script = ExtResource("3")
+size = Vector3(16, 0.025, 10)
+color = Color(1, 1, 1, 1)
+texture = ExtResource("6")
+uv_fit = true
+collide = false
+
+[node name="Boulder0" type="Node3D" parent="Props" unique_id=618038051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 0, -14.2)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = 73.0
+model_scale = 1.6
+
+[node name="Boulder1" type="Node3D" parent="Props" unique_id=1224193722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.6, 0, -14.2)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = 70.0
+model_scale = 1.6
+
+[node name="Boulder2" type="Node3D" parent="Props" unique_id=732376603]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.6, 0, -7.8)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-1"
+rot = 112.0
+model_scale = 1.6
+
+[node name="Boulder3" type="Node3D" parent="Props" unique_id=239740215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -7.4)
+script = ExtResource("4")
+base = "res://assets/models/rock_kit/"
+model = "rock-group-2"
+rot = 203.0
+model_scale = 1.6
+
+[node name="BrazierPassSW" type="Node3D" parent="Props" unique_id=1837082220]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 0, 5.2)
+script = ExtResource("4")
+base = "res://assets/models/viridian_gym_kit/"
+model = "viridian-gym-brazier"
+model_scale = 1.1
+collide = false
+
+[node name="BrazierPassSWCol" type="Node3D" parent="Props" unique_id=1231051101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 0, 5.2)
+visible = false
+script = ExtResource("3")
+size = Vector3(0.9, 1.1, 0.9)
+color = Color(0, 0, 0, 1)
+
+[node name="BrazierPassSE" type="Node3D" parent="Props" unique_id=572724992]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4, 0, 5.2)
+script = ExtResource("4")
+base = "res://assets/models/viridian_gym_kit/"
+model = "viridian-gym-brazier"
+model_scale = 1.1
+collide = false
+
+[node name="BrazierPassSECol" type="Node3D" parent="Props" unique_id=647667185]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4, 0, 5.2)
+visible = false
+script = ExtResource("3")
+size = Vector3(0.9, 1.1, 0.9)
+color = Color(0, 0, 0, 1)
+
+[node name="BrazierPassNW" type="Node3D" parent="Props" unique_id=2029488240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 0, -4.2)
+script = ExtResource("4")
+base = "res://assets/models/viridian_gym_kit/"
+model = "viridian-gym-brazier"
+model_scale = 1.1
+collide = false
+
+[node name="BrazierPassNWCol" type="Node3D" parent="Props" unique_id=645215869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 0, -4.2)
+visible = false
+script = ExtResource("3")
+size = Vector3(0.9, 1.1, 0.9)
+color = Color(0, 0, 0, 1)
+
+[node name="BrazierPassNE" type="Node3D" parent="Props" unique_id=1166997755]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4, 0, -4.2)
+script = ExtResource("4")
+base = "res://assets/models/viridian_gym_kit/"
+model = "viridian-gym-brazier"
+model_scale = 1.1
+collide = false
+
+[node name="BrazierPassNECol" type="Node3D" parent="Props" unique_id=1285701379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4, 0, -4.2)
+visible = false
+script = ExtResource("3")
+size = Vector3(0.9, 1.1, 0.9)
+color = Color(0, 0, 0, 1)
+
+[node name="BrazierDaisW" type="Node3D" parent="Props" unique_id=1742756971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6, 0, -19.3)
+script = ExtResource("4")
+base = "res://assets/models/viridian_gym_kit/"
+model = "viridian-gym-brazier"
+model_scale = 1.1
+collide = false
+
+[node name="BrazierDaisWCol" type="Node3D" parent="Props" unique_id=344352413]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6, 0, -19.3)
+visible = false
+script = ExtResource("3")
+size = Vector3(0.9, 1.1, 0.9)
+color = Color(0, 0, 0, 1)
+
+[node name="BrazierDaisE" type="Node3D" parent="Props" unique_id=1328133742]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6, 0, -19.3)
+script = ExtResource("4")
+base = "res://assets/models/viridian_gym_kit/"
+model = "viridian-gym-brazier"
+model_scale = 1.1
+collide = false
+
+[node name="BrazierDaisECol" type="Node3D" parent="Props" unique_id=1634665485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6, 0, -19.3)
+visible = false
+script = ExtResource("3")
+size = Vector3(0.9, 1.1, 0.9)
+color = Color(0, 0, 0, 1)
+
+[node name="DaisTop" type="Node3D" parent="Props" unique_id=92702092]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -19.5)
+visible = false
+script = ExtResource("3")
+size = Vector3(5, 0.6, 2.6)
+color = Color(0, 0, 0, 1)
+walkable_ground = true
+
+[node name="DaisRamp" type="Node3D" parent="Props" unique_id=490316263]
+transform = Transform3D(1, 0, 0, 0, 0.8479983, -0.52999896, 0, 0.52999896, 0.8479983, 0, 0.21520017, -17.72)
+visible = false
+script = ExtResource("3")
+size = Vector3(5, 0.2, 1.1320777)
+color = Color(0, 0, 0, 1)
+walkable_ground = true
+
+[node name="StatueW" type="Node3D" parent="Props" unique_id=2101683514]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2, 0, 20.2)
+script = ExtResource("4")
+base = "res://assets/models/pewter_kit/"
+model = "monument"
+model_scale = 1.9
+
+[node name="StatueE" type="Node3D" parent="Props" unique_id=1778501699]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2, 0, 20.2)
+script = ExtResource("4")
+base = "res://assets/models/pewter_kit/"
+model = "monument"
+model_scale = 1.9
+
+[node name="Lamp0" type="OmniLight3D" parent="." unique_id=267342180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 12)
+light_color = Color(1, 0.86, 0.68, 1)
+light_size = 0.5
+omni_range = 14.0
+
+[node name="Lamp1" type="OmniLight3D" parent="." unique_id=455601860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0.5)
+light_color = Color(1, 0.7, 0.4, 1)
+light_energy = 1.4
+light_size = 0.5
+omni_range = 8.0
+
+[node name="Lamp2" type="OmniLight3D" parent="." unique_id=1320004504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, -11)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 1.1
+light_size = 0.5
+omni_range = 17.0
+
+[node name="Lamp3" type="OmniLight3D" parent="." unique_id=1437562020]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -20.5)
+light_color = Color(1, 0.82, 0.55, 1)
+light_energy = 1.6
+light_size = 0.5
+omni_range = 8.0
+
+[node name="Lamp4" type="OmniLight3D" parent="." unique_id=1657794988]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 19.5)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 0.9
+light_size = 0.5
+omni_range = 12.0
+
+[node name="NPC_GymGuide" parent="." unique_id=192626325 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8, 0, 19.4)
+npc_name = "Gym Guide"
+sprite_sheet = ExtResource("8")
+lines = PackedStringArray("Hiya!\nDo you want to dream big?", "BROCK waits past the rock pass.\nTwo of his TRAINERS guard it.", "One rule here: you may use as many\nPOKéMON as your opponent has.", "CAMPER LIAM has 2, HIKER DUDLEY has 3,\nand BROCK has 3.", "You choose them as you go, from the\nwheel. After that you can only swap\nbetween the ones you picked.", "All of them KO\'d? You lose and forfeit\nthe prize money. No trip to the\nPOKéMON CENTER, so pick wisely!", "ROCK POKéMON shrug off normal hits.\nWATER and GRASS moves wear them down!", "In BROCK\'s arena, the boulders\nstop thrown rocks. Use them as cover.", "Go on, get climbing!")
+
+[node name="NPC_Brock" parent="." unique_id=448197833 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, -19.5)
+script = ExtResource("9")
+trainer_id = "brock"
+sight = 0.0
+sprite_sheet = ExtResource("10")
+
+[node name="Trainer_Liam" parent="." unique_id=359846507 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4, 0, 2.6)
+script = ExtResource("9")
+trainer_id = "camper_liam"
+sight = 4.0
+sprite_sheet = ExtResource("11")
+start_facing = 2
+
+[node name="Trainer_Dudley" parent="." unique_id=2048131404 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4, 0, -1)
+script = ExtResource("9")
+trainer_id = "hiker_dudley"
+sight = 4.0
+sprite_sheet = ExtResource("12")
+start_facing = 1
+
+[node name="Dais" type="Node3D" parent="." unique_id=590386660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -19.5)
+script = ExtResource("13")
+top_size = Vector2(5, 2.6)
+rise = 0.6
+
+[node name="pw_gym_in" type="Marker3D" parent="." unique_id=351336674]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 20.5)
+script = ExtResource("14")
+facing = 3
+
+[node name="GymArenaCenter" type="Marker3D" parent="." unique_id=792073871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -11)
+
+[node name="GymRingCenter" type="Marker3D" parent="." unique_id=712573381]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 12)
+
+[node name="BrockSpot" type="Marker3D" parent="." unique_id=1770071355]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16.6)
+
+[node name="LiamSpot" type="Marker3D" parent="." unique_id=700884526]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4, 0, 2.6)
+
+[node name="DudleySpot" type="Marker3D" parent="." unique_id=437095451]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4, 0, -1)
+
+[node name="ExitDoor" parent="." unique_id=703493196 instance=ExtResource("15")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 23.4)
+target_scene = "res://scenes/world/overworld.tscn"
+target_spawn = "pw_gym_door"

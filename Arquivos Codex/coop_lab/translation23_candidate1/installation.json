@@ -1,0 +1,13 @@
+{
+  "version": "consolidation-2.3",
+  "translation_only": true,
+  "source_pack_sha256": "ad34adbe2e8ea337517d012eb7f8158ce9bc70f74ae38819ae4045273ffbbcb0",
+  "exe_sha256": "3942b4c9d26655d0184ebe739d5d063f1893b5dd668ab4a0fa01166a2b852254",
+  "coop_pack_sha256": "fabccb46346939005623efb89bbe49e5583e4564b229b88736acf30e0c6ab6cb",
+  "laboratory_previous_hashes": [
+    "1a044068a65a020b06294b6dcad88a82b2a65499fb820e2ff68fb0d6e8a3e8ca",
+    "bfd450d712bec09e3b2d9b2787f5708d939a70a47cb9c16103171eb3c9e19d58",
+    "24944fbfa0bfdba41ddf2842f94d7a3f1c80b28f54132696827d14f755c4ece9",
+    "8a500c0f2daf643fc5660f57e7739a83455e6a27f78fb30ce003ef9c28eee2c6"
+  ]
+}

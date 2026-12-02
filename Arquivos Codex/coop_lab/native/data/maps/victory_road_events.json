@@ -1,0 +1,418 @@
+{
+ "1f": {
+  "warps": [
+   {
+    "x": 3,
+    "y": 2,
+    "dest_map": "MAP_VICTORY_ROAD_2F",
+    "dest_warp_id": "0"
+   },
+   {
+    "x": 11,
+    "y": 20,
+    "dest_map": "MAP_ROUTE23",
+    "dest_warp_id": "0"
+   }
+  ],
+  "objects": [
+   {
+    "x": 5,
+    "y": 2,
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "VictoryRoad_1F_EventScript_Rolando",
+    "flag": "0"
+   },
+   {
+    "x": 14,
+    "y": 6,
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "VictoryRoad_1F_EventScript_Naomi",
+    "flag": "0"
+   },
+   {
+    "x": 12,
+    "y": 3,
+    "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "VictoryRoad_1F_EventScript_ItemRareCandy",
+    "flag": "FLAG_HIDE_VICTORY_ROAD_1F_RARE_CANDY"
+   },
+   {
+    "x": 14,
+    "y": 1,
+    "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "VictoryRoad_1F_EventScript_ItemTM02",
+    "flag": "FLAG_HIDE_VICTORY_ROAD_1F_TM02"
+   },
+   {
+    "x": 7,
+    "y": 18,
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_StrengthBoulder",
+    "flag": "0"
+   },
+   {
+    "x": 4,
+    "y": 12,
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_StrengthBoulder",
+    "flag": "0"
+   },
+   {
+    "x": 16,
+    "y": 3,
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_StrengthBoulder",
+    "flag": "0"
+   }
+  ],
+  "bg": [
+   {
+    "x": 12,
+    "y": 12,
+    "type": "hidden_item",
+    "item": "ITEM_ULTRA_BALL"
+   },
+   {
+    "x": 16,
+    "y": 1,
+    "type": "hidden_item",
+    "item": "ITEM_FULL_RESTORE"
+   }
+  ],
+  "coord": [
+   {
+    "x": 20,
+    "y": 16,
+    "script": "VictoryRoad_1F_EventScript_FloorSwitch",
+    "var": "VAR_MAP_SCENE_VICTORY_ROAD_1F"
+   }
+  ]
+ },
+ "2f": {
+  "warps": [
+   {
+    "x": 1,
+    "y": 9,
+    "dest_map": "MAP_VICTORY_ROAD_1F",
+    "dest_warp_id": "0"
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "dest_map": "MAP_VICTORY_ROAD_3F",
+    "dest_warp_id": "0"
+   },
+   {
+    "x": 34,
+    "y": 9,
+    "dest_map": "MAP_VICTORY_ROAD_3F",
+    "dest_warp_id": "1"
+   },
+   {
+    "x": 38,
+    "y": 9,
+    "dest_map": "MAP_VICTORY_ROAD_3F",
+    "dest_warp_id": "2"
+   },
+   {
+    "x": 36,
+    "y": 17,
+    "dest_map": "MAP_VICTORY_ROAD_3F",
+    "dest_warp_id": "3"
+   },
+   {
+    "x": 49,
+    "y": 13,
+    "dest_map": "MAP_ROUTE23",
+    "dest_warp_id": "1"
+   },
+   {
+    "x": 48,
+    "y": 12,
+    "dest_map": "MAP_ROUTE23",
+    "dest_warp_id": "1"
+   },
+   {
+    "x": 47,
+    "y": 13,
+    "dest_map": "MAP_ROUTE23",
+    "dest_warp_id": "1"
+   },
+   {
+    "x": 34,
+    "y": 19,
+    "dest_map": "MAP_VICTORY_ROAD_3F",
+    "dest_warp_id": "4"
+   }
+  ],
+  "objects": [
+   {
+    "x": 7,
+    "y": 4,
+    "graphics_id": "OBJ_EVENT_GFX_POKE_MANIAC",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "VictoryRoad_2F_EventScript_Dawson",
+    "flag": "0"
+   },
+   {
+    "x": 20,
+    "y": 11,
+    "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "VictoryRoad_2F_EventScript_Daisuke",
+    "flag": "0"
+   },
+   {
+    "x": 31,
+    "y": 16,
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "VictoryRoad_2F_EventScript_Nelson",
+    "flag": "0"
+   },
+   {
+    "x": 26,
+    "y": 6,
+    "graphics_id": "OBJ_EVENT_GFX_MAN",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "VictoryRoad_2F_EventScript_Vincent",
+    "flag": "0"
+   },
+   {
+    "x": 36,
+    "y": 5,
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "VictoryRoad_2F_EventScript_Gregory",
+    "flag": "0"
+   },
+   {
+    "x": 17,
+    "y": 6,
+    "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "VictoryRoad_2F_EventScript_ItemGuardSpec",
+    "flag": "FLAG_HIDE_VICTORY_ROAD_2F_GUARD_SPEC"
+   },
+   {
+    "x": 40,
+    "y": 7,
+    "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "VictoryRoad_2F_EventScript_ItemTM07",
+    "flag": "FLAG_HIDE_VICTORY_ROAD_2F_TM07"
+   },
+   {
+    "x": 25,
+    "y": 13,
+    "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "VictoryRoad_2F_EventScript_ItemFullHeal",
+    "flag": "FLAG_HIDE_VICTORY_ROAD_2F_FULL_HEAL"
+   },
+   {
+    "x": 14,
+    "y": 13,
+    "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "VictoryRoad_2F_EventScript_ItemTM37",
+    "flag": "FLAG_HIDE_VICTORY_ROAD_2F_TM37"
+   },
+   {
+    "x": 8,
+    "y": 7,
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_StrengthBoulder",
+    "flag": "0"
+   },
+   {
+    "x": 6,
+    "y": 17,
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_StrengthBoulder",
+    "flag": "0"
+   },
+   {
+    "x": 33,
+    "y": 19,
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_StrengthBoulder",
+    "flag": "FLAG_HIDE_VICTORY_ROAD_2F_BOULDER"
+   },
+   {
+    "x": 40,
+    "y": 9,
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "VictoryRoad_2F_EventScript_DoubleEdgeTutor",
+    "flag": "0"
+   }
+  ],
+  "bg": [],
+  "coord": [
+   {
+    "x": 2,
+    "y": 19,
+    "script": "VictoryRoad_2F_EventScript_FloorSwitch1",
+    "var": "VAR_MAP_SCENE_VICTORY_ROAD_2F_BOULDER1"
+   },
+   {
+    "x": 14,
+    "y": 19,
+    "script": "VictoryRoad_2F_EventScript_FloorSwitch2",
+    "var": "VAR_MAP_SCENE_VICTORY_ROAD_2F_BOULDER2"
+   }
+  ]
+ },
+ "3f": {
+  "warps": [
+   {
+    "x": 5,
+    "y": 2,
+    "dest_map": "MAP_VICTORY_ROAD_2F",
+    "dest_warp_id": "1"
+   },
+   {
+    "x": 34,
+    "y": 9,
+    "dest_map": "MAP_VICTORY_ROAD_2F",
+    "dest_warp_id": "2"
+   },
+   {
+    "x": 37,
+    "y": 10,
+    "dest_map": "MAP_VICTORY_ROAD_2F",
+    "dest_warp_id": "3"
+   },
+   {
+    "x": 39,
+    "y": 17,
+    "dest_map": "MAP_VICTORY_ROAD_2F",
+    "dest_warp_id": "4"
+   },
+   {
+    "x": 34,
+    "y": 18,
+    "dest_map": "MAP_VICTORY_ROAD_2F",
+    "dest_warp_id": "8"
+   }
+  ],
+  "objects": [
+   {
+    "x": 40,
+    "y": 7,
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "VictoryRoad_3F_EventScript_George",
+    "flag": "0"
+   },
+   {
+    "x": 21,
+    "y": 5,
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "VictoryRoad_3F_EventScript_Alexa",
+    "flag": "0"
+   },
+   {
+    "x": 10,
+    "y": 17,
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "VictoryRoad_3F_EventScript_Colby",
+    "flag": "0"
+   },
+   {
+    "x": 11,
+    "y": 16,
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "VictoryRoad_3F_EventScript_Caroline",
+    "flag": "0"
+   },
+   {
+    "x": 38,
+    "y": 7,
+    "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "VictoryRoad_3F_EventScript_ItemMaxRevive",
+    "flag": "FLAG_HIDE_VICTORY_ROAD_3F_MAX_REVIVE"
+   },
+   {
+    "x": 12,
+    "y": 9,
+    "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "VictoryRoad_3F_EventScript_ItemTM50",
+    "flag": "FLAG_HIDE_VICTORY_ROAD_3F_TM50"
+   },
+   {
+    "x": 19,
+    "y": 15,
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_StrengthBoulder",
+    "flag": "0"
+   },
+   {
+    "x": 33,
+    "y": 18,
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+    "trainer_type": "FLAG_HIDE_VICTORY_ROAD_2F_BOULDER",
+    "script": "EventScript_StrengthBoulder",
+    "flag": "FLAG_HIDE_VICTORY_ROAD_3F_BOULDER"
+   },
+   {
+    "x": 35,
+    "y": 13,
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_StrengthBoulder",
+    "flag": "0"
+   },
+   {
+    "x": 32,
+    "y": 5,
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+    "trainer_type": "TRAINER_TYPE_NONE",
+    "script": "EventScript_StrengthBoulder",
+    "flag": "0"
+   },
+   {
+    "x": 38,
+    "y": 13,
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "VictoryRoad_3F_EventScript_Ray",
+    "flag": "0"
+   },
+   {
+    "x": 39,
+    "y": 13,
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "script": "VictoryRoad_3F_EventScript_Tyra",
+    "flag": "0"
+   }
+  ],
+  "bg": [],
+  "coord": [
+   {
+    "x": 7,
+    "y": 7,
+    "script": "VictoryRoad_3F_EventScript_FloorSwitch",
+    "var": "VAR_MAP_SCENE_VICTORY_ROAD_3F"
+   }
+  ]
+ }
+}

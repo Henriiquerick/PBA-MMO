@@ -1,0 +1,462 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://m7wldfr8fec3" path="res://scripts/room.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://ddkrb8lf1d08k" path="res://assets/textures/interior/floor_gym.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cljtape4sbnaj" path="res://assets/textures/interior/wallpaper_cream.png" id="3"]
+[ext_resource type="Script" uid="uid://d1l5p7hown3so" path="res://scripts/interiors/prop_model.gd" id="4"]
+[ext_resource type="Script" uid="uid://bb4cnwqjekehv" path="res://scripts/prop.gd" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/npc.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://cvwah7p3yxbu1" path="res://assets/sprites/npc_gym_guide.png" id="7"]
+[ext_resource type="Script" uid="uid://cg51640j4full" path="res://scripts/trainer.gd" id="8"]
+[ext_resource type="Texture2D" uid="uid://jxj5jjvp4qtt" path="res://assets/sprites/npc_cooltrainer_m.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://cviasmyenqxio" path="res://assets/sprites/npc_channeler.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://bkh065tgf40nn" path="res://assets/sprites/npc_sabrina.png" id="11"]
+[ext_resource type="Script" uid="uid://cibt6yy1jdrfe" path="res://scripts/spawn_point.gd" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="13"]
+
+[node name="SaffronGym" type="Node3D" unique_id=1628429876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 448, 0, 0)
+metadata/music = "music/indoors"
+
+[node name="Room" type="Node3D" parent="." unique_id=1124168154]
+script = ExtResource("1")
+size = Vector2(28, 24)
+wall_height = 5.0
+floor_texture = ExtResource("2")
+floor_tint = Color(0.85, 0.8, 1.15, 1)
+wall_texture = ExtResource("3")
+wall_tint = Color(0.34, 0.36, 0.62, 1)
+exit_width = 2.5
+wainscot_height = 1.6
+wainscot_color = Color(0.1, 0.11, 0.26, 1)
+
+[node name="Props" type="Node3D" parent="." unique_id=147471220]
+
+[node name="MeshDiscNW" type="Node3D" parent="Props" unique_id=2063538064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, -2.5)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_disc"
+collide = false
+
+[node name="MeshDiscNE" type="Node3D" parent="Props" unique_id=1850173334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0, -2.5)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_disc"
+collide = false
+
+[node name="MeshDiscSW" type="Node3D" parent="Props" unique_id=1000883401]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, 2.5)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_disc"
+collide = false
+
+[node name="MeshDiscSE" type="Node3D" parent="Props" unique_id=1550969035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0, 2.5)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_disc"
+collide = false
+
+[node name="MeshDiscHub" type="Node3D" parent="Props" unique_id=2060633402]
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_disc"
+collide = false
+
+[node name="ArenaLineN" type="Node3D" parent="Props" unique_id=1946025561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.004, -5)
+script = ExtResource("5")
+size = Vector3(14, 0.008, 0.12)
+color = Color(0.91, 0.76, 0.35, 1)
+collide = false
+
+[node name="ArenaLineS" type="Node3D" parent="Props" unique_id=313620971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.004, 5)
+script = ExtResource("5")
+size = Vector3(14, 0.008, 0.12)
+color = Color(0.91, 0.76, 0.35, 1)
+collide = false
+
+[node name="ArenaLineW" type="Node3D" parent="Props" unique_id=2084048525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0.004, 0)
+script = ExtResource("5")
+size = Vector3(0.12, 0.008, 10.12)
+color = Color(0.91, 0.76, 0.35, 1)
+collide = false
+
+[node name="ArenaLineE" type="Node3D" parent="Props" unique_id=411686199]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0.004, 0)
+script = ExtResource("5")
+size = Vector3(0.12, 0.008, 10.12)
+color = Color(0.91, 0.76, 0.35, 1)
+collide = false
+
+[node name="StageW" type="Node3D" parent="Props" unique_id=1233462500]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.1, 0, 0)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_stage"
+rot = 180.0
+collide = false
+
+[node name="StageTopW" type="Node3D" parent="Props" unique_id=1417133972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.1, 0, 0)
+visible = false
+script = ExtResource("5")
+size = Vector3(3.4, 0.7, 4.4)
+color = Color(0, 0, 0, 1)
+walkable_ground = true
+
+[node name="StageRampW" type="Node3D" parent="Props" unique_id=953698142]
+transform = Transform3D(0.9161573, -0.40081882, 0, 0.40081882, 0.9161573, 0, 0, 0, 1, -11.6, 0.25838426, 0)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.7464249, 0.2, 1.2)
+color = Color(0, 0, 0, 1)
+walkable_ground = true
+
+[node name="StageRailNW" type="Node3D" parent="Props" unique_id=465337464]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.3, 0.45, -0.7)
+visible = false
+script = ExtResource("5")
+size = Vector3(1, 0.9, 0.08)
+color = Color(0, 0, 0, 1)
+
+[node name="StageRailSW" type="Node3D" parent="Props" unique_id=329803565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.3, 0.45, 0.7)
+visible = false
+script = ExtResource("5")
+size = Vector3(1, 0.9, 0.08)
+color = Color(0, 0, 0, 1)
+
+[node name="StageE" type="Node3D" parent="Props" unique_id=2110091687]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.1, 0, 0)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_stage"
+collide = false
+
+[node name="StageTopE" type="Node3D" parent="Props" unique_id=1822163064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.1, 0, 0)
+visible = false
+script = ExtResource("5")
+size = Vector3(3.4, 0.7, 4.4)
+color = Color(0, 0, 0, 1)
+walkable_ground = true
+
+[node name="StageRampE" type="Node3D" parent="Props" unique_id=302189752]
+transform = Transform3D(0.9161573, 0.40081882, 0, -0.40081882, 0.9161573, 0, 0, 0, 1, 11.6, 0.25838426, 0)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.7464249, 0.2, 1.2)
+color = Color(0, 0, 0, 1)
+walkable_ground = true
+
+[node name="StageRailNE" type="Node3D" parent="Props" unique_id=938393182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.3, 0.45, -0.7)
+visible = false
+script = ExtResource("5")
+size = Vector3(1, 0.9, 0.08)
+color = Color(0, 0, 0, 1)
+
+[node name="StageRailSE" type="Node3D" parent="Props" unique_id=517594345]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.3, 0.45, 0.7)
+visible = false
+script = ExtResource("5")
+size = Vector3(1, 0.9, 0.08)
+color = Color(0, 0, 0, 1)
+
+[node name="Dais" type="Node3D" parent="Props" unique_id=541765271]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -9.6)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_dais"
+collide = false
+
+[node name="DaisTop" type="Node3D" parent="Props" unique_id=1705694757]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -9.6)
+visible = false
+script = ExtResource("5")
+size = Vector3(5, 0.5, 3)
+color = Color(0, 0, 0, 1)
+walkable_ground = true
+
+[node name="DaisRamp" type="Node3D" parent="Props" unique_id=261371640]
+transform = Transform3D(1, 0, 0, 0, 0.9230769, -0.3846154, 0, 0.3846154, 0.9230769, 0, 0.15769231, -7.5)
+visible = false
+script = ExtResource("5")
+size = Vector3(3, 0.2, 1.3)
+color = Color(0, 0, 0, 1)
+walkable_ground = true
+
+[node name="Crystal" type="Node3D" parent="Props" unique_id=2049123615]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -10.9)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_crystal"
+collide = false
+
+[node name="CrystalCol" type="Node3D" parent="Props" unique_id=130241558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4, -10.9)
+visible = false
+script = ExtResource("5")
+size = Vector3(1.2, 1.8, 1.2)
+color = Color(0, 0, 0, 1)
+
+[node name="OrbW" type="Node3D" parent="Props" unique_id=1733261969]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0.5, -10.1)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_orb"
+collide = false
+
+[node name="OrbE" type="Node3D" parent="Props" unique_id=202717491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.5, -10.1)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_orb"
+collide = false
+
+[node name="WinN0" type="Node3D" parent="Props" unique_id=174466555]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.5, 0.9, -11.8)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_window"
+collide = false
+
+[node name="WinN1" type="Node3D" parent="Props" unique_id=358814303]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 0.9, -11.8)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_window"
+collide = false
+
+[node name="WinN2" type="Node3D" parent="Props" unique_id=2082765779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 0.9, -11.8)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_window"
+collide = false
+
+[node name="WinN3" type="Node3D" parent="Props" unique_id=606160067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.5, 0.9, -11.8)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_window"
+collide = false
+
+[node name="WinW0" type="Node3D" parent="Props" unique_id=724506759]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.8, 0.9, -6.5)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_window"
+rot = 90.0
+collide = false
+
+[node name="WinE0" type="Node3D" parent="Props" unique_id=1914384826]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.8, 0.9, -6.5)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_window"
+rot = -90.0
+collide = false
+
+[node name="WinW1" type="Node3D" parent="Props" unique_id=2087678700]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.8, 0.9, 3)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_window"
+rot = 90.0
+collide = false
+
+[node name="WinE1" type="Node3D" parent="Props" unique_id=1070855527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.8, 0.9, 3)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_window"
+rot = -90.0
+collide = false
+
+[node name="BannerW" type="Node3D" parent="Props" unique_id=827422977]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9, 0.8, -11.85)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_banner"
+collide = false
+
+[node name="BannerE" type="Node3D" parent="Props" unique_id=51197751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9, 0.8, -11.85)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_banner"
+collide = false
+
+[node name="LampNW" type="Node3D" parent="Props" unique_id=1576020473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -9)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_lamp"
+collide = false
+
+[node name="LampColNW" type="Node3D" parent="Props" unique_id=386780659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0.9, -9)
+visible = false
+script = ExtResource("5")
+size = Vector3(0.4, 1.8, 0.4)
+color = Color(0, 0, 0, 1)
+
+[node name="LampNE" type="Node3D" parent="Props" unique_id=126333442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, -9)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_lamp"
+rot = 180.0
+collide = false
+
+[node name="LampColNE" type="Node3D" parent="Props" unique_id=913445380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0.9, -9)
+visible = false
+script = ExtResource("5")
+size = Vector3(0.4, 1.8, 0.4)
+color = Color(0, 0, 0, 1)
+
+[node name="LampSW" type="Node3D" parent="Props" unique_id=1585710446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, 7.5)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_lamp"
+collide = false
+
+[node name="LampColSW" type="Node3D" parent="Props" unique_id=1753400296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0.9, 7.5)
+visible = false
+script = ExtResource("5")
+size = Vector3(0.4, 1.8, 0.4)
+color = Color(0, 0, 0, 1)
+
+[node name="LampSE" type="Node3D" parent="Props" unique_id=1957518424]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 7.5)
+script = ExtResource("4")
+base = "res://assets/models/gym_kit/"
+model = "psy_lamp"
+rot = 180.0
+collide = false
+
+[node name="LampColSE" type="Node3D" parent="Props" unique_id=1918781808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0.9, 7.5)
+visible = false
+script = ExtResource("5")
+size = Vector3(0.4, 1.8, 0.4)
+color = Color(0, 0, 0, 1)
+
+[node name="Doormat" type="Node3D" parent="Props" unique_id=273108484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.004, 11)
+script = ExtResource("4")
+model = "furniture/rugDoormat"
+model_scale = 2.4
+collide = false
+carpet_color = Color(0.45, 0.3, 0.8, 1)
+
+[node name="Lamp0" type="OmniLight3D" parent="." unique_id=1559476254]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.2, -2)
+light_color = Color(0.72, 0.6, 1, 1)
+light_energy = 1.5
+omni_range = 18.0
+
+[node name="Lamp1" type="OmniLight3D" parent="." unique_id=1603256896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, -9.6)
+light_color = Color(0.85, 0.65, 1, 1)
+light_energy = 1.4
+omni_range = 9.0
+
+[node name="Lamp2" type="OmniLight3D" parent="." unique_id=281248027]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.6, 3.4, -1.5)
+light_color = Color(0.65, 0.55, 1, 1)
+omni_range = 12.0
+
+[node name="Lamp3" type="OmniLight3D" parent="." unique_id=338782604]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.6, 3.4, -1.5)
+light_color = Color(0.65, 0.55, 1, 1)
+omni_range = 12.0
+
+[node name="Lamp4" type="OmniLight3D" parent="." unique_id=732489983]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.6, 8)
+light_color = Color(0.7, 0.62, 1, 1)
+light_energy = 0.9
+omni_range = 14.0
+
+[node name="NPC_GymGuide" parent="." unique_id=834383423 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6, 0, 10)
+npc_name = "Gym Guide"
+sprite_sheet = ExtResource("7")
+lines = PackedStringArray("Welcome to SAFFRON POKéMON GYM!", "SABRINA\'s psychic power warps the floor itself.", "Keep a POKéMON on a glowing DISC and it blinks to the DISC\'s twin across the arena.", "The middle DISC sends it to a random corner!", "PSYCHIC POKéMON charge the discs twice as fast.", "After a blink both DISCS go dark for a while, so don\'t count on a quick return!")
+
+[node name="Trainer_Tyron" parent="." unique_id=405457601 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.2, 0, -9.4)
+script = ExtResource("8")
+trainer_id = "psychic_tyron"
+sight = 0.0
+sprite_sheet = ExtResource("9")
+
+[node name="Trainer_Amanda" parent="." unique_id=1032512567 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.2, 0, -9.4)
+script = ExtResource("8")
+trainer_id = "channeler_amanda"
+sight = 0.0
+sprite_sheet = ExtResource("10")
+
+[node name="Trainer_Johan" parent="." unique_id=331836416 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4, 0, -9.4)
+script = ExtResource("8")
+trainer_id = "psychic_johan"
+sight = 0.0
+sprite_sheet = ExtResource("9")
+
+[node name="Trainer_Preston" parent="." unique_id=289333274 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.4, 0, -9.4)
+script = ExtResource("8")
+trainer_id = "psychic_preston"
+sight = 0.0
+sprite_sheet = ExtResource("9")
+
+[node name="NPC_Sabrina" parent="." unique_id=2126442997 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -8.3)
+script = ExtResource("8")
+trainer_id = "sabrina"
+sight = 0.0
+sprite_sheet = ExtResource("11")
+
+[node name="sf_gym_in" type="Marker3D" parent="." unique_id=1248088485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 10.5)
+script = ExtResource("12")
+facing = 3
+
+[node name="GymArenaCenter" type="Marker3D" parent="." unique_id=1089420027]
+
+[node name="GymSpotPlayer" type="Marker3D" parent="." unique_id=272454819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.1, 0.7, 0)
+
+[node name="GymSpotFoe" type="Marker3D" parent="." unique_id=1766472137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.1, 0.7, 0)
+
+[node name="DiscNW" type="Marker3D" parent="." unique_id=1250985412]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, -2.5)
+
+[node name="DiscNE" type="Marker3D" parent="." unique_id=1348638708]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0, -2.5)
+
+[node name="DiscSW" type="Marker3D" parent="." unique_id=38334233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, 2.5)
+
+[node name="DiscSE" type="Marker3D" parent="." unique_id=1104534127]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0, 2.5)
+
+[node name="DiscHub" type="Marker3D" parent="." unique_id=958237715]
+
+[node name="ExitDoor" parent="." unique_id=198363043 instance=ExtResource("13")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 13.4)
+target_scene = "res://scenes/world/overworld.tscn"
+target_spawn = "sf_gym_door"

@@ -1,0 +1,274 @@
+{
+ "town": "pewter",
+ "scene": "res://scenes/interiors/pewter_city_interiors.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "PokemonCenter",
+   "scene": "res://scenes/interiors/pewter/PokemonCenter.tscn",
+   "rect": [
+    -9.375,
+    -4.375,
+    18.75,
+    8.75
+   ],
+   "spawns": [
+    "pw_center_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PokeMart",
+   "scene": "res://scenes/interiors/pewter/PokeMart.tscn",
+   "rect": [
+    49.125,
+    -3.75,
+    13.75,
+    7.5
+   ],
+   "spawns": [
+    "pw_mart_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PewterGym",
+   "scene": "res://scenes/interiors/pewter/PewterGym.tscn",
+   "rect": [
+    97.0,
+    -22.0,
+    30.0,
+    44.0
+   ],
+   "spawns": [
+    "pw_gym_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "Museum1F",
+   "scene": "res://scenes/interiors/pewter/Museum1F.tscn",
+   "rect": [
+    157.375,
+    -5.0,
+    21.25,
+    10
+   ],
+   "spawns": [
+    "pw_museum_in"
+   ],
+   "next": [],
+   "visit_flag": "visited_pewter_museum"
+  },
+  {
+   "node": "PewterHouse1",
+   "scene": "res://scenes/interiors/pewter/PewterHouse1.tscn",
+   "rect": [
+    217.125,
+    -3.75,
+    13.75,
+    7.5
+   ],
+   "spawns": [
+    "pw_house1_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PewterHouse2",
+   "scene": "res://scenes/interiors/pewter/PewterHouse2.tscn",
+   "rect": [
+    274.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "pw_house2_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PewterMasonHouse",
+   "scene": "res://scenes/interiors/pewter/PewterMasonHouse.tscn",
+   "rect": [
+    331.0,
+    -4.0,
+    10,
+    8
+   ],
+   "spawns": [
+    "pw_stone_house_0_0_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PewterArchivistHouse",
+   "scene": "res://scenes/interiors/pewter/PewterArchivistHouse.tscn",
+   "rect": [
+    387.0,
+    -4.0,
+    10,
+    8
+   ],
+   "spawns": [
+    "pw_stone_house_0_1_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PewterFamilyHouse",
+   "scene": "res://scenes/interiors/pewter/PewterFamilyHouse.tscn",
+   "rect": [
+    442.0,
+    -4.0,
+    12,
+    8
+   ],
+   "spawns": [
+    "pw_stone_house_1_0_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PewterChallengerHouse",
+   "scene": "res://scenes/interiors/pewter/PewterChallengerHouse.tscn",
+   "rect": [
+    499.0,
+    -4.0,
+    10,
+    8
+   ],
+   "spawns": [
+    "pw_stone_house_1_1_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PewterFloristHouse",
+   "scene": "res://scenes/interiors/pewter/PewterFloristHouse.tscn",
+   "rect": [
+    555.0,
+    -4.0,
+    10,
+    8
+   ],
+   "spawns": [
+    "pw_stone_house_2_0_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PewterRetiredHouse",
+   "scene": "res://scenes/interiors/pewter/PewterRetiredHouse.tscn",
+   "rect": [
+    610.0,
+    -4.0,
+    12,
+    8
+   ],
+   "spawns": [
+    "pw_stone_house_2_1_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PewterQuarryHouse",
+   "scene": "res://scenes/interiors/pewter/PewterQuarryHouse.tscn",
+   "rect": [
+    667.0,
+    -4.0,
+    10,
+    8
+   ],
+   "spawns": [
+    "pw_stone_house_3_0_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PewterGuideHouse",
+   "scene": "res://scenes/interiors/pewter/PewterGuideHouse.tscn",
+   "rect": [
+    722.0,
+    -4.0,
+    12,
+    8
+   ],
+   "spawns": [
+    "pw_stone_house_0_2_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PewterCuratorHouse",
+   "scene": "res://scenes/interiors/pewter/PewterCuratorHouse.tscn",
+   "rect": [
+    779.0,
+    -4.0,
+    10,
+    8
+   ],
+   "spawns": [
+    "pw_stone_house_1_2_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PewterSistersHouse",
+   "scene": "res://scenes/interiors/pewter/PewterSistersHouse.tscn",
+   "rect": [
+    834.0,
+    -4.0,
+    12,
+    8
+   ],
+   "spawns": [
+    "pw_stone_house_2_2_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PewterGateHouse",
+   "scene": "res://scenes/interiors/pewter/PewterGateHouse.tscn",
+   "rect": [
+    891.0,
+    -4.0,
+    10,
+    8
+   ],
+   "spawns": [
+    "pw_stone_house_4_0_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PewterStonecutterHouse",
+   "scene": "res://scenes/interiors/pewter/PewterStonecutterHouse.tscn",
+   "rect": [
+    946.0,
+    -4.0,
+    12,
+    8
+   ],
+   "spawns": [
+    "pw_stone_house_4_1_in"
+   ],
+   "next": []
+  },
+  {
+   "node": "PewterCollectorHouse",
+   "scene": "res://scenes/interiors/pewter/PewterCollectorHouse.tscn",
+   "rect": [
+    1003.0,
+    -4.0,
+    10,
+    8
+   ],
+   "spawns": [
+    "pw_stone_house_4_2_in"
+   ],
+   "next": []
+  }
+ ]
+}

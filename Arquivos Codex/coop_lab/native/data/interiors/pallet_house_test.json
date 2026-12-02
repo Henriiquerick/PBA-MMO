@@ -1,0 +1,41 @@
+{
+ "town": "pallet_house_test",
+ "scene": "res://scenes/tests/pallet_house_bw2.tscn",
+ "spacing": 56.0,
+ "rooms": [
+  {
+   "node": "Bedroom",
+   "scene": "res://scenes/interiors/pallet_house_test/Bedroom.tscn",
+   "rect": [
+    -5.5,
+    -4.0,
+    11,
+    8
+   ],
+   "spawns": [
+    "bedroom",
+    "bedroom_start"
+   ],
+   "next": [
+    "PlayerHouse"
+   ]
+  },
+  {
+   "node": "PlayerHouse",
+   "scene": "res://scenes/interiors/pallet_house_test/PlayerHouse.tscn",
+   "rect": [
+    50.0,
+    -3.5,
+    12,
+    7
+   ],
+   "spawns": [
+    "player_house",
+    "player_house_stairs"
+   ],
+   "next": [
+    "Bedroom"
+   ]
+  }
+ ]
+}
