@@ -1,0 +1,83 @@
+# PBA MMO - Git Ignore
+
+# Arquivos do jogo original
+*.pck
+*.exe
+*.dll
+*.rom
+*.delta
+*.zip
+*.7z
+*.rar
+PokemonBattleAdvanced*/
+PBA-PTBR*/
+original_game/
+game_base/
+
+# Builds e dependencias
+bin/
+obj/
+build/
+dist/
+out/
+packages/
+node_modules/
+.vs/
+.godot/
+.import/
+__pycache__/
+*.pyc
+
+# Ambientes e testes locais
+lab/
+runtime/
+runtimes/
+checkpoints/
+backups/
+evidence/
+logs/
+*.log
+*.dmp
+
+# Saves e dados pessoais
+saves/
+save*.json
+coop_s3/
+app_userdata/
+profiles/
+*.sav
+*.db
+*.sqlite
+*.sqlite3
+
+# Credenciais e certificados
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+certificates/
+*.pem
+*.key
+*.pfx
+*.p12
+*.cer
+*.crt
+*.snk
+*credentials*.json
+*secrets*.json
+settings.local.json
+server_config.json
+
+# Referencias e assets externos
+Imagem_Launcher/
+theme/background.png
+assets_private/
+
+# Configuracoes pessoais
+.claude/settings.local.json
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+.DS_Store
